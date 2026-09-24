@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Environment Variables
+.env
+.env.local
+*.env
+
+# Data & Model Weights (Heavy files)
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.gguf
+data_pipeline/data/01_raw/*
+!data_pipeline/data/01_raw/.gitkeep
+!data_pipeline/data/01_raw/*/.gitkeep
+data_pipeline/data/02_cleaned/*
+!data_pipeline/data/02_cleaned/.gitkeep
+data_pipeline/data/03_chunks/*
+!data_pipeline/data/03_chunks/.gitkeep
+
+# Databases & Cache
+qdrant_storage/
+postgres_data/
+redis_data/
+.pytest_cache/
+.coverage
+htmlcov/
+wandb/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

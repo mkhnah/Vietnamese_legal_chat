@@ -1,0 +1,341 @@
+# 📋 KẾ HOẠCH CHI TIẾT TỪNG TIỂU TÁC VỤ (45 MICRO-TASKS / 10 GIAI ĐOẠN) - ĐỀ TÀI NCKH
+*(Dành để chuyển đổi trực tiếp thành Checklist TODO làm việc)*
+
+---
+
+## 🎯 TỔNG QUAN ĐỀ TÀI
+* **Tên dự án mới**: `legal_chatbot_nckh/`
+* **3 Lĩnh vực hẹp phục vụ học sinh, sinh viên, người lao động**:
+  1. 👔 **Luật Lao động**: Hợp đồng, thử việc, lương, bảo hiểm, chấm dứt HĐLĐ, tranh chấp lao động.
+  2. 🎓 **Luật Giáo dục & Giáo dục Đại học**: Quy chế đào tạo, học vụ, học phí, học bổng, kỷ luật sinh viên.
+  3. 🏠 **Quyền lợi Người Thuê Trọ (Luật Nhà ở 2023, Bộ luật Dân sự 2015)**: Hợp đồng thuê, tiền cọc, giá điện nước theo quy định, quyền chấm dứt hợp đồng thuê.
+
+---
+
+## 🌳 CÂY THƯ MỤC CHUẨN CỦA DỰ ÁN MỚI
+
+```text
+legal_chatbot_nckh/
+├── data_pipeline/
+│   ├── data/
+│   │   ├── 01_raw/                        # Chứa các file văn bản luật thô (.docx, .html, .txt)
+│   │   │   ├── lao_dong/
+│   │   │   ├── giao_duc/
+│   │   │   └── thue_tro/
+│   │   ├── 02_cleaned/                    # Chứa dữ liệu sạch JSONL đã bóc tách Điều/Khoản
+│   │   └── 03_chunks/                     # Chứa các chunks có header định danh (legal_chunks.jsonl)
+│   ├── utils/
+│   │   ├── collect_scoped_laws.py         # Script thu thập & chuyển đổi văn bản luật
+│   │   ├── clean_and_parse_laws.py        # Parser bóc tách Phần - Chương - Điều - Khoản
+│   │   └── structure_aware_chunker.py     # Chunker bảo toàn ngữ cảnh điều luật
+│   ├── requirements.txt
+│   └── README.md
+│
+├── llm_finetuning_serving/
+│   ├── data_processing/
+│   │   ├── create_sft_dataset.py          # Script sinh tập Q&A chuẩn văn phong tư vấn luật
+│   │   ├── sft_train.jsonl                # Dữ liệu huấn luyện SFT (2.000 - 3.000 mẫu)
+│   │   └── sft_val.jsonl                  # Dữ liệu validation (300 - 500 mẫu)
+│   ├── finetune/
+│   │   └── train_llama.py                 # Script Unsloth QLoRA fine-tune SLM 3B
+│   ├── serving/
+│   │   └── serve_model.py                 # Script serving mô hình sau fine-tune
+│   ├── requirements.txt
+│   └── README.md
+│
+├── database/
+│   ├── docker-compose.yml                 # Khởi chạy PostgreSQL, Redis, Qdrant
+│   └── init.sql                           # Schema lưu lịch sử chat, feedback, metadata
+│
+├── embed_serving/
+│   ├── docker-compose.serving.yml         # Container phục vụ BGE-M3
+│   └── scripts/serve_model.py
+│
+├── backend/
+│   ├── src/
+│   │   ├── app.py                         # FastAPI REST API (/chat, /search, /health)
+│   │   ├── agent.py                       # ReAct Agent điều phối công cụ
+│   │   ├── brain.py                       # LLM Controller (SFT model / OpenAI)
+│   │   ├── vectorize.py                   # Quản lý Qdrant Vector Database
+│   │   ├── search.py                      # Hybrid Search (BGE-M3 Vector + BM25 Lexical + RRF)
+│   │   ├── rerank.py                      # Cross-Encoder Reranker (bge-reranker-large)
+│   │   ├── splitter.py                    # Module chia nhỏ văn bản (Structure-Aware)
+│   │   ├── query_rewriter.py              # Chuẩn hoá từ ngữ đời thường sang thuật ngữ luật
+│   │   ├── legal_tools.py                 # Công cụ tra cứu luật, kiểm tra hiệu lực
+│   │   ├── models.py                      # Pydantic Schemas
+│   │   └── utils.py                       # Helper functions
+│   ├── import_data.sh                     # Script nạp chunks vào Qdrant
+│   ├── docker-compose.yml                 # Chạy FastAPI + Celery worker
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── chat_interface.py                 # Streamlit UI (Lọc 3 domain, xem trích dẫn)
+│   ├── config.toml
+│   ├── docker-compose.yml
+│   └── requirements.txt
+│
+├── tests/
+│   ├── benchmarks/
+│   │   └── benchmark_150_questions.json   # 150 câu hỏi test có Ground-Truth gán nhãn
+│   ├── test_retrieval_metrics.py          # Đo lường Hit@k, MRR@k, NDCG@k
+│   ├── test_ragas_evaluation.py           # Đo lường Faithfulness, Answer Relevance, Context Recall
+│   └── run_ablation_study.py              # So sánh 4 mô hình: Base vs RAG vs SFT vs SFT+RAG
+│
+└── docs/
+    ├── research_paper_draft.md            # Bản thảo báo cáo khoa học (đầy đủ các chương)
+    └── evaluation_results_summary.md      # Bảng biểu, biểu đồ số liệu thực nghiệm
+```
+
+---
+
+## 📝 DANH SÁCH 45 TIỂU TÁC VỤ CHI TIẾT (ACTIONABLE TODO BREAKDOWN)
+
+---
+
+### 🟢 GIAI ĐOẠN 1: KHỞI TẠO DỰ ÁN MỚI & THIẾT LẬP HẠ TẦNG (Tasks 1.1 - 1.5)
+
+* [ ] **Task 1.1: Tạo khung cây thư mục `legal_chatbot_nckh/`**
+  * *Hành động*: Tạo đầy đủ các thư mục con theo cấu trúc trên.
+  * *Tiêu chí hoàn thành*: Cây thư mục tồn tại đầy đủ, không thiếu thư mục nào.
+* [ ] **Task 1.2: Tạo file cấu hình môi trường `.env.template` và `.env`**
+  * *Hành động*: Định nghĩa các biến `QDRANT_HOST`, `QDRANT_PORT=6333`, `POSTGRES_DB=legal_nckh_db`, `REDIS_URL`, `OPENAI_API_KEY`, `EMBEDDING_MODEL=BAAI/bge-m3`.
+  * *Tiêu chí hoàn thành*: File `.env` được tạo tại `backend/`, `database/`, `llm_finetuning_serving/`.
+* [ ] **Task 1.3: Soạn thảo `requirements.txt` chuẩn cho từng module**
+  * *Hành động*: Soạn dependencies riêng cho `backend/`, `data_pipeline/`, `frontend/`, `llm_finetuning_serving/` (tránh xung đột thư viện).
+  * *Tiêu chí hoàn thành*: Cài đặt thành công qua `pip install -r ...` trong môi trường ảo Python 3.10/3.11.
+* [ ] **Task 1.4: Cấu hình `database/docker-compose.yml` & `database/init.sql`**
+  * *Hành động*: Cấu hình PostgreSQL 15, Redis 7, Qdrant (image `qdrant/qdrant:v1.9.0`), script tạo bảng `chat_history`, `feedback`, `eval_logs`.
+  * *Tiêu chí hoàn thành*: File docker-compose sẵn sàng khởi chạy.
+* [ ] **Task 1.5: Khởi chạy và kiểm tra Health Check cơ sở dữ liệu**
+  * *Hành động*: Chạy `docker-compose up -d` trong `database/`, gửi request kiểm tra Qdrant API (`http://localhost:6333/collections`) và kết nối Postgres.
+  * *Tiêu chí hoàn thành*: Tất cả services đều ở trạng thái `Up (healthy)`.
+
+---
+
+### 🟢 GIAI ĐOẠN 2: THU THẬP DỮ LIỆU PHÁP LUẬT THÔ 3 LĨNH VỰC (Tasks 2.1 - 2.4)
+
+* [ ] **Task 2.1: Lập bảng thông tin metadata của 12 văn bản luật cốt lõi**
+  * *Hành động*: Xác định chính xác mã số, cơ quan ban hành, ngày có hiệu lực của:
+    * *Lao động (4 văn bản)*: Bộ luật Lao động 45/2019/QH14; NĐ 145/2020/NĐ-CP; NĐ 12/2022/NĐ-CP; NĐ 38/2022/NĐ-CP (hoặc NĐ lương tối thiểu mới nhất).
+    * *Giáo dục (5 văn bản)*: Luật Giáo dục 43/2019/QH14; Luật Giáo dục ĐH 34/2018/QH14; TT 08/2021/TT-BGDĐT; TT 10/2016/TT-BGDĐT; NĐ 81/2021/NĐ-CP & NĐ 97/2023/NĐ-CP.
+    * *Thuê trọ (3 văn bản)*: Luật Nhà ở 27/2023/QH15 (Chương hợp đồng thuê); Bộ luật Dân sự 91/2015/QH13 (Chương hợp đồng thuê tài sản); TT 25/2018/TT-BCT & QĐ 2941/QĐ-BCT (Biểu giá điện cho người thuê trọ).
+  * *Tiêu chí hoàn thành*: Bảng metadata lưu trữ dưới dạng JSON/Markdown.
+* [ ] **Task 2.2: Tải toàn văn văn bản gốc từ nguồn chính thống (`vbpl.vn`, `chinhphu.vn`)**
+  * *Hành động*: Thu thập file văn bản (.docx hoặc .html hoặc .txt chuẩn) cho 12 văn bản trên.
+  * *Tiêu chí hoàn thành*: Có đầy đủ 12 file gốc không bị cắt xén nội dung.
+* [ ] **Task 2.3: Viết script `data_pipeline/utils/collect_scoped_laws.py`**
+  * *Hành động*: Script tự động chuyển đổi file tải về sang định dạng `.txt` UTF-8 sạch, lưu theo phân loại vào:
+    * `data_pipeline/data/01_raw/lao_dong/`
+    * `data_pipeline/data/01_raw/giao_duc/`
+    * `data_pipeline/data/01_raw/thue_tro/`
+  * *Tiêu chí hoàn thành*: File `.txt` đọc được tiếng Việt hoàn hảo, không lỗi font.
+* [ ] **Task 2.4: Kiểm tra độ toàn vẹn của dữ liệu thô (Data Integrity Check)**
+  * *Hành động*: Viết script đếm tổng số từ, kiểm tra không file nào có dung lượng 0 bytes hoặc bị lỗi ký tự mã hóa (Mojibake).
+  * *Tiêu chí hoàn thành*: 100% file thô hợp lệ.
+
+---
+
+### 🟢 GIAI ĐOẠN 3: TIỀN XỬ LÝ, LÀM SẠCH & BÓC TÁCH CẤU TRÚC ĐIỀU LUẬT (Tasks 3.1 - 3.5)
+
+* [ ] **Task 3.1: Chuẩn hóa Unicode dựng sẵn (NFC) & Xử lý lỗi ngắt dòng**
+  * *Hành động*: Áp dụng `unicodedata.normalize('NFC', text)` và xóa các ký tự điều khiển ẩn (`\r`, `\x0c`, tab thừa, khoảng trắng kép).
+  * *Tiêu chí hoàn thành*: Toàn bộ chuỗi văn bản đồng nhất bảng mã Unicode tiếng Việt dựng sẵn.
+* [ ] **Task 3.2: Viết bộ lọc loại bỏ rác văn bản (Noise Cleaner)**
+  * *Hành động*: Tự động xóa: Quốc hiệu tiêu ngữ lặp lại từng trang, phần căn cứ ban hành dài ở đầu luật, phần chữ ký/con dấu/danh sách nơi nhận ở cuối văn bản.
+  * *Tiêu chí hoàn thành*: Văn bản chỉ còn lại nội dung pháp quy thuần túy từ Điều 1 đến Điều cuối cùng.
+* [ ] **Task 3.3: Xây dựng bộ Parser phân tích cú pháp Regex phân cấp (`clean_and_parse_laws.py`)**
+  * *Hành động*: Thiết kế Regex Engine bóc tách chính xác:
+    * `Chương [IVXLCDM\d]+[:\.]?\s*(.*)`
+    * `Mục \d+[:\.]?\s*(.*)`
+    * `Điều \d+[:\.]?\s*(.*)`
+    * `Khoản \d+` hoặc `\d+\.\s+`
+    * `Điểm [a-z]\)`
+  * *Tiêu chí hoàn thành*: Parser chạy qua tất cả văn bản mà không bị crash hoặc bỏ sót điều luật.
+* [ ] **Task 3.4: Xuất file cấu trúc JSONL (`data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`)**
+  * *Hành động*: Mỗi bản ghi lưu trữ 1 Điều luật:
+    `{"law_id": "...", "law_name": "...", "domain": "...", "chapter": "...", "article_number": "...", "article_title": "...", "content": "...", "status": "active"}`.
+  * *Tiêu chí hoàn thành*: File JSONL được tạo với đầy đủ trường dữ liệu.
+* [ ] **Task 3.5: Viết script đối soát số lượng Điều luật (Validation & Coverage Check)**
+  * *Hành động*: So sánh số lượng Điều luật đã parse với số điều thực tế của từng bộ luật (ví dụ: Bộ luật Lao động 2019 có đúng 220 Điều).
+  * *Tiêu chí hoàn thành*: Tỷ lệ bao phủ (Coverage) đạt 100%, không mất điều nào.
+
+---
+
+### 🟢 GIAI ĐOẠN 4: THUẬT TOÁN STRUCTURE-AWARE CHUNKING (Tasks 4.1 - 4.4)
+
+* [ ] **Task 4.1: Cài đặt logic Context Header Injection (Bổ sung tiền tố định danh)**
+  * *Hành động*: Mỗi chunk tạo ra được tự động chèn header định danh rõ ràng:
+    `[Văn bản: <Tên luật> | <Chương> | Điều <Số>: <Tên điều>]\n<Nội dung điều luật>`
+  * *Tiêu chí hoàn thành*: Mọi chunk sinh ra đều mang đầy đủ ngữ cảnh nguồn gốc.
+* [ ] **Task 4.2: Cài đặt logic Sub-article Splitter (Tách theo Khoản cho điều luật dài)**
+  * *Hành động*: Đối với các Điều luật có độ dài > 800 tokens, tự động tách theo từng `Khoản` (Clause) nhưng vẫn giữ nguyên Header của Điều đó.
+  * *Tiêu chí hoàn thành*: Không có chunk nào vượt quá 1000 tokens và không có chunk nào bị cắt ngang giữa câu/khoản.
+* [ ] **Task 4.3: Viết script `data_pipeline/utils/structure_aware_chunker.py` & `backend/src/splitter.py`**
+  * *Hành động*: Đọc từ `02_cleaned/parsed_legal_articles.jsonl` và xuất ra `data_pipeline/data/03_chunks/legal_chunks.jsonl`.
+  * *Tiêu chí hoàn thành*: File `legal_chunks.jsonl` sẵn sàng cho vector indexing.
+* [ ] **Task 4.4: Thống kê và trực quan hóa phân bố độ dài Token của các Chunks**
+  * *Hành động*: Viết script in ra min_tokens, max_tokens, avg_tokens của tập chunks (đảm bảo phù hợp hoàn hảo với context window của BGE-M3).
+  * *Tiêu chí hoàn thành*: Có bảng phân tích độ dài token.
+
+---
+
+### 🟢 GIAI ĐOẠN 5: XÂY DỰNG SFT DATASET & BENCHMARK GROUND-TRUTH (Tasks 5.1 - 5.5)
+
+* [ ] **Task 5.1: Thiết kế bộ khung Benchmark Ground-Truth Test Set 150 câu hỏi**
+  * *Hành động*: Định nghĩa cấu trúc Schema JSON cho `tests/benchmarks/benchmark_150_questions.json`:
+    `{"id": 1, "domain": "lao_dong", "category": "direct|scenario|negative", "question": "...", "ground_truth_answer": "...", "relevant_articles": [...]}`
+  * *Tiêu chí hoàn thành*: Schema hoàn chỉnh.
+* [ ] **Task 5.2: Soạn thảo 150 câu hỏi kiểm thử chia theo 3 lĩnh vực (50 Lao động, 50 Giáo dục, 50 Thuê trọ)**
+  * *Hành động*:
+    * 40% câu hỏi tra cứu trực tiếp (Direct Query).
+    * 40% câu hỏi tình huống thực tế phức tạp (Scenario-based Multi-hop).
+    * 20% câu hỏi bẫy / kiểm tra ảo giác (Negative / Out-of-scope Questions).
+  * *Tiêu chí hoàn thành*: 150 câu hỏi có đáp án chuẩn và danh sách điều luật trích dẫn chuẩn xác 100%.
+* [ ] **Task 5.3: Viết script `create_sft_dataset.py` sinh tập dữ liệu huấn luyện SFT**
+  * *Hành động*: Tạo 2.500 - 3.000 mẫu `Instruction - Input - Output` dựa trên các chunks đã làm sạch.
+  * *Tiêu chí hoàn thành*: Mỗi mẫu có cấu trúc trả lời 3 phần (Kết luận -> Căn cứ pháp lý -> Lời khuyên).
+* [ ] **Task 5.4: Kiểm duyệt chất lượng dữ liệu SFT (Data Quality Audit)**
+  * *Hành động*: Lọc bỏ các mẫu trùng lặp, câu trả lời bị cụt hoặc sai trích dẫn điều luật.
+  * *Tiêu chí hoàn thành*: Tập dữ liệu SFT sạch và chuẩn format.
+* [ ] **Task 5.5: Phân chia tập dữ liệu huấn luyện (`sft_train.jsonl` và `sft_val.jsonl`)**
+  * *Hành động*: Chia ngẫu nhiên theo tỷ lệ 88% Train (~2.200 mẫu) và 12% Validation (~300 mẫu).
+  * *Tiêu chí hoàn thành*: 2 file JSONL sẵn sàng trong `llm_finetuning_serving/data_processing/`.
+
+---
+
+### 🟢 GIAI ĐOẠN 6: XÂY DỰNG HYBRID RAG RETRIEVAL ENGINE & VECTOR DB (Tasks 6.1 - 6.5)
+
+* [ ] **Task 6.1: Cấu hình Qdrant Vector Collection (`backend/src/vectorize.py`)**
+  * *Hành động*: Tạo collection `legal_scoped_collection` (Size: 1024, Distance: Cosine, On-disk payload: true). Tạo Payload Index trên các trường `domain`, `law_id`, `article_number`.
+  * *Tiêu chí hoàn thành*: Collection sẵn sàng trên Qdrant DB.
+* [ ] **Task 6.2: Viết script import dữ liệu Embedding (`backend/import_data.py` & `import_data.sh`)**
+  * *Hành động*: Load model `BAAI/bge-m3`, encode toàn bộ `legal_chunks.jsonl` theo batch và nạp vào Qdrant.
+  * *Tiêu chí hoàn thành*: 100% chunks được nạp vào Qdrant thành công.
+* [ ] **Task 6.3: Cài đặt BM25 Lexical Index với bộ tách từ tiếng Việt (`backend/src/search.py`)**
+  * *Hành động*: Tách từ bằng `pyvi` hoặc `underthesea`, tạo inverted index BM25Okapi trên toàn bộ corpus.
+  * *Tiêu chí hoàn thành*: BM25 search trả về đúng kết quả khi tìm chính xác từ khóa như *"Điều 115"*, *"học phí"*.
+* [ ] **Task 6.4: Cài đặt thuật toán kết hợp Hybrid Search (Reciprocal Rank Fusion - RRF)**
+  * *Hành động*: Kết hợp thứ hạng từ Dense Vector Search và BM25 theo công thức $RRF(d) = \sum \frac{1}{60 + rank(d)}$.
+  * *Tiêu chí hoàn thành*: Endpoint tìm kiếm trả về danh sách tài liệu tổng hợp tối ưu.
+* [ ] **Task 6.5: Tích hợp Cross-Encoder Reranker (`backend/src/rerank.py`)**
+  * *Hành động*: Load `BAAI/bge-reranker-large` (hoặc `bge-reranker-base`), nhận Top 15 từ Hybrid Search và xếp hạng lại lấy Top 3 chunks có điểm liên quan cao nhất.
+  * *Tiêu chí hoàn thành*: Thời gian rerank < 100ms trên CPU/GPU.
+
+---
+
+### 🟢 GIAI ĐOẠN 7: FINE-TUNING SLM VỚI UNSLOTH / LORA (Tasks 7.1 - 7.5)
+
+* [ ] **Task 7.1: Thiết lập môi trường huấn luyện Unsloth trên GPU (Colab/Server)**
+  * *Hành động*: Chuẩn bị script môi trường cài đặt `unsloth`, `torch`, `transformers`, `triton`.
+  * *Tiêu chí hoàn thành*: GPU nhận diện thành công Unsloth FastLanguageModel.
+* [ ] **Task 7.2: Viết script huấn luyện `llm_finetuning_serving/finetune/train_llama.py`**
+  * *Hành động*:
+    * Base model: `unsloth/Llama-3.2-3B-Instruct` hoặc `unsloth/Qwen2.5-3B-Instruct`.
+    * Cấu hình LoRA: $r=16, \alpha=32$, target: all linear layers, 4-bit quantization, lr=2e-4, 3 epochs.
+  * *Tiêu chí hoàn thành*: Script huấn luyện chạy trơn tru, không bị lỗi Out of Memory (OOM).
+* [ ] **Task 7.3: Theo dõi loss và đánh giá trên tập Validation (`sft_val.jsonl`)**
+  * *Hành động*: Ghi log quá trình huấn luyện bằng Wandb, theo dõi biểu đồ loss giảm đều.
+  * *Tiêu chí hoàn thành*: Validation loss hội tụ tốt, không bị hiện tượng overfitting.
+* [ ] **Task 7.4: Merge LoRA weights và xuất mô hình hoàn chỉnh**
+  * *Hành động*: Merge adapter vào base model bằng `model.save_pretrained_merged(...)`, xuất định dạng 16-bit và GGUF Q4_K_M.
+  * *Tiêu chí hoàn thành*: Thư mục mô hình độc lập `vietnamese-legal-slm-3b-merged` sẵn sàng sử dụng.
+* [ ] **Task 7.5: Viết script phục vụ mô hình (`llm_finetuning_serving/serving/serve_model.py`)**
+  * *Hành động*: Thiết lập API serving tương thích chuẩn OpenAI `/v1/chat/completions` (sử dụng vLLM hoặc Ollama hoặc FastAPI).
+  * *Tiêu chí hoàn thành*: Gửi request test suy luận và nhận về câu trả lời chuẩn tiếng Việt trong < 1.5 giây.
+
+---
+
+### 🟢 GIAI ĐOẠN 8: TÍCH HỢP REACT AGENT, BACKEND API & FRONTEND (Tasks 8.1 - 8.5)
+
+* [ ] **Task 8.1: Xây dựng Query Rewriter & Classifier (`backend/src/query_rewriter.py`)**
+  * *Hành động*: Nhận diện domain (`lao_dong`, `giao_duc`, `thue_tro`), mở rộng tiếng lóng/ngôn ngữ tự nhiên đời thường thành từ khóa pháp lý chuẩn.
+  * *Tiêu chí hoàn thành*: Tối ưu hóa câu hỏi người dùng trước khi gửi vào RAG engine.
+* [ ] **Task 8.2: Xây dựng Tools tra cứu cho Agent (`backend/src/legal_tools.py`)**
+  * *Hành động*: Viết `search_legal_docs_tool` và `check_validity_tool`.
+  * *Tiêu chí hoàn thành*: Tools trả về dữ liệu chuẩn Pydantic schema.
+* [ ] **Task 8.3: Xây dựng ReAct Agent & LLM Controller (`backend/src/agent.py`, `brain.py`)**
+  * *Hành động*: Xây dựng vòng lặp Thought-Action-Observation và System Prompt chống ảo giác (Grounding constraint).
+  * *Tiêu chí hoàn thành*: Agent trích dẫn chính xác nguồn luật và từ chối trả lời nếu câu hỏi nằm ngoài phạm vi tài liệu.
+* [ ] **Task 8.4: Hoàn thiện REST API Backend (`backend/src/app.py`)**
+  * *Hành động*: Xây dựng các endpoints:
+    * `POST /chat`: Nhận tin nhắn, trả về câu trả lời kèm `sources` (citations).
+    * `POST /search`: Tìm kiếm văn bản.
+    * `GET /health`: Health check hệ thống.
+  * *Tiêu chí hoàn thành*: API tài liệu hóa đầy đủ qua Swagger UI (`/docs`).
+* [ ] **Task 8.5: Phát triển giao diện người dùng Streamlit (`frontend/chat_interface.py`)**
+  * *Hành động*:
+    * Giao diện chat hiện đại, hỗ trợ chọn bộ lọc theo lĩnh vực.
+    * Hiển thị Accordion / Badge xem chi tiết điều luật trích dẫn nguồn (kèm điểm số tin cậy).
+  * *Tiêu chí hoàn thành*: Giao diện web chạy tại `localhost:8501`, trải nghiệm mượt mà.
+
+---
+
+### 🟢 GIAI ĐOẠN 9: THỰC NGHIỆM KHOA HỌC, BENCHMARK & ĐO LƯỜNG RAGAS (Tasks 9.1 - 9.4)
+
+* [ ] **Task 9.1: Viết script đo lường hiệu năng Retrieval (`tests/test_retrieval_metrics.py`)**
+  * *Hành động*: Chạy 150 câu hỏi benchmark trên 4 chế độ: (1) Vector Only, (2) BM25 Only, (3) Hybrid RRF, (4) Hybrid + Reranker.
+  * *Tiêu chí hoàn thành*: Tính toán chính xác $\text{Hit@1}, \text{Hit@3}, \text{Hit@5}, \text{MRR@5}, \text{NDCG@5}$.
+* [ ] **Task 9.2: Viết script đánh giá Generation bằng RAGAS (`tests/test_ragas_evaluation.py`)**
+  * *Hành động*: Đo lường 4 chỉ số:
+    * **Faithfulness** (Độ trung thực - chống ảo giác)
+    * **Answer Relevance** (Độ liên quan câu trả lời)
+    * **Context Precision** (Độ chuẩn xác ngữ cảnh)
+    * **Context Recall** (Độ bao phủ ngữ cảnh)
+  * *Tiêu chí hoàn thành*: Xuất ra file kết quả `ragas_scores.json`.
+* [ ] **Task 9.3: Thực hiện thí nghiệm Ablation Study so sánh 4 mô hình (`tests/run_ablation_study.py`)**
+  * *Hành động*: So sánh hiệu năng giữa:
+    * **M1: Base SLM (Zero-shot)**
+    * **M2: Base SLM + Basic RAG (Fixed-size)**
+    * **M3: SFT SLM (Không RAG)**
+    * **M4: Proposed Method (SFT SLM + Structure-Aware Hybrid RAG + Reranker)**
+  * *Tiêu chí hoàn thành*: Ma trận số liệu so sánh đối chứng hoàn chỉnh.
+* [ ] **Task 9.4: Vẽ biểu đồ học thuật & Tổng hợp bảng số liệu (`docs/evaluation_results_summary.md`)**
+  * *Hành động*: Viết script matplotlib/seaborn vẽ biểu đồ so sánh HitRate, RAGAS radar chart, biểu đồ độ trễ suy luận.
+  * *Tiêu chí hoàn thành*: Các hình ảnh biểu đồ và bảng Markdown được lưu trữ trong `docs/`.
+
+---
+
+### 🟢 GIAI ĐOẠN 10: VIẾT BÁO CÁO NCKH / PAPER & ĐÓNG GÓI MÃ NGUỒN (Tasks 10.1 - 10.3)
+
+* [ ] **Task 10.1: Soạn thảo bản thảo Báo cáo Nghiên cứu Khoa học (`docs/research_paper_draft.md`)**
+  * *Hành động*: Viết đầy đủ 6 chương chuẩn học thuật:
+    * *Chương 1: Mở đầu & Tính cấp thiết (Đặt vấn đề đối với sinh viên/người lao động).*
+    * *Chương 2: Tổng quan nghiên cứu (RAG, Legal NLP tiếng Việt).*
+    * *Chương 3: Phương pháp đề xuất (Structure-Aware Chunking, Hybrid RRF, SFT LoRA).*
+    * *Chương 4: Thực nghiệm & Phân tích kết quả (Bảng số liệu, biểu đồ so sánh, phân tích các case study thực tế).*
+    * *Chương 5: Giới hạn & Hướng phát triển (Xử lý hiệu lực văn bản theo thời gian).*
+    * *Chương 6: Kết luận.*
+  * *Tiêu chí hoàn thành*: Tài liệu báo cáo khoa học hoàn chỉnh, logic chặt chẽ.
+* [ ] **Task 10.2: Viết `README.md` chính của dự án hướng dẫn tái lập kết quả (Reproducibility)**
+  * *Hành động*: Hướng dẫn chi tiết cách cài đặt, chạy dữ liệu, chạy benchmark và chạy web app chỉ bằng các lệnh đơn giản.
+  * *Tiêu chí hoàn thành*: Bất kỳ người khác tải code về đều có thể chạy lại ra đúng kết quả.
+* [ ] **Task 10.3: Kiểm thử toàn diện End-to-End & Đóng gói hoàn tất đề tài**
+  * *Hành động*: Chạy kiểm thử tự động toàn bộ test suite `pytest tests/`, dọn dẹp mã nguồn sạch sẽ.
+  * *Tiêu chí hoàn thành*: 100% tests pass, mã nguồn sẵn sàng nộp/bảo vệ NCKH.
+
+---
+
+## 📅 BẢNG TỔNG KẾT TIẾN ĐỘ 10 GIAI ĐOẠN
+
+| Giai đoạn | Số lượng Tasks | Nội dung trọng tâm | Trạng thái |
+| :--- | :---: | :--- | :---: |
+| **Giai đoạn 1** | 5 tasks (1.1 - 1.5) | Khởi tạo dự án mới, cấu trúc cây thư mục & setup Docker/DB | ⏳ Chờ bắt đầu |
+| **Giai đoạn 2** | 4 tasks (2.1 - 2.4) | Thu thập 12 văn bản luật thô 3 lĩnh vực (Lao động, Giáo dục, Thuê trọ) | ⏳ Chờ bắt đầu |
+| **Giai đoạn 3** | 5 tasks (3.1 - 3.5) | Parser làm sạch & bóc tách JSONL theo Điều/Khoản | ⏳ Chờ bắt đầu |
+| **Giai đoạn 4** | 4 tasks (4.1 - 4.4) | Cài đặt thuật toán Structure-Aware Chunking | ⏳ Chờ bắt đầu |
+| **Giai đoạn 5** | 5 tasks (5.1 - 5.5) | Soạn Benchmark 150 câu hỏi & tạo SFT dataset | ⏳ Chờ bắt đầu |
+| **Giai đoạn 6** | 5 tasks (6.1 - 6.5) | Index Qdrant, Hybrid Search (BGE-M3 + BM25) + Reranker | ⏳ Chờ bắt đầu |
+| **Giai đoạn 7** | 5 tasks (7.1 - 7.5) | Fine-tuning LLaMA-3.2 / Qwen trên Unsloth & Serving | ⏳ Chờ bắt đầu |
+| **Giai đoạn 8** | 5 tasks (8.1 - 8.5) | Hoàn thiện ReAct Agent, API FastAPI & UI Streamlit | ⏳ Chờ bắt đầu |
+| **Giai đoạn 9** | 4 tasks (9.1 - 9.4) | Chạy Benchmark, đo RAGAS & lập bảng Ablation Study | ⏳ Chờ bắt đầu |
+| **Giai đoạn 10**| 3 tasks (10.1 - 10.3)| Viết bài báo cáo NCKH & đóng gói mã nguồn | ⏳ Chờ bắt đầu |
+| **TỔNG CỘNG** | **45 tasks** | **Toàn bộ đề tài Nghiên cứu Khoa học** | ⏳ Chờ bắt đầu |
+
+---
+
+## 🚀 ĐỀ XUẤT BẮT ĐẦU NGAY
+
+Khi bạn duyệt bản kế hoạch chi tiết này, chúng ta sẽ bắt tay thực hiện ngay **Giai đoạn 1 (Tasks 1.1 -> 1.5)**:
+* Khởi tạo thư mục `legal_chatbot_nckh/`
+* Dựng toàn bộ cây thư mục chuẩn
+* Tạo các file `.env`, `requirements.txt` và `database/docker-compose.yml`
