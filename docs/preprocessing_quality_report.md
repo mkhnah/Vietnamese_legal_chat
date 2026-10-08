@@ -44,10 +44,18 @@
 
 ---
 
-## 3. NGUYÊN TẮC BẢO TOÀN DỮ LIỆU & TÍNH TÁI LẬP (REPRODUCIBILITY)
-1. **Immutable Raw Corpus**: Toàn bộ thư mục `data_pipeline/data/01_raw/` được giữ nguyên vẹn tuyệt đối làm căn cứ đối chiếu.
-2. **Deterministic Preprocessing**: Quá trình tiền xử lý là hàm tất định (deterministic), có thể tái lập 100% thông qua lệnh:
-   ```bash
-   python data_pipeline/utils/clean_and_preprocess.py
-   ```
-3. **Structure Invariant Guarantee**: Bộ phân tích đã kiểm chứng 100% số Chương, Mục, Điều, Khoản, Điểm trước và sau tiền xử lý trùng khớp tuyệt đối, không xảy ra hiện tượng mất nội dung hoặc biến dạng ngữ nghĩa.
+## 3. 5 NGUYÊN TẮC CỐT LÕI BẢO TOÀN DỮ LIỆU (5 GOLDEN RULES)
+1. 🚫 **Không bao giờ sửa `01_raw/`**: Thư mục `01_raw/` là immutable corpus phục vụ đối chiếu, bảo vệ luận văn và truy vết nguồn gốc.
+2. 🔤 **NFC phải PASS 100%**: Tất cả văn bản bắt buộc chuẩn hóa qua `unicodedata.normalize('NFC')`.
+3. ⚠️ **Không được dùng `\s+` để xóa toàn bộ whitespace**: Chỉ chuẩn hóa khoảng trắng nội bộ từng dòng để bảo toàn cấu trúc dòng văn bản.
+4. 🛡️ **Hard-wrap được sửa nhưng tuyệt đối không làm mất Chương/Mục/Điều/Khoản/Điểm**: Không nối các dòng thuộc cấu trúc pháp lý.
+5. 🔍 **Sau preprocessing phải đối chiếu cấu trúc Raw vs Clean**: Đảm bảo 100% tỷ lệ bảo toàn cấu trúc giải phẫu (0% hao hụt Điều, Khoản, Điểm).
+
+---
+
+## 4. TÍNH TÁI LẬP (REPRODUCIBILITY)
+Quá trình tiền xử lý là hàm tất định (deterministic), có thể tái lập 100% thông qua lệnh:
+```bash
+python data_pipeline/utils/clean_and_preprocess.py
+pytest -v tests/test_preprocessing_quality.py
+```

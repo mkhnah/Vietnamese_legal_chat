@@ -222,6 +222,12 @@ legal_chatbot_nckh/
   - Không còn ký tự `\r`, `\x0c`, `\xa0` ngoài phạm vi cho phép.
   - Không còn lỗi Mojibake hoặc UTF-8 double encoding.
   - Đối chiếu cấu trúc trước và sau preprocessing: Số Chương, Số Mục, Số Điều, Số Khoản, Số Điểm khớp 100% (tỷ lệ hao hụt = 0%).
+* **5 NGUYÊN TẮC CỐT LÕI BẮT BUỘC GHI NHỚ (5 GOLDEN RULES)**:
+  1. 🚫 **Không bao giờ sửa `01_raw/`**: Thư mục `01_raw/` là immutable corpus phục vụ đối chiếu và truy vết dữ liệu.
+  2. 🔤 **NFC phải PASS 100%**: Tất cả văn bản bắt buộc chuẩn hóa qua `unicodedata.normalize('NFC')`.
+  3. ⚠️ **Không được dùng `\s+` để xóa toàn bộ whitespace**: Chỉ chuẩn hóa khoảng trắng nội bộ từng dòng để bảo toàn cấu trúc ngắt dòng.
+  4. 🛡️ **Hard-wrap được sửa nhưng tuyệt đối không làm mất Chương/Mục/Điều/Khoản/Điểm**: Không nối các dòng cấu trúc pháp lý.
+  5. 🔍 **Sau preprocessing phải đối chiếu cấu trúc Raw vs Clean**: Đảm bảo 100% tỷ lệ bảo toàn cấu trúc giải phẫu (0% hao hụt Điều, Khoản, Điểm).
 * **Output**:
   - Module tiền xử lý: `data_pipeline/utils/clean_and_preprocess.py`.
   - Corpus sau chuẩn hóa: `data_pipeline/data/02_clean/{labor,education,housing}/` và `02_cleaned/`.
