@@ -1,0 +1,37 @@
+# ==============================================================================
+# BACKEND MODULE DEPENDENCIES (FastAPI, Qdrant, Hybrid Search, RAG Engine)
+# ==============================================================================
+
+# Core Web Framework & Configuration
+fastapi>=0.110.0,<0.116.0
+uvicorn[standard]>=0.28.0,<0.33.0
+pydantic>=2.6.0,<3.0.0
+pydantic-settings>=2.2.0,<3.0.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.9
+
+# Vector Database & Retrieval Engine
+qdrant-client>=1.8.0,<1.12.0
+rank-bm25>=0.2.2
+pyvi>=0.1.1                           # Vietnamese Word Tokenizer for BM25
+numpy>=1.24.0,<2.1.0
+
+# Deep Learning, Embeddings & Reranking
+torch>=2.1.0,<2.5.0
+sentence-transformers>=2.6.0,<3.2.0
+transformers>=4.40.0,<4.46.0
+
+# HTTP Clients & Cloud LLM Integrations
+httpx>=0.27.0,<0.28.0
+requests>=2.31.0
+openai>=1.14.0,<1.55.0                # Compatible with OpenAI, Groq, Ollama
+
+# Relational Database & Cache
+sqlalchemy>=2.0.28,<2.1.0
+asyncpg>=0.29.0                       # Async PostgreSQL driver
+psycopg2-binary>=2.9.9                # Sync PostgreSQL driver (migrations/scripts)
+redis>=5.0.2,<5.2.0
+
+# Utilities
+tqdm>=4.66.0
+loguru>=0.7.2

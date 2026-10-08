@@ -1,0 +1,24 @@
+# ==============================================================================
+# LLM FINE-TUNING & SERVING DEPENDENCIES (QLoRA, Unsloth, Hugging Face, vLLM)
+# ==============================================================================
+
+# Core PyTorch & Hugging Face Stack
+torch>=2.2.0,<2.5.0
+transformers>=4.40.0,<4.46.0
+datasets>=2.18.0,<3.0.0
+accelerate>=0.29.0,<1.0.0
+peft>=0.10.0,<0.14.0
+trl>=0.8.0,<0.12.0
+bitsandbytes>=0.43.0
+
+# Experiment Tracking & Tokenizers
+wandb>=0.16.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+
+# Serving & Web API
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+tqdm>=4.66.0

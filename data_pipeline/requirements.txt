@@ -1,0 +1,18 @@
+# ==============================================================================
+# DATA PIPELINE MODULE DEPENDENCIES (Crawling, Parsing, Cleaning, Chunking)
+# ==============================================================================
+
+# Document Extraction & HTML Parsing
+python-docx>=1.1.0
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+
+# Vietnamese NLP & Regular Expressions
+pyvi>=0.1.1                           # Vietnamese syllable and word segmentation
+regex>=2023.12.25
+
+# Data Modeling & Utilities
+pydantic>=2.6.0,<3.0.0
+tqdm>=4.66.0
+pandas>=2.2.0
+python-dotenv>=1.0.0

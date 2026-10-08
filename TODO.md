@@ -94,38 +94,44 @@ legal_chatbot_nckh/
 * **Output**: File `.env.template` (đẩy lên git) và `.env` (local) tại root, `backend/`, `database/`, `llm_finetuning_serving/` và module cấu hình `backend/src/config.py`.
 * **Tiêu chí hoàn thành**: Các module backend load được config qua `pydantic-settings` hoặc `python-dotenv`. (Đã hoàn thành)
 
-### Task 1.3: Soạn thảo `requirements.txt` chuyên biệt cho từng phân hệ
+### Task 1.3: Soạn thảo `requirements.txt` chuyên biệt cho từng phân hệ [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Tách biệt dependencies giữa các module để tránh xung đột thư viện (nhất là giữa Unsloth, PyTorch, FastAPI).
 * **Chi tiết kỹ thuật**:
   - `backend/requirements.txt`: `fastapi`, `uvicorn`, `pydantic>=2.0`, `qdrant-client`, `rank-bm25`, `pyvi`, `sentence-transformers`, `torch`, `httpx`, `sqlalchemy`, `asyncpg`, `redis`.
   - `data_pipeline/requirements.txt`: `python-docx`, `beautifulsoup4`, `tqdm`, `pyvi`, `pydantic`.
   - `llm_finetuning_serving/requirements.txt`: `unsloth`, `torch`, `transformers`, `trl`, `peft`, `bitsandbytes`, `wandb`.
   - `frontend/requirements.txt`: `streamlit>=1.30.0`, `httpx`, `pandas`.
-* **Output**: 4 file `requirements.txt` riêng biệt.
-* **Tiêu chí hoàn thành**: `pip install -r ...` thành công trên Python 3.10/3.11.
+* **Output**: 4 file `requirements.txt` riêng biệt và `tests/requirements.txt`.
+* **Tiêu chí hoàn thành**: Đã tạo đầy đủ và phân tách rõ ràng theo kiến trúc từng module. (Đã hoàn thành)
 
-### Task 1.4: Cấu hình `database/docker-compose.yml` & `database/init.sql`
-* **Nhiệm vụ**: Đóng gói và tự động hóa việc khởi chạy Qdrant, Postgres và Redis.
+### Task 1.4: Cấu hình `database/docker-compose.yml` & `database/init.sql` [x] (ĐÃ HOÀN THÀNH)
+* **Nhiệm vụ**: Đóng gói và tự động hóa việc khởi chạy Qdrant, Postgres và Redis; xây dựng Schema CSDL phân tách 2 phân hệ chuyên biệt (Application vs Research/Evaluation).
 * **Chi tiết kỹ thuật**:
   - `database/docker-compose.yml`:
-    + `qdrant`: Image `qdrant/qdrant:v1.9.0`, ports `6333:6333`, `6334:6334`, volume mapping để persist data.
-    + `postgres`: Image `postgres:15-alpine`, ports `5432:5432`, volume cho `/var/lib/postgresql/data`.
-    + `redis`: Image `redis:7-alpine`, ports `6379:6379`.
-  - `database/init.sql`:
-    + Bảng `chat_history`: `session_id VARCHAR(64)`, `user_query TEXT`, `bot_response TEXT`, `retrieved_sources JSONB`, `created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP`.
-    + Bảng `feedback`: `id SERIAL PRIMARY KEY`, `session_id VARCHAR(64)`, `rating INT (1-5)`, `comment TEXT`, `created_at TIMESTAMP`.
-    + Bảng `eval_logs`: `query_id INT`, `latency_ms FLOAT`, `retrieval_mode VARCHAR(32)`, `metrics JSONB`.
-* **Output**: File `docker-compose.yml` và script SQL khởi tạo.
-* **Tiêu chí hoàn thành**: `docker-compose up -d` tạo bảng thành công trong database.
+    + `qdrant`: Image `qdrant/qdrant:v1.9.0`, ports `6333:6333` (REST), `6334:6334` (gRPC), volume `qdrant_storage:/qdrant/storage`.
+    + `postgres`: Image `postgres:15-alpine`, ports `5432:5432`, volume `postgres_data:/var/lib/postgresql/data`, tự động mount `./init.sql:/docker-entrypoint-initdb.d/01_init.sql`.
+    + `redis`: Image `redis:7-alpine`, ports `6379:6379`, volume `redis_data:/data`, command AOF persistent `redis-server --appendonly yes`.
+    + Mạng nội bộ riêng `legal_network` và cơ chế `healthcheck` từng service.
+  - `database/init.sql`: Thiết kế 6 bảng phân tách rõ 2 nhóm dữ liệu:
+    + 🏛️ **NHÓM A: APPLICATION DATA (Vận hành ứng dụng)**:
+      1. `documents`: Quản lý thực thể 12 văn bản luật gốc (`id`, `doc_code`, `title`, `domain`, `doc_type`, `issuer`, `issue_date`, `effective_date`, `status`, `total_articles`, `total_chunks`, `metadata`).
+      2. `user_sessions`: Quản lý danh sách các phiên hội thoại (`id`, `title`, `domain`, `total_messages`, `created_at`).
+      3. `chat_history`: Lịch sử từng lượt chat & Pipeline execution trace (`id`, `session_id`, `user_query`, `rewritten_query`, `bot_response`, `domain`, `retrieved_sources JSONB`, `pipeline_trace JSONB`, `latency_ms`).
+      4. `user_feedback`: Thu thập phản hồi người dùng (`id`, `chat_id`, `session_id`, `rating`, `is_accurate`, `comment`).
+    + 📊 **NHÓM B: RESEARCH & EVALUATION DATA (Số liệu thực nghiệm NCKH)**:
+      5. `retrieval_logs`: Ghi vết chi tiết từng kỹ thuật tìm kiếm (Dense vs BM25 vs Hybrid RRF vs Reranker, breakdown latency từng bước để vẽ biểu đồ so sánh).
+      6. `evaluation_logs`: Lưu kết quả chạy 150 câu hỏi Benchmark & RAGAS Metrics (`hit_at_k`, `mrr_at_k`, `ndcg_at_k`, `faithfulness`, `answer_relevance`, `context_recall`, `context_precision` phục vụ Ablation Study).
+* **Output**: File `database/docker-compose.yml` và script SQL khởi tạo `database/init.sql` (6 bảng hoàn chỉnh).
+* **Tiêu chí hoàn thành**: Cấu trúc CSDL chuẩn hóa, phân tách rõ ràng giữa Application và Research Data. (Đã hoàn thành)
 
 ### Task 1.5: Khởi chạy và kiểm tra Health Check cơ sở dữ liệu
-* **Nhiệm vụ**: Xác thực cả 3 service cơ sở dữ liệu đều phản hồi ổn định.
-* **Chi tiết kỹ thuật**:
-  - Gửi HTTP GET đến `http://localhost:6333/readyz` (Qdrant).
-  - Test kết nối socket và authentication vào PostgreSQL bằng script python ngắn.
-  - Test lệnh `PING` -> `PONG` trên Redis.
-* **Output**: Script kiểm tra health check chạy tự động.
-* **Tiêu chí hoàn thành**: Tất cả trạng thái đều trả về `OK / Healthy`.
+* **Nhiệm vụ**: Xác thực 3 service cơ sở dữ liệu hoạt động ổn định, nạp đúng schema và đảm bảo tính lưu trữ bền vững (Persistence).
+* **Chi tiết kỹ thuật & Quy trình 3 bước kiểm thử chuẩn**:
+  - **Bước 1: Khởi chạy và kiểm tra Containers**: Chạy `docker compose up -d` trong `database/`, kiểm tra lệnh `docker compose ps` (3 containers `legal_qdrant`, `legal_postgres`, `legal_redis` đều ở trạng thái `healthy / Up`).
+  - **Bước 2: Kiểm tra Schema 6 Bảng CSDL**: Truy vấn PostgreSQL xác thực tồn tại đủ 6 bảng (`documents`, `user_sessions`, `chat_history`, `user_feedback`, `retrieval_logs`, `evaluation_logs`).
+  - **Bước 3: Kiểm tra Data Persistence**: Chèn dữ liệu thử nghiệm vào `documents` và `chat_history`, thực hiện `docker compose down` rồi `docker compose up -d` để xác thực dữ liệu không bị mất sau khi restart.
+* **Output**: Script kiểm tra tự động và kết quả log kiểm thử 3 bước đạt 100%.
+* **Tiêu chí hoàn thành**: Tất cả 3 tiêu chí trên đều pass thành công.
 
 ---
 

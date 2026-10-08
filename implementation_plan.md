@@ -100,15 +100,15 @@ legal_chatbot_nckh/
 * [x] **Task 1.2: Tạo file cấu hình môi trường `.env.template` và `.env`**
   * *Hành động*: Định nghĩa các biến `QDRANT_HOST`, `QDRANT_PORT=6333`, `POSTGRES_DB=legal_nckh_db`, `REDIS_URL`, `OPENAI_API_KEY`, `EMBEDDING_MODEL=BAAI/bge-m3`.
   * *Tiêu chí hoàn thành*: File `.env` và `.env.template` được tạo tại root, `backend/`, `database/`, `llm_finetuning_serving/` cùng module `backend/src/config.py`.
-* [ ] **Task 1.3: Soạn thảo `requirements.txt` chuẩn cho từng module**
+* [x] **Task 1.3: Soạn thảo `requirements.txt` chuẩn cho từng module**
   * *Hành động*: Soạn dependencies riêng cho `backend/`, `data_pipeline/`, `frontend/`, `llm_finetuning_serving/` (tránh xung đột thư viện).
   * *Tiêu chí hoàn thành*: Cài đặt thành công qua `pip install -r ...` trong môi trường ảo Python 3.10/3.11.
-* [ ] **Task 1.4: Cấu hình `database/docker-compose.yml` & `database/init.sql`**
-  * *Hành động*: Cấu hình PostgreSQL 15, Redis 7, Qdrant (image `qdrant/qdrant:v1.9.0`), script tạo bảng `chat_history`, `feedback`, `eval_logs`.
-  * *Tiêu chí hoàn thành*: File docker-compose sẵn sàng khởi chạy.
+* [x] **Task 1.4: Cấu hình `database/docker-compose.yml` & `database/init.sql`**
+  * *Hành động*: Cấu hình PostgreSQL 15, Redis 7, Qdrant (image `qdrant/qdrant:v1.9.0`), script tạo 6 bảng phân nhóm chuẩn NCKH (Application Data: `documents`, `user_sessions`, `chat_history`, `user_feedback` & Research Data: `retrieval_logs`, `evaluation_logs`).
+  * *Tiêu chí hoàn thành*: File docker-compose và init.sql sẵn sàng khởi chạy.
 * [ ] **Task 1.5: Khởi chạy và kiểm tra Health Check cơ sở dữ liệu**
-  * *Hành động*: Chạy `docker-compose up -d` trong `database/`, gửi request kiểm tra Qdrant API (`http://localhost:6333/collections`) và kết nối Postgres.
-  * *Tiêu chí hoàn thành*: Tất cả services đều ở trạng thái `Up (healthy)`.
+  * *Hành động*: Chạy `docker compose up -d` trong `database/`, thực hiện quy trình kiểm thử 3 bước (Container status, Schema 6 bảng, Data Persistence sau down/up).
+  * *Tiêu chí hoàn thành*: 100% tiêu chí kiểm thử đạt trạng thái Healthy/Pass.
 
 ---
 

@@ -1,0 +1,88 @@
+version: '3.8'
+
+services:
+  # ============================================================================
+  # 1. QDRANT VECTOR DATABASE (Lưu trữ và tìm kiếm vector nhúng điều luật)
+  # ============================================================================
+  qdrant:
+    image: qdrant/qdrant:v1.9.0
+    container_name: legal_qdrant
+    restart: unless-stopped
+    ports:
+      - "${QDRANT_PORT:-6333}:6333"
+      - "${QDRANT_GRPC_PORT:-6334}:6334"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+    environment:
+      - QDRANT__SERVICE__GRPC_PORT=6334
+      - QDRANT__LOG_LEVEL=INFO
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c '</dev/tcp/localhost/6333' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - legal_network
+
+  # ============================================================================
+  # 2. POSTGRESQL (Lưu trữ lịch sử chat, phản hồi người dùng & logs đánh giá)
+  # ============================================================================
+  postgres:
+    image: postgres:15-alpine
+    container_name: legal_postgres
+    restart: unless-stopped
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-legal_nckh_db}
+      POSTGRES_USER: ${POSTGRES_USER:-legal_admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-secure_legal_password}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/01_init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-legal_admin} -d ${POSTGRES_DB:-legal_nckh_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - legal_network
+
+  # ============================================================================
+  # 3. REDIS (Bộ nhớ đệm Session, Rate Limiting & Message Queue)
+  # ============================================================================
+  redis:
+    image: redis:7-alpine
+    container_name: legal_redis
+    restart: unless-stopped
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    volumes:
+      - redis_data:/data
+    command: ["redis-server", "--appendonly", "yes"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+    networks:
+      - legal_network
+
+# ==============================================================================
+# PERSISTENT VOLUMES & DEDICATED NETWORK
+# ==============================================================================
+volumes:
+  qdrant_storage:
+    name: legal_qdrant_storage
+  postgres_data:
+    name: legal_postgres_data
+  redis_data:
+    name: legal_redis_data
+
+networks:
+  legal_network:
+    name: legal_network
+    driver: bridge
