@@ -114,7 +114,7 @@ legal_chatbot_nckh/
     + Mạng nội bộ riêng `legal_network` và cơ chế `healthcheck` từng service.
   - `database/init.sql`: Thiết kế 6 bảng phân tách rõ 2 nhóm dữ liệu:
     + 🏛️ **NHÓM A: APPLICATION DATA (Vận hành ứng dụng)**:
-      1. `documents`: Quản lý thực thể 12 văn bản luật gốc (`id`, `doc_code`, `title`, `domain`, `doc_type`, `issuer`, `issue_date`, `effective_date`, `status`, `total_articles`, `total_chunks`, `metadata`).
+      1. `documents`: Quản lý thực thể 15 văn bản luật gốc (`id`, `doc_code`, `title`, `domain`, `doc_type`, `issuer`, `issue_date`, `effective_date`, `status`, `total_articles`, `total_chunks`, `metadata`).
       2. `user_sessions`: Quản lý danh sách các phiên hội thoại (`id`, `title`, `domain`, `total_messages`, `created_at`).
       3. `chat_history`: Lịch sử từng lượt chat & Pipeline execution trace (`id`, `session_id`, `user_query`, `rewritten_query`, `bot_response`, `domain`, `retrieved_sources JSONB`, `pipeline_trace JSONB`, `latency_ms`).
       4. `user_feedback`: Thu thập phản hồi người dùng (`id`, `chat_id`, `session_id`, `rating`, `is_accurate`, `comment`).
@@ -135,47 +135,71 @@ legal_chatbot_nckh/
 
 ---
 
-## 🟢 GIAI ĐOẠN 2: THU THẬP VĂN BẢN PHÁP LUẬT THÔ (15 VĂN BẢN CỐT LÕI ĐƯỢC THẨM ĐỊNH)
+## 🟢 GIAI ĐOẠN 2: THU THẬP & THẨM ĐỊNH VĂN BẢN PHÁP LUẬT NGUYÊN BẢN (15 VĂN BẢN CỐT LÕI - CHUẨN NCKH)
 
 ### Task 2.1: Lập bảng thông tin Metadata chuẩn hóa của 15 văn bản luật [x] (ĐÃ HOÀN THÀNH)
-* **Nhiệm vụ**: Xác định chính xác mã số, cơ quan ban hành, ngày ban hành, ngày hiệu lực thực tế (đã thẩm định nguồn), tình trạng hiệu lực và phân loại theo 3 domain.
+* **Nhiệm vụ**: Xác định chính xác mã số, cơ quan ban hành, ngày ban hành, ngày hiệu lực thực tế (đã thẩm định nguồn), tình trạng hiệu lực, liên kết sửa đổi/thay thế và phân loại theo 3 domain chuẩn hóa tiếng Anh (`labor`, `education`, `housing`).
 * **Chi tiết kỹ thuật**:
-  - Tách bạch rõ ràng từng số hiệu văn bản (tổng cộng 15 văn bản độc lập thay vì gộp chung).
-  - Thẩm định nguồn chính thức (`vbpl.vn`):
-    + **Lao động (5 văn bản)**: `45/2019/QH14` (BLLĐ), `145/2020/NĐ-CP` (HD thi hành), `12/2022/NĐ-CP` (Xử phạt HC), `74/2024/NĐ-CP` (Lương tối thiểu mới từ 01/07/2024), `38/2022/NĐ-CP` (Lương tối thiểu cũ - hết hiệu lực).
-    + **Giáo dục & Sinh viên (6 văn bản)**: `43/2019/QH14` (Luật GD), `34/2018/QH14` (Luật GDĐH), `08/2021/TT-BGDĐT` (Quy chế đào tạo ĐH), `10/2016/TT-BGDĐT` (Quy chế HSSV & kỷ luật), `81/2021/NĐ-CP` (Học phí gốc), `97/2023/NĐ-CP` (Sửa đổi học phí).
-    + **Thuê trọ (4 văn bản)**: `91/2015/QH13` (BLDS - Thuê TS & Đặt cọc Đ328), `27/2023/QH15` (Luật Nhà ở 2023 - có hiệu lực sớm từ 01/08/2024 theo Luật 43/2024/QH15), `25/2018/TT-BCT` (Giá điện thuê trọ), `2699/QĐ-BCT` (Biểu giá điện 6 bậc hiện hành).
-* **Output**: File `data_pipeline/data/law_metadata.json`, danh mục `docs/law_metadata_catalog.md` và script kiểm thử `tests/test_law_metadata.py`.
-* **Tiêu chí hoàn thành**: 15/15 văn bản có 12 trường metadata chuẩn hóa, kiểm thử schema đạt 100%. (Đã hoàn thành)
+  - Tách bạch rõ ràng từng số hiệu văn bản thành các đối tượng độc lập (tổng cộng **15 văn bản độc lập**, không gộp số hiệu).
+  - Chuẩn hóa 12 trường metadata khoa học bắt buộc: `id`, `document_number`, `title`, `document_type`, `issuing_authority`, `issue_date`, `effective_date`, `status` (`active` / `replaced` / `amended_reference`), `domain`, `description`, `source_url` (Cổng TTĐT Chính phủ `chinhphu.vn` / CSDL Quốc gia `vbpl.vn`), `last_verified_at` (`2026-10-08`).
+  - Thiết lập cơ chế theo dõi hiệu lực và quan hệ sửa đổi/thay thế (`supersedes`, `amended_by`, `replaces_id`, `amended_by_id`):
+    + `38/2022/NĐ-CP` (Lương tối thiểu cũ, hết hiệu lực) ➔ `74/2024/NĐ-CP` (Lương tối thiểu mới từ 01/07/2024, kèm Phụ lục phân vùng địa bàn).
+    + `81/2021/NĐ-CP` (Học phí gốc) ➔ `97/2023/NĐ-CP` (Sửa đổi, bổ sung quy định học phí từ 31/12/2023).
+    + `27/2023/QH15` (Luật Nhà ở 2023 - có hiệu lực sớm từ 01/08/2024 theo Luật số 43/2024/QH15).
+    + `2699/QĐ-BCT` (Biểu giá bán lẻ điện sinh hoạt 6 bậc hiện hành từ 11/10/2024) thay thế `2941/QĐ-BCT`.
+  - Phân bổ 15 văn bản theo 3 Domain Slugs chuẩn hóa:
+    + **Lao động & Việc làm (`labor` - 5 văn bản)**: `45/2019/QH14` (BLLĐ 2019), `145/2020/NĐ-CP` (HD thi hành BLLĐ), `12/2022/NĐ-CP` (Xử phạt vi phạm HC), `74/2024/NĐ-CP` (Lương tối thiểu vùng hiện hành), `38/2022/NĐ-CP` (Lương tối thiểu vùng cũ - lưu trữ đối soát).
+    + **Giáo dục & Sinh viên (`education` - 6 văn bản)**: `43/2019/QH14` (Luật Giáo dục 2019), `34/2018/QH14` (Luật GD Đại học sửa đổi), `08/2021/TT-BGDĐT` (Quy chế đào tạo ĐH), `10/2016/TT-BGDĐT` (Quy chế công tác HSSV & kỷ luật), `81/2021/NĐ-CP` (Quy định cơ chế học phí gốc), `97/2023/NĐ-CP` (Nghị định sửa đổi Nghị định 81 về học phí).
+    + **Quyền lợi Người thuê trọ (`housing` - 4 văn bản)**: `91/2015/QH13` (BLDS 2015 - Hợp đồng thuê tài sản & Đặt cọc Đ328), `27/2023/QH15` (Luật Nhà ở 2023 - hiệu lực từ 01/08/2024), `25/2018/TT-BCT` (Thông tư quy định giá bán điện thuê trọ), `2699/QĐ-BCT` (Quyết định biểu giá bán lẻ điện sinh hoạt 6 bậc hiện hành).
+* **Output**:
+  - File metadata chuẩn: `data_pipeline/data/law_metadata.json`.
+  - Tài liệu danh mục tra cứu: `docs/law_metadata_catalog.md`.
+  - Script kiểm thử tự động: `tests/test_law_metadata.py` (15/15 văn bản đạt 100% schema và ngày hiệu lực).
+* **Tiêu chí hoàn thành**: 15/15 văn bản chuẩn hóa đầy đủ 12 trường metadata, kiểm thử schema đạt 100%. (Đã hoàn thành)
 
-### Task 2.2: Tải toàn văn văn bản gốc từ nguồn chính thống [x] (ĐÃ HOÀN THÀNH)
-* **Nhiệm vụ**: Lấy toàn văn các văn bản trên từ Cổng thông tin điện tử Chính phủ (`chinhphu.vn`) hoặc Cơ sở dữ liệu quốc gia về văn bản pháp luật (`vbpl.vn`).
-* **Chi tiết kỹ thuật**: Lưu trữ file thô gốc vào các thư mục:
-  - `data_pipeline/data/01_raw/labor/` (5 văn bản)
-  - `data_pipeline/data/01_raw/education/` (6 văn bản)
-  - `data_pipeline/data/01_raw/housing/` (4 văn bản)
-* **Output**: 15 file văn bản nguyên bản chuẩn cấu trúc pháp quy.
-* **Tiêu chí hoàn thành**: Đầy đủ 15/15 văn bản gốc không bị cắt xén nội dung. (Đã hoàn thành)
+### Task 2.2: Tải và thẩm định toàn văn văn bản gốc từ nguồn chính thống [x] (ĐÃ HOÀN THÀNH)
+* **Nhiệm vụ**: Thu thập văn bản quy phạm pháp luật nguyên bản từ các cơ sở dữ liệu pháp luật chính thống (`vbpl.vn`, `chinhphu.vn`), thẩm định 9 yếu tố cấu trúc giải phẫu và đảm bảo không lấy bài viết tóm tắt/diễn giải trên mạng.
+* **Chi tiết kỹ thuật & Tiêu chuẩn thẩm định**:
+  - **Nguồn dữ liệu**: Tuyệt đối sử dụng văn bản gốc có chữ ký/số hiệu từ `chinhphu.vn` và `vbpl.vn`.
+  - **Thẩm định 9 yếu tố giải phẫu văn bản quy phạm pháp luật (Statutory Anatomy Verification)**:
+    1. ☑ Tên văn bản (Title)
+    2. ☑ Số hiệu văn bản (Document Number)
+    3. ☑ Phần mở đầu / Căn cứ ban hành (Preamble)
+    4. ☑ Phần / Chương (Parts / Chapters)
+    5. ☑ Mục (Sections)
+    6. ☑ Điều (Articles)
+    7. ☑ Khoản (Clauses)
+    8. ☑ Điểm (Points)
+    9. ☑ Điều khoản thi hành & Phụ lục đính kèm (Enforcement Articles & Appendices - tuyệt đối không cắt xén).
+  - Phân vùng lưu trữ dữ liệu thô:
+    + `data_pipeline/data/01_raw/labor/` (5 văn bản)
+    + `data_pipeline/data/01_raw/education/` (6 văn bản)
+    + `data_pipeline/data/01_raw/housing/` (4 văn bản)
+* **Output**: 15 file văn bản nguyên bản chứa toàn văn từ Điều 1 đến Điều khoản thi hành và Phụ lục.
+* **Tiêu chí hoàn thành**: Đầy đủ 15/15 văn bản gốc không bị cắt xén nội dung, đạt chuẩn giải phẫu pháp quy. (Đã hoàn thành)
 
 ### Task 2.3: Viết script `data_pipeline/utils/collect_scoped_laws.py` [x] (ĐÃ HOÀN THÀNH)
-* **Nhiệm vụ**: Chuyển đổi toàn bộ các định dạng văn bản về `.txt` chuẩn UTF-8 sạch.
+* **Nhiệm vụ**: Chuẩn hóa toàn bộ văn bản thô sang định dạng `.txt` chuẩn UTF-8 sạch, loại bỏ lỗi font và ký tự điều khiển ẩn.
 * **Chi tiết kỹ thuật**:
-  - Chuẩn hóa mã Unicode NFC và loại bỏ ký tự điều khiển.
-  - Lưu file `.txt` có quy ước đặt tên chuẩn: `<so_hieu>_<ten_ngan>.txt`.
-* **Output**: 15 file `.txt` được mã hóa UTF-8 trong `data_pipeline/data/01_raw/`.
-* **Tiêu chí hoàn thành**: Script `collect_scoped_laws.py` chạy tự động, tạo 15 file text sạch. (Đã hoàn thành)
+  - Chuẩn hóa Unicode dựng sẵn (NFC), loại bỏ các ký tự ẩn: `\r`, `\x0c`, `\xa0` (non-breaking space).
+  - Quy ước đặt tên file chuẩn hóa: `<so_hieu_chuan>_<ten_ngan>.txt` (ví dụ: `45_2019_QH14_Bo_Luat_Lao_Dong.txt`).
+  - Áp dụng quy trình kiểm soát 7 bước (Download ➔ HTTP/File check ➔ Extract text ➔ Metadata check ➔ Kiểm tra Điều ➔ Kiểm tra Chương ➔ Kiểm tra Độ dài ➔ PASS).
+* **Output**: 15 file `.txt` được mã hóa UTF-8 trong `data_pipeline/data/01_raw/` theo 3 domain.
+* **Tiêu chí hoàn thành**: Script `collect_scoped_laws.py` chạy tự động, tạo 15 file text sạch chuẩn hóa. (Đã hoàn thành)
 
-### Task 2.4: Kiểm tra độ toàn vẹn và tạo bảng kiểm kê Corpus (Manifest.csv & SHA-256) [x] (ĐÃ HOÀN THÀNH)
-* **Nhiệm vụ**: Kiểm toán chất lượng, cấu trúc giải phẫu 9 thành phần và tính mã băm SHA-256 truy vết nguồn gốc toàn bộ corpus dữ liệu thô.
+### Task 2.4: Kiểm toán độ toàn vẹn, tính mã băm SHA-256 và tạo Bảng kiểm kê Corpus (`manifest.csv`) [x] (ĐÃ HOÀN THÀNH)
+* **Nhiệm vụ**: Kiểm toán chất lượng toàn diện, bóc tách chỉ số thống kê (Chương/Mục/Điều/Khoản/Điểm), tính mã băm mã hóa SHA-256 phục vụ truy xuất nguồn gốc và đối soát khoa học khi bảo vệ đề tài NCKH.
 * **Chi tiết kỹ thuật**:
-  - Tự động đếm chi tiết: Số Chương, Số Mục, Số Điều, Số Khoản, Số Điểm, Số Từ tiếng Việt, Dung lượng file.
-  - Tính mã băm mã hóa SHA-256 cho từng file để đảm bảo tính bất biến và toàn vẹn của dữ liệu nghiên cứu khoa học.
-  - Quét kiểm tra lỗi font (Mojibake, UTF-8 double encoding) -> 0 lỗi.
+  - Tự động thống kê chi tiết cho từng file: Số Chương, Số Mục, Số Điều, Số Khoản, Số Điểm, Số Từ tiếng Việt, Dung lượng byte.
+  - Tính toán mã băm mật mã học **SHA-256** cho từng file văn bản thô để chứng minh tính nguyên bản và bất biến của dữ liệu.
+  - Quét kiểm tra lỗi font (Mojibake, UTF-8 double encoding, ký tự hỏng) ➔ Đạt 0 lỗi.
+  - Tạo cấu trúc bảng kiểm kê khoa học gồm 10 cột chuẩn: `file_name`, `document_number`, `title`, `domain`, `source_url`, `issue_date`, `effective_date`, `status`, `sha256`, `validation_status`.
 * **Output**:
   - Bảng kiểm kê chính thức: `data_pipeline/data/01_raw/manifest.csv` (15 văn bản, 100% PASS).
   - Báo cáo chi tiết bảo vệ luận văn: `docs/corpus_manifest_report.md`.
-  - Scripts kiểm thử: `tests/test_raw_data_integrity.py`, `tests/test_statutory_anatomy.py`, `data_pipeline/utils/generate_corpus_manifest.py`.
-* **Tiêu chí hoàn thành**: 15/15 file vượt qua kiểm tra toàn vẹn đạt 100%. Hoàn tất toàn bộ Giai đoạn 2. (Đã hoàn thành)
+  - Module tạo manifest tự động: `data_pipeline/utils/generate_corpus_manifest.py`.
+  - Bộ kiểm thử tự động: `tests/test_raw_data_integrity.py` và `tests/test_statutory_anatomy.py` (100% tests PASSED).
+* **Tiêu chí hoàn thành**: 15/15 file vượt qua kiểm tra toàn vẹn đạt 100%, mã băm SHA-256 hợp lệ. Hoàn tất toàn bộ Giai đoạn 2. (Đã hoàn thành)
 
 ---
 
@@ -195,7 +219,7 @@ legal_chatbot_nckh/
 * **Chi tiết kỹ thuật**:
   - Loại bỏ phần đầu: *CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM*, *Độc lập - Tự do - Hạnh phúc*, số hiệu văn bản lặp lại ở header, phần "Căn cứ Hiến pháp...", "Căn cứ Luật...".
   - Loại bỏ phần đuôi: *Nơi nhận*, *Chữ ký*, *Chủ tịch Quốc hội*, *Thủ tướng*, *Bộ trưởng ký*.
-  - Giữ lại chính xác từ: `Điều 1` (hoặc `Phần thứ nhất / Chương I`) cho tới hết `Điều cuối cùng`.
+  - Giữ lại chính xác từ: `Điều 1` (hoặc `Phần thứ nhất / Chương I`) cho tới hết `Điều cuối cùng` và các Phụ lục quy định kèm theo.
 * **Output**: Hàm `clean_legal_noise(raw_text) -> str`.
 * **Tiêu chí hoàn thành**: 100% các đoạn header/footer hành chính được làm sạch.
 
@@ -209,7 +233,7 @@ legal_chatbot_nckh/
   - Regex nhận diện Khoản: `^(\d+)\.\s+` hoặc `^(Khoản\s+\d+[:\.]?\s*)`
   - Regex nhận diện Điểm: `^([a-zđ])\)\s+`
 * **Output**: Script `clean_and_parse_laws.py` bóc tách cấu trúc thành dạng cây (Tree object).
-* **Tiêu chí hoàn thành**: Parser chạy qua toàn bộ 12 văn bản mà không bị crash hoặc sót điều luật.
+* **Tiêu chí hoàn thành**: Parser chạy qua toàn bộ 15 văn bản mà không bị crash hoặc sót điều luật.
 
 ### Task 3.4: Xuất file cấu trúc JSONL (`parsed_legal_articles.jsonl`)
 * **Nhiệm vụ**: Lưu trữ dữ liệu luật đã bóc tách dưới dạng JSON Lines, mỗi bản ghi là 1 Điều luật hoàn chỉnh.
@@ -219,7 +243,7 @@ legal_chatbot_nckh/
     {
       "law_id": "45/2019/QH14",
       "law_name": "Bộ luật Lao động 2019",
-      "domain": "lao_dong",
+      "domain": "labor",
       "part": "Phần thứ nhất",
       "chapter": "Chương III: Hợp đồng lao động",
       "section": "Mục 1: Giao kết hợp đồng lao động",
@@ -244,7 +268,7 @@ legal_chatbot_nckh/
   - Kiểm tra Luật Giáo dục ĐH 2018 (sửa đổi): Đúng các điều được ban hành.
   - Báo lỗi nếu thiếu hoặc trùng lặp `article_number`.
 * **Output**: Báo cáo `coverage_report.txt` hiển thị tỷ lệ bao phủ đạt 100%.
-* **Tiêu chí hoàn thành**: Tỷ lệ bao phủ đạt 100% trên toàn bộ 12 văn bản.
+* **Tiêu chí hoàn thành**: Tỷ lệ bao phủ đạt 100% trên toàn bộ 15 văn bản.
 
 ---
 
@@ -561,7 +585,7 @@ legal_chatbot_nckh/
   - *Chương 1: Giới thiệu & Tính cấp thiết* (Khó khăn tiếp cận pháp luật của SV/người lao động, hiện tượng ảo giác của LLM chung chung).
   - *Chương 2: Tổng quan nghiên cứu* (Các nghiên cứu RAG trong lĩnh vực pháp luật, Legal NLP tiếng Việt).
   - *Chương 3: Phương pháp đề xuất* (Thuật toán Structure-Aware Chunking, Context Header Injection, Hybrid RRF, Cross-Encoder Reranker, SFT LoRA).
-  - *Chương 4: Thực nghiệm & Đánh giá* (Mô tả dataset 12 văn bản, Benchmark 150 câu, phân tích bảng số liệu Retrieval & RAGAS, Case Studies điển hình).
+  - *Chương 4: Thực nghiệm & Đánh giá* (Mô tả dataset 15 văn bản, Benchmark 150 câu, phân tích bảng số liệu Retrieval & RAGAS, Case Studies điển hình).
   - *Chương 5: Thảo luận & Hướng phát triển* (Xử lý thay đổi hiệu lực văn bản theo thời gian, mở rộng thêm các lĩnh vực khác).
   - *Chương 6: Kết luận*.
 * **Output**: File `docs/research_paper_draft.md` hoàn chỉnh.
@@ -592,9 +616,9 @@ legal_chatbot_nckh/
 
 | Giai đoạn | Nội dung trọng tâm | Số Tasks | Trạng thái |
 | :--- | :--- | :---: | :---: |
-| **Giai đoạn 1** | Khởi tạo cấu trúc dự án & Thiết lập hạ tầng CSDL (Docker, Postgres, Qdrant, Redis) | 5 (1.1 - 1.5) | 🔄 Đang thực hiện (1/5) |
-| **Giai đoạn 2** | Thu thập 12 văn bản pháp luật thô 3 lĩnh vực (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ⏳ Chờ bắt đầu |
-| **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ⏳ Chờ bắt đầu |
+| **Giai đoạn 1** | Khởi tạo cấu trúc dự án & Thiết lập hạ tầng CSDL (Docker, Postgres, Qdrant, Redis) | 5 (1.1 - 1.5) | ✅ Đã hoàn thành (5/5) |
+| **Giai đoạn 2** | Thu thập & Thẩm định 15 văn bản pháp luật nguyên bản (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ✅ Đã hoàn thành (4/4) |
+| **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ⏳ Tiếp theo |
 | **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 6** | Xây dựng Hybrid RAG Retrieval Engine (BGE-M3 + BM25 + RRF + BGE-Reranker) | 5 (6.1 - 6.5) | ⏳ Chờ bắt đầu |
@@ -602,4 +626,4 @@ legal_chatbot_nckh/
 | **Giai đoạn 8** | Tích hợp ReAct Agent điều phối, Backend API FastAPI & UI Streamlit | 5 (8.1 - 8.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 9** | Thực nghiệm khoa học, đo Retrieval metrics, đánh giá RAGAS & Ablation Study | 4 (9.1 - 9.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 10**| Soạn thảo bản thảo Báo cáo NCKH 6 chương & Đóng gói toàn diện | 3 (10.1 - 10.3)| ⏳ Chờ bắt đầu |
-| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **1/45 (2.2%)** |
+| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **9/45 (20.0%)** |
