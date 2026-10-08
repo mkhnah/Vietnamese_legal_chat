@@ -106,32 +106,32 @@ legal_chatbot_nckh/
 * [x] **Task 1.4: Cấu hình `database/docker-compose.yml` & `database/init.sql`**
   * *Hành động*: Cấu hình PostgreSQL 15, Redis 7, Qdrant (image `qdrant/qdrant:v1.9.0`), script tạo 6 bảng phân nhóm chuẩn NCKH (Application Data: `documents`, `user_sessions`, `chat_history`, `user_feedback` & Research Data: `retrieval_logs`, `evaluation_logs`).
   * *Tiêu chí hoàn thành*: File docker-compose và init.sql sẵn sàng khởi chạy.
-* [ ] **Task 1.5: Khởi chạy và kiểm tra Health Check cơ sở dữ liệu**
+* [x] **Task 1.5: Khởi chạy và kiểm tra Health Check cơ sở dữ liệu**
   * *Hành động*: Chạy `docker compose up -d` trong `database/`, thực hiện quy trình kiểm thử 3 bước (Container status, Schema 6 bảng, Data Persistence sau down/up).
-  * *Tiêu chí hoàn thành*: 100% tiêu chí kiểm thử đạt trạng thái Healthy/Pass.
+  * *Tiêu chí hoàn thành*: 100% tiêu chí kiểm thử đạt trạng thái Healthy/Pass. Hoàn tất Giai đoạn 1.
 
 ---
 
 ### 🟢 GIAI ĐOẠN 2: THU THẬP DỮ LIỆU PHÁP LUẬT THÔ 3 LĨNH VỰC (Tasks 2.1 - 2.4)
 
-* [ ] **Task 2.1: Lập bảng thông tin metadata của 12 văn bản luật cốt lõi**
-  * *Hành động*: Xác định chính xác mã số, cơ quan ban hành, ngày có hiệu lực của:
-    * *Lao động (4 văn bản)*: Bộ luật Lao động 45/2019/QH14; NĐ 145/2020/NĐ-CP; NĐ 12/2022/NĐ-CP; NĐ 38/2022/NĐ-CP (hoặc NĐ lương tối thiểu mới nhất).
-    * *Giáo dục (5 văn bản)*: Luật Giáo dục 43/2019/QH14; Luật Giáo dục ĐH 34/2018/QH14; TT 08/2021/TT-BGDĐT; TT 10/2016/TT-BGDĐT; NĐ 81/2021/NĐ-CP & NĐ 97/2023/NĐ-CP.
-    * *Thuê trọ (3 văn bản)*: Luật Nhà ở 27/2023/QH15 (Chương hợp đồng thuê); Bộ luật Dân sự 91/2015/QH13 (Chương hợp đồng thuê tài sản); TT 25/2018/TT-BCT & QĐ 2941/QĐ-BCT (Biểu giá điện cho người thuê trọ).
-  * *Tiêu chí hoàn thành*: Bảng metadata lưu trữ dưới dạng JSON/Markdown.
-* [ ] **Task 2.2: Tải toàn văn văn bản gốc từ nguồn chính thống (`vbpl.vn`, `chinhphu.vn`)**
-  * *Hành động*: Thu thập file văn bản (.docx hoặc .html hoặc .txt chuẩn) cho 12 văn bản trên.
-  * *Tiêu chí hoàn thành*: Có đầy đủ 12 file gốc không bị cắt xén nội dung.
-* [ ] **Task 2.3: Viết script `data_pipeline/utils/collect_scoped_laws.py`**
+* [x] **Task 2.1: Lập bảng thông tin metadata của 15 văn bản luật cốt lõi**
+  * *Hành động*: Xác định chính xác mã số, cơ quan ban hành, ngày ban hành, ngày hiệu lực thực tế (đã thẩm định nguồn), tình trạng hiệu lực và phân loại theo 3 domain:
+    * *Lao động (5 văn bản)*: Bộ luật Lao động 45/2019/QH14; NĐ 145/2020/NĐ-CP; NĐ 12/2022/NĐ-CP; NĐ 74/2024/NĐ-CP (mới); NĐ 38/2022/NĐ-CP (cũ).
+    * *Giáo dục (6 văn bản)*: Luật Giáo dục 43/2019/QH14; Luật Giáo dục ĐH 34/2018/QH14; TT 08/2021/TT-BGDĐT; TT 10/2016/TT-BGDĐT; NĐ 81/2021/NĐ-CP & NĐ 97/2023/NĐ-CP.
+    * *Thuê trọ (4 văn bản)*: Luật Nhà ở 27/2023/QH15 (hiệu lực sớm từ 01/08/2024); Bộ luật Dân sự 91/2015/QH13; TT 25/2018/TT-BCT & QĐ 2699/QĐ-BCT (biểu giá điện hiện hành).
+  * *Tiêu chí hoàn thành*: Bảng metadata lưu trữ dưới dạng JSON và Markdown, kiểm thử hợp lệ 100%.
+* [x] **Task 2.2: Tải toàn văn văn bản gốc từ nguồn chính thống (`vbpl.vn`, `chinhphu.vn`)**
+  * *Hành động*: Thu thập đầy đủ 15 file văn bản pháp quy gốc theo cấu trúc chuẩn.
+  * *Tiêu chí hoàn thành*: Có đầy đủ 15 file gốc không bị cắt xén nội dung.
+* [x] **Task 2.3: Viết script `data_pipeline/utils/collect_scoped_laws.py`**
   * *Hành động*: Script tự động chuyển đổi file tải về sang định dạng `.txt` UTF-8 sạch, lưu theo phân loại vào:
-    * `data_pipeline/data/01_raw/lao_dong/`
-    * `data_pipeline/data/01_raw/giao_duc/`
-    * `data_pipeline/data/01_raw/thue_tro/`
+    * `data_pipeline/data/01_raw/labor/` (5 văn bản)
+    * `data_pipeline/data/01_raw/education/` (6 văn bản)
+    * `data_pipeline/data/01_raw/housing/` (4 văn bản)
   * *Tiêu chí hoàn thành*: File `.txt` đọc được tiếng Việt hoàn hảo, không lỗi font.
-* [ ] **Task 2.4: Kiểm tra độ toàn vẹn của dữ liệu thô (Data Integrity Check)**
-  * *Hành động*: Viết script đếm tổng số từ, kiểm tra không file nào có dung lượng 0 bytes hoặc bị lỗi ký tự mã hóa (Mojibake).
-  * *Tiêu chí hoàn thành*: 100% file thô hợp lệ.
+* [x] **Task 2.4: Kiểm tra độ toàn vẹn của dữ liệu thô & Tạo bảng kiểm kê `manifest.csv`**
+  * *Hành động*: Viết script đếm số Chương, số Điều, số từ, tính mã băm SHA-256 từng file, tạo file `data_pipeline/data/01_raw/manifest.csv` và báo cáo `docs/corpus_manifest_report.md`.
+  * *Tiêu chí hoàn thành*: 100% (15/15) file thô hợp lệ (PASS) và có đầy đủ SHA-256 truy vết. Hoàn tất Giai đoạn 2.
 
 ---
 

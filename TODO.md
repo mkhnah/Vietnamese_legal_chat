@@ -124,65 +124,58 @@ legal_chatbot_nckh/
 * **Output**: File `database/docker-compose.yml` và script SQL khởi tạo `database/init.sql` (6 bảng hoàn chỉnh).
 * **Tiêu chí hoàn thành**: Cấu trúc CSDL chuẩn hóa, phân tách rõ ràng giữa Application và Research Data. (Đã hoàn thành)
 
-### Task 1.5: Khởi chạy và kiểm tra Health Check cơ sở dữ liệu
+### Task 1.5: Khởi chạy và kiểm tra Health Check cơ sở dữ liệu [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Xác thực 3 service cơ sở dữ liệu hoạt động ổn định, nạp đúng schema và đảm bảo tính lưu trữ bền vững (Persistence).
 * **Chi tiết kỹ thuật & Quy trình 3 bước kiểm thử chuẩn**:
-  - **Bước 1: Khởi chạy và kiểm tra Containers**: Chạy `docker compose up -d` trong `database/`, kiểm tra lệnh `docker compose ps` (3 containers `legal_qdrant`, `legal_postgres`, `legal_redis` đều ở trạng thái `healthy / Up`).
-  - **Bước 2: Kiểm tra Schema 6 Bảng CSDL**: Truy vấn PostgreSQL xác thực tồn tại đủ 6 bảng (`documents`, `user_sessions`, `chat_history`, `user_feedback`, `retrieval_logs`, `evaluation_logs`).
-  - **Bước 3: Kiểm tra Data Persistence**: Chèn dữ liệu thử nghiệm vào `documents` và `chat_history`, thực hiện `docker compose down` rồi `docker compose up -d` để xác thực dữ liệu không bị mất sau khi restart.
-* **Output**: Script kiểm tra tự động và kết quả log kiểm thử 3 bước đạt 100%.
-* **Tiêu chí hoàn thành**: Tất cả 3 tiêu chí trên đều pass thành công.
+  - **Bước 1: Khởi chạy và kiểm tra Containers**: Chạy `docker compose up -d` trong `database/`, kiểm tra lệnh `docker compose ps` (3 containers `legal_qdrant`, `legal_postgres`, `legal_redis` đều ở trạng thái `healthy / Up`). (Đã pass ✅)
+  - **Bước 2: Kiểm tra Schema 6 Bảng CSDL**: Truy vấn PostgreSQL xác thực tồn tại đủ 6 bảng (`documents`, `user_sessions`, `chat_history`, `user_feedback`, `retrieval_logs`, `evaluation_logs`). (Đã pass ✅)
+  - **Bước 3: Kiểm tra Data Persistence**: Chèn dữ liệu thử nghiệm vào `documents` và `chat_history`, thực hiện `docker compose down` rồi `docker compose up -d` để xác thực dữ liệu không bị mất sau khi restart. (Đã pass ✅)
+* **Output**: Script kiểm tra tự động `tests/test_database_health.py` và kết quả log kiểm thử 3 bước đạt 100%.
+* **Tiêu chí hoàn thành**: 100% tiêu chí kiểm thử đạt trạng thái Healthy/Pass. Hoàn thành toàn bộ Giai đoạn 1. (Đã hoàn thành)
 
 ---
 
-## 🟢 GIAI ĐOẠN 2: THU THẬP VĂN BẢN PHÁP LUẬT THÔ (12 VĂN BẢN CỐT LÕI)
+## 🟢 GIAI ĐOẠN 2: THU THẬP VĂN BẢN PHÁP LUẬT THÔ (15 VĂN BẢN CỐT LÕI ĐƯỢC THẨM ĐỊNH)
 
-### Task 2.1: Lập bảng thông tin Metadata chuẩn hóa của 12 văn bản luật
-* **Nhiệm vụ**: Xác định chính xác mã số, cơ quan ban hành, hiệu lực và phân loại theo 3 domain.
+### Task 2.1: Lập bảng thông tin Metadata chuẩn hóa của 15 văn bản luật [x] (ĐÃ HOÀN THÀNH)
+* **Nhiệm vụ**: Xác định chính xác mã số, cơ quan ban hành, ngày ban hành, ngày hiệu lực thực tế (đã thẩm định nguồn), tình trạng hiệu lực và phân loại theo 3 domain.
 * **Chi tiết kỹ thuật**:
-  - **Lao động**:
-    1. *Bộ luật Lao động 45/2019/QH14* (220 Điều) - Luật gốc.
-    2. *Nghị định 145/2020/NĐ-CP* (Quy định chi tiết điều kiện lao động, HĐLĐ, kỷ luật).
-    3. *Nghị định 12/2022/NĐ-CP* (Xử phạt vi phạm hành chính trong lĩnh vực lao động).
-    4. *Nghị định 38/2022/NĐ-CP* (Quy định mức lương tối thiểu vùng).
-  - **Giáo dục & Sinh viên**:
-    5. *Luật Giáo dục 43/2019/QH14*.
-    6. *Luật Giáo dục Đại học 34/2018/QH14* (Sửa đổi, bổ sung một số điều của Luật GDĐH).
-    7. *Thông tư 08/2021/TT-BGDĐT* (Quy chế đào tạo trình độ đại học: tín chỉ, học phí, thôi học, bảo lưu).
-    8. *Thông tư 10/2016/TT-BGDĐT* (Quy chế công tác sinh viên, khen thưởng & kỷ luật).
-    9. *Nghị định 81/2021/NĐ-CP & NĐ 97/2023/NĐ-CP* (Cơ chế thu học phí, miễn giảm học phí, hỗ trợ chi phí học tập).
-  - **Thuê trọ (Quyền lợi người thuê)**:
-    10. *Luật Nhà ở 27/2023/QH15* (Quy định về hợp đồng thuê nhà ở cá nhân/hộ gia đình).
-    11. *Bộ luật Dân sự 91/2015/QH13* (Chương hợp đồng thuê tài sản, tiền đặt cọc, đền bù thiệt hại).
-    12. *Thông tư 25/2018/TT-BCT & QĐ 2941/QĐ-BCT* (Quy định biểu giá bán lẻ điện cho sinh viên & người lao động thuê nhà).
-* **Output**: File `data_pipeline/data/law_metadata.json`.
-* **Tiêu chí hoàn thành**: 100% văn bản có ngày hiệu lực và số hiệu chính xác.
+  - Tách bạch rõ ràng từng số hiệu văn bản (tổng cộng 15 văn bản độc lập thay vì gộp chung).
+  - Thẩm định nguồn chính thức (`vbpl.vn`):
+    + **Lao động (5 văn bản)**: `45/2019/QH14` (BLLĐ), `145/2020/NĐ-CP` (HD thi hành), `12/2022/NĐ-CP` (Xử phạt HC), `74/2024/NĐ-CP` (Lương tối thiểu mới từ 01/07/2024), `38/2022/NĐ-CP` (Lương tối thiểu cũ - hết hiệu lực).
+    + **Giáo dục & Sinh viên (6 văn bản)**: `43/2019/QH14` (Luật GD), `34/2018/QH14` (Luật GDĐH), `08/2021/TT-BGDĐT` (Quy chế đào tạo ĐH), `10/2016/TT-BGDĐT` (Quy chế HSSV & kỷ luật), `81/2021/NĐ-CP` (Học phí gốc), `97/2023/NĐ-CP` (Sửa đổi học phí).
+    + **Thuê trọ (4 văn bản)**: `91/2015/QH13` (BLDS - Thuê TS & Đặt cọc Đ328), `27/2023/QH15` (Luật Nhà ở 2023 - có hiệu lực sớm từ 01/08/2024 theo Luật 43/2024/QH15), `25/2018/TT-BCT` (Giá điện thuê trọ), `2699/QĐ-BCT` (Biểu giá điện 6 bậc hiện hành).
+* **Output**: File `data_pipeline/data/law_metadata.json`, danh mục `docs/law_metadata_catalog.md` và script kiểm thử `tests/test_law_metadata.py`.
+* **Tiêu chí hoàn thành**: 15/15 văn bản có 12 trường metadata chuẩn hóa, kiểm thử schema đạt 100%. (Đã hoàn thành)
 
-### Task 2.2: Tải toàn văn văn bản gốc từ nguồn chính thống
+### Task 2.2: Tải toàn văn văn bản gốc từ nguồn chính thống [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Lấy toàn văn các văn bản trên từ Cổng thông tin điện tử Chính phủ (`chinhphu.vn`) hoặc Cơ sở dữ liệu quốc gia về văn bản pháp luật (`vbpl.vn`).
-* **Chi tiết kỹ thuật**: Lưu trữ file thô gốc (`.docx`, `.html`, `.txt`) vào các thư mục:
-  - `data_pipeline/data/01_raw/lao_dong/`
-  - `data_pipeline/data/01_raw/giao_duc/`
-  - `data_pipeline/data/01_raw/thue_tro/`
-* **Output**: 12 file văn bản nguyên bản.
-* **Tiêu chí hoàn thành**: Không thiếu bất kỳ điều khoản nào của các văn bản.
+* **Chi tiết kỹ thuật**: Lưu trữ file thô gốc vào các thư mục:
+  - `data_pipeline/data/01_raw/labor/` (5 văn bản)
+  - `data_pipeline/data/01_raw/education/` (6 văn bản)
+  - `data_pipeline/data/01_raw/housing/` (4 văn bản)
+* **Output**: 15 file văn bản nguyên bản chuẩn cấu trúc pháp quy.
+* **Tiêu chí hoàn thành**: Đầy đủ 15/15 văn bản gốc không bị cắt xén nội dung. (Đã hoàn thành)
 
-### Task 2.3: Viết script `data_pipeline/utils/collect_scoped_laws.py`
+### Task 2.3: Viết script `data_pipeline/utils/collect_scoped_laws.py` [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Chuyển đổi toàn bộ các định dạng văn bản về `.txt` chuẩn UTF-8 sạch.
 * **Chi tiết kỹ thuật**:
-  - Dùng `python-docx` để trích xuất text từ file `.docx`, bảo toàn ngắt đoạn.
-  - Dùng `beautifulsoup4` để làm sạch HTML tags nếu tải từ trang web.
-  - Lưu file `.txt` có quy ước đặt tên: `<domain>_<so_hieu>_<ten_ngan>.txt`.
-* **Output**: 12 file `.txt` được mã hóa UTF-8.
-* **Tiêu chí hoàn thành**: Mở file `.txt` hiển thị tiếng Việt hoàn chỉnh, không có lỗi ký tự lạ.
+  - Chuẩn hóa mã Unicode NFC và loại bỏ ký tự điều khiển.
+  - Lưu file `.txt` có quy ước đặt tên chuẩn: `<so_hieu>_<ten_ngan>.txt`.
+* **Output**: 15 file `.txt` được mã hóa UTF-8 trong `data_pipeline/data/01_raw/`.
+* **Tiêu chí hoàn thành**: Script `collect_scoped_laws.py` chạy tự động, tạo 15 file text sạch. (Đã hoàn thành)
 
-### Task 2.4: Kiểm tra độ toàn vẹn của dữ liệu thô (Data Integrity Check)
-* **Nhiệm vụ**: Kiểm toán chất lượng file thô trước khi đưa vào parser.
+### Task 2.4: Kiểm tra độ toàn vẹn và tạo bảng kiểm kê Corpus (Manifest.csv & SHA-256) [x] (ĐÃ HOÀN THÀNH)
+* **Nhiệm vụ**: Kiểm toán chất lượng, cấu trúc giải phẫu 9 thành phần và tính mã băm SHA-256 truy vết nguồn gốc toàn bộ corpus dữ liệu thô.
 * **Chi tiết kỹ thuật**:
-  - Đếm tổng số từ (word count), kiểm tra dung lượng > 0 bytes.
-  - Quét kiểm tra lỗi font (Mojibake, UTF-8 double encoding như `Ã£`, `áº`).
-* **Output**: Bảng log kiểm tra dữ liệu thô.
-* **Tiêu chí hoàn thành**: 12/12 file vượt qua kiểm tra toàn vẹn.
+  - Tự động đếm chi tiết: Số Chương, Số Mục, Số Điều, Số Khoản, Số Điểm, Số Từ tiếng Việt, Dung lượng file.
+  - Tính mã băm mã hóa SHA-256 cho từng file để đảm bảo tính bất biến và toàn vẹn của dữ liệu nghiên cứu khoa học.
+  - Quét kiểm tra lỗi font (Mojibake, UTF-8 double encoding) -> 0 lỗi.
+* **Output**:
+  - Bảng kiểm kê chính thức: `data_pipeline/data/01_raw/manifest.csv` (15 văn bản, 100% PASS).
+  - Báo cáo chi tiết bảo vệ luận văn: `docs/corpus_manifest_report.md`.
+  - Scripts kiểm thử: `tests/test_raw_data_integrity.py`, `tests/test_statutory_anatomy.py`, `data_pipeline/utils/generate_corpus_manifest.py`.
+* **Tiêu chí hoàn thành**: 15/15 file vượt qua kiểm tra toàn vẹn đạt 100%. Hoàn tất toàn bộ Giai đoạn 2. (Đã hoàn thành)
 
 ---
 
