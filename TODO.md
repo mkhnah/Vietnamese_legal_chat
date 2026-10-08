@@ -86,13 +86,13 @@ legal_chatbot_nckh/
 * **Tiêu chí hoàn thành**: Cây thư mục tồn tại đầy đủ, đã kiểm tra thành công.
 
 
-### Task 1.2: Thiết lập file cấu hình môi trường `.env.template` và `.env`
+### Task 1.2: Thiết lập file cấu hình môi trường `.env.template` và `.env` [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Quản lý biến môi trường tập trung, bảo mật API keys và cấu hình cổng mạng.
 * **Chi tiết kỹ thuật**:
   - Khai báo: `QDRANT_HOST=localhost`, `QDRANT_PORT=6333`, `POSTGRES_HOST=localhost`, `POSTGRES_PORT=5432`, `POSTGRES_DB=legal_nckh_db`, `POSTGRES_USER=legal_admin`, `POSTGRES_PASSWORD=secure_legal_password`, `REDIS_URL=redis://localhost:6379/0`.
   - Khai báo model: `EMBEDDING_MODEL_NAME=BAAI/bge-m3`, `RERANKER_MODEL_NAME=BAAI/bge-reranker-large`, `LLM_API_BASE=http://localhost:8000/v1`, `LLM_MODEL_NAME=vietnamese-legal-slm-3b`.
-* **Output**: File `.env.template` (đẩy lên git) và `.env` (local).
-* **Tiêu chí hoàn thành**: Các module backend load được config qua `pydantic-settings` hoặc `python-dotenv`.
+* **Output**: File `.env.template` (đẩy lên git) và `.env` (local) tại root, `backend/`, `database/`, `llm_finetuning_serving/` và module cấu hình `backend/src/config.py`.
+* **Tiêu chí hoàn thành**: Các module backend load được config qua `pydantic-settings` hoặc `python-dotenv`. (Đã hoàn thành)
 
 ### Task 1.3: Soạn thảo `requirements.txt` chuyên biệt cho từng phân hệ
 * **Nhiệm vụ**: Tách biệt dependencies giữa các module để tránh xung đột thư viện (nhất là giữa Unsloth, PyTorch, FastAPI).

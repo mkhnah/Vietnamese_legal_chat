@@ -97,9 +97,9 @@ legal_chatbot_nckh/
 * [ ] **Task 1.1: Tạo khung cây thư mục `legal_chatbot_nckh/`**
   * *Hành động*: Tạo đầy đủ các thư mục con theo cấu trúc trên.
   * *Tiêu chí hoàn thành*: Cây thư mục tồn tại đầy đủ, không thiếu thư mục nào.
-* [ ] **Task 1.2: Tạo file cấu hình môi trường `.env.template` và `.env`**
+* [x] **Task 1.2: Tạo file cấu hình môi trường `.env.template` và `.env`**
   * *Hành động*: Định nghĩa các biến `QDRANT_HOST`, `QDRANT_PORT=6333`, `POSTGRES_DB=legal_nckh_db`, `REDIS_URL`, `OPENAI_API_KEY`, `EMBEDDING_MODEL=BAAI/bge-m3`.
-  * *Tiêu chí hoàn thành*: File `.env` được tạo tại `backend/`, `database/`, `llm_finetuning_serving/`.
+  * *Tiêu chí hoàn thành*: File `.env` và `.env.template` được tạo tại root, `backend/`, `database/`, `llm_finetuning_serving/` cùng module `backend/src/config.py`.
 * [ ] **Task 1.3: Soạn thảo `requirements.txt` chuẩn cho từng module**
   * *Hành động*: Soạn dependencies riêng cho `backend/`, `data_pipeline/`, `frontend/`, `llm_finetuning_serving/` (tránh xung đột thư viện).
   * *Tiêu chí hoàn thành*: Cài đặt thành công qua `pip install -r ...` trong môi trường ảo Python 3.10/3.11.
