@@ -205,14 +205,29 @@ legal_chatbot_nckh/
 
 ## 🟢 GIAI ĐOẠN 3: TIỀN XỬ LÝ, LÀM SẠCH & BÓC TÁCH CẤU TRÚC ĐIỀU LUẬT (PARSER)
 
-### Task 3.1: Chuẩn hóa Unicode dựng sẵn (NFC) & Xử lý lỗi ngắt dòng
-* **Nhiệm vụ**: Đồng nhất mã hóa toàn bộ corpus sang Unicode NFC và loại bỏ ngắt dòng sai vị trí.
+### Task 3.1: Chuẩn hóa Unicode NFC và xử lý ngắt dòng văn bản [x] (ĐÃ HOÀN THÀNH)
+* **Nhiệm vụ**: Chuẩn hóa toàn bộ corpus văn bản pháp luật về Unicode NFC, làm sạch các ký tự không cần thiết và xử lý hiện tượng ngắt dòng sai vị trí (hard wrap) nhằm tạo ra văn bản liền mạch, đồng thời **bảo toàn cấu trúc pháp lý** gồm Chương, Mục, Điều, Khoản và Điểm.
 * **Chi tiết kỹ thuật**:
-  - Áp dụng `unicodedata.normalize('NFC', text)`.
-  - Xóa ký tự điều khiển ẩn: `\r`, `\x0c`, `\xa0` (non-breaking space), gộp nhiều khoảng trắng thành 1 khoảng trắng duy nhất.
-  - Sửa lỗi hard wrap: Nối các dòng bị ngắt giữa câu nhưng không phải là đầu một Khoản/Điểm mới.
-* **Output**: Module tiền xử lý chuỗi văn bản.
-* **Tiêu chí hoàn thành**: Văn bản liền mạch, không còn lỗi xuống dòng ngắt quãng giữa câu.
+  - Chuẩn hóa Unicode bằng `unicodedata.normalize("NFC", text)`.
+  - Chuẩn hóa ký tự xuống dòng: Chuyển `\r\n` và `\r` về `\n`, loại bỏ ký tự form-feed `\x0c`, thay thế non-breaking space (`\xa0`) bằng khoảng trắng thông thường.
+  - Chuẩn hóa khoảng trắng trong từng dòng: Loại bỏ khoảng trắng thừa đầu/cuối dòng, gộp khoảng trắng liên tiếp, không dùng `\s+` trên toàn văn bản để tránh làm vỡ cấu trúc dòng.
+  - Phát hiện và xử lý **hard wrap**:
+    + Nối các dòng bị ngắt giữa câu thành một dòng hoàn chỉnh.
+    + **Không nối** các dòng là thành phần cấu trúc pháp lý mới như: `Điều`, `Khoản`, `Điểm`, `Chương`, `Mục`, `Phần`, `Phụ lục`, `Căn cứ`, `Nơi nhận`, `Chữ ký`.
+    + Bảo toàn ranh giới đoạn văn và cấu trúc pháp lý cho bước parsing/chunking tiếp theo.
+  - Không tự ý sửa nội dung, số hiệu, số Điều, số Khoản hoặc nội dung ngữ nghĩa pháp lý.
+  - **Nguyên tắc bảo toàn dữ liệu**: Thư mục `01_raw/` được xem là **immutable corpus** (không chỉnh sửa trực tiếp). Mọi kết quả preprocessing được ghi sang `data_pipeline/data/02_clean/` và `data_pipeline/data/02_cleaned/`.
+* **Cơ chế kiểm tra chất lượng sau chuẩn hóa**:
+  - 100% văn bản đạt Unicode NFC và UTF-8.
+  - Không còn ký tự `\r`, `\x0c`, `\xa0` ngoài phạm vi cho phép.
+  - Không còn lỗi Mojibake hoặc UTF-8 double encoding.
+  - Đối chiếu cấu trúc trước và sau preprocessing: Số Chương, Số Mục, Số Điều, Số Khoản, Số Điểm khớp 100% (tỷ lệ hao hụt = 0%).
+* **Output**:
+  - Module tiền xử lý: `data_pipeline/utils/clean_and_preprocess.py`.
+  - Corpus sau chuẩn hóa: `data_pipeline/data/02_clean/{labor,education,housing}/` và `02_cleaned/`.
+  - Báo cáo kiểm toán chất lượng: `docs/preprocessing_quality_report.md`.
+  - Bộ kiểm thử tự động: `tests/test_preprocessing_quality.py` (5/5 tests PASSED).
+* **Tiêu chí hoàn thành**: 15/15 văn bản đạt trạng thái PASS, bảo toàn 100% cấu trúc pháp lý. (Đã hoàn thành)
 
 ### Task 3.2: Viết bộ lọc loại bỏ rác văn bản (Noise Cleaner)
 * **Nhiệm vụ**: Tự động loại bỏ các đoạn văn bản hành chính không chứa nội dung quy phạm pháp luật.
@@ -618,7 +633,7 @@ legal_chatbot_nckh/
 | :--- | :--- | :---: | :---: |
 | **Giai đoạn 1** | Khởi tạo cấu trúc dự án & Thiết lập hạ tầng CSDL (Docker, Postgres, Qdrant, Redis) | 5 (1.1 - 1.5) | ✅ Đã hoàn thành (5/5) |
 | **Giai đoạn 2** | Thu thập & Thẩm định 15 văn bản pháp luật nguyên bản (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ✅ Đã hoàn thành (4/4) |
-| **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ⏳ Tiếp theo |
+| **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | 🔄 Đang thực hiện (1/5) |
 | **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 6** | Xây dựng Hybrid RAG Retrieval Engine (BGE-M3 + BM25 + RRF + BGE-Reranker) | 5 (6.1 - 6.5) | ⏳ Chờ bắt đầu |
@@ -626,4 +641,4 @@ legal_chatbot_nckh/
 | **Giai đoạn 8** | Tích hợp ReAct Agent điều phối, Backend API FastAPI & UI Streamlit | 5 (8.1 - 8.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 9** | Thực nghiệm khoa học, đo Retrieval metrics, đánh giá RAGAS & Ablation Study | 4 (9.1 - 9.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 10**| Soạn thảo bản thảo Báo cáo NCKH 6 chương & Đóng gói toàn diện | 3 (10.1 - 10.3)| ⏳ Chờ bắt đầu |
-| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **9/45 (20.0%)** |
+| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **10/45 (22.2%)** |
