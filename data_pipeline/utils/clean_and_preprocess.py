@@ -33,8 +33,8 @@ STRUCTURAL_PATTERNS = [
     re.compile(r"^(MỤC|Mục)\s+\d+", re.IGNORECASE),
     re.compile(r"^(TIỂU MỤC|Tiểu mục)\s+\d+", re.IGNORECASE),
     re.compile(r"^(ĐIỀU|Điều)\s+\d+[\.:]", re.IGNORECASE),
-    re.compile(r"^\d+\.\s+"),                         # Khoản: 1. , 2.
-    re.compile(r"^[a-zđ]\)\s+"),                     # Điểm: a) , b) , đ)
+    re.compile(r"^\d+\.(?:\s+|$)"),                         # Khoản: 1. , 2.
+    re.compile(r"^[a-zđ]\)(?:\s+|$)"),                     # Điểm: a) , b) , đ)
     re.compile(r"^[-*+•–—]\s+"),                      # Bullet points / dashes
     re.compile(r"^CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM", re.IGNORECASE),
     re.compile(r"^Độc lập\s*-\s*Tự do\s*-\s*Hạnh phúc", re.IGNORECASE),

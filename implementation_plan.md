@@ -137,12 +137,40 @@ legal_chatbot_nckh/
 
 ### 🟢 GIAI ĐOẠN 3: TIỀN XỬ LÝ, LÀM SẠCH & BÓC TÁCH CẤU TRÚC ĐIỀU LUẬT (Tasks 3.1 - 3.5)
 
-* [ ] **Task 3.1: Chuẩn hóa Unicode dựng sẵn (NFC) & Xử lý lỗi ngắt dòng**
+* [x] **Task 3.1: Chuẩn hóa Unicode dựng sẵn (NFC) & Xử lý lỗi ngắt dòng**
   * *Hành động*: Áp dụng `unicodedata.normalize('NFC', text)` và xóa các ký tự điều khiển ẩn (`\r`, `\x0c`, tab thừa, khoảng trắng kép).
   * *Tiêu chí hoàn thành*: Toàn bộ chuỗi văn bản đồng nhất bảng mã Unicode tiếng Việt dựng sẵn.
-* [ ] **Task 3.2: Viết bộ lọc loại bỏ rác văn bản (Noise Cleaner)**
-  * *Hành động*: Tự động xóa: Quốc hiệu tiêu ngữ lặp lại từng trang, phần căn cứ ban hành dài ở đầu luật, phần chữ ký/con dấu/danh sách nơi nhận ở cuối văn bản.
-  * *Tiêu chí hoàn thành*: Văn bản chỉ còn lại nội dung pháp quy thuần túy từ Điều 1 đến Điều cuối cùng.
+* [x] **Task 3.2: Xây dựng bộ lọc loại bỏ nhiễu văn bản pháp luật có kiểm soát (Structure-Safe Noise Cleaner)**
+  * *Nhiệm vụ*: Xây dựng hàm `clean_legal_noise(raw_text) -> str` để nhận diện và loại bỏ các thành phần hành chính, tiêu đề lặp lại, header/footer và thông tin chữ ký không thuộc nội dung quy phạm pháp luật; đồng thời bảo toàn đầy đủ nội dung pháp lý phục vụ RAG.
+  * *Chi tiết kỹ thuật*:
+    1. **Loại bỏ nhiễu ở phần đầu văn bản**:
+       * Nhận diện và xử lý tiêu ngữ: `CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM`, `Độc lập - Tự do - Hạnh phúc`.
+       * Loại bỏ số hiệu văn bản, tiêu đề hoặc nội dung header bị lặp do trích xuất từ DOCX/HTML.
+       * Nhận diện phần căn cứ ban hành (`Căn cứ Hiến pháp...`, `Căn cứ Luật...`); chỉ loại bỏ khi phù hợp với phạm vi dữ liệu nghiên cứu và lưu lại nếu cần truy xuất căn cứ pháp lý.
+       * Xác định điểm bắt đầu nội dung quy phạm dựa trên cấu trúc thực tế (`Phần`, `Chương`, `Mục` hoặc `Điều`).
+    2. **Loại bỏ nhiễu ở phần cuối văn bản**:
+       * Nhận diện các thành phần hành chính như `Nơi nhận`, dòng chức danh ký, họ tên người ký và thông tin đóng dấu.
+       * Không xóa chỉ dựa trên từ khóa đơn lẻ (`Bộ trưởng`, `Thủ tướng`, `Chủ tịch Quốc hội`); phải xác định ngữ cảnh và vị trí của đoạn văn.
+       * Bảo toàn điều khoản thi hành, điều khoản chuyển tiếp, trách nhiệm thi hành và các quy định pháp lý nằm gần cuối văn bản.
+    3. **Bảo toàn nội dung quy phạm và phụ lục**:
+       * Giữ nguyên nội dung từ điểm bắt đầu phần quy phạm đến hết điều khoản cuối cùng.
+       * Bảo toàn các Phụ lục, bảng biểu, danh mục và biểu mẫu có nội dung pháp lý (ví dụ: Biểu giá điện, phụ lục mẫu HĐLĐ).
+       * Không tự ý sửa câu chữ, số hiệu văn bản, số Điều, Khoản, Điểm, ngày tháng hoặc thuật ngữ pháp lý.
+       * Không xóa các đoạn chỉ vì chúng chứa từ khóa hành chính nếu đoạn đó thuộc nội dung quy phạm.
+    4. **Kiểm tra an toàn sau lọc (Safety & Audit Checks)**:
+       * Đối chiếu số lượng và thứ tự Chương, Mục, Điều, Khoản và Điểm trước và sau khi lọc.
+       * Kiểm tra sự tồn tại của điều khoản thi hành và các Phụ lục theo danh mục của từng văn bản.
+       * Ghi nhận các đoạn đã loại bỏ để phục vụ truy vết.
+       * Nếu không xác định được ranh giới văn bản hoặc cấu trúc pháp lý bị thay đổi bất thường, đánh dấu `REVIEW_REQUIRED` hoặc `FAIL` thay vì tự động chấp nhận kết quả.
+  * *Output*:
+    * Module `data_pipeline/utils/clean_legal_noise.py` cung cấp hàm `clean_legal_noise(raw_text) -> Tuple[str, Dict[str, Any]]`.
+    * Dữ liệu sau lọc lưu tại `data_pipeline/data/02_cleaned/`.
+    * Báo cáo kiểm toán `docs/noise_cleaning_audit_report.md` (tên văn bản, số đoạn loại bỏ, loại nhiễu, số lượng thành phần pháp lý trước/sau, trạng thái PASS/REVIEW_REQUIRED).
+  * *Tiêu chí hoàn thành (Hệ thẩm định chất lượng kép - Dual-Metric Framework)*:
+    * 15/15 văn bản đạt trạng thái kiểm toán `PASS` với số liệu định lượng minh bạch:
+      1. **Độ chính xác loại bỏ nhiễu hành chính (Noise Removal Precision):** Quét toàn bộ dòng văn bản theo danh mục kiểm kê nhiễu hành chính đa chiều (Quốc hiệu, tiêu ngữ, ngày ban hành độc lập, dải gạch phân cách, chữ ký, nơi nhận, số trang); số dòng nhiễu hành chính tồn dư (Residual Noise) = 0 dòng (Độ chính xác: 100.0%).
+      2. **Tỷ lệ bảo toàn nội dung quy phạm (Normative Content Fidelity & Structural Recall):** Đạt 100.0% bảo toàn chuỗi ký tự quy phạm; không mất bất kỳ Chương, Mục, Điều, Khoản, Điểm, Điều khoản thi hành hay Phụ lục pháp lý nào (Zero Structural Loss).
+    * Báo cáo kiểm toán `docs/noise_cleaning_audit_report.md` lưu đầy đủ bảng ma trận định lượng kép và lịch sử trích xuất căn cứ pháp lý để phục vụ phản biện khoa học.
 * [ ] **Task 3.3: Xây dựng bộ Parser phân tích cú pháp Regex phân cấp (`clean_and_parse_laws.py`)**
   * *Hành động*: Thiết kế Regex Engine bóc tách chính xác:
     * `Chương [IVXLCDM\d]+[:\.]?\s*(.*)`
