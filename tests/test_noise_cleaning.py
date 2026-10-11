@@ -17,10 +17,12 @@ Phương pháp thẩm định: Hệ đánh giá chất lượng kép (Dual-Metri
 
 import json
 import re
+import sys
 from pathlib import Path
 import pytest
 
 WORKSPACE_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(WORKSPACE_ROOT))
 METADATA_PATH = WORKSPACE_ROOT / "data_pipeline" / "data" / "law_metadata.json"
 CLEAN_DIR = WORKSPACE_ROOT / "data_pipeline" / "data" / "02_clean"
 CLEANED_DIR = WORKSPACE_ROOT / "data_pipeline" / "data" / "02_cleaned"

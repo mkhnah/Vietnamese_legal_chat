@@ -171,14 +171,53 @@ legal_chatbot_nckh/
       1. **Độ chính xác loại bỏ nhiễu hành chính (Noise Removal Precision):** Quét toàn bộ dòng văn bản theo danh mục kiểm kê nhiễu hành chính đa chiều (Quốc hiệu, tiêu ngữ, ngày ban hành độc lập, dải gạch phân cách, chữ ký, nơi nhận, số trang); số dòng nhiễu hành chính tồn dư (Residual Noise) = 0 dòng (Độ chính xác: 100.0%).
       2. **Tỷ lệ bảo toàn nội dung quy phạm (Normative Content Fidelity & Structural Recall):** Đạt 100.0% bảo toàn chuỗi ký tự quy phạm; không mất bất kỳ Chương, Mục, Điều, Khoản, Điểm, Điều khoản thi hành hay Phụ lục pháp lý nào (Zero Structural Loss).
     * Báo cáo kiểm toán `docs/noise_cleaning_audit_report.md` lưu đầy đủ bảng ma trận định lượng kép và lịch sử trích xuất căn cứ pháp lý để phục vụ phản biện khoa học.
-* [ ] **Task 3.3: Xây dựng bộ Parser phân tích cú pháp Regex phân cấp (`clean_and_parse_laws.py`)**
-  * *Hành động*: Thiết kế Regex Engine bóc tách chính xác:
-    * `Chương [IVXLCDM\d]+[:\.]?\s*(.*)`
-    * `Mục \d+[:\.]?\s*(.*)`
-    * `Điều \d+[:\.]?\s*(.*)`
-    * `Khoản \d+` hoặc `\d+\.\s+`
-    * `Điểm [a-z]\)`
-  * *Tiêu chí hoàn thành*: Parser chạy qua tất cả văn bản mà không bị crash hoặc bỏ sót điều luật.
+* [x] **Task 3.3: Xây dựng Regex Engine bóc tách cấu trúc phân cấp văn bản pháp luật (`clean_and_parse_laws.py`)**
+  * *Nhiệm vụ*: Xây dựng bộ phân tích cú pháp (Parser) để nhận diện và tái tạo cây cấu trúc phân cấp của 15 văn bản pháp luật, bao gồm Phần, Chương, Mục, Điều, Khoản, Điểm và Phụ lục. Parser phải bảo toàn nội dung gốc, vị trí nguồn và mối quan hệ cha–con giữa các thành phần pháp lý.
+  * *Kết quả hoàn thành (100% PASS)*:
+    * Hoàn thành module [`clean_and_parse_laws.py`](file:///Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/clean_and_parse_laws.py) và suite kiểm thử [`test_statutory_parser.py`](file:///Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_statutory_parser.py) (7/7 tests pass).
+    * Phân tích và xuất 15 cây AST phân cấp chuẩn JSON tại `data_pipeline/data/02_cleaned/parsed_trees/<domain>/<stem>.json`.
+    * Thống kê đối soát: 15/15 văn bản, 8 Phần, 98 Chương, 137 Mục, 27 Tiểu mục, 1.461 Điều thân chính thức, 41 Điều Phụ lục/Quy chế (Tổng cộng: 1.502 Điều), 4.309 Khoản, 2.693 Điểm.
+    * Giải quyết triệt để vấn đề Điều trích dẫn sửa đổi (Amending Article Quoting) trong Điều 219 BLLD 2019 và phân lập Phụ lục/Quy chế (ND 145/2020, TT 10/2016).
+    * Báo cáo kiểm toán lưu tại [`docs/statutory_parsing_audit_report.md`](file:///Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/statutory_parsing_audit_report.md).
+  * *Chi tiết kỹ thuật*:
+    1. **Xây dựng bộ Regex nhận diện cấu trúc**:
+       * Phần: `PHẦN ...`
+       * Chương: `Chương I`, `Chương II`, `Chương 1`...
+       * Mục: `Mục 1`, `Mục 2`...
+       * Điều: `Điều 1.`, `Điều 1:`...
+       * Khoản: `1.`, `2.` hoặc dạng `Khoản 1` khi phù hợp với ngữ cảnh.
+       * Điểm: `a)`, `b)` và các biến thể được xác nhận trong corpus.
+       * Phụ lục: nhận diện tiêu đề, nội dung, bảng biểu và quan hệ với văn bản ban hành kèm theo.
+    2. **Xây dựng cây cấu trúc (Tree Object)**:
+       * Tổ chức các node theo quan hệ phân cấp thực tế của văn bản.
+       * Lưu loại node, số hiệu, tiêu đề, nội dung, node cha, node con và vị trí nguồn.
+       * Cho phép văn bản thiếu một số cấp phân cấp mà không làm parser lỗi.
+       * Bảo toàn nội dung không khớp Regex để kiểm tra hoặc gắn vào node phù hợp.
+       * Lưu node cuối cùng trước khi kết thúc xử lý từng văn bản.
+    3. **Bảo toàn dữ liệu và xử lý ngoại lệ**:
+       * Không tự ý sửa hoặc xóa nội dung pháp lý.
+       * Không phân loại một dòng thành Khoản/Điểm chỉ dựa trên hình thức ký hiệu nếu ngữ cảnh không phù hợp.
+       * Không bỏ sót điều khoản thi hành, điều khoản chuyển tiếp hoặc Phụ lục.
+       * Ghi log các dòng chưa phân loại, cấu trúc bất thường, số Điều thiếu hoặc trùng.
+       * Khi không thể xác định chắc chắn cấu trúc, đánh dấu cần kiểm tra thay vì âm thầm bỏ qua.
+    4. **Kiểm thử và đối chiếu**:
+       * Chạy Parser trên toàn bộ 15 văn bản.
+       * Đối chiếu số lượng và thứ tự Chương, Mục, Điều, Khoản, Điểm với manifest và kết quả kiểm toán trước đó.
+       * Kiểm tra tính đầy đủ của nội dung trước và sau parsing.
+       * Xây dựng unit test cho từng loại node, các biến thể định dạng, trường hợp thiếu cấp phân cấp, văn bản rỗng và trường hợp lỗi.
+       * Kiểm tra tính ổn định khi chạy lại trên cùng một dữ liệu đầu vào.
+  * *Output*:
+    * Module `data_pipeline/utils/clean_and_parse_laws.py`.
+    * Cây cấu trúc của từng văn bản ở định dạng JSON hoặc Tree object.
+    * Báo cáo kiểm thử và đối chiếu cấu trúc `docs/statutory_parsing_audit_report.md`.
+    * Danh sách các trường hợp chưa phân loại hoặc cần kiểm tra thủ công.
+  * *Tiêu chí hoàn thành*:
+    * 15/15 văn bản được xử lý mà không crash.
+    * Không có Điều bị bỏ sót mà chưa được phát hiện và giải thích.
+    * Nội dung gốc được bảo toàn trong các node hoặc phần nội dung chưa phân loại.
+    * Quan hệ cha–con và thứ tự các thành phần pháp lý được kiểm tra chuẩn xác.
+    * Các sai lệch cấu trúc được ghi nhận và xử lý minh bạch; chỉ đánh dấu `PASS` khi các kiểm tra chất lượng bắt buộc đều đạt.
+  * *Nguyên tắc*: Ưu tiên tính chính xác, khả năng truy vết và bảo toàn nội dung pháp lý. Không đánh đồng việc Parser chạy thành công với việc Parser phân tích đúng toàn bộ văn bản.
 * [ ] **Task 3.4: Xuất file cấu trúc JSONL (`data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`)**
   * *Hành động*: Mỗi bản ghi lưu trữ 1 Điều luật:
     `{"law_id": "...", "law_name": "...", "domain": "...", "chapter": "...", "article_number": "...", "article_title": "...", "content": "...", "status": "active"}`.
