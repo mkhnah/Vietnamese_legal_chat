@@ -364,16 +364,34 @@ legal_chatbot_nckh/
 
 ## 🟢 GIAI ĐOẠN 4: THUẬT TOÁN STRUCTURE-AWARE CHUNKING
 
-### Task 4.1: Cài đặt logic Context Header Injection
-* **Nhiệm vụ**: Khắc phục nhược điểm mất ngữ cảnh của RAG truyền thống bằng cách tiêm Header định danh nguồn vào từng chunk.
-* **Chi tiết kỹ thuật**:
-  - Format Header bắt buộc:
-    ```text
-    [VĂN BẢN: {law_name} ({law_id}) | LĨNH VỰC: {domain} | {chapter} | {section} | ĐIỀU {article_number}: {article_title}]
-    ```
-  - Phần thân: Nội dung Điều/Khoản luật.
-* **Output**: Hàm `inject_context_header(article_metadata, content) -> str`.
-* **Tiêu chí hoàn thành**: Mọi đoạn chunk trích xuất ra đều có đầy đủ thông tin định danh cha.
+### Task 4.1: Cài đặt logic Context Header Injection [x] (ĐÃ HOÀN THÀNH)
+* **1. Mục tiêu**:
+  - Xây dựng hàm `inject_context_header(article_metadata, content) -> str` để bổ sung Header định danh pháp lý vào nội dung của từng chunk trước khi embedding và lưu vào Vector Database.
+  - Header giúp mô hình Embedding (BGE-M3) và BM25 xác định chính xác nguồn pháp luật, hạn chế triệt để tình trạng truy xuất được nội dung nhưng mất ngữ cảnh về văn bản và vị trí Điều luật.
+* **2. Format Header chuẩn hóa linh hoạt**:
+  ```text
+  [VĂN BẢN: {law_name} ({law_id}) | LĨNH VỰC: {domain} | {chapter} | {section} | ĐIỀU {article_number}: {article_title}]
+
+  {content}
+  ```
+  - Xử lý linh hoạt khi văn bản khuyết Chương/Mục hoặc có Phụ lục:
+    + Có đủ Chương & Mục: `[VĂN BẢN: {law_name} ({law_id}) | LĨNH VỰC: {domain} | {chapter} | {section} | ĐIỀU {article_number}: {article_title}]`
+    + Khuyết Mục: `[VĂN BẢN: {law_name} ({law_id}) | LĨNH VỰC: {domain} | {chapter} | ĐIỀU {article_number}: {article_title}]`
+    + Khuyết cả Chương & Mục: `[VĂN BẢN: {law_name} ({law_id}) | LĨNH VỰC: {domain} | ĐIỀU {article_number}: {article_title}]`
+    + Có Phụ lục/Quy chế: `[VĂN BẢN: {law_name} ({law_id}) | LĨNH VỰC: {domain} | {annex_title} | ĐIỀU {article_number}: {article_title}]`
+    + Khuyết tiêu đề Điều: `ĐIỀU {article_number}`
+* **3. Yêu cầu kỹ thuật & 4 Nguyên tắc bảo toàn cốt lõi**:
+  - **1. Đo token trên chính `chunk_text` hoàn chỉnh**: Sử dụng tokenizer `BAAI/bge-m3` đo sau khi đã tiêm Context Header. Thống nhất lấy 800 tokens làm mục tiêu tối ưu cho chunking (soft target), không coi là giới hạn cứng của mô hình (BGE-M3 hỗ trợ tối đa 8.192 tokens).
+  - **2. Cơ chế fallback an toàn khi Điểm hoặc đoạn văn bản quá dài**: Nếu một Điểm (hoặc khối văn bản đơn lẻ) vượt ngưỡng, tự động chia nhỏ tại ranh giới đoạn (`\n\n`) hoặc ranh giới câu (`. `, `; `), tuyệt đối không cắt cụt giữa câu hoặc giữa từ, gắn metadata phân đoạn tuần tự.
+  - **3. Bảo toàn phần dẫn nhập (Clause Intro / Preamble)**: Khi một Khoản được chia thành nhiều chunk theo từng nhóm Điểm, phần câu dẫn nhập được tái lặp ở đầu mỗi chunk con để các Điểm có đầy đủ ngữ cảnh áp dụng; gắn cờ `clause_intro` và `is_intro_replicated` để minh bạch hóa ngữ cảnh, không đánh số lại Điểm, không cắt bỏ các từ điều kiện như "sau đây", "bao gồm".
+  - **4. Tách biệt rạch ròi giữa Header văn bản và Payload metadata**: Trường `chunk_text` chứa Header định danh + nội dung hoàn chỉnh phục vụ Embedding BGE-M3 và BM25; các trường có cấu trúc (`law_id`, `domain`, `article_number`, `clause_ids`, `point_ids`, `status`, `is_annex`) được lưu riêng trong payload JSON sẵn sàng cho Qdrant Payload Index filtering.
+  - **Kiểm tra bắt buộc (Fail-fast Validation)**: `law_name`, `law_id`, `article_number` là bắt buộc, phát sinh `ValueError` nếu thiếu hoặc rỗng.
+  - **Tính lũy đẳng (Idempotency)**: Không chèn lặp Header nếu chuỗi `content` đã chứa Header định danh hợp lệ.
+* **Output**:
+  - Module: `data_pipeline/utils/structure_aware_chunker.py` (các hàm `inject_context_header`, `measure_chunk_tokens`, `split_text_by_safe_boundaries`, `format_content_with_intro`, `build_chunk_payload`).
+  - Module đồng bộ backend: `backend/src/splitter.py`.
+  - Bộ kiểm thử tự động: `tests/test_context_header_injection.py` (15/15 tests PASSED).
+* **Tiêu chí hoàn thành**: Đầy đủ 4 nguyên tắc kỹ thuật, 15/15 unit tests pass, bảo toàn 100% ngữ cảnh pháp lý và tương thích hoàn toàn với Qdrant Vector DB. (Đã hoàn thành)
 
 ### Task 4.2: Cài đặt logic Sub-article Splitter (Tách theo Khoản khi vượt ngưỡng tokens)
 * **Nhiệm vụ**: Đảm bảo kích thước chunk tối ưu cho Embedding Model (BGE-M3) mà không cắt cụt giữa câu.
@@ -709,11 +727,11 @@ legal_chatbot_nckh/
 | **Giai đoạn 1** | Khởi tạo cấu trúc dự án & Thiết lập hạ tầng CSDL (Docker, Postgres, Qdrant, Redis) | 5 (1.1 - 1.5) | ✅ Đã hoàn thành (5/5) |
 | **Giai đoạn 2** | Thu thập & Thẩm định 15 văn bản pháp luật nguyên bản (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ✅ Đã hoàn thành (4/4) |
 | **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ✅ Đã hoàn thành (5/5) |
-| **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | ⏳ Chờ bắt đầu |
+| **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | 🔄 Đang thực hiện (1/4) |
 | **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 6** | Xây dựng Hybrid RAG Retrieval Engine (BGE-M3 + BM25 + RRF + BGE-Reranker) | 5 (6.1 - 6.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 7** | Fine-tuning SLM 3B với Unsloth QLoRA 4-bit, Merge weights & Serving API | 5 (7.1 - 7.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 8** | Tích hợp ReAct Agent điều phối, Backend API FastAPI & UI Streamlit | 5 (8.1 - 8.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 9** | Thực nghiệm khoa học, đo Retrieval metrics, đánh giá RAGAS & Ablation Study | 4 (9.1 - 9.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 10**| Soạn thảo bản thảo Báo cáo NCKH 6 chương & Đóng gói toàn diện | 3 (10.1 - 10.3)| ⏳ Chờ bắt đầu |
-| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **14/45 (31.1%)** |
+| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **15/45 (33.3%)** |

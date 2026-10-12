@@ -231,10 +231,9 @@ legal_chatbot_nckh/
 
 ### 🟢 GIAI ĐOẠN 4: THUẬT TOÁN STRUCTURE-AWARE CHUNKING (Tasks 4.1 - 4.4)
 
-* [ ] **Task 4.1: Cài đặt logic Context Header Injection (Bổ sung tiền tố định danh)**
-  * *Hành động*: Mỗi chunk tạo ra được tự động chèn header định danh rõ ràng:
-    `[Văn bản: <Tên luật> | <Chương> | Điều <Số>: <Tên điều>]\n<Nội dung điều luật>`
-  * *Tiêu chí hoàn thành*: Mọi chunk sinh ra đều mang đầy đủ ngữ cảnh nguồn gốc.
+* [x] **Task 4.1: Cài đặt logic Context Header Injection (Bổ sung tiền tố định danh & 4 nguyên tắc bảo toàn)** [x] (ĐÃ HOÀN THÀNH)
+  * *Hành động*: Xây dựng hàm `inject_context_header(article_metadata, content) -> str` định dạng Header linh hoạt theo cấu trúc: `[VĂN BẢN: {law_name} ({law_id}) | LĨNH VỰC: {domain} | {chapter} | {section} | ĐIỀU {article_number}: {article_title}]\n\n{content}`. Tích hợp đầy đủ 4 nguyên tắc kỹ thuật: (1) Đo token trên chính `chunk_text` hoàn chỉnh bằng BAAI/bge-m3; (2) Fallback ngắt an toàn tại ranh giới câu/đoạn; (3) Tái lặp và bảo toàn phần dẫn nhập Khoản; (4) Tách biệt hoàn toàn Header văn bản và Payload có cấu trúc cho Qdrant.
+  * *Tiêu chí hoàn thành*: Module `data_pipeline/utils/structure_aware_chunker.py` và `backend/src/splitter.py` hoạt động chính xác, 15/15 unit test cases đạt 100% PASS. (Đã hoàn thành)
 * [ ] **Task 4.2: Cài đặt logic Sub-article Splitter (Tách theo Khoản cho điều luật dài)**
   * *Hành động*: Đối với các Điều luật có độ dài > 800 tokens, tự động tách theo từng `Khoản` (Clause) nhưng vẫn giữ nguyên Header của Điều đó.
   * *Tiêu chí hoàn thành*: Không có chunk nào vượt quá 1000 tokens và không có chunk nào bị cắt ngang giữa câu/khoản.
