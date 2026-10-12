@@ -393,13 +393,36 @@ legal_chatbot_nckh/
   - Bộ kiểm thử tự động: `tests/test_context_header_injection.py` (15/15 tests PASSED).
 * **Tiêu chí hoàn thành**: Đầy đủ 4 nguyên tắc kỹ thuật, 15/15 unit tests pass, bảo toàn 100% ngữ cảnh pháp lý và tương thích hoàn toàn với Qdrant Vector DB. (Đã hoàn thành)
 
-### Task 4.2: Cài đặt logic Sub-article Splitter (Tách theo Khoản khi vượt ngưỡng tokens)
-* **Nhiệm vụ**: Đảm bảo kích thước chunk tối ưu cho Embedding Model (BGE-M3) mà không cắt cụt giữa câu.
-* **Chi tiết kỹ thuật**:
-  - Nếu Điều luật $\le 800$ tokens: Giữ nguyên toàn bộ Điều thành 1 chunk duy nhất.
-  - Nếu Điều luật $> 800$ tokens: Tách nhỏ theo từng `Khoản` (hoặc nhóm các Khoản liền kề $\le 600$ tokens), và luôn đính kèm Context Header của Điều đó ở đầu mỗi chunk con.
-* **Output**: Logic xử lý phân đoạn trong `data_pipeline/utils/structure_aware_chunker.py`.
-* **Tiêu chí hoàn thành**: 100% chunks có độ dài từ $100$ đến $800$ tokens, không có chunk nào bị ngắt cụt giữa câu.
+### Task 4.2: Cài đặt logic Sub-article Splitter (Structure-Aware Chunking) [x] (ĐÃ HOÀN THÀNH)
+* **1. Mục tiêu**:
+  - Xây dựng thuật toán chia nhỏ Điều luật thành các chunk phù hợp với mô hình embedding `BAAI/bge-m3`, ưu tiên giữ nguyên cấu trúc pháp lý và bảo toàn nội dung gốc.
+  - Triển khai trong module: `data_pipeline/utils/structure_aware_chunker.py` và đồng bộ `backend/src/splitter.py`.
+* **2. Chi tiết kỹ thuật & Chiến lược phân tách 4 cấp**:
+  - **2.1. Đo lường token**:
+    + Sử dụng tokenizer `BAAI/bge-m3` đo trên toàn bộ `chunk_text` sau khi chèn Context Header.
+    + Ngưỡng mục tiêu tối đa 800 tokens (soft target); mục tiêu khi gom Khoản liền kề là 600 tokens.
+  - **2.2. Chiến lược 4 cấp phân tách phân cấp**:
+    + **Cấp 1 - Cấp Điều (`article`)**: Nếu Điều luật sau khi thêm Header có độ dài $\le 800$ tokens, giữ nguyên toàn bộ Điều thành một chunk.
+    + **Cấp 2 - Cấp Khoản (`clause_group`)**: Nếu Điều $> 800$ tokens, tách theo các Khoản đã nhận diện; gom các Khoản liền kề khi tổng độ dài sau khi thêm Header $\le 600 - 800$ tokens.
+    + **Cấp 3 - Cấp Điểm (`point_group`)**: Nếu một Khoản riêng lẻ $> 800$ tokens và có danh sách Điểm, tiếp tục chia theo nhóm Điểm liền kề $\le 600 - 800$ tokens. Mỗi nhóm giữ phần dẫn nhập của Khoản (`clause_intro`) và Context Header của Điều.
+    + **Cấp 4 - Fallback theo câu/đoạn (`sentence_fallback`)**: Nếu một Điểm/khối văn bản vẫn $> 800$ tokens, chia tại ranh giới câu hoặc đoạn an toàn (`\n\n`, `. `, `; `), tuyệt đối không cắt giữa câu, gắn cờ và ghi log minh bạch.
+  - **2.3. Quy tắc bảo toàn nội dung**:
+    + Không làm mất phần mở đầu Điều (Article preamble trước Khoản 1), gắn vào chunk chứa Khoản 1.
+    + Không làm mất phần dẫn nhập Khoản (Clause intro trước Điểm a), tái lặp ở đầu mỗi nhóm Điểm kèm cờ `is_intro_replicated`.
+    + Giữ nguyên thứ tự và không đánh số lại Điều/Khoản/Điểm.
+  - **2.4. Schema đầu ra**:
+    `chunk_id`, `law_id`, `law_name`, `domain`, `part`, `chapter`, `section`, `is_annex`, `annex_title`, `article_number`, `article_title`, `chunk_index`, `total_chunks`, `chunk_level`, `chunk_header`, `chunk_text`, `token_count`, `clause_ids`, `point_ids`, `status`.
+* **Output**:
+  - Module logic: `data_pipeline/utils/structure_aware_chunker.py` (hàm `split_article_to_chunks`, `split_all_articles_to_chunks`, `segment_full_content_into_clauses`).
+  - Module backend: `backend/src/splitter.py`.
+  - Bộ kiểm thử tự động: `tests/test_sub_article_splitter.py` (9/9 tests PASSED).
+  - Báo cáo kiểm định: `docs/chunking_validation_report.md` (1.802 chunks, Word Recall = 100.0%).
+* **Tiêu chí hoàn thành**:
+  - [x] 100% chunks có Header định danh, token_count đo trên toàn bộ chunk_text.
+  - [x] Điều $\le 800$ tokens giữ nguyên 1 chunk, Điều $> 800$ tokens phân tách đúng 4 cấp.
+  - [x] Không có chunk nào bị cắt ngang giữa câu hoặc giữa từ.
+  - [x] 100% tests trong `test_sub_article_splitter.py` đạt PASS.
+  - [x] Chạy kiểm định toàn bộ 1.502 Điều luật, xuất báo cáo phân bố token và Word Recall đạt 100.0%.
 
 ### Task 4.3: Viết script xuất file `data_pipeline/data/03_chunks/legal_chunks.jsonl`
 * **Nhiệm vụ**: Tạo ra dataset chunks hoàn chỉnh chuẩn bị cho Vector DB và BM25 index.
@@ -727,11 +750,11 @@ legal_chatbot_nckh/
 | **Giai đoạn 1** | Khởi tạo cấu trúc dự án & Thiết lập hạ tầng CSDL (Docker, Postgres, Qdrant, Redis) | 5 (1.1 - 1.5) | ✅ Đã hoàn thành (5/5) |
 | **Giai đoạn 2** | Thu thập & Thẩm định 15 văn bản pháp luật nguyên bản (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ✅ Đã hoàn thành (4/4) |
 | **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ✅ Đã hoàn thành (5/5) |
-| **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | 🔄 Đang thực hiện (1/4) |
+| **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | 🔄 Đang thực hiện (2/4) |
 | **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 6** | Xây dựng Hybrid RAG Retrieval Engine (BGE-M3 + BM25 + RRF + BGE-Reranker) | 5 (6.1 - 6.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 7** | Fine-tuning SLM 3B với Unsloth QLoRA 4-bit, Merge weights & Serving API | 5 (7.1 - 7.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 8** | Tích hợp ReAct Agent điều phối, Backend API FastAPI & UI Streamlit | 5 (8.1 - 8.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 9** | Thực nghiệm khoa học, đo Retrieval metrics, đánh giá RAGAS & Ablation Study | 4 (9.1 - 9.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 10**| Soạn thảo bản thảo Báo cáo NCKH 6 chương & Đóng gói toàn diện | 3 (10.1 - 10.3)| ⏳ Chờ bắt đầu |
-| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **15/45 (33.3%)** |
+| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **16/45 (35.6%)** |

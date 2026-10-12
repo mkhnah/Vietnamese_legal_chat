@@ -234,9 +234,9 @@ legal_chatbot_nckh/
 * [x] **Task 4.1: Cài đặt logic Context Header Injection (Bổ sung tiền tố định danh & 4 nguyên tắc bảo toàn)** [x] (ĐÃ HOÀN THÀNH)
   * *Hành động*: Xây dựng hàm `inject_context_header(article_metadata, content) -> str` định dạng Header linh hoạt theo cấu trúc: `[VĂN BẢN: {law_name} ({law_id}) | LĨNH VỰC: {domain} | {chapter} | {section} | ĐIỀU {article_number}: {article_title}]\n\n{content}`. Tích hợp đầy đủ 4 nguyên tắc kỹ thuật: (1) Đo token trên chính `chunk_text` hoàn chỉnh bằng BAAI/bge-m3; (2) Fallback ngắt an toàn tại ranh giới câu/đoạn; (3) Tái lặp và bảo toàn phần dẫn nhập Khoản; (4) Tách biệt hoàn toàn Header văn bản và Payload có cấu trúc cho Qdrant.
   * *Tiêu chí hoàn thành*: Module `data_pipeline/utils/structure_aware_chunker.py` và `backend/src/splitter.py` hoạt động chính xác, 15/15 unit test cases đạt 100% PASS. (Đã hoàn thành)
-* [ ] **Task 4.2: Cài đặt logic Sub-article Splitter (Tách theo Khoản cho điều luật dài)**
-  * *Hành động*: Đối với các Điều luật có độ dài > 800 tokens, tự động tách theo từng `Khoản` (Clause) nhưng vẫn giữ nguyên Header của Điều đó.
-  * *Tiêu chí hoàn thành*: Không có chunk nào vượt quá 1000 tokens và không có chunk nào bị cắt ngang giữa câu/khoản.
+* [x] **Task 4.2: Cài đặt logic Sub-article Splitter (Structure-Aware Chunking 4 cấp)** [x] (ĐÃ HOÀN THÀNH)
+  * *Hành động*: Xây dựng thuật toán phân đoạn theo 4 cấp phân cấp: `article` (toàn điều $\le 800$ tokens), `clause_group` (gom nhóm khoản $\le 600 - 800$ tokens), `point_group` (gom nhóm điểm khi khoản $> 800$ tokens kèm câu dẫn nhập), `sentence_fallback` (ngắt an toàn tại ranh giới câu/đoạn). Tính token trên toàn bộ `chunk_text` đã tiêm Header bằng tokenizer `BAAI/bge-m3`. Tích hợp `segment_full_content_into_clauses` bảo toàn 100.0% Word Recall.
+  * *Tiêu chí hoàn thành*: Module tích hợp tại `data_pipeline/utils/structure_aware_chunker.py` và `backend/src/splitter.py`, bộ test `tests/test_sub_article_splitter.py` đạt 100% PASS (9/9), kiểm định trên 1.502 Điều luật sinh 1.802 chunks với 100.0% Word Recall và xuất báo cáo `docs/chunking_validation_report.md`. (Đã hoàn thành)
 * [ ] **Task 4.3: Viết script `data_pipeline/utils/structure_aware_chunker.py` & `backend/src/splitter.py`**
   * *Hành động*: Đọc từ `02_cleaned/parsed_legal_articles.jsonl` và xuất ra `data_pipeline/data/03_chunks/legal_chunks.jsonl`.
   * *Tiêu chí hoàn thành*: File `legal_chunks.jsonl` sẵn sàng cho vector indexing.

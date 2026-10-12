@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Module: structure_aware_chunker.py
-Task: 4.1 - Cài đặt logic Context Header Injection & Structure-Aware Chunking
+Task: 4.1 & 4.2 - Cài đặt logic Context Header Injection & Sub-article Splitter (Structure-Aware Chunking)
 
 Purpose:
   - Cung cấp hàm `inject_context_header(article_metadata, content) -> str`
@@ -10,7 +10,11 @@ Purpose:
   - Đo độ dài token trên chính `chunk_text` hoàn chỉnh (sau khi đã chèn Header) bằng tokenizer BAAI/bge-m3.
   - Thiết lập ngưỡng mục tiêu 800 tokens (soft target) tối ưu cho dense vector biểu diễn ngữ nghĩa,
     phân biệt với giới hạn cứng của mô hình (8.192 tokens của BGE-M3).
-  - Cung cấp cơ chế xử lý fallback an toàn tại ranh giới câu/đoạn khi một đơn vị nhỏ nhất (Khoản/Điểm) vượt ngưỡng.
+  - Triển khai thuật toán Sub-article Splitter 4 cấp phân cấp:
+    1. Cấp 1 (article): Toàn Điều <= 800 tokens -> Giữ nguyên 1 chunk.
+    2. Cấp 2 (clause_group): Điều > 800 tokens -> Gom nhóm các Khoản liền kề <= 600 - 800 tokens.
+    3. Cấp 3 (point_group): Khoản > 800 tokens -> Gom nhóm các Điểm liền kề <= 600 - 800 tokens kèm dẫn nhập Khoản.
+    4. Cấp 4 (sentence_fallback): Điểm hoặc khối văn bản > 800 tokens -> Tách an toàn tại ranh giới câu/đoạn.
   - Bảo toàn phần dẫn nhập (clause intro / preamble) của Khoản/Điều khi phân mảnh thành nhiều chunk con
     mà không làm sai lệch nội dung hay đánh số lại Điểm.
   - Phân tách rạch ròi giữa Header hiển thị/truy vấn (`chunk_text`) và Payload metadata có cấu trúc
@@ -24,7 +28,8 @@ from typing import Dict, Any, Optional, List, Tuple
 HEADER_PREFIX_REGEX = re.compile(r"^\[VĂN BẢN:\s*[^\]]+\](?:\n\n|\n)?", re.UNICODE)
 
 # Các hằng số chuẩn hóa về kích thước token
-TARGET_CHUNK_TOKENS: int = 800     # Mục tiêu chunk tối ưu cho dense vector (soft target)
+TARGET_CHUNK_TOKENS: int = 800     # Mục tiêu chunk tối đa cho dense vector (soft target)
+TARGET_GROUP_TOKENS: int = 600     # Mục tiêu khi gom các Khoản hoặc Điểm liền kề
 MAX_MODEL_TOKENS: int = 8192       # Giới hạn context window tối đa công bố của BAAI/bge-m3
 
 _TOKENIZER_INSTANCE = None
@@ -66,6 +71,37 @@ def count_tokens(text: str, tokenizer=None) -> int:
     # Fallback ước lượng an toàn
     words = len(text.strip().split())
     return max(1, int(words * 1.3))
+
+
+def make_law_slug(law_id: str) -> str:
+    """
+    Chuyển đổi số hiệu văn bản thành slug an toàn, ví dụ: '45/2019/QH14' -> '45_2019_qh14'.
+    """
+    return re.sub(r"[^a-zA-Z0-9]+", "_", str(law_id).lower()).strip("_")
+
+
+def generate_chunk_id(
+    record: Dict[str, Any],
+    level: str,
+    scope_suffix: str = ""
+) -> str:
+    """
+    Tạo định danh chunk_id chuẩn hóa, duy nhất, ổn định và có thể truy xuất nguồn gốc:
+    Format: {domain}_{law_slug}[_annex]_art{art_num}[_{scope_suffix}]
+    """
+    domain = str(record.get("domain", "legal")).lower().strip()
+    law_slug = make_law_slug(record.get("law_id", "doc"))
+    art_num = str(record.get("article_number", "0")).lower().strip()
+    is_annex = record.get("is_annex", False)
+
+    prefix = f"{domain}_{law_slug}"
+    if is_annex:
+        prefix += "_annex"
+    prefix += f"_art{art_num}"
+
+    if scope_suffix:
+        return f"{prefix}_{scope_suffix}"
+    return prefix
 
 
 def inject_context_header(article_metadata: Dict[str, Any], content: str) -> str:
@@ -168,14 +204,6 @@ def measure_chunk_tokens(article_metadata: Dict[str, Any], content: str, tokeniz
     """
     Đo số lượng token trên chính `chunk_text` hoàn chỉnh (sau khi đã tiêm Context Header).
     Tuân thủ nguyên tắc 1 của kiểm thử chunking: không đo trên nội dung trần.
-
-    Args:
-        article_metadata: Metadata Điều luật.
-        content: Nội dung chunk.
-        tokenizer: Tokenizer tùy chọn.
-
-    Returns:
-        Tổng số token của chuỗi chunk_text cuối cùng.
     """
     final_chunk_text = inject_context_header(article_metadata, content)
     return count_tokens(final_chunk_text, tokenizer=tokenizer)
@@ -198,13 +226,6 @@ def format_content_with_intro(content: str, clause_intro: Optional[str] = None) 
     Bảo toàn phần dẫn nhập của Khoản/Điều khi phân mảnh thành nhiều chunk con.
     Đảm bảo các Điểm con luôn có đủ ngữ cảnh điều kiện và chủ ngữ pháp lý,
     không cắt bỏ các từ 'sau đây', 'bao gồm', không đánh số lại Điểm.
-
-    Args:
-        content: Nội dung của nhóm Điểm hoặc phân đoạn con.
-        clause_intro: Đoạn dẫn nhập của Khoản (ví dụ: '12. Sửa đổi, bổ sung Điều 24 như sau:').
-
-    Returns:
-        Nội dung đã được ghép phần dẫn nhập ở đầu.
     """
     if not isinstance(content, str):
         return ""
@@ -230,15 +251,7 @@ def split_text_by_safe_boundaries(
       - Chia nhỏ tại ranh giới đoạn văn bản ('\n\n' hoặc '\n').
       - Nếu một đoạn đơn vẫn vượt ngưỡng, chia tại ranh giới câu (dấu '.', ';', ':\n').
       - Tuyệt đối không bao giờ ngắt ngang giữa câu hoặc giữa từ.
-      - Giữ nguyên thứ tự tuần tự của văn bản.
-
-    Args:
-        text: Văn bản đơn lẻ quá dài.
-        max_tokens: Ngưỡng token mục tiêu (mặc định 800).
-        tokenizer: Tokenizer tùy chọn.
-
-    Returns:
-        Danh sách các đoạn văn bản con hợp lệ.
+      - Giữ nguyên thứ tự tuần tự của văn bản nguồn.
     """
     if not isinstance(text, str) or not text.strip():
         return []
@@ -268,9 +281,7 @@ def split_text_by_safe_boundaries(
         if current_chunk_lines:
             chunks.append("\n".join(current_chunk_lines))
 
-        # Kiểm tra nếu tất cả các chunks con đều nhỏ hơn hoặc đã được phân nhỏ tốt hơn
         if len(chunks) > 1:
-            # Đệ quy kiểm tra các chunks con nếu vẫn có chunk vượt ngưỡng
             refined_chunks: List[str] = []
             for c in chunks:
                 if count_tokens(c, tokenizer=tokenizer) > max_tokens:
@@ -279,7 +290,7 @@ def split_text_by_safe_boundaries(
                     refined_chunks.append(c)
             return refined_chunks
 
-    # Bước 2: Phân tách theo ranh giới câu (nếu là một dòng văn bản duy nhất quá dài)
+    # Bước 2: Phân tách theo ranh giới câu
     sentence_delimiters = re.compile(r"(?<=[.;])\s+", re.UNICODE)
     sentences = [s.strip() for s in sentence_delimiters.split(stripped) if s.strip()]
     if len(sentences) > 1:
@@ -301,9 +312,138 @@ def split_text_by_safe_boundaries(
             chunks.append(" ".join(current_sentences))
         return chunks
 
-    # Trường hợp bất khả kháng (1 câu liên tục không có dấu câu): Giữ nguyên văn bản,
-    # không cắt cụt giữa chừng vì BGE-M3 hỗ trợ tối đa tới 8.192 tokens.
     return [stripped]
+
+
+def format_clause_body(clause: Dict[str, Any]) -> str:
+    """
+    Định dạng nội dung hoàn chỉnh của Khoản kèm số hiệu Khoản (nếu chưa có).
+    """
+    c_num = clause.get("clause_number")
+    content = clause.get("content", "").strip()
+    if c_num is not None and str(c_num).strip():
+        num_str = str(c_num).strip()
+        if not re.match(r"^(?:\d+\.|\bKhoản\s+\d+[:\.]?)", content):
+            return f"{num_str}. {content}"
+    return content
+
+
+def extract_clause_intro(clause: Dict[str, Any]) -> Tuple[str, List[Dict[str, str]]]:
+    """
+    Tách đoạn mở đầu/dẫn nhập của Khoản và danh sách các Điểm bên dưới.
+    """
+    content = clause.get("content", "").strip()
+    points = clause.get("points", [])
+    c_num = clause.get("clause_number")
+    if not points:
+        return content, []
+
+    first_p = points[0]
+    p_marker = f"{first_p.get('point_number')})"
+    if p_marker in content:
+        intro_raw = content.split(p_marker, 1)[0].strip()
+    else:
+        intro_raw = ""
+
+    if c_num is not None and str(c_num).strip():
+        num_str = str(c_num).strip()
+        if intro_raw and not re.match(r"^(?:\d+\.|\bKhoản\s+\d+[:\.]?)", intro_raw):
+            intro = f"{num_str}. {intro_raw}"
+        else:
+            intro = intro_raw or f"{num_str}."
+    else:
+        intro = intro_raw
+
+    return intro, points
+
+
+def extract_article_preamble(record: Dict[str, Any]) -> str:
+    """
+    Trích xuất văn bản dẫn nhập giữa tiêu đề Điều và Khoản 1 (nếu có).
+    """
+    full_content = record.get("full_content", "").strip()
+    clauses = record.get("clauses", [])
+    if not clauses:
+        return ""
+
+    first_c = clauses[0]
+    first_num = first_c.get("clause_number")
+    lines = full_content.split("\n")
+    intro_lines = []
+    marker_pattern = rf"^(?:{first_num}\.|\bKhoản\s+{first_num}[:\.]?)\s+"
+
+    # Bỏ qua dòng tiêu đề Điều đầu tiên
+    for l in lines[1:]:
+        if re.match(marker_pattern, l.strip()):
+            break
+        intro_lines.append(l)
+
+    return "\n".join(intro_lines).strip()
+
+
+def segment_full_content_into_clauses(full_content: str) -> Tuple[str, List[Dict[str, Any]]]:
+    """
+    Phân tách nội dung full_content thành câu mở đầu (preamble) và danh sách các Khoản/Điểm.
+    Được sử dụng khi cây AST khuyết Khoản hoặc các Khoản trong metadata không bao phủ
+    toàn bộ nội dung quy phạm (đặc biệt các Điều sửa đổi như Điều 219 BLLD 2019).
+
+    Args:
+        full_content: Chuỗi văn bản toàn văn của Điều luật.
+
+    Returns:
+        Tuple (preamble, clauses) trong đó mỗi clause gồm clause_number, content, points.
+    """
+    if not isinstance(full_content, str) or not full_content.strip():
+        return "", []
+
+    lines = full_content.split("\n")
+    clause_boundary = re.compile(r"^(?:(\d+)\.|\bKhoản\s+(\d+)[:\.]?)\s+")
+    preamble_lines = []
+    clauses: List[Dict[str, Any]] = []
+    curr_c_num = None
+    curr_c_lines: List[str] = []
+
+    # Bỏ qua dòng tiêu đề Điều đầu tiên
+    for line in lines[1:]:
+        l_str = line.strip()
+        if not l_str:
+            continue
+        m = clause_boundary.match(l_str)
+        if m:
+            if curr_c_num is not None:
+                clauses.append({
+                    "clause_number": curr_c_num,
+                    "content": "\n".join(curr_c_lines).strip(),
+                    "points": []
+                })
+                curr_c_lines = []
+            curr_c_num = int(m.group(1) or m.group(2))
+            curr_c_lines.append(l_str)
+        else:
+            if curr_c_num is None:
+                preamble_lines.append(l_str)
+            else:
+                curr_c_lines.append(l_str)
+
+    if curr_c_num is not None and curr_c_lines:
+        clauses.append({
+            "clause_number": curr_c_num,
+            "content": "\n".join(curr_c_lines).strip(),
+            "points": []
+        })
+
+    # Bóc tách Điểm bên trong từng Khoản (nếu có)
+    point_marker = re.compile(r"^([a-zđ0-9]+)\)\s+(.*)$")
+    for c in clauses:
+        c_lines = c["content"].split("\n")
+        pts = []
+        for l in c_lines:
+            pm = point_marker.match(l.strip())
+            if pm:
+                pts.append({"point_number": pm.group(1), "content": pm.group(2).strip()})
+        c["points"] = pts
+
+    return "\n".join(preamble_lines).strip(), clauses
 
 
 def build_chunk_payload(
@@ -319,15 +459,6 @@ def build_chunk_payload(
     """
     Tạo Payload metadata có cấu trúc để lưu trữ trong Vector Database (Qdrant).
     Tách biệt hoàn toàn với Header dạng văn bản hiển thị và chunk_text.
-
-    Cung cấp các trường lọc cứng (hard-filtering):
-      - law_id (Keyword)
-      - domain (Keyword)
-      - article_number (Integer/Keyword)
-      - clause_ids (Array[Integer/String])
-      - point_ids (Array[String])
-      - status (Keyword)
-      - is_annex (Boolean)
     """
     payload: Dict[str, Any] = {
         "law_id": article_metadata.get("law_id"),
@@ -355,3 +486,399 @@ def build_chunk_payload(
         payload.update(extra_payload)
 
     return payload
+
+
+def split_article_to_chunks(
+    article_record: Dict[str, Any],
+    max_article_tokens: int = TARGET_CHUNK_TOKENS,
+    target_group_tokens: int = TARGET_GROUP_TOKENS,
+    max_chunk_tokens: int = TARGET_CHUNK_TOKENS,
+    tokenizer=None
+) -> List[Dict[str, Any]]:
+    """
+    Thuật toán Structure-Aware Chunking 4 cấp phân cấp:
+      - Cấp 1 (article): Toàn Điều <= max_article_tokens -> Giữ nguyên 1 chunk duy nhất.
+      - Cấp 2 (clause_group): Điều > max_article_tokens -> Gom nhóm các Khoản liền kề <= target_group_tokens.
+      - Cấp 3 (point_group): Khoản đơn lẻ > max_chunk_tokens -> Gom nhóm các Điểm liền kề <= target_group_tokens kèm dẫn nhập Khoản.
+      - Cấp 4 (sentence_fallback): Điểm hoặc khối văn bản > max_chunk_tokens -> Phân tách ranh giới câu/đoạn an toàn.
+
+    Args:
+        article_record: Bản ghi Điều luật từ parsed_legal_articles.jsonl.
+        max_article_tokens: Ngưỡng tối đa để giữ nguyên toàn Điều (800).
+        target_group_tokens: Ngưỡng mục tiêu khi gom nhóm Khoản/Điểm (600).
+        max_chunk_tokens: Ngưỡng trần tối đa cho mỗi chunk con (800).
+        tokenizer: Tokenizer BAAI/bge-m3 tùy chọn.
+
+    Returns:
+        Danh sách các dictionary chunk hoàn chỉnh chuẩn hóa.
+    """
+    full_content = article_record.get("full_content", "").strip()
+    full_chunk_text = inject_context_header(article_record, full_content)
+    full_tokens = count_tokens(full_chunk_text, tokenizer=tokenizer)
+
+    # -------------------------------------------------------------------------
+    # CẤP 1: TOÀN ĐIỀU NHỎ HƠN HOẶC BẰNG 800 TOKENS
+    # -------------------------------------------------------------------------
+    if full_tokens <= max_article_tokens:
+        clause_ids = [
+            c.get("clause_number")
+            for c in article_record.get("clauses", [])
+            if c.get("clause_number") is not None
+        ]
+        chunk_id = generate_chunk_id(article_record, level="article", scope_suffix="")
+        return [{
+            "chunk_id": chunk_id,
+            "law_id": article_record["law_id"],
+            "law_name": article_record["law_name"],
+            "domain": article_record["domain"],
+            "part": article_record.get("part"),
+            "chapter": article_record.get("chapter"),
+            "section": article_record.get("section"),
+            "is_annex": article_record.get("is_annex", False),
+            "annex_title": article_record.get("annex_title"),
+            "article_number": article_record["article_number"],
+            "article_title": article_record.get("article_title"),
+            "chunk_index": 1,
+            "total_chunks": 1,
+            "chunk_level": "article",
+            "chunk_header": extract_context_header(full_chunk_text),
+            "chunk_text": full_chunk_text,
+            "token_count": full_tokens,
+            "clause_ids": clause_ids,
+            "point_ids": [],
+            "status": article_record.get("status"),
+            "source_file": article_record.get("source_file"),
+            "source_hash": article_record.get("source_hash")
+        }]
+
+    # -------------------------------------------------------------------------
+    # CẤP 2 - 4: ĐIỀU LỚN HƠN 800 TOKENS -> PHÂN TÁCH PHÂN CẤP
+    # -------------------------------------------------------------------------
+    clauses = list(article_record.get("clauses", []))
+
+    # Kiểm tra độ bao phủ nội dung của danh sách clauses hiện có đối với full_content
+    # Nếu clauses khuyết hoặc thiếu hụt nhiều nội dung (vd: Điều 219 BLLD 2019 sửa đổi nhiều luật),
+    # tự động phân đoạn lại trực tiếp từ full_content để đạt 100% Word Recall.
+    article_preamble = extract_article_preamble(article_record)
+    if full_content:
+        full_words = set(re.findall(r"\b\w+\b", full_content.lower()))
+        if full_words:
+            c_text = " ".join(c.get("content", "") for c in clauses)
+            c_words = set(re.findall(r"\b\w+\b", c_text.lower()))
+            cov = len(full_words.intersection(c_words)) / len(full_words) if full_words else 1.0
+            if cov < 0.90:
+                seg_pre, seg_clauses = segment_full_content_into_clauses(full_content)
+                if seg_clauses:
+                    clauses = seg_clauses
+                    if seg_pre and not article_preamble:
+                        article_preamble = seg_pre
+
+    # Nếu Điều không có Khoản (văn bản liền khối, bảng biểu, quy định chuyển tiếp dài)
+    if not clauses:
+        pieces = split_text_by_safe_boundaries(full_content, max_tokens=target_group_tokens, tokenizer=tokenizer)
+        total_pieces = len(pieces)
+        chunks: List[Dict[str, Any]] = []
+        for i, piece in enumerate(pieces):
+            ctext = inject_context_header(article_record, piece)
+            tok_count = count_tokens(ctext, tokenizer=tokenizer)
+            chunks.append({
+                "chunk_id": generate_chunk_id(article_record, "sentence_fallback", f"part{i+1}"),
+                "law_id": article_record["law_id"],
+                "law_name": article_record["law_name"],
+                "domain": article_record["domain"],
+                "part": article_record.get("part"),
+                "chapter": article_record.get("chapter"),
+                "section": article_record.get("section"),
+                "is_annex": article_record.get("is_annex", False),
+                "annex_title": article_record.get("annex_title"),
+                "article_number": article_record["article_number"],
+                "article_title": article_record.get("article_title"),
+                "chunk_index": i + 1,
+                "total_chunks": total_pieces,
+                "chunk_level": "sentence_fallback",
+                "chunk_header": extract_context_header(ctext),
+                "chunk_text": ctext,
+                "token_count": tok_count,
+                "clause_ids": [],
+                "point_ids": [],
+                "status": article_record.get("status"),
+                "source_file": article_record.get("source_file"),
+                "source_hash": article_record.get("source_hash")
+            })
+        return chunks
+
+    # Xây dựng danh sách các đơn vị cơ sở (units)
+    units: List[Dict[str, Any]] = []
+
+    for c_idx, c in enumerate(clauses):
+        c_body = format_clause_body(c)
+        c_test_text = inject_context_header(article_record, c_body)
+        c_tok = count_tokens(c_test_text, tokenizer=tokenizer)
+        c_num = c.get("clause_number")
+
+        # Trường hợp Khoản đơn lẻ <= max_chunk_tokens (800)
+        if c_tok <= max_chunk_tokens:
+            pts = [p.get("point_number") for p in c.get("points", []) if p.get("point_number")]
+            units.append({
+                "level": "clause_group",
+                "clause_ids": [c_num] if c_num is not None else [],
+                "point_ids": pts,
+                "text": c_body,
+                "is_splittable": True,
+                "is_intro_replicated": False
+            })
+        else:
+            # Khoản > 800 tokens -> Cấp 3: Phân tách theo Điểm
+            intro, points = extract_clause_intro(c)
+            if points:
+                curr_pt_group: List[str] = []
+                for p in points:
+                    p_line = f"{p.get('point_number')}) {p.get('content', '').strip()}"
+                    p_single_body = format_content_with_intro(p_line, intro)
+                    p_single_test = inject_context_header(article_record, p_single_body)
+                    p_single_tok = count_tokens(p_single_test, tokenizer=tokenizer)
+
+                    # Nếu Điểm đơn lẻ vượt ngưỡng trần max_chunk_tokens (800) -> Fallback ngay lập tức
+                    if p_single_tok > max_chunk_tokens:
+                        if curr_pt_group:
+                            g_body = format_content_with_intro("\n".join(curr_pt_group), intro)
+                            g_pids = [
+                                m.group(1) for l in curr_pt_group
+                                if (m := re.match(r"^([a-zđ0-9]+)\)", l))
+                            ]
+                            units.append({
+                                "level": "point_group",
+                                "clause_ids": [c_num] if c_num is not None else [],
+                                "point_ids": g_pids,
+                                "text": g_body,
+                                "is_splittable": False,
+                                "clause_intro": intro,
+                                "is_intro_replicated": True
+                            })
+                            curr_pt_group = []
+
+                        fb_pieces = split_text_by_safe_boundaries(
+                            p_line,
+                            max_tokens=target_group_tokens - 100,
+                            tokenizer=tokenizer
+                        )
+                        for fb_p in fb_pieces:
+                            fb_body = format_content_with_intro(fb_p, intro)
+                            units.append({
+                                "level": "sentence_fallback",
+                                "clause_ids": [c_num] if c_num is not None else [],
+                                "point_ids": [p.get("point_number")],
+                                "text": fb_body,
+                                "is_splittable": False,
+                                "clause_intro": intro,
+                                "is_intro_replicated": True
+                            })
+                        continue
+
+                    # Điểm đơn lẻ hợp lệ -> xem xét tích lũy vào nhóm Điểm
+                    test_group = curr_pt_group + [p_line]
+                    group_body = format_content_with_intro("\n".join(test_group), intro)
+                    test_text = inject_context_header(article_record, group_body)
+                    test_tok = count_tokens(test_text, tokenizer=tokenizer)
+
+                    if test_tok <= target_group_tokens:
+                        curr_pt_group.append(p_line)
+                    else:
+                        if curr_pt_group:
+                            g_body = format_content_with_intro("\n".join(curr_pt_group), intro)
+                            g_pids = [
+                                m.group(1) for l in curr_pt_group
+                                if (m := re.match(r"^([a-zđ0-9]+)\)", l))
+                            ]
+                            units.append({
+                                "level": "point_group",
+                                "clause_ids": [c_num] if c_num is not None else [],
+                                "point_ids": g_pids,
+                                "text": g_body,
+                                "is_splittable": False,
+                                "clause_intro": intro,
+                                "is_intro_replicated": True
+                            })
+                        curr_pt_group = [p_line]
+
+                if curr_pt_group:
+                    g_body = format_content_with_intro("\n".join(curr_pt_group), intro)
+                    g_pids = [
+                        m.group(1) for l in curr_pt_group
+                        if (m := re.match(r"^([a-zđ0-9]+)\)", l))
+                    ]
+                    units.append({
+                        "level": "point_group",
+                        "clause_ids": [c_num] if c_num is not None else [],
+                        "point_ids": g_pids,
+                        "text": g_body,
+                        "is_splittable": False,
+                        "clause_intro": intro,
+                        "is_intro_replicated": True
+                    })
+            else:
+                # Khoản không có Điểm nhưng dài > 800 tokens: Cấp 4 Fallback
+                fb_pieces = split_text_by_safe_boundaries(
+                    c_body,
+                    max_tokens=target_group_tokens,
+                    tokenizer=tokenizer
+                )
+                for fb_p in fb_pieces:
+                    units.append({
+                        "level": "sentence_fallback",
+                        "clause_ids": [c_num] if c_num is not None else [],
+                        "point_ids": [],
+                        "text": fb_p,
+                        "is_splittable": False,
+                        "is_intro_replicated": False
+                    })
+
+    # Gom các Khoản liền kề (splittable units) sao cho tổng tokens <= target_group_tokens
+    grouped_units: List[Dict[str, Any]] = []
+    curr_group: Optional[Dict[str, Any]] = None
+
+    for u in units:
+        if not u["is_splittable"]:
+            if curr_group:
+                grouped_units.append(curr_group)
+                curr_group = None
+            grouped_units.append(u)
+        else:
+            if curr_group is None:
+                curr_group = {
+                    "level": "clause_group",
+                    "clause_ids": list(u["clause_ids"]),
+                    "point_ids": list(u["point_ids"]),
+                    "text": u["text"],
+                    "is_intro_replicated": False
+                }
+            else:
+                test_text = curr_group["text"] + "\n" + u["text"]
+                test_chunk = inject_context_header(article_record, test_text)
+                if count_tokens(test_chunk, tokenizer=tokenizer) <= target_group_tokens:
+                    curr_group["clause_ids"].extend(u["clause_ids"])
+                    curr_group["point_ids"].extend(u["point_ids"])
+                    curr_group["text"] = test_text
+                else:
+                    grouped_units.append(curr_group)
+                    curr_group = {
+                        "level": "clause_group",
+                        "clause_ids": list(u["clause_ids"]),
+                        "point_ids": list(u["point_ids"]),
+                        "text": u["text"],
+                        "is_intro_replicated": False
+                    }
+    if curr_group:
+        grouped_units.append(curr_group)
+
+    # Gắn Article preamble vào chunk đầu tiên nếu có
+    if article_preamble and grouped_units:
+        first_unit = grouped_units[0]
+        candidate_text = f"{article_preamble}\n{first_unit['text']}"
+        cand_tok = count_tokens(inject_context_header(article_record, candidate_text), tokenizer=tokenizer)
+        if cand_tok <= max_chunk_tokens:
+            first_unit["text"] = candidate_text
+        else:
+            preamble_unit = {
+                "level": "clause_group",
+                "clause_ids": [],
+                "point_ids": [],
+                "text": article_preamble,
+                "is_splittable": False,
+                "is_intro_replicated": False
+            }
+            grouped_units.insert(0, preamble_unit)
+
+    # Hoàn thiện danh sách các chunks cuối cùng
+    total_chunks = len(grouped_units)
+    chunks: List[Dict[str, Any]] = []
+
+    for idx, gu in enumerate(grouped_units):
+        chunk_text = inject_context_header(article_record, gu["text"])
+        tok_count = count_tokens(chunk_text, tokenizer=tokenizer)
+
+        # Xây dựng hậu tố định danh phân đoạn
+        c_list = gu.get("clause_ids", [])
+        p_list = gu.get("point_ids", [])
+
+        if gu["level"] == "clause_group":
+            if len(c_list) == 1:
+                suf = f"c{c_list[0]}"
+            elif len(c_list) > 1:
+                suf = f"c{c_list[0]}_{c_list[-1]}"
+            else:
+                suf = f"c{idx+1}"
+        elif gu["level"] == "point_group":
+            c_str = str(c_list[0]) if c_list else "0"
+            if len(p_list) == 1:
+                suf = f"c{c_str}_p{p_list[0]}"
+            elif len(p_list) > 1:
+                suf = f"c{c_str}_p{p_list[0]}_{p_list[-1]}"
+            else:
+                suf = f"c{c_str}_part{idx+1}"
+        else:  # sentence_fallback
+            c_str = str(c_list[0]) if c_list else "0"
+            suf = f"c{c_str}_part{idx+1}"
+
+        chunk_id = generate_chunk_id(article_record, gu["level"], suf)
+
+        chunk_dict = {
+            "chunk_id": chunk_id,
+            "law_id": article_record["law_id"],
+            "law_name": article_record["law_name"],
+            "domain": article_record["domain"],
+            "part": article_record.get("part"),
+            "chapter": article_record.get("chapter"),
+            "section": article_record.get("section"),
+            "is_annex": article_record.get("is_annex", False),
+            "annex_title": article_record.get("annex_title"),
+            "article_number": article_record["article_number"],
+            "article_title": article_record.get("article_title"),
+            "chunk_index": idx + 1,
+            "total_chunks": total_chunks,
+            "chunk_level": gu["level"],
+            "chunk_header": extract_context_header(chunk_text),
+            "chunk_text": chunk_text,
+            "token_count": tok_count,
+            "clause_ids": c_list,
+            "point_ids": p_list,
+            "status": article_record.get("status"),
+            "source_file": article_record.get("source_file"),
+            "source_hash": article_record.get("source_hash")
+        }
+        if gu.get("is_intro_replicated"):
+            chunk_dict["is_intro_replicated"] = True
+            chunk_dict["clause_intro"] = gu.get("clause_intro")
+
+        chunks.append(chunk_dict)
+
+    return chunks
+
+
+def split_all_articles_to_chunks(
+    articles: List[Dict[str, Any]],
+    max_article_tokens: int = TARGET_CHUNK_TOKENS,
+    target_group_tokens: int = TARGET_GROUP_TOKENS,
+    max_chunk_tokens: int = TARGET_CHUNK_TOKENS,
+    tokenizer=None
+) -> List[Dict[str, Any]]:
+    """
+    Xử lý phân đoạn cho toàn bộ danh sách các Điều luật trong corpus.
+
+    Args:
+        articles: Danh sách các bản ghi Điều luật từ parsed_legal_articles.jsonl.
+
+    Returns:
+        Danh sách phẳng gồm toàn bộ các chunk được tạo ra.
+    """
+    all_chunks: List[Dict[str, Any]] = []
+    for art in articles:
+        chunks = split_article_to_chunks(
+            art,
+            max_article_tokens=max_article_tokens,
+            target_group_tokens=target_group_tokens,
+            max_chunk_tokens=max_chunk_tokens,
+            tokenizer=tokenizer
+        )
+        all_chunks.extend(chunks)
+    return all_chunks
