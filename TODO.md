@@ -235,16 +235,16 @@ legal_chatbot_nckh/
   - Bộ kiểm thử tự động: `tests/test_preprocessing_quality.py` (5/5 tests PASSED).
 * **Tiêu chí hoàn thành**: 15/15 văn bản đạt trạng thái PASS, bảo toàn 100% cấu trúc pháp lý. (Đã hoàn thành)
 
-### Task 3.2: Viết bộ lọc loại bỏ rác văn bản (Noise Cleaner)
+### Task 3.2: Viết bộ lọc loại bỏ rác văn bản (Noise Cleaner) [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Tự động loại bỏ các đoạn văn bản hành chính không chứa nội dung quy phạm pháp luật.
 * **Chi tiết kỹ thuật**:
   - Loại bỏ phần đầu: *CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM*, *Độc lập - Tự do - Hạnh phúc*, số hiệu văn bản lặp lại ở header, phần "Căn cứ Hiến pháp...", "Căn cứ Luật...".
   - Loại bỏ phần đuôi: *Nơi nhận*, *Chữ ký*, *Chủ tịch Quốc hội*, *Thủ tướng*, *Bộ trưởng ký*.
   - Giữ lại chính xác từ: `Điều 1` (hoặc `Phần thứ nhất / Chương I`) cho tới hết `Điều cuối cùng` và các Phụ lục quy định kèm theo.
 * **Output**: Hàm `clean_legal_noise(raw_text) -> str`.
-* **Tiêu chí hoàn thành**: 100% các đoạn header/footer hành chính được làm sạch.
+* **Tiêu chí hoàn thành**: 100% các đoạn header/footer hành chính được làm sạch. (Đã hoàn thành)
 
-### Task 3.3: Xây dựng bộ Regex Engine bóc tách phân cấp (`clean_and_parse_laws.py`)
+### Task 3.3: Xây dựng bộ Regex Engine bóc tách phân cấp (`clean_and_parse_laws.py`) [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Xây dựng máy phân tích cú pháp (Parser) bóc tách toàn bộ cây cấu trúc của từng văn bản luật.
 * **Chi tiết kỹ thuật**:
   - Regex nhận diện Phần: `^(PHẦN\s+[A-ZÀ-Ỹ0-9]+[:\.]?.*)`
@@ -254,42 +254,111 @@ legal_chatbot_nckh/
   - Regex nhận diện Khoản: `^(\d+)\.\s+` hoặc `^(Khoản\s+\d+[:\.]?\s*)`
   - Regex nhận diện Điểm: `^([a-zđ])\)\s+`
 * **Output**: Script `clean_and_parse_laws.py` bóc tách cấu trúc thành dạng cây (Tree object).
-* **Tiêu chí hoàn thành**: Parser chạy qua toàn bộ 15 văn bản mà không bị crash hoặc sót điều luật.
+* **Tiêu chí hoàn thành**: Parser chạy qua toàn bộ 15 văn bản mà không bị crash hoặc sót điều luật. (Đã hoàn thành)
 
-### Task 3.4: Xuất file cấu trúc JSONL (`parsed_legal_articles.jsonl`)
-* **Nhiệm vụ**: Lưu trữ dữ liệu luật đã bóc tách dưới dạng JSON Lines, mỗi bản ghi là 1 Điều luật hoàn chỉnh.
-* **Chi tiết kỹ thuật**:
-  - Schema mỗi record:
-    ```json
-    {
-      "law_id": "45/2019/QH14",
-      "law_name": "Bộ luật Lao động 2019",
-      "domain": "labor",
-      "part": "Phần thứ nhất",
-      "chapter": "Chương III: Hợp đồng lao động",
-      "section": "Mục 1: Giao kết hợp đồng lao động",
-      "article_number": 13,
-      "article_title": "Hợp đồng lao động",
-      "full_content": "1. Hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động...",
-      "clauses": [
-        {"clause_number": 1, "content": "Hợp đồng lao động là sự thỏa thuận..."},
-        {"clause_number": 2, "content": "Trước khi nhận người lao động vào làm việc..."}
-      ],
-      "status": "active"
-    }
-    ```
-* **Output**: `data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`.
-* **Tiêu chí hoàn thành**: File JSONL hợp lệ, parse được bằng `json.loads`.
+### Task 3.4: Xuất file cấu trúc JSONL (`parsed_legal_articles.jsonl`) [x] (ĐÃ HOÀN THÀNH)
+* **1. Mục tiêu**:
+  - Xây dựng module xuất dữ liệu pháp luật đã được làm sạch và bóc tách cấu trúc ở Task 3.1–3.3 sang định dạng JSON Lines (JSONL).
+  - **Đầu vào**: AST Statutory Trees được tạo bởi `clean_and_parse_laws.py` (tại `data_pipeline/data/02_cleaned/parsed_trees/`) và metadata pháp luật tương ứng (`law_metadata.json`, `manifest.csv`).
+  - **Đầu ra**: `data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`.
+  - **Nguyên tắc**: Mỗi dòng là một JSON object hợp lệ, đại diện cho một Điều luật hoàn chỉnh. Không tự ý viết lại, tóm tắt hoặc loại bỏ nội dung pháp luật.
+* **2. Schema mỗi bản ghi**:
+  Mỗi record bắt buộc có các trường:
+  - `record_id`: Định danh toàn cục duy nhất của Điều (kế thừa `node_id` của AST, ví dụ: `DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-13`).
+  - `law_id`: Số hiệu văn bản (ví dụ: `45/2019/QH14`).
+  - `law_name`: Tên văn bản pháp luật.
+  - `domain`: Lĩnh vực pháp luật (`labor`, `education`, `housing`).
+  - `source_file`: Tên file văn bản nguồn (ví dụ: `45_2019_QH14_Bo_Luat_Lao_Dong.txt`).
+  - `source_hash`: Mã băm SHA-256 của file nguồn lấy từ manifest.
+  - `part`: Phần tương ứng; nếu không có thì `null`.
+  - `chapter`: Chương tương ứng; nếu không có thì `null`.
+  - `section`: Mục tương ứng; nếu không có thì `null`.
+  - `is_annex`: Boolean, `true` nếu Điều nằm trong Phụ lục hoặc Quy chế ban hành kèm theo, ngược lại `false`.
+  - `annex_title`: Tiêu đề Phụ lục/Quy chế nếu có, ngược lại `null`.
+  - `article_number`: Số Điều dưới dạng integer nếu xác định được; nếu không thì xử lý theo quy tắc riêng cho cấu trúc đặc biệt, không tự suy đoán.
+  - `article_title`: Tiêu đề Điều; nếu không có thì `null`.
+  - `full_content`: Toàn bộ nội dung Điều theo thứ tự xuất hiện trong văn bản gốc đã chuẩn hóa (bao gồm tiêu đề Điều, các Khoản, Điểm, và văn bản dẫn nhập).
+  - `clauses`: Danh sách các Khoản theo đúng thứ tự. Mỗi Khoản gồm `clause_number` (int hoặc str), `content` (str), và danh sách `points` (danh sách `{point_number, content}`). Nếu không có Khoản, dùng danh sách rỗng `[]` và bảo toàn nội dung trong `full_content`.
+  - `context_path`: Danh sách các cấp phân cấp tổ tiên kế thừa từ AST để phục vụ tiêm Context Header ở Task 4.1.
+  - `status`: Trạng thái pháp lý lấy từ metadata đáng tin cậy (`Còn hiệu lực` / `active`, `Hết hiệu lực` / `expired`), không tự mặc định active khi chưa xác minh.
+* **3. Quy tắc xuất dữ liệu**:
+  - Duyệt các node ARTICLE từ AST, giữ nguyên thứ tự xuất hiện trong từng văn bản.
+  - Kế thừa `law_id`, `law_name`, `domain` và thông tin phân cấp từ metadata và `context_path` của AST.
+  - Ghép nội dung tiêu đề, Khoản, Điểm và phần văn bản liên quan đúng thứ tự để tạo `full_content`. Tránh lặp nội dung khi AST lưu cùng một đoạn ở cả node cha và node con.
+  - Xuất danh sách clauses theo thứ tự tăng dần khi số Khoản được nhận diện rõ ràng; nếu văn bản có cấu trúc bất thường, ưu tiên thứ tự nguồn và ghi nhận cảnh báo thay vì tự sửa.
+  - Bảo toàn các Điều chuyển tiếp, Điều thi hành, Điều sửa đổi/bổ sung (`AMENDING_ARTICLE`) và các Điều nằm trong cấu trúc phụ lục nếu AST nhận diện được. Không gộp các Điều khác nhau thành một record.
+  - Với nội dung chưa phân tích được, giữ nguyên trong `full_content` và ghi cảnh báo vào báo cáo kiểm toán.
+  - Sử dụng UTF-8, giữ nguyên tiếng Việt có dấu, thiết lập `ensure_ascii=False`.
+  - Ghi file theo cách an toàn: xuất ra file tạm `.tmp`, kiểm tra thành công rồi mới thay thế nguyên tử (atomic replace) vào file đích. Không ghi đè dữ liệu nguồn hoặc AST đầu vào.
+* **4. Kiểm định JSONL**:
+  - Script xuất dữ liệu `data_pipeline/utils/export_jsonl.py` kèm bộ kiểm định:
+    + Mỗi dòng không rỗng phải được parse độc lập bằng `json.loads()`.
+    + Mỗi dòng phải là một JSON object, không phải array hoặc chuỗi JSON lồng.
+    + Các trường bắt buộc phải tồn tại và đúng kiểu dữ liệu.
+    + Không có `NaN`, `Infinity` hoặc `-Infinity` không hợp lệ theo chuẩn JSON.
+    + Không có `law_id` hoặc `article_number` bị tự ý suy đoán.
+    + Không có hai record trùng định danh Điều (`record_id`) trong cùng văn bản.
+    + Số record được xuất phải khớp chính xác với số node ARTICLE đủ điều kiện trong AST (1.502 Điều trên toàn bộ 15 văn bản); mọi chênh lệch phải được giải thích.
+* **5. Kiểm tra bảo toàn dữ liệu**:
+  - Đối chiếu số lượng Điều theo từng văn bản giữa AST và JSONL.
+  - Kiểm tra các Điều đầu tiên, cuối cùng, Điều có nhiều Khoản/Điểm và các trường hợp ngoại lệ đã phát hiện ở Task 3.3.
+  - Kiểm tra Điều chuyển tiếp, Điều thi hành và các Điều nằm trong phụ lục.
+  - So sánh `full_content` với nội dung được tái dựng từ AST theo đúng thứ tự nguồn (Word Recall = 100.0%).
+  - Báo cáo các node thiếu tiêu đề, thiếu số Điều, thiếu metadata hoặc có nội dung chưa phân tích được.
+* **Output**:
+  - Script xuất dữ liệu: `data_pipeline/utils/export_jsonl.py`.
+  - File JSONL chính thức: `data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`.
+  - Script & Test kiểm thử tự động: `tests/test_jsonl_export.py`.
+  - Báo cáo kiểm định: `docs/jsonl_export_audit_report.md`.
+* **Tiêu chí hoàn thành**: 100% records hợp lệ, không lỗi schema, bảo toàn 1.502 Điều luật (1.461 Điều thân + 41 Điều Phụ lục/Quy chế), Word Recall = 100.0%.
 
-### Task 3.5: Viết script đối soát số lượng Điều luật (Validation & Coverage Check)
-* **Nhiệm vụ**: Đối soát số lượng Điều parse được với mục lục gốc của luật để đảm bảo không bị mất dữ liệu.
-* **Chi tiết kỹ thuật**:
-  - Kiểm tra BLLĐ 2019: Đúng 220 Điều.
-  - Kiểm tra Luật Giáo dục 2019: Đúng 115 Điều.
-  - Kiểm tra Luật Giáo dục ĐH 2018 (sửa đổi): Đúng các điều được ban hành.
-  - Báo lỗi nếu thiếu hoặc trùng lặp `article_number`.
-* **Output**: Báo cáo `coverage_report.txt` hiển thị tỷ lệ bao phủ đạt 100%.
-* **Tiêu chí hoàn thành**: Tỷ lệ bao phủ đạt 100% trên toàn bộ 15 văn bản.
+### Task 3.5: Validation & Coverage Check — Đối soát độ bao phủ Điều luật [x] (ĐÃ HOÀN THÀNH)
+* **1. Mục tiêu**:
+  - Xây dựng script tự động đối soát danh sách Điều luật kỳ vọng từ nguồn pháp luật gốc với dữ liệu đã parse trong `parsed_legal_articles.jsonl`.
+  - Mục tiêu phát hiện:
+    + Điều luật bị thiếu (`missing_articles`).
+    + Điều luật bị trùng lặp (`duplicate_articles`).
+    + Điều luật xuất hiện ngoài danh sách kỳ vọng (`unexpected_articles`).
+    + Điều luật có số hiệu không hợp lệ hoặc chưa xác định.
+    + Sai lệch giữa số lượng Điều trong nguồn gốc, cây AST và JSONL xuyên suốt pipeline.
+  - **Nguyên tắc**: Không tự động thêm Điều, sửa số Điều hoặc kết luận đạt 100% khi chưa có danh sách đối chiếu đáng tin cậy. Mục tiêu 100% là mục tiêu nghiệm thu, không phải con số được điền sẵn trong báo cáo; nếu thiếu dữ liệu kỳ vọng của bất kỳ văn bản nào, bắt buộc ghi nhận trạng thái `NOT_VERIFIED` thay vì tuyên bố đạt 100%.
+* **2. Đầu vào**:
+  - `data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`
+  - `data_pipeline/data/law_metadata.json`
+  - `data_pipeline/data/01_raw/manifest.csv`
+  - Tệp danh sách chuẩn Ground-Truth: `data_pipeline/data/validation/expected_articles.json` gồm:
+    + `law_id`: Số hiệu văn bản (ví dụ: `45/2019/QH14`).
+    + `law_name`: Tên văn bản.
+    + `expected_articles`: Danh sách định danh Điều kỳ vọng (chi tiết từng số hiệu Điều theo phạm vi thân và phụ lục).
+    + `source_reference`: Nguồn dùng để xác định danh sách Điều (CSDL Quốc gia VBPL, Cổng TTĐT Chính phủ).
+    + `scope`: Phạm vi kiểm tra (toàn văn bản gốc, văn bản sửa đổi, hoặc trích đoạn phạm vi nghiên cứu).
+* **3. Quy tắc kiểm tra**:
+  - **3.1. Kiểm tra theo từng văn bản**:
+    + Bộ luật Lao động 2019: Đối chiếu đủ 220 Điều theo phạm vi văn bản gốc.
+    + Luật Giáo dục 2019: Đối chiếu đủ 115 Điều theo phạm vi văn bản gốc.
+    + Luật Giáo dục Đại học: Xác định chính xác phiên bản sửa đổi (Luật 34/2018/QH14 gồm 3 Điều) và phạm vi các Điều sửa đổi trước khi lập danh sách kỳ vọng.
+    + Các văn bản còn lại: Xây dựng danh sách Điều kỳ vọng tương ứng với từng văn bản trong bộ 15 văn bản (bao gồm cả phân lập Phụ lục/Quy chế ở TT 10/2016 và NĐ 145/2020).
+  - **3.2. Phát hiện Điều thiếu & thừa**:
+    + So sánh tập định danh kỳ vọng với tập định danh thực tế:
+      - `missing_articles`: Có trong danh sách kỳ vọng nhưng không có trong JSONL.
+      - `unexpected_articles`: Có trong JSONL nhưng không có trong danh sách kỳ vọng.
+  - **3.3. Phát hiện Điều trùng**:
+    + Kiểm tra trùng định danh trong phạm vi từng văn bản kết hợp khóa `(law_id, is_annex, article_number)`.
+  - **3.4. Xử lý số hiệu Điều đặc biệt**:
+    + Hỗ trợ các số hiệu Điều bổ sung nếu có trong nguồn, không ép mọi số hiệu thành số nguyên, bảo toàn định danh chuỗi chuẩn hóa.
+  - **3.5. Đối soát xuyên suốt pipeline**:
+    + Đối chiếu số lượng và danh sách định danh giữa: Nguồn pháp luật gốc $\rightarrow$ AST sau Task 3.3 $\rightarrow$ JSONL sau Task 3.4. Nếu có chênh lệch, xác định chính xác phát sinh ở giai đoạn nào.
+* **4. Công thức tính độ bao phủ & Báo cáo**:
+  - Với mỗi văn bản:
+    $$\text{Coverage} = \frac{\text{Số Điều kỳ vọng được tìm thấy}}{\text{Tổng số Điều kỳ vọng}} \times 100\%$$
+  - Tỷ lệ bao phủ toàn corpus: Tổng số định danh kỳ vọng tìm thấy / Tổng số định danh kỳ vọng của 15 văn bản.
+  - Báo cáo chi tiết các chỉ số: Số Điều thiếu, Số Điều trùng, Số Điều ngoài danh sách kỳ vọng, Số Điều chưa xác định, Số văn bản đối soát thành công, và Coverage thực tế.
+* **Output**:
+  - Tệp Ground-Truth: `data_pipeline/data/validation/expected_articles.json`.
+  - Module đối soát: `data_pipeline/utils/validate_coverage.py`.
+  - Báo cáo khoa học: `docs/coverage_report.md`.
+  - Suite kiểm thử tự động: `tests/test_coverage_validation.py`.
+* **Tiêu chí hoàn thành**: 15/15 văn bản có bộ Ground-Truth xác minh nguồn; tỷ lệ Coverage thực tế đo lường minh bạch đạt 100.0%, 0 điều thiếu, 0 điều trùng lặp.
 
 ---
 
@@ -639,7 +708,7 @@ legal_chatbot_nckh/
 | :--- | :--- | :---: | :---: |
 | **Giai đoạn 1** | Khởi tạo cấu trúc dự án & Thiết lập hạ tầng CSDL (Docker, Postgres, Qdrant, Redis) | 5 (1.1 - 1.5) | ✅ Đã hoàn thành (5/5) |
 | **Giai đoạn 2** | Thu thập & Thẩm định 15 văn bản pháp luật nguyên bản (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ✅ Đã hoàn thành (4/4) |
-| **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | 🔄 Đang thực hiện (1/5) |
+| **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ✅ Đã hoàn thành (5/5) |
 | **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 6** | Xây dựng Hybrid RAG Retrieval Engine (BGE-M3 + BM25 + RRF + BGE-Reranker) | 5 (6.1 - 6.5) | ⏳ Chờ bắt đầu |
@@ -647,4 +716,4 @@ legal_chatbot_nckh/
 | **Giai đoạn 8** | Tích hợp ReAct Agent điều phối, Backend API FastAPI & UI Streamlit | 5 (8.1 - 8.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 9** | Thực nghiệm khoa học, đo Retrieval metrics, đánh giá RAGAS & Ablation Study | 4 (9.1 - 9.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 10**| Soạn thảo bản thảo Báo cáo NCKH 6 chương & Đóng gói toàn diện | 3 (10.1 - 10.3)| ⏳ Chờ bắt đầu |
-| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **10/45 (22.2%)** |
+| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **14/45 (31.1%)** |

@@ -218,13 +218,14 @@ legal_chatbot_nckh/
     * Quan hệ cha–con và thứ tự các thành phần pháp lý được kiểm tra chuẩn xác.
     * Các sai lệch cấu trúc được ghi nhận và xử lý minh bạch; chỉ đánh dấu `PASS` khi các kiểm tra chất lượng bắt buộc đều đạt.
   * *Nguyên tắc*: Ưu tiên tính chính xác, khả năng truy vết và bảo toàn nội dung pháp lý. Không đánh đồng việc Parser chạy thành công với việc Parser phân tích đúng toàn bộ văn bản.
-* [ ] **Task 3.4: Xuất file cấu trúc JSONL (`data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`)**
-  * *Hành động*: Mỗi bản ghi lưu trữ 1 Điều luật:
-    `{"law_id": "...", "law_name": "...", "domain": "...", "chapter": "...", "article_number": "...", "article_title": "...", "content": "...", "status": "active"}`.
-  * *Tiêu chí hoàn thành*: File JSONL được tạo với đầy đủ trường dữ liệu.
-* [ ] **Task 3.5: Viết script đối soát số lượng Điều luật (Validation & Coverage Check)**
-  * *Hành động*: So sánh số lượng Điều luật đã parse với số điều thực tế của từng bộ luật (ví dụ: Bộ luật Lao động 2019 có đúng 220 Điều).
-  * *Tiêu chí hoàn thành*: Tỷ lệ bao phủ (Coverage) đạt 100%, không mất điều nào.
+* [x] **Task 3.4: Xuất file cấu trúc JSONL (`data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`)**
+  * *Hành động*: Xây dựng module `data_pipeline/utils/export_jsonl.py` chuyển đổi 15 cây AST Statutory Tree và metadata thành file JSON Lines chuẩn hóa. Mỗi dòng là 1 Điều luật hoàn chỉnh bảo toàn 100% ngữ cảnh và nội dung:
+    `{"record_id": "...", "law_id": "...", "law_name": "...", "domain": "...", "source_file": "...", "source_hash": "...", "part": "...", "chapter": "...", "section": "...", "is_annex": false, "annex_title": null, "article_number": 13, "article_title": "...", "full_content": "...", "clauses": [...], "context_path": [...], "status": "..."}`.
+    Thực hiện kiểm định JSONL toàn diện và kiểm toán đối chiếu bảo toàn từ vựng (Word Recall = 100%).
+  * *Tiêu chí hoàn thành*: File `parsed_legal_articles.jsonl` hợp lệ, chứa đầy đủ 1.502 Điều luật (1.461 Điều thân + 41 Điều Phụ lục), 100% tests kiểm định đạt.
+* [x] **Task 3.5: Validation & Coverage Check — Đối soát độ bao phủ Điều luật**
+  * *Hành động*: Xây dựng tệp Ground-Truth chuẩn `data_pipeline/data/validation/expected_articles.json` và module `data_pipeline/utils/validate_coverage.py`. Thực hiện đối soát định danh chi tiết (Set-level Coverage) giữa Nguồn gốc, AST và JSONL. Đo lường tỷ lệ Coverage thực tế, phát hiện `missing_articles`, `duplicate_articles`, `unexpected_articles`. Xuất báo cáo khoa học `docs/coverage_report.md` và kiểm thử tự động `tests/test_coverage_validation.py`.
+  * *Tiêu chí hoàn thành*: 100% văn bản có nguồn đối soát xác minh; Coverage thực tế đạt 100.0%, 0 thiếu, 0 thừa, 0 trùng. Hoàn tất toàn bộ Giai đoạn 3.
 
 ---
 
