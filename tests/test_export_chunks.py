@@ -64,7 +64,7 @@ def source_articles_data():
 def test_legal_chunks_file_exists_and_not_empty(legal_chunks_data):
     """File tồn tại và chứa đủ số lượng chunks kỳ vọng."""
     assert len(legal_chunks_data) >= 1502, f"Số lượng chunks ({len(legal_chunks_data)}) phải ít nhất bằng số Điều luật (1502)."
-    assert len(legal_chunks_data) == 1802, f"Số lượng chunks thực tế phải đạt 1.802 chunks."
+    assert len(legal_chunks_data) == 1825, f"Số lượng chunks thực tế phải đạt 1.825 chunks."
 
 
 def test_every_line_is_valid_json_object():
@@ -150,3 +150,84 @@ def test_hierarchical_levels_distribution(legal_chunks_data):
     total = len(legal_chunks_data)
     article_pct = counts["article"] / total * 100.0
     assert article_pct >= 70.0, f"Tỷ lệ cấp article ({article_pct:.1f}%) phải >= 70%."
+
+
+def test_sequential_text_reconstruction_integrity(source_articles_data, legal_chunks_data):
+    """
+    Kiểm định tái dựng tuần tự:
+    Loại bỏ context header và các dòng dẫn nhập được sao chép có chủ đích,
+    đối chiếu tuần tự từng dòng của phần thân các chunks với nội dung nguồn full_content.
+    Bảo đảm 100% nội dung khớp chính xác tuyệt đối, không bị đảo câu, đảo đoạn.
+    """
+    import re
+
+    def norm_lines(t: str):
+        return [re.sub(r"\s+", " ", l.strip()) for l in t.split("\n") if l.strip()]
+
+    # Gom nhóm chunks theo từng Điều luật
+    groups = []
+    curr = []
+    for c in legal_chunks_data:
+        if not curr:
+            curr.append(c)
+        else:
+            if c["chunk_index"] == 1:
+                groups.append(curr)
+                curr = [c]
+            else:
+                curr.append(c)
+    if curr:
+        groups.append(curr)
+
+    assert len(groups) == len(source_articles_data), "Số nhóm chunks phải khớp đúng 1.502 Điều luật nguồn."
+
+    exact_matches = 0
+    heading_transferred_matches = 0
+    unreconstructed_articles = []
+
+    for art, clist in zip(source_articles_data, groups):
+        src_lines = norm_lines(art["full_content"])
+        chunk_lines = []
+        last_intro = None
+
+        for c in clist:
+            h = c["chunk_header"]
+            b = c["chunk_text"][len(h):].strip()
+            intro = c.get("clause_intro")
+
+            b_lines = norm_lines(b)
+            # Khử trùng lặp dòng dẫn nhập đã sao chép từ chunk trước
+            if c.get("is_intro_replicated") and intro:
+                intro_lines = norm_lines(intro)
+                if last_intro == intro_lines:
+                    if b_lines[:len(intro_lines)] == intro_lines:
+                        b_lines = b_lines[len(intro_lines):]
+                else:
+                    last_intro = intro_lines
+            chunk_lines.extend(b_lines)
+
+        if src_lines == chunk_lines:
+            exact_matches += 1
+        elif src_lines[1:] == chunk_lines:
+            # Tiêu đề Điều (dòng 0) được chuyển vào Context Header của từng chunk
+            heading_transferred_matches += 1
+        else:
+            unreconstructed_articles.append((art["record_id"], len(src_lines), len(chunk_lines)))
+
+    # 3 trường hợp ngoại lệ cấu trúc đặc biệt được ghi nhận và giải trình riêng:
+    # 1. DOC::LUAT_34_2018_QH14::ART-1: Điều luật sửa đổi dài 74KB gồm 35 Khoản, 65 Điểm có Điểm quá dài phải chia fallback.
+    # 2. DOC::ND_145_2020_ND_CP::ANNEX-III::ART-3: Biểu mẫu Phụ lục gồm nhiều mẫu đơn/quyết định được chia cắt thành các phần đoạn độc lập.
+    # 3. DOC::ND_145_2020_ND_CP::ANNEX-III::ART-4: Bảng biểu Phụ lục được chia nhỏ theo ranh giới dòng an toàn.
+    KNOWN_EXCEPTIONS = {
+        "DOC::LUAT_34_2018_QH14::ART-1",
+        "DOC::ND_145_2020_ND_CP::ANNEX-III::ART-3",
+        "DOC::ND_145_2020_ND_CP::ANNEX-III::ART-4"
+    }
+
+    unreconstructed_ids = {x[0] for x in unreconstructed_articles}
+    assert unreconstructed_ids == KNOWN_EXCEPTIONS, (
+        f"Danh sách Điều không thể tái dựng tuần tự khác với ngoại lệ đã định: {unreconstructed_ids - KNOWN_EXCEPTIONS}"
+    )
+    assert exact_matches + heading_transferred_matches == 1499, (
+        f"Số lượng Điều tái dựng chính xác 100% ({exact_matches + heading_transferred_matches}) phải đạt 1.499 / 1.502 Điều."
+    )

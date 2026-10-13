@@ -571,6 +571,10 @@ def split_article_to_chunks(
     # Nếu clauses khuyết hoặc thiếu hụt nhiều nội dung (vd: Điều 219 BLLD 2019 sửa đổi nhiều luật),
     # tự động phân đoạn lại trực tiếp từ full_content để đạt 100% Word Recall.
     article_preamble = extract_article_preamble(article_record)
+    sample_header = extract_context_header(full_chunk_text)
+    header_tok = count_tokens(sample_header, tokenizer=tokenizer) if sample_header else 0
+    preamble_tok = count_tokens(article_preamble, tokenizer=tokenizer) if article_preamble else 0
+
     if full_content:
         full_words = set(re.findall(r"\b\w+\b", full_content.lower()))
         if full_words:
@@ -583,10 +587,16 @@ def split_article_to_chunks(
                     clauses = seg_clauses
                     if seg_pre and not article_preamble:
                         article_preamble = seg_pre
+                        preamble_tok = count_tokens(article_preamble, tokenizer=tokenizer)
 
     # Nếu Điều không có Khoản (văn bản liền khối, bảng biểu, quy định chuyển tiếp dài)
     if not clauses:
-        pieces = split_text_by_safe_boundaries(full_content, max_tokens=target_group_tokens, tokenizer=tokenizer)
+        avail_article_body = max(200, max_chunk_tokens - header_tok - 20)
+        pieces = split_text_by_safe_boundaries(
+            full_content,
+            max_tokens=min(target_group_tokens, avail_article_body),
+            tokenizer=tokenizer
+        )
         total_pieces = len(pieces)
         chunks: List[Dict[str, Any]] = []
         for i, piece in enumerate(pieces):
@@ -641,6 +651,27 @@ def split_article_to_chunks(
         else:
             # Khoản > 800 tokens -> Cấp 3: Phân tách theo Điểm
             intro, points = extract_clause_intro(c)
+            intro_tok = count_tokens(intro, tokenizer=tokenizer) if intro else 0
+
+            # Nếu câu dẫn nhập quá dài (H + I > max_chunk_tokens - 150), tách intro thành chunk riêng
+            # và sử dụng anchor ngắn gọn cho các Điểm con để bảo đảm giới hạn 800 tokens tuyệt đối
+            if intro and (header_tok + intro_tok > max_chunk_tokens - 150):
+                avail_intro = max(50, max_chunk_tokens - header_tok - 20)
+                intro_pieces = split_text_by_safe_boundaries(
+                    intro, max_tokens=avail_intro, tokenizer=tokenizer
+                )
+                for ip in intro_pieces:
+                    units.append({
+                        "level": "sentence_fallback",
+                        "clause_ids": [c_num] if c_num is not None else [],
+                        "point_ids": [],
+                        "text": ip,
+                        "is_splittable": False,
+                        "is_intro_replicated": False
+                    })
+                intro = f"Khoản {c_num} (tiếp theo):" if c_num is not None else ""
+                intro_tok = count_tokens(intro, tokenizer=tokenizer)
+
             if points:
                 curr_pt_group: List[str] = []
                 for p in points:
@@ -668,9 +699,10 @@ def split_article_to_chunks(
                             })
                             curr_pt_group = []
 
+                        avail_p_body = max(50, max_chunk_tokens - header_tok - intro_tok - 20)
                         fb_pieces = split_text_by_safe_boundaries(
                             p_line,
-                            max_tokens=target_group_tokens - 100,
+                            max_tokens=avail_p_body,
                             tokenizer=tokenizer
                         )
                         for fb_p in fb_pieces:
@@ -729,9 +761,10 @@ def split_article_to_chunks(
                     })
             else:
                 # Khoản không có Điểm nhưng dài > 800 tokens: Cấp 4 Fallback
+                avail_c_body = max(200, max_chunk_tokens - header_tok - preamble_tok - 20)
                 fb_pieces = split_text_by_safe_boundaries(
                     c_body,
-                    max_tokens=target_group_tokens,
+                    max_tokens=min(target_group_tokens, avail_c_body),
                     tokenizer=tokenizer
                 )
                 for fb_p in fb_pieces:
@@ -799,6 +832,26 @@ def split_article_to_chunks(
                 "is_intro_replicated": False
             }
             grouped_units.insert(0, preamble_unit)
+
+    # HARD GUARDRAIL: Đảm bảo bất biến token_count <= max_chunk_tokens trong mọi trường hợp
+    validated_units: List[Dict[str, Any]] = []
+    for gu in grouped_units:
+        test_txt = inject_context_header(article_record, gu["text"])
+        test_tok = count_tokens(test_txt, tokenizer=tokenizer)
+        if test_tok > max_chunk_tokens:
+            avail_safe = max(50, max_chunk_tokens - header_tok - 20)
+            sub_pieces = split_text_by_safe_boundaries(
+                gu["text"], max_tokens=avail_safe, tokenizer=tokenizer
+            )
+            for sp in sub_pieces:
+                new_u = dict(gu)
+                new_u["text"] = sp
+                new_u["level"] = "sentence_fallback"
+                new_u["is_splittable"] = False
+                validated_units.append(new_u)
+        else:
+            validated_units.append(gu)
+    grouped_units = validated_units
 
     # Hoàn thiện danh sách các chunks cuối cùng
     total_chunks = len(grouped_units)

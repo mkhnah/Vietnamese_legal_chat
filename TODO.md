@@ -472,8 +472,8 @@ legal_chatbot_nckh/
   3. Mốc 1.500 – 2.500 chunks là mốc tham khảo định lượng, không phải con số áp đặt bằng mọi giá. Sau cùng mới đánh giá số lượng chunk và hiệu quả truy xuất.
 * **Output**:
   - Module xuất dữ liệu: `data_pipeline/utils/export_chunks.py`.
-  - File JSONL chính thức: `data_pipeline/data/03_chunks/legal_chunks.jsonl` (1.802 chunks).
-  - Suite kiểm thử tự động: `tests/test_export_chunks.py` (9/9 tests PASSED).
+  - File JSONL chính thức: `data_pipeline/data/03_chunks/legal_chunks.jsonl` (1.825 chunks).
+  - Suite kiểm thử tự động: `tests/test_export_chunks.py` (10/10 tests PASSED).
   - Báo cáo kiểm định: `docs/chunk_export_report.md`.
 * **Tiêu chí hoàn thành**:
   - [x] File `legal_chunks.jsonl` hợp lệ 100% cú pháp JSONL, đầy đủ schema.
