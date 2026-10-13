@@ -424,26 +424,62 @@ legal_chatbot_nckh/
   - [x] 100% tests trong `test_sub_article_splitter.py` đạt PASS.
   - [x] Chạy kiểm định toàn bộ 1.502 Điều luật, xuất báo cáo phân bố token và Word Recall đạt 100.0%.
 
-### Task 4.3: Viết script xuất file `data_pipeline/data/03_chunks/legal_chunks.jsonl`
-* **Nhiệm vụ**: Tạo ra dataset chunks hoàn chỉnh chuẩn bị cho Vector DB và BM25 index.
-* **Chi tiết kỹ thuật**:
-  - Schema chunk JSONL:
-    ```json
-    {
-      "chunk_id": "lao_dong_45_2019_art13_c1",
-      "law_id": "45/2019/QH14",
-      "law_name": "Bộ luật Lao động 2019",
-      "domain": "lao_dong",
-      "article_number": 13,
-      "article_title": "Hợp đồng lao động",
-      "chunk_header": "[VĂN BẢN: Bộ luật Lao động 2019 | LĨNH VỰC: Lao động | Chương III | Điều 13: Hợp đồng lao động]",
-      "chunk_text": "[VĂN BẢN: Bộ luật Lao động 2019...]\n1. Hợp đồng lao động là sự thỏa thuận...",
-      "token_count": 215,
-      "clause_ids": [1]
-    }
-    ```
-* **Output**: File `legal_chunks.jsonl` trong `data_pipeline/data/03_chunks/`.
-* **Tiêu chí hoàn thành**: Tạo thành công ~1.500 - 2.500 chunks chất lượng cao.
+### Task 4.3: Xây dựng script xuất dữ liệu `legal_chunks.jsonl` [x] (ĐÃ HOÀN THÀNH)
+* **1. Nhiệm vụ**:
+  - Xây dựng script xuất dataset chunk pháp luật sau khi hoàn tất Context Header Injection (Task 4.1) và Structure-Aware Chunking (Task 4.2).
+  - Dataset đầu ra được sử dụng làm nguồn dữ liệu chuẩn hóa thống nhất cho:
+    + Embedding dense vectors bằng `BAAI/bge-m3`.
+    + Lưu trữ và truy vấn vector trên Qdrant (với đầy đủ payload metadata để lọc cứng).
+    + Xây dựng chỉ mục tìm kiếm từ khóa BM25.
+    + Truy vết nguồn pháp luật và đối chiếu kết quả truy xuất (Hybrid Search & Evaluation).
+* **2. Đầu vào**:
+  - `data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`
+  - Logic chunking trong `data_pipeline/utils/structure_aware_chunker.py` (tái sử dụng trực tiếp hàm `split_article_to_chunks`, không viết lại thuật toán độc lập).
+  - Metadata pháp luật tương ứng từ `data_pipeline/data/law_metadata.json` (kiểm chứng trạng thái `status` chính xác).
+* **3. Schema đầu ra**:
+  Mỗi dòng trong `legal_chunks.jsonl` là một JSON object đại diện cho một chunk:
+  - `chunk_id`: Định danh duy nhất, ổn định và có tính tất định giữa các lần chạy.
+  - `law_id`: Số hiệu văn bản (vd: `45/2019/QH14`).
+  - `law_name`: Tên văn bản pháp luật.
+  - `domain`: Lĩnh vực pháp luật (`labor`, `education`, `housing`).
+  - `article_number`: Số hiệu Điều (hỗ trợ số nguyên và số hiệu đặc biệt nếu nguồn có).
+  - `article_title`: Tiêu đề Điều (null nếu không xác định được).
+  - `chunk_header`: Header định danh nguồn được tạo từ Task 4.1.
+  - `chunk_text`: Header và nội dung chunk hoàn chỉnh phục vụ Embedding & BM25.
+  - `token_count`: Số token của toàn bộ `chunk_text` (bao gồm Header), đo bằng tokenizer `BAAI/bge-m3`.
+  - `clause_ids`: Danh sách số hiệu Khoản thuộc chunk.
+  - `point_ids`: Danh sách số hiệu Điểm thuộc chunk, nếu xác định được.
+  - `chunk_index`: Thứ tự chunk trong Điều.
+  - `total_chunks`: Tổng số chunk của Điều tương ứng.
+  - `chunk_level`: Cấp phân tách (`article`, `clause_group`, `point_group`, `sentence_fallback`).
+  - `is_annex`: Boolean cho biết chunk có thuộc phụ lục hay không.
+  - `annex_title`: Tên phụ lục nếu có (null nếu không).
+  - `status`: Trạng thái hiệu lực lấy từ metadata đáng tin cậy; nếu chưa xác minh thì để null.
+  - Các trường bổ sung phản ánh đúng dữ liệu nguồn: `part`, `chapter`, `section`, `source_file`, `source_hash`, `is_intro_replicated`, `clause_intro`. Tuyệt đối không tự suy đoán hoặc tạo metadata giả.
+* **4. Quy trình xử lý & Cơ chế Atomic Write**:
+  - Đọc từng record từ `parsed_legal_articles.jsonl`.
+  - Kiểm tra cấu trúc JSON và các trường metadata bắt buộc.
+  - Gọi logic chunking của Task 4.2 (`split_article_to_chunks`) để tạo danh sách chunk.
+  - Xác nhận Context Header khớp với metadata của Điều.
+  - Tính hoặc kiểm tra lại `token_count` trên `chunk_text` cuối cùng bằng tokenizer `BAAI/bge-m3`.
+  - Tạo `chunk_id` duy nhất, ổn định và không phụ thuộc vào thứ tự ngẫu nhiên của quá trình xử lý.
+  - Kiểm tra schema, nội dung rỗng, token count và các trường định danh.
+  - Ghi JSONL ra file tạm `legal_chunks.jsonl.tmp`; chỉ thay thế file đích `legal_chunks.jsonl` khi toàn bộ quá trình xuất và kiểm định thành công.
+  - Ghi báo cáo thống kê và danh sách lỗi hoặc ngoại lệ.
+* **5. Thứ tự ưu tiên nghiệm thu**:
+  1. Bảo toàn 100.0% nội dung (Zero Information Loss / Word Recall = 100%) và truy vết chính xác nguồn luật.
+  2. Không vượt ngưỡng token đã đặt mà không được phát hiện; metadata đầy đủ và `chunk_id` ổn định.
+  3. Mốc 1.500 – 2.500 chunks là mốc tham khảo định lượng, không phải con số áp đặt bằng mọi giá. Sau cùng mới đánh giá số lượng chunk và hiệu quả truy xuất.
+* **Output**:
+  - Module xuất dữ liệu: `data_pipeline/utils/export_chunks.py`.
+  - File JSONL chính thức: `data_pipeline/data/03_chunks/legal_chunks.jsonl` (1.802 chunks).
+  - Suite kiểm thử tự động: `tests/test_export_chunks.py` (9/9 tests PASSED).
+  - Báo cáo kiểm định: `docs/chunk_export_report.md`.
+* **Tiêu chí hoàn thành**:
+  - [x] File `legal_chunks.jsonl` hợp lệ 100% cú pháp JSONL, đầy đủ schema.
+  - [x] Tái sử dụng trực tiếp logic Task 4.1 và 4.2, áp dụng Atomic Write an toàn.
+  - [x] Bảo toàn 100.0% Word Recall so với `parsed_legal_articles.jsonl`.
+  - [x] 100% tests trong `test_export_chunks.py` đạt PASS.
 
 ### Task 4.4: Thống kê và trực quan hóa phân bố độ dài Token của các Chunks
 * **Nhiệm vụ**: Kiểm toán phân bố độ dài token của toàn bộ corpus chunks.
@@ -750,11 +786,11 @@ legal_chatbot_nckh/
 | **Giai đoạn 1** | Khởi tạo cấu trúc dự án & Thiết lập hạ tầng CSDL (Docker, Postgres, Qdrant, Redis) | 5 (1.1 - 1.5) | ✅ Đã hoàn thành (5/5) |
 | **Giai đoạn 2** | Thu thập & Thẩm định 15 văn bản pháp luật nguyên bản (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ✅ Đã hoàn thành (4/4) |
 | **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ✅ Đã hoàn thành (5/5) |
-| **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | 🔄 Đang thực hiện (2/4) |
+| **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | 🔄 Đang thực hiện (3/4) |
 | **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 6** | Xây dựng Hybrid RAG Retrieval Engine (BGE-M3 + BM25 + RRF + BGE-Reranker) | 5 (6.1 - 6.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 7** | Fine-tuning SLM 3B với Unsloth QLoRA 4-bit, Merge weights & Serving API | 5 (7.1 - 7.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 8** | Tích hợp ReAct Agent điều phối, Backend API FastAPI & UI Streamlit | 5 (8.1 - 8.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 9** | Thực nghiệm khoa học, đo Retrieval metrics, đánh giá RAGAS & Ablation Study | 4 (9.1 - 9.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 10**| Soạn thảo bản thảo Báo cáo NCKH 6 chương & Đóng gói toàn diện | 3 (10.1 - 10.3)| ⏳ Chờ bắt đầu |
-| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **16/45 (35.6%)** |
+| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **17/45 (37.8%)** |

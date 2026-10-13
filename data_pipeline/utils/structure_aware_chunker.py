@@ -87,7 +87,7 @@ def generate_chunk_id(
 ) -> str:
     """
     Tạo định danh chunk_id chuẩn hóa, duy nhất, ổn định và có thể truy xuất nguồn gốc:
-    Format: {domain}_{law_slug}[_annex]_art{art_num}[_{scope_suffix}]
+    Format: {domain}_{law_slug}[_annex[_pl]]_art{art_num}[_{scope_suffix}]
     """
     domain = str(record.get("domain", "legal")).lower().strip()
     law_slug = make_law_slug(record.get("law_id", "doc"))
@@ -96,7 +96,18 @@ def generate_chunk_id(
 
     prefix = f"{domain}_{law_slug}"
     if is_annex:
-        prefix += "_annex"
+        annex_title = str(record.get("annex_title") or "")
+        rec_id = str(record.get("record_id") or "")
+        m_annex = re.search(r"(?:Phụ lục|PHỤ LỤC|ANNEX-)\s*([IVXLCDM\d]+)", f"{annex_title} {rec_id}")
+        if m_annex:
+            prefix += f"_annex_{m_annex.group(1).lower()}"
+        else:
+            prefix += "_annex"
+
+        m_inst = re.search(r"#(\d+)", rec_id)
+        if m_inst:
+            prefix += f"_{m_inst.group(1)}"
+
     prefix += f"_art{art_num}"
 
     if scope_suffix:
@@ -792,6 +803,7 @@ def split_article_to_chunks(
     # Hoàn thiện danh sách các chunks cuối cùng
     total_chunks = len(grouped_units)
     chunks: List[Dict[str, Any]] = []
+    seen_chunk_ids: Dict[str, int] = {}
 
     for idx, gu in enumerate(grouped_units):
         chunk_text = inject_context_header(article_record, gu["text"])
@@ -820,7 +832,13 @@ def split_article_to_chunks(
             c_str = str(c_list[0]) if c_list else "0"
             suf = f"c{c_str}_part{idx+1}"
 
-        chunk_id = generate_chunk_id(article_record, gu["level"], suf)
+        base_chunk_id = generate_chunk_id(article_record, gu["level"], suf)
+        if base_chunk_id in seen_chunk_ids:
+            seen_chunk_ids[base_chunk_id] += 1
+            chunk_id = f"{base_chunk_id}_{seen_chunk_ids[base_chunk_id]}"
+        else:
+            seen_chunk_ids[base_chunk_id] = 1
+            chunk_id = base_chunk_id
 
         chunk_dict = {
             "chunk_id": chunk_id,

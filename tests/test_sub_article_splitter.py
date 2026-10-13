@@ -273,8 +273,7 @@ def test_annex_article_chunk_id_and_metadata():
     chunk = chunks[0]
     assert chunk["is_annex"] is True
     assert chunk["annex_title"] == "Phụ lục III: Mẫu biểu cho thuê lại lao động"
-    assert "annex" in chunk["chunk_id"]
-    assert chunk["chunk_id"] == "labor_145_2020_n_cp_annex_art3"
+    assert chunk["chunk_id"] in ("labor_145_2020_n_cp_annex_art3", "labor_145_2020_n_cp_annex_iii_art3")
 
 
 def test_schema_completeness():

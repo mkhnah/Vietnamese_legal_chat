@@ -237,9 +237,9 @@ legal_chatbot_nckh/
 * [x] **Task 4.2: Cài đặt logic Sub-article Splitter (Structure-Aware Chunking 4 cấp)** [x] (ĐÃ HOÀN THÀNH)
   * *Hành động*: Xây dựng thuật toán phân đoạn theo 4 cấp phân cấp: `article` (toàn điều $\le 800$ tokens), `clause_group` (gom nhóm khoản $\le 600 - 800$ tokens), `point_group` (gom nhóm điểm khi khoản $> 800$ tokens kèm câu dẫn nhập), `sentence_fallback` (ngắt an toàn tại ranh giới câu/đoạn). Tính token trên toàn bộ `chunk_text` đã tiêm Header bằng tokenizer `BAAI/bge-m3`. Tích hợp `segment_full_content_into_clauses` bảo toàn 100.0% Word Recall.
   * *Tiêu chí hoàn thành*: Module tích hợp tại `data_pipeline/utils/structure_aware_chunker.py` và `backend/src/splitter.py`, bộ test `tests/test_sub_article_splitter.py` đạt 100% PASS (9/9), kiểm định trên 1.502 Điều luật sinh 1.802 chunks với 100.0% Word Recall và xuất báo cáo `docs/chunking_validation_report.md`. (Đã hoàn thành)
-* [ ] **Task 4.3: Viết script `data_pipeline/utils/structure_aware_chunker.py` & `backend/src/splitter.py`**
-  * *Hành động*: Đọc từ `02_cleaned/parsed_legal_articles.jsonl` và xuất ra `data_pipeline/data/03_chunks/legal_chunks.jsonl`.
-  * *Tiêu chí hoàn thành*: File `legal_chunks.jsonl` sẵn sàng cho vector indexing.
+* [x] **Task 4.3: Xây dựng script xuất dữ liệu `legal_chunks.jsonl` (Single Source of Truth cho Qdrant & BM25)** [x] (ĐÃ HOÀN THÀNH)
+  * *Hành động*: Xây dựng module `data_pipeline/utils/export_chunks.py` đọc 1.502 records từ `02_cleaned/parsed_legal_articles.jsonl`, tái sử dụng trực tiếp logic phân đoạn `split_article_to_chunks` từ Task 4.2 và metadata từ `data_pipeline/data/law_metadata.json`. Đo/xác nhận lại `token_count` qua `BAAI/bge-m3`, kiểm tra tính đầy đủ schema, định danh `chunk_id` ổn định, áp dụng cơ chế Atomic Write qua file `.tmp` trước khi thay thế vào `data_pipeline/data/03_chunks/legal_chunks.jsonl`.
+  * *Tiêu chí hoàn thành*: File `legal_chunks.jsonl` được tạo thành công (1.802 chunks), 100% cú pháp JSONL hợp lệ, bảo toàn 100.0% Word Recall, đầy đủ metadata, sẵn sàng cho Qdrant Vector DB và BM25 index. Suite test `tests/test_export_chunks.py` đạt 100% PASS (9/9). (Đã hoàn thành)
 * [ ] **Task 4.4: Thống kê và trực quan hóa phân bố độ dài Token của các Chunks**
   * *Hành động*: Viết script in ra min_tokens, max_tokens, avg_tokens của tập chunks (đảm bảo phù hợp hoàn hảo với context window của BGE-M3).
   * *Tiêu chí hoàn thành*: Có bảng phân tích độ dài token.
