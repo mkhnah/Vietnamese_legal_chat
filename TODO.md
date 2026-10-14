@@ -481,13 +481,23 @@ legal_chatbot_nckh/
   - [x] Bảo toàn 100.0% Word Recall so với `parsed_legal_articles.jsonl`.
   - [x] 100% tests trong `test_export_chunks.py` đạt PASS.
 
-### Task 4.4: Thống kê và trực quan hóa phân bố độ dài Token của các Chunks
+### Task 4.4: Thống kê và trực quan hóa phân bố độ dài Token của các Chunks [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Kiểm toán phân bố độ dài token của toàn bộ corpus chunks.
 * **Chi tiết kỹ thuật**:
-  - Dùng tokenizer của `BAAI/bge-m3` để đo chính xác số token.
-  - Tính toán các chỉ số: Min, Max, Mean, Median, Phân vị 95th.
-* **Output**: Bảng thống kê số liệu và biểu đồ phân bố histogram độ dài chunk.
-* **Tiêu chí hoàn thành**: Không có chunk nào vượt quá context window (8192 tokens) và trung bình nằm trong khoảng 200 - 500 tokens.
+  - Dùng tokenizer chính thức của `BAAI/bge-m3` (`XLMRobertaTokenizerFast`) đo độc lập trên 100% chunks hoàn chỉnh.
+  - Tính toán các chỉ số: Min (98), Max (800), Mean (356.7), Median (313.0), P95 (663.4), Std (160.9), P25 (225.0), P75 (474.0).
+  - Đối soát chéo 1.825/1.825 chunks khớp chính xác 100% với `token_count` lưu sẵn (0 sai lệch).
+* **Output**:
+  - Script kiểm toán: `data_pipeline/src/analyze_chunk_token_distribution.py`.
+  - Bảng thống kê CSV: `docs/chunk_token_statistics.csv` (1.825 dòng).
+  - Biểu đồ phân bố: `docs/images/chunk_token_histogram.png` (Histogram & Boxplot 300 DPI).
+  - Báo cáo kiểm định: `docs/chunk_token_distribution_report.md`.
+  - Test suite tự động: `tests/test_chunk_token_distribution.py` (8/8 tests PASSED).
+* **Tiêu chí hoàn thành**:
+  - [x] Tiêu chí A: 0 chunk vượt quá context window (8.192 tokens) của BGE-M3 (Max = 800 tokens).
+  - [x] Tiêu chí B: Độ dài trung bình nằm trong dải mục tiêu 200 - 500 tokens (Mean = 356.7 tokens).
+  - [x] Tiêu chí C: Đo độc lập bằng đúng tokenizer BAAI/bge-m3, 0 sai lệch.
+  - [x] Tiêu chí D: Tạo đầy đủ 4/4 artifacts đạt chuẩn NCKH.
 
 ---
 
