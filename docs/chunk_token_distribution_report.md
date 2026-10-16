@@ -2,7 +2,7 @@
 > **Đề tài**: Trợ lý ảo tư vấn Pháp luật Việt Nam sử dụng Structure-Aware Hybrid RAG & Fine-tuned SLM 3B.  
 > **Tệp dữ liệu đầu vào**: `data_pipeline/data/03_chunks/legal_chunks.jsonl`  
 > **Tokenizer kiểm toán**: `BAAI/bge-m3` (Hugging Face `transformers` v4.57.3).  
-> **Thời điểm thẩm định**: `2026-10-13 21:18:17`
+> **Thời điểm thẩm định**: `2026-10-16 09:26:36`
 
 ---
 
