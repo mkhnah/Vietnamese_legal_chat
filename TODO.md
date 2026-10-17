@@ -503,25 +503,24 @@ legal_chatbot_nckh/
 
 ## 🟢 GIAI ĐOẠN 5: XÂY DỰNG SFT DATASET & BENCHMARK GROUND-TRUTH (150 CÂU)
 
-### Task 5.1: Thiết kế bộ khung Benchmark Schema JSON
+### Task 5.1: Thiết kế bộ khung Benchmark Schema JSON [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Chuẩn hóa cấu trúc bộ câu hỏi kiểm thử phục vụ đo lường Retrieval và Generation.
 * **Chi tiết kỹ thuật**:
-  - Định nghĩa schema `tests/benchmarks/benchmark_150_questions.json`:
-    ```json
-    {
-      "id": "LD_001",
-      "domain": "lao_dong",
-      "question_type": "direct | scenario | negative",
-      "question": "Sinh viên làm thêm part-time có bắt buộc phải ký hợp đồng lao động bằng văn bản không?",
-      "ground_truth_answer": "Theo Điều 14 Bộ luật Lao động 2019, hợp đồng lao động có thể giao kết bằng văn bản hoặc thông qua phương tiện điện tử...",
-      "ground_truth_articles": [
-        {"law_id": "45/2019/QH14", "article_number": 14, "clause": 1}
-      ],
-      "keywords": ["hợp đồng lao động", "part-time", "làm thêm", "văn bản", "Điều 14"]
-    }
-    ```
-* **Output**: File schema JSON mẫu.
-* **Tiêu chí hoàn thành**: Schema đầy đủ các trường phục vụ cả RAGAS evaluation và Retrieval metrics.
+  - Định nghĩa chuẩn JSON Schema Draft 2020-12 tại `tests/benchmarks/benchmark_question.schema.json`.
+  - Phục vụ cả Retrieval (Recall@K, MRR, nDCG qua `relevant_chunk_ids`) và Generation (Faithfulness, Completeness qua `expected_answer_points`, `ground_truth_answer`).
+  - Hỗ trợ đa điều khoản (`ground_truth_articles`), câu hỏi tình huống (`question_type: "scenario"`) và câu hỏi phủ định/ngoài phạm vi (`question_type: "negative"`, `answerable: false`).
+  - Quy chuẩn chặt chẽ: `question_type` nhận enum đơn lẻ (`direct`, `scenario`, `negative`).
+  - Xây dựng module kiểm toán tự động `data_pipeline/utils/benchmark_schema_validator.py`.
+  - Khởi tạo bộ câu hỏi nền tảng `tests/benchmarks/benchmark_150_questions.json` (9 câu hạt nhân bao quát 3 domains x 3 types).
+  - Viết bộ unit tests tự động `tests/test_benchmark_schema.py` (17/17 tests PASSED).
+* **Output**:
+  - `tests/benchmarks/benchmark_question.schema.json`
+  - `tests/benchmarks/benchmark_150_questions.json`
+  - `tests/benchmarks/benchmark_150_questions.sample.json`
+  - `data_pipeline/utils/benchmark_schema_validator.py`
+  - `tests/test_benchmark_schema.py`
+  - `docs/benchmark_schema_design.md`
+* **Tiêu chí hoàn thành**: 100% test cases kiểm thử schema và tính toàn vẹn dữ liệu vượt qua, sẵn sàng cho Task 5.2.
 
 ### Task 5.2: Soạn thảo 150 câu hỏi kiểm thử gán nhãn Ground-Truth
 * **Nhiệm vụ**: Xây dựng bộ test set chất lượng cao, bao quát cả 3 lĩnh vực (mỗi lĩnh vực 50 câu).
@@ -796,11 +795,11 @@ legal_chatbot_nckh/
 | **Giai đoạn 1** | Khởi tạo cấu trúc dự án & Thiết lập hạ tầng CSDL (Docker, Postgres, Qdrant, Redis) | 5 (1.1 - 1.5) | ✅ Đã hoàn thành (5/5) |
 | **Giai đoạn 2** | Thu thập & Thẩm định 15 văn bản pháp luật nguyên bản (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ✅ Đã hoàn thành (4/4) |
 | **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ✅ Đã hoàn thành (5/5) |
-| **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | 🔄 Đang thực hiện (3/4) |
-| **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | ⏳ Chờ bắt đầu |
+| **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | ✅ Đã hoàn thành (4/4) |
+| **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | 🔄 Đang thực hiện (1/5) |
 | **Giai đoạn 6** | Xây dựng Hybrid RAG Retrieval Engine (BGE-M3 + BM25 + RRF + BGE-Reranker) | 5 (6.1 - 6.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 7** | Fine-tuning SLM 3B với Unsloth QLoRA 4-bit, Merge weights & Serving API | 5 (7.1 - 7.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 8** | Tích hợp ReAct Agent điều phối, Backend API FastAPI & UI Streamlit | 5 (8.1 - 8.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 9** | Thực nghiệm khoa học, đo Retrieval metrics, đánh giá RAGAS & Ablation Study | 4 (9.1 - 9.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 10**| Soạn thảo bản thảo Báo cáo NCKH 6 chương & Đóng gói toàn diện | 3 (10.1 - 10.3)| ⏳ Chờ bắt đầu |
-| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **17/45 (37.8%)** |
+| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **19/45 (42.2%)** |

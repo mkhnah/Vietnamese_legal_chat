@@ -1,0 +1,41 @@
+[
+  {
+    "id": "LD_001",
+    "domain": "lao_dong",
+    "question_type": "direct",
+    "question": "Sinh viên làm thêm part-time có bắt buộc phải ký hợp đồng lao động bằng văn bản không?",
+    "ground_truth_answer": "Cần xác định hình thức giao kết theo Điều 14 Bộ luật Lao động 2019 và đối chiếu các ngoại lệ áp dụng. Khi hoàn thiện benchmark, câu trả lời chuẩn phải được kiểm tra trực tiếp với văn bản pháp luật trong corpus; không suy diễn chỉ từ câu hỏi.",
+    "ground_truth_articles": [
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 14,
+        "clause": 1,
+        "point": null,
+        "annex": null,
+        "supporting_quote": null
+      }
+    ],
+    "keywords": [
+      "hợp đồng lao động",
+      "part-time",
+      "làm thêm",
+      "văn bản",
+      "Điều 14"
+    ],
+    "relevant_chunk_ids": [
+      "labor_45_2019_qh14_art14"
+    ],
+    "expected_answer_points": [
+      "Nêu quy định về hình thức giao kết hợp đồng lao động",
+      "Xác định ngoại lệ nếu có và điều kiện áp dụng",
+      "Dẫn đúng căn cứ pháp lý"
+    ],
+    "answerable": true,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "easy",
+      "expected_citation_required": true,
+      "notes": "Câu hỏi mẫu đạt chuẩn schema đã gán relevant_chunk_id chính xác vào Điều 14 BLLD 2019."
+    }
+  }
+]

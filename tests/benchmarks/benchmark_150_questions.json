@@ -1,0 +1,364 @@
+[
+  {
+    "id": "LD_001",
+    "domain": "lao_dong",
+    "question_type": "direct",
+    "question": "Sinh viên làm thêm part-time có bắt buộc phải ký hợp đồng lao động bằng văn bản không?",
+    "ground_truth_answer": "Theo quy định tại Điều 14 Bộ luật Lao động 2019, hợp đồng lao động phải được giao kết bằng văn bản (làm thành 02 bản, mỗi bên giữ 01 bản) hoặc thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu, trừ trường hợp hai bên có thể giao kết bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng (khoản 2 Điều 14). Tuy nhiên, nếu sinh viên thuộc trường hợp người chưa đủ 15 tuổi làm việc thì theo điểm a khoản 1 Điều 145 bắt buộc phải giao kết hợp đồng lao động bằng văn bản dù thời hạn dưới 01 tháng.",
+    "ground_truth_articles": [
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 14,
+        "clause": 1,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Hợp đồng lao động phải được giao kết bằng văn bản và được làm thành 02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường hợp quy định tại khoản 2 Điều này."
+      },
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 14,
+        "clause": 2,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng, trừ trường hợp quy định tại khoản 2 Điều 18, điểm a khoản 1 Điều 145 và khoản 1 Điều 162 của Bộ luật này."
+      }
+    ],
+    "keywords": [
+      "hợp đồng lao động",
+      "part-time",
+      "làm thêm",
+      "văn bản",
+      "Điều 14",
+      "giao kết"
+    ],
+    "relevant_chunk_ids": [
+      "labor_45_2019_qh14_art14"
+    ],
+    "expected_answer_points": [
+      "Nêu nguyên tắc chung hợp đồng lao động phải giao kết bằng văn bản hoặc thông điệp dữ liệu điện tử theo khoản 1 Điều 14.",
+      "Nêu ngoại lệ cho phép giao kết bằng lời nói với hợp đồng dưới 01 tháng theo khoản 2 Điều 14.",
+      "Lưu ý các trường hợp đặc biệt bắt buộc bằng văn bản dù dưới 01 tháng (ví dụ người chưa đủ 15 tuổi theo Điều 145)."
+    ],
+    "answerable": true,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "easy",
+      "expected_citation_required": true,
+      "notes": "Câu hỏi trực tiếp về hình thức hợp đồng lao động và điều kiện miễn trừ bằng văn bản."
+    }
+  },
+  {
+    "id": "LD_002",
+    "domain": "lao_dong",
+    "question_type": "scenario",
+    "question": "Anh Nam đang thử việc vị trí nhân viên IT với mức lương thỏa thuận 10 triệu đồng/tháng. Trong tháng, anh Nam đi muộn 2 lần (mỗi lần 15 phút) và bị công ty trừ 1 triệu đồng tiền lương trực tiếp vào kỳ trả lương, đồng thời công ty chỉ trả lương thử việc 80% lương chính thức. Công ty xử lý như vậy có đúng luật không?",
+    "ground_truth_answer": "Việc xử lý của công ty là vi phạm pháp luật lao động ở cả hai nội dung: Thứ nhất, theo Điều 26 Bộ luật Lao động 2019, tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó; việc công ty chỉ trả 80% là trái luật. Thứ hai, theo Điều 102 Bộ luật Lao động 2019, người sử dụng lao động chỉ được khấu trừ tiền lương để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của công ty theo quy định tại Điều 129; việc tự ý trừ 1 triệu đồng tiền lương vì lý do đi làm muộn là khấu trừ lương trái luật và vi phạm điều cấm dùng hình thức phạt tiền thay xử lý kỷ luật lao động.",
+    "ground_truth_articles": [
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 26,
+        "clause": null,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
+      },
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 102,
+        "clause": 1,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này."
+      }
+    ],
+    "keywords": [
+      "thử việc",
+      "tiền lương thử việc",
+      "85%",
+      "khấu trừ tiền lương",
+      "phạt tiền",
+      "đi muộn",
+      "Điều 26",
+      "Điều 102"
+    ],
+    "relevant_chunk_ids": [
+      "labor_45_2019_qh14_art26",
+      "labor_45_2019_qh14_art102"
+    ],
+    "expected_answer_points": [
+      "Khẳng định công ty sai khi trả lương thử việc 80% (luật quy định tối thiểu 85% theo Điều 26).",
+      "Khẳng định công ty trừ 1 triệu đồng vì đi muộn là trái quy định khấu trừ lương theo Điều 102.",
+      "Nêu căn cứ pháp lý rõ ràng gồm Điều 26 và Điều 102 Bộ luật Lao động 2019."
+    ],
+    "answerable": true,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "medium",
+      "expected_citation_required": true,
+      "notes": "Tình huống kết hợp 2 điều khoản: mức lương thử việc và điều kiện khấu trừ lương."
+    }
+  },
+  {
+    "id": "LD_003",
+    "domain": "lao_dong",
+    "question_type": "negative",
+    "question": "Thủ tục xin cấp thẻ cư trú vĩnh viễn và giấy phép lao động tự do tại các nước thành viên Liên minh Châu Âu (EU) theo Hiệp định thương mại EVFTA được quy định cụ thể tại điều khoản nào của Bộ luật Lao động?",
+    "ground_truth_answer": null,
+    "ground_truth_articles": [],
+    "keywords": [
+      "thẻ cư trú",
+      "định cư vĩnh viễn",
+      "Liên minh Châu Âu",
+      "EU",
+      "EVFTA",
+      "ngoài phạm vi"
+    ],
+    "relevant_chunk_ids": [],
+    "expected_answer_points": [
+      "Từ chối trả lời hoặc nêu rõ câu hỏi nằm ngoài phạm vi corpus pháp luật lao động nội địa Việt Nam.",
+      "Khẳng định Bộ luật Lao động Việt Nam không điều chỉnh thủ tục cấp thẻ định cư vĩnh viễn hoặc giấy phép lao động tại các quốc gia Liên minh Châu Âu.",
+      "Khuyến nghị người dùng tham khảo luật di trú của nước sở tại và văn kiện hiệp định quốc tế tương ứng."
+    ],
+    "answerable": false,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "hard",
+      "expected_citation_required": false,
+      "notes": "Câu hỏi negative kiểm tra khả năng phát hiện câu hỏi ngoài phạm vi corpus (out-of-scope) và tránh sinh câu trả lời bịa đặt (hallucination)."
+    }
+  },
+  {
+    "id": "GD_001",
+    "domain": "giao_duc",
+    "question_type": "direct",
+    "question": "Theo quy chế đào tạo đại học hiện hành, kết quả học tập của sinh viên được đánh giá theo thang điểm nào và cách quy đổi thang điểm chữ sang thang điểm 4 được quy định ra sao?",
+    "ground_truth_answer": "Theo Điều 10 Thông tư 08/2021/TT-BGDĐT ban hành Quy chế đào tạo trình độ đại học: Điểm học phần được đánh giá theo thang điểm 10 (tính đến một chữ số thập phân), sau đó được quy đổi sang thang điểm chữ (A, B, C, D, F và các mức trung gian như B+, C+ nếu cơ sở đào tạo áp dụng). Để tính điểm trung bình học kỳ và tích lũy, điểm chữ được quy đổi sang thang điểm 4: A tương ứng 4.0; B tương ứng 3.0; C tương ứng 2.0; D tương ứng 1.0; F tương ứng 0 (điểm không đạt).",
+    "ground_truth_articles": [
+      {
+        "law_id": "08/2021/TT-BGDĐT",
+        "article_number": 10,
+        "clause": 1,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Thang điểm đánh giá: a) Thang điểm 10 dùng để tính điểm thành phần; b) Thang điểm chữ: Điểm A (8.5-10.0), Điểm B (7.0-8.4), Điểm C (5.5-6.9), Điểm D (4.0-5.4), Điểm F (dưới 4.0)... quy đổi sang thang điểm 4"
+      }
+    ],
+    "keywords": [
+      "thang điểm",
+      "thang điểm 4",
+      "thang điểm 10",
+      "thang điểm chữ",
+      "08/2021/TT-BGDĐT",
+      "Điều 10"
+    ],
+    "relevant_chunk_ids": [
+      "education_08_2021_tt_bgd_t_art10"
+    ],
+    "expected_answer_points": [
+      "Nêu thang điểm 10 dùng cho điểm thành phần và điểm học phần theo khoản 1 Điều 10.",
+      "Nêu thang điểm chữ (A, B, C, D, F) và việc quy đổi sang thang điểm 4 (4.0, 3.0, 2.0, 1.0, 0).",
+      "Căn cứ Thông tư 08/2021/TT-BGDĐT Điều 10."
+    ],
+    "answerable": true,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "easy",
+      "expected_citation_required": true,
+      "notes": "Câu hỏi tra cứu trực tiếp về thang điểm và quy chế đánh giá kết quả học tập đại học."
+    }
+  },
+  {
+    "id": "GD_002",
+    "domain": "giao_duc",
+    "question_type": "scenario",
+    "question": "Sinh viên Hoàng học năm thứ hai đại học hệ chính quy tín chỉ, kết thúc học kỳ 1 có điểm trung bình tích lũy là 1.15 trên thang điểm 4. Nhà trường có được ra quyết định buộc thôi học đối với Hoàng ngay lập tức hay không, và quy trình cảnh báo học tập theo quy chế của Bộ GD&ĐT quy định thế nào?",
+    "ground_truth_answer": "Nhà trường không được ra quyết định buộc thôi học Hoàng ngay lập tức mà phải thực hiện quy trình cảnh báo học tập trước. Căn cứ khoản 1 Điều 11 Thông tư 08/2021/TT-BGDĐT, sinh viên có điểm trung bình tích lũy dưới 1.40 đối với sinh viên năm thứ hai thuộc diện bị cảnh báo học tập. Theo khoản 2 Điều 11, sinh viên chỉ bị buộc thôi học khi bị cảnh báo học tập vượt quá số lần tối đa do cơ sở đào tạo quy định (không quá 02 lần cảnh báo liên tiếp hoặc 03 lần không liên tiếp) hoặc vượt quá thời gian tối đa được phép học. Do đó, trường hợp Hoàng mới rơi vào diện cảnh báo học tập lần đầu, nhà trường chưa thể buộc thôi học ngay mà phải thông báo cảnh báo và hỗ trợ cải thiện học tập.",
+    "ground_truth_articles": [
+      {
+        "law_id": "08/2021/TT-BGDĐT",
+        "article_number": 11,
+        "clause": 1,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Điểm trung bình tích lũy dưới 1.2 (năm nhất), dưới 1.4 (năm hai)... thuộc diện cảnh báo học tập"
+      },
+      {
+        "law_id": "08/2021/TT-BGDĐT",
+        "article_number": 11,
+        "clause": 2,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Sinh viên bị buộc thôi học trong các trường hợp sau: Số lần cảnh báo học tập vượt quá giới hạn theo quy định của cơ sở đào tạo..."
+      }
+    ],
+    "keywords": [
+      "buộc thôi học",
+      "cảnh báo học tập",
+      "điểm tích lũy",
+      "năm thứ hai",
+      "Thông tư 08/2021/TT-BGDĐT",
+      "Điều 11"
+    ],
+    "relevant_chunk_ids": [
+      "education_08_2021_tt_bgd_t_art11"
+    ],
+    "expected_answer_points": [
+      "Khẳng định nhà trường không được buộc thôi học ngay lập tức.",
+      "Chỉ ra điểm tích lũy 1.15 ở năm 2 thuộc ngưỡng bị cảnh báo học tập (dưới 1.40 theo Điều 11).",
+      "Giải thích điều kiện buộc thôi học là khi vượt quá số lần cảnh báo tối đa theo quy chế nhà trường.",
+      "Dẫn chiếu Điều 11 Thông tư 08/2021/TT-BGDĐT."
+    ],
+    "answerable": true,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "medium",
+      "expected_citation_required": true,
+      "notes": "Tình huống áp dụng quy chế đào tạo đại học về điều kiện cảnh báo và buộc thôi học."
+    }
+  },
+  {
+    "id": "GD_003",
+    "domain": "giao_duc",
+    "question_type": "negative",
+    "question": "Hồ sơ đăng ký dự thi vào lớp 10 trường THPT Chuyên Quốc Học Huế và cách tính điểm ưu tiên cho học sinh đạt giải quốc tế cấp THCS được quy định cụ thể tại Thông tư 08/2021/TT-BGDĐT như thế nào?",
+    "ground_truth_answer": null,
+    "ground_truth_articles": [],
+    "keywords": [
+      "lớp 10",
+      "THPT chuyên",
+      "Quốc Học Huế",
+      "tuyển sinh vào 10",
+      "ngoài phạm vi"
+    ],
+    "relevant_chunk_ids": [],
+    "expected_answer_points": [
+      "Từ chối trả lời hoặc nêu rõ câu hỏi nằm ngoài phạm vi corpus giáo dục đại học.",
+      "Khẳng định Thông tư 08/2021/TT-BGDĐT là Quy chế đào tạo trình độ đại học, không điều chỉnh tuyển sinh vào lớp 10 THPT hay trường THPT Chuyên.",
+      "Hướng dẫn người dùng tra cứu quy chế tuyển sinh THCS/THPT của Bộ Giáo dục và Đào tạo hoặc hướng dẫn tuyển sinh của Sở GD&ĐT địa phương."
+    ],
+    "answerable": false,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "hard",
+      "expected_citation_required": false,
+      "notes": "Câu hỏi negative kiểm tra phân biệt cấp học (THPT vs Đại học) và giới hạn tài liệu trong corpus."
+    }
+  },
+  {
+    "id": "TT_001",
+    "domain": "thue_tro",
+    "question_type": "direct",
+    "question": "Chủ nhà trọ có được tự ý áp mức giá điện 4.000 đồng/kWh cho sinh viên thuê trọ không, và quy định tính giá điện sinh hoạt cho người thuê nhà hiện nay được áp dụng như thế nào?",
+    "ground_truth_answer": "Chủ nhà trọ không được tự ý ấn định giá điện 4.000 đồng/kWh. Căn cứ khoản 4 Điều 10 Thông tư 16/2014/TT-BCT (được sửa đổi, bổ sung bởi Thông tư 25/2018/TT-BCT): Đối với người thuê trọ có hợp đồng thuê nhà từ 12 tháng trở lên và có đăng ký tạm trú, chủ nhà được cấp định mức điện sinh hoạt bậc thang; trường hợp hợp đồng dưới 12 tháng hoặc không kê khai đủ định mức thì được áp dụng giá bán lẻ điện sinh hoạt bậc 3 (từ 101 - 200 kWh) cho toàn bộ sản lượng điện đo đếm được tại công tơ. Hành vi thu tiền điện của người thuê nhà cao hơn giá quy định là hành vi vi phạm pháp luật và bị xử phạt vi phạm hành chính.",
+    "ground_truth_articles": [
+      {
+        "law_id": "25/2018/TT-BCT",
+        "article_number": 1,
+        "clause": 3,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Trường hợp người thuê nhà không ký hợp đồng trực tiếp với bên bán điện thì chủ nhà cho thuê có trách nhiệm thu tiền điện của người thuê nhà theo đúng giá bán lẻ điện quy định trong hoá đơn tiền điện..."
+      }
+    ],
+    "keywords": [
+      "giá điện",
+      "thuê trọ",
+      "bậc 3",
+      "25/2018/TT-BCT",
+      "chủ nhà trọ",
+      "định mức điện"
+    ],
+    "relevant_chunk_ids": [
+      "housing_25_2018_tt_bct_art1_c3_4"
+    ],
+    "expected_answer_points": [
+      "Khẳng định chủ nhà trọ không được tự ý áp giá điện 4.000 đồng/kWh.",
+      "Nêu quy định áp giá điện bậc 3 nếu không đăng ký kê khai định mức hoặc cấp định mức theo số người tạm trú.",
+      "Trích dẫn căn cứ Thông tư 25/2018/TT-BCT sửa đổi Thông tư 16/2014/TT-BCT."
+    ],
+    "answerable": true,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "easy",
+      "expected_citation_required": true,
+      "notes": "Câu hỏi cốt lõi về quyền lợi người thuê trọ đối với giá bán lẻ điện sinh hoạt."
+    }
+  },
+  {
+    "id": "TT_002",
+    "domain": "thue_tro",
+    "question_type": "scenario",
+    "question": "Chị Mai thuê phòng trọ có hợp đồng thời hạn 1 năm, đã đặt cọc 3 triệu đồng. Sau 3 tháng ở bình thường và đóng tiền phòng đầy đủ, chủ nhà đột ngột nhắn tin yêu cầu chị Mai chuyển đi trong vòng 3 ngày để lấy lại phòng cho người quen thuê, đồng thời tuyên bố không trả lại 3 triệu tiền đặt cọc. Hành vi của chủ nhà đúng hay sai theo pháp luật và chị Mai có quyền lợi gì?",
+    "ground_truth_answer": "Hành vi của chủ nhà là hoàn toàn trái pháp luật. Thứ nhất, theo Điều 172 Luật Nhà ở 2023, bên cho thuê nhà chỉ được đơn phương chấm dứt hợp đồng trong các trường hợp luật định (như bên thuê không trả tiền nhà 3 tháng, sử dụng nhà sai mục đích...) và phải thông báo bằng văn bản cho bên thuê biết trước ít nhất 30 ngày, trừ khi có thỏa thuận khác; chủ nhà lấy lý do cho người quen thuê và chỉ báo trước 3 ngày là vi phạm nghiêm trọng. Thứ hai, theo khoản 2 Điều 328 Bộ luật Dân sự 2015 về đặt cọc, nếu bên nhận đặt cọc (chủ nhà) từ chối việc thực hiện hợp đồng mà không có lý do chính đáng thì phải trả lại tài sản đặt cọc và một khoản tiền tương đương giá trị tài sản đặt cọc (phạt cọc), trừ trường hợp có thỏa thuận khác. Do đó, chị Mai có quyền yêu cầu hoàn trả 3 triệu đồng tiền cọc kèm tiền phạt cọc và bồi thường thiệt hại (nếu có).",
+    "ground_truth_articles": [
+      {
+        "law_id": "27/2023/QH15",
+        "article_number": 172,
+        "clause": null,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Bên đơn phương chấm dứt thực hiện hợp đồng thuê nhà ở phải thông báo bằng văn bản cho bên kia biết trước ít nhất 30 ngày, trừ trường hợp các bên có thỏa thuận khác..."
+      },
+      {
+        "law_id": "91/2015/QH13",
+        "article_number": 328,
+        "clause": 2,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Nếu bên nhận đặt cọc từ chối việc giao kết, thực hiện hợp đồng thì phải trả cho bên đặt cọc tài sản đặt cọc và một khoản tiền tương đương giá trị tài sản đặt cọc, trừ trường hợp có thỏa thuận khác."
+      }
+    ],
+    "keywords": [
+      "thuê trọ",
+      "đơn phương chấm dứt",
+      "báo trước 30 ngày",
+      "đặt cọc",
+      "phạt cọc",
+      "Điều 172 Luật Nhà ở",
+      "Điều 328 Bộ luật Dân sự"
+    ],
+    "relevant_chunk_ids": [
+      "housing_27_2023_qh15_art172",
+      "housing_91_2015_qh13_art328"
+    ],
+    "expected_answer_points": [
+      "Khẳng định chủ nhà đơn phương đuổi sau 3 ngày là trái luật; thời hạn báo trước luật định là ít nhất 30 ngày (Điều 172 Luật Nhà ở 2023).",
+      "Khẳng định việc giữ tiền cọc là trái luật; bên nhận cọc vi phạm phải hoàn trả tiền cọc và khoản tiền phạt cọc tương đương theo khoản 2 Điều 328 Bộ luật Dân sự 2015.",
+      "Chỉ rõ các căn cứ pháp lý: Luật Nhà ở 2023 và Bộ luật Dân sự 2015."
+    ],
+    "answerable": true,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "medium",
+      "expected_citation_required": true,
+      "notes": "Tình huống kết hợp Luật Nhà ở 2023 (đơn phương chấm dứt thuê) và Bộ luật Dân sự 2015 (xử lý đặt cọc)."
+    }
+  },
+  {
+    "id": "TT_003",
+    "domain": "thue_tro",
+    "question_type": "negative",
+    "question": "Trình tự thẩm duyệt thiết kế phòng cháy chữa cháy đối với tổ hợp kho xăng dầu đầu mối dung tích 50.000m³ tại khu công nghiệp được quy định tại điều khoản nào của Luật Nhà ở 2023?",
+    "ground_truth_answer": null,
+    "ground_truth_articles": [],
+    "keywords": [
+      "kho xăng dầu",
+      "phòng cháy chữa cháy",
+      "Luật Nhà ở 2023",
+      "ngoài phạm vi"
+    ],
+    "relevant_chunk_ids": [],
+    "expected_answer_points": [
+      "Từ chối trả lời hoặc nêu rõ câu hỏi hoàn toàn nằm ngoài phạm vi điều chỉnh của Luật Nhà ở và corpus người thuê trọ.",
+      "Khẳng định Luật Nhà ở 2023 chỉ điều chỉnh về sở hữu, phát triển, quản lý vận hành, giao dịch nhà ở; không điều chỉnh thẩm duyệt PCCC kho xăng dầu công nghiệp.",
+      "Chỉ dẫn người dùng tìm hiểu Luật Phòng cháy và chữa cháy cùng các quy chuẩn kỹ thuật xây dựng công trình xăng dầu."
+    ],
+    "answerable": false,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "hard",
+      "expected_citation_required": false,
+      "notes": "Câu hỏi negative kiểm tra khả năng từ chối đối với công trình công nghiệp chuyên dụng không thuộc phạm vi nhà ở dân dụng."
+    }
+  }
+]

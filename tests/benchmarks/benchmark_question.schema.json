@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Legal RAG Benchmark Question",
+  "description": "Schema cho một câu hỏi benchmark pháp luật; benchmark 150 câu là một JSON array gồm các object theo schema này.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "domain",
+    "question_type",
+    "question",
+    "ground_truth_answer",
+    "ground_truth_articles",
+    "keywords",
+    "relevant_chunk_ids",
+    "expected_answer_points",
+    "answerable",
+    "evaluation_metadata"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(LD|GD|TT)_[0-9]{3}$",
+      "description": "ID duy nhất; tiền tố domain: LD=lao_dong, GD=giao_duc, TT=thue_tro."
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "lao_dong",
+        "giao_duc",
+        "thue_tro"
+      ]
+    },
+    "question_type": {
+      "type": "string",
+      "enum": [
+        "direct",
+        "scenario",
+        "negative"
+      ],
+      "description": "direct: hỏi trực tiếp; scenario: tình huống; negative: corpus không có đủ căn cứ để trả lời."
+    },
+    "question": {
+      "type": "string",
+      "minLength": 10
+    },
+    "ground_truth_answer": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Câu trả lời chuẩn có căn cứ. Với câu negative, có thể null hoặc mô tả rõ giới hạn căn cứ."
+    },
+    "ground_truth_articles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "law_id",
+          "article_number"
+        ],
+        "properties": {
+          "law_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "article_number": {
+            "type": [
+              "integer",
+              "string"
+            ],
+            "description": "Số Điều; dùng string cho phụ lục hoặc cấu trúc không phải số nguyên."
+          },
+          "clause": {
+            "type": [
+              "integer",
+              "string",
+              "null"
+            ]
+          },
+          "point": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "annex": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "supporting_quote": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Đoạn trích ngắn làm căn cứ cho ground truth."
+          }
+        }
+      }
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "relevant_chunk_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "description": "Chunk chuẩn có liên quan, dùng cho Recall@K, Precision@K, MRR và nDCG. Có thể rỗng nếu chưa gán nhãn."
+    },
+    "expected_answer_points": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Các ý tối thiểu câu trả lời phải nêu; hỗ trợ chấm completeness/faithfulness."
+    },
+    "answerable": {
+      "type": "boolean",
+      "description": "True nếu corpus chứa đủ căn cứ để trả lời; False nếu cần từ chối hoặc nêu rõ giới hạn."
+    },
+    "evaluation_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_status",
+        "difficulty"
+      ],
+      "properties": {
+        "source_status": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "needs_review",
+            "unverified"
+          ]
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": [
+            "easy",
+            "medium",
+            "hard"
+          ]
+        },
+        "expected_citation_required": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
