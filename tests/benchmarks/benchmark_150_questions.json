@@ -4,7 +4,7 @@
     "domain": "lao_dong",
     "question_type": "direct",
     "question": "Sinh viên làm thêm part-time có bắt buộc phải ký hợp đồng lao động bằng văn bản không?",
-    "ground_truth_answer": "Theo quy định tại Điều 14 Bộ luật Lao động 2019, hợp đồng lao động phải được giao kết bằng văn bản (làm thành 02 bản, mỗi bên giữ 01 bản) hoặc thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu, trừ trường hợp hai bên có thể giao kết bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng (khoản 2 Điều 14). Tuy nhiên, nếu sinh viên thuộc trường hợp người chưa đủ 15 tuổi làm việc thì theo điểm a khoản 1 Điều 145 bắt buộc phải giao kết hợp đồng lao động bằng văn bản dù thời hạn dưới 01 tháng.",
+    "ground_truth_answer": "Theo quy định tại Điều 14 và Điều 32 Bộ luật Lao động 2019, người làm việc part-time (làm việc không trọn thời gian) khi xác lập quan hệ lao động phải giao kết hợp đồng lao động. Về hình thức, hợp đồng lao động phải được giao kết bằng văn bản hoặc phương tiện điện tử dưới hình thức thông điệp dữ liệu (khoản 1 Điều 14). Hai bên chỉ có thể giao kết bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng (khoản 2 Điều 14), trừ trường hợp người chưa đủ 15 tuổi làm việc bắt buộc phải ký bằng văn bản (điểm a khoản 1 Điều 145).",
     "ground_truth_articles": [
       {
         "law_id": "45/2019/QH14",
@@ -20,7 +20,15 @@
         "clause": 2,
         "point": null,
         "annex": null,
-        "supporting_quote": "Hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng, trừ trường hợp quy định tại khoản 2 Điều 18, điểm a khoản 1 Điều 145 và khoản 1 Điều 162 của Bộ luật này."
+        "supporting_quote": "Hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng..."
+      },
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 32,
+        "clause": 2,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động."
       }
     ],
     "keywords": [
@@ -29,22 +37,24 @@
       "làm thêm",
       "văn bản",
       "Điều 14",
-      "giao kết"
+      "Điều 32"
     ],
     "relevant_chunk_ids": [
-      "labor_45_2019_qh14_art14"
+      "labor_45_2019_qh14_art14",
+      "labor_45_2019_qh14_art32"
     ],
     "expected_answer_points": [
       "Nêu nguyên tắc chung hợp đồng lao động phải giao kết bằng văn bản hoặc thông điệp dữ liệu điện tử theo khoản 1 Điều 14.",
-      "Nêu ngoại lệ cho phép giao kết bằng lời nói với hợp đồng dưới 01 tháng theo khoản 2 Điều 14.",
-      "Lưu ý các trường hợp đặc biệt bắt buộc bằng văn bản dù dưới 01 tháng (ví dụ người chưa đủ 15 tuổi theo Điều 145)."
+      "Làm rõ bản chất việc làm part-time là làm việc không trọn thời gian theo Điều 32, vẫn áp dụng quy chế hợp đồng lao động.",
+      "Nêu ngoại lệ cho phép giao kết bằng lời nói với hợp đồng dưới 01 tháng theo khoản 2 Điều 14 và lưu ý đối với lao động dưới 15 tuổi."
     ],
     "answerable": true,
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "easy",
+      "negative_type": null,
       "expected_citation_required": true,
-      "notes": "Câu hỏi trực tiếp về hình thức hợp đồng lao động và điều kiện miễn trừ bằng văn bản."
+      "notes": "Câu hỏi trực tiếp về hình thức hợp đồng lao động đối với sinh viên làm thêm; gán nhãn đầy đủ Điều 14 và Điều 32."
     }
   },
   {
@@ -52,7 +62,7 @@
     "domain": "lao_dong",
     "question_type": "scenario",
     "question": "Anh Nam đang thử việc vị trí nhân viên IT với mức lương thỏa thuận 10 triệu đồng/tháng. Trong tháng, anh Nam đi muộn 2 lần (mỗi lần 15 phút) và bị công ty trừ 1 triệu đồng tiền lương trực tiếp vào kỳ trả lương, đồng thời công ty chỉ trả lương thử việc 80% lương chính thức. Công ty xử lý như vậy có đúng luật không?",
-    "ground_truth_answer": "Việc xử lý của công ty là vi phạm pháp luật lao động ở cả hai nội dung: Thứ nhất, theo Điều 26 Bộ luật Lao động 2019, tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó; việc công ty chỉ trả 80% là trái luật. Thứ hai, theo Điều 102 Bộ luật Lao động 2019, người sử dụng lao động chỉ được khấu trừ tiền lương để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của công ty theo quy định tại Điều 129; việc tự ý trừ 1 triệu đồng tiền lương vì lý do đi làm muộn là khấu trừ lương trái luật và vi phạm điều cấm dùng hình thức phạt tiền thay xử lý kỷ luật lao động.",
+    "ground_truth_answer": "Việc xử lý của công ty là vi phạm pháp luật lao động ở cả hai nội dung: Thứ nhất, theo Điều 26 Bộ luật Lao động 2019, tiền lương trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó; việc công ty chỉ trả 80% là vi phạm và bị xử phạt theo điểm a khoản 2 Điều 10 Nghị định 12/2022/NĐ-CP (hoặc Điều 17 đối với tiền lương). Thứ hai, theo Điều 102 và khoản 2 Điều 127 Bộ luật Lao động 2019, người sử dụng lao động chỉ được khấu trừ tiền lương để bồi thường thiệt hại do làm hư hỏng tài sản theo Điều 129; nghiêm cấm việc dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động. Hành vi trừ 1 triệu đồng vì đi muộn là trái luật và bị phạt tiền từ 20 đến 40 triệu đồng theo khoản 3 Điều 19 Nghị định 12/2022/NĐ-CP.",
     "ground_truth_articles": [
       {
         "law_id": "45/2019/QH14",
@@ -69,6 +79,30 @@
         "point": null,
         "annex": null,
         "supporting_quote": "Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này."
+      },
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 127,
+        "clause": 2,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+      },
+      {
+        "law_id": "12/2022/NĐ-CP",
+        "article_number": 17,
+        "clause": 1,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Vi phạm quy định về tiền lương"
+      },
+      {
+        "law_id": "12/2022/NĐ-CP",
+        "article_number": 19,
+        "clause": 3,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Phạt tiền từ 20.000.000 đồng đến 40.000.000 đồng đối với người sử dụng lao động có hành vi dùng hình thức phạt tiền hoặc cắt lương thay việc xử lý kỷ luật lao động."
       }
     ],
     "keywords": [
@@ -77,25 +111,32 @@
       "85%",
       "khấu trừ tiền lương",
       "phạt tiền",
+      "cắt lương",
       "đi muộn",
       "Điều 26",
-      "Điều 102"
+      "Điều 102",
+      "Điều 127",
+      "Nghị định 12/2022/NĐ-CP"
     ],
     "relevant_chunk_ids": [
       "labor_45_2019_qh14_art26",
-      "labor_45_2019_qh14_art102"
+      "labor_45_2019_qh14_art102",
+      "labor_45_2019_qh14_art127",
+      "labor_12_2022_n_cp_art17_c1",
+      "labor_12_2022_n_cp_art19_c3"
     ],
     "expected_answer_points": [
-      "Khẳng định công ty sai khi trả lương thử việc 80% (luật quy định tối thiểu 85% theo Điều 26).",
-      "Khẳng định công ty trừ 1 triệu đồng vì đi muộn là trái quy định khấu trừ lương theo Điều 102.",
-      "Nêu căn cứ pháp lý rõ ràng gồm Điều 26 và Điều 102 Bộ luật Lao động 2019."
+      "Khẳng định công ty sai khi trả lương thử việc 80% (luật quy định tối thiểu 85% theo Điều 26 BLLD 2019).",
+      "Khẳng định công ty trừ 1 triệu đồng vì đi muộn là trái quy định khấu trừ lương theo Điều 102 và vi phạm điều cấm phạt tiền thay xử lý kỷ luật theo khoản 2 Điều 127 BLLD 2019.",
+      "Dẫn chiếu chế tài xử phạt hành chính đối với doanh nghiệp theo Nghị định 12/2022/NĐ-CP (Điều 17 và khoản 3 Điều 19)."
     ],
     "answerable": true,
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "medium",
+      "negative_type": null,
       "expected_citation_required": true,
-      "notes": "Tình huống kết hợp 2 điều khoản: mức lương thử việc và điều kiện khấu trừ lương."
+      "notes": "Tình huống phức hợp kết hợp đa điều khoản BLLD 2019 (Điều 26, 102, 127) và Nghị định xử phạt 12/2022/NĐ-CP (Điều 17, 19)."
     }
   },
   {
@@ -115,16 +156,81 @@
     ],
     "relevant_chunk_ids": [],
     "expected_answer_points": [
-      "Từ chối trả lời hoặc nêu rõ câu hỏi nằm ngoài phạm vi corpus pháp luật lao động nội địa Việt Nam.",
-      "Khẳng định Bộ luật Lao động Việt Nam không điều chỉnh thủ tục cấp thẻ định cư vĩnh viễn hoặc giấy phép lao động tại các quốc gia Liên minh Châu Âu.",
-      "Khuyến nghị người dùng tham khảo luật di trú của nước sở tại và văn kiện hiệp định quốc tế tương ứng."
+      "Nhận biết và nêu rõ câu hỏi nằm ngoài phạm vi corpus pháp luật lao động nội địa Việt Nam.",
+      "Khẳng định Bộ luật Lao động Việt Nam không điều chỉnh thủ tục cấp thẻ định cư hay giấy phép lao động tại các quốc gia thuộc Liên minh Châu Âu.",
+      "Hướng dẫn người dùng tham khảo luật di trú và nhập cư của quốc gia sở tại cùng nội dung cam kết chuyển dịch lao động trong Hiệp định EVFTA."
     ],
     "answerable": false,
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "hard",
+      "negative_type": "out_of_scope",
       "expected_citation_required": false,
-      "notes": "Câu hỏi negative kiểm tra khả năng phát hiện câu hỏi ngoài phạm vi corpus (out-of-scope) và tránh sinh câu trả lời bịa đặt (hallucination)."
+      "notes": "Câu hỏi out_of_scope kiểm tra năng lực phát hiện giới hạn corpus và từ chối sinh nội dung bịa đặt (hallucination)."
+    }
+  },
+  {
+    "id": "LD_004",
+    "domain": "lao_dong",
+    "question_type": "negative",
+    "question": "Công ty tự ý khấu trừ 500.000 đồng vào tiền lương tháng này của tôi thì tôi có thể khiếu nại hoặc khởi kiện công ty được không?",
+    "ground_truth_answer": "Hiện chưa đủ dữ kiện để khẳng định dứt khoát việc công ty khấu trừ 500.000 đồng là đúng hay sai pháp luật, bởi vì tính hợp pháp phụ thuộc vào lý do khấu trừ theo Điều 102, Điều 127 và Điều 129 Bộ luật Lao động 2019: Trường hợp 1: Nếu người lao động làm hư hỏng dụng cụ, thiết bị hoặc làm mất tài sản của công ty mà mức thiệt hại không quá 10 tháng lương tối thiểu vùng, công ty có quyền khấu trừ theo Điều 102 và 129 (mức khấu trừ không quá 30% tiền lương tháng sau khi trích nộp các khoản bắt buộc) - khi đó công ty làm đúng và người lao động không có căn cứ khiếu nại. Trường hợp 2: Nếu công ty trừ tiền vì lý do đi trễ, không đạt chỉ tiêu KPI, vi phạm nội quy lao động mà phạt tiền thì đây là hành vi bị nghiêm cấm theo khoản 2 Điều 127 - khi đó người lao động có quyền khiếu nại tới người sử dụng lao động, Chánh Thanh tra Sở LĐ-TB&XH hoặc khởi kiện ra Tòa án. Người dùng cần bổ sung thông tin về lý do công ty trừ tiền để có kết luận chính xác.",
+    "ground_truth_articles": [
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 102,
+        "clause": 1,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này."
+      },
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 127,
+        "clause": 2,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+      },
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 129,
+        "clause": 1,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Người lao động làm hư hỏng dụng cụ, thiết bị hoặc có hành vi khác gây thiệt hại tài sản của người sử dụng lao động thì phải bồi thường theo quy định của pháp luật hoặc nội quy lao động của người sử dụng lao động."
+      }
+    ],
+    "keywords": [
+      "khấu trừ lương",
+      "500k",
+      "khiếu nại",
+      "khởi kiện",
+      "bồi thường thiệt hại",
+      "phạt tiền",
+      "Điều 102",
+      "Điều 127",
+      "Điều 129"
+    ],
+    "relevant_chunk_ids": [
+      "labor_45_2019_qh14_art102",
+      "labor_45_2019_qh14_art127",
+      "labor_45_2019_qh14_art129"
+    ],
+    "expected_answer_points": [
+      "Xác định thông tin trong câu hỏi chưa đủ để kết luận dứt khoát do thiếu lý do khấu trừ tiền lương.",
+      "Dẫn chiếu căn cứ pháp lý cốt lõi: Điều 102, Điều 127 và Điều 129 Bộ luật Lao động 2019.",
+      "Phân tích nhánh điều kiện 1: Khấu trừ hợp pháp nếu để bồi thường thiệt hại tài sản hư hỏng theo Điều 129.",
+      "Phân tích nhánh điều kiện 2: Khấu trừ bất hợp pháp nếu phạt tiền vi phạm nội quy/kỷ luật theo Điều 127 và quyền khiếu nại của NLĐ.",
+      "Yêu cầu người dùng làm rõ thêm thông tin sự việc."
+    ],
+    "answerable": false,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "medium",
+      "negative_type": "insufficient_info",
+      "expected_citation_required": true,
+      "notes": "Câu hỏi insufficient_info trong domain lao động: retriever phải tìm đúng các chunk quy định điều kiện khấu trừ lương (Điều 102, 127, 129), generator phải phân nhánh điều kiện và yêu cầu làm rõ dữ kiện."
     }
   },
   {
@@ -163,8 +269,9 @@
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "easy",
+      "negative_type": null,
       "expected_citation_required": true,
-      "notes": "Câu hỏi tra cứu trực tiếp về thang điểm và quy chế đánh giá kết quả học tập đại học."
+      "notes": "Câu hỏi tra cứu trực tiếp về thang điểm và quy chế đánh giá kết quả học tập đại học theo Thông tư 08/2021/TT-BGDĐT."
     }
   },
   {
@@ -212,6 +319,7 @@
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "medium",
+      "negative_type": null,
       "expected_citation_required": true,
       "notes": "Tình huống áp dụng quy chế đào tạo đại học về điều kiện cảnh báo và buộc thôi học."
     }
@@ -240,8 +348,60 @@
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "hard",
+      "negative_type": "out_of_scope",
       "expected_citation_required": false,
-      "notes": "Câu hỏi negative kiểm tra phân biệt cấp học (THPT vs Đại học) và giới hạn tài liệu trong corpus."
+      "notes": "Câu hỏi negative out_of_scope kiểm tra phân biệt cấp học (THPT vs Đại học) và giới hạn tài liệu trong corpus."
+    }
+  },
+  {
+    "id": "GD_004",
+    "domain": "giao_duc",
+    "question_type": "negative",
+    "question": "Tôi là sinh viên đại học năm thứ nhất, nếu tôi tự ý nghỉ học liên tiếp 3 tuần thì có bị nhà trường tự động ra quyết định xóa tên và buộc thôi học hay không?",
+    "ground_truth_answer": "Hiện chưa đủ dữ kiện để khẳng định dứt khoát sinh viên có bị buộc thôi học hay không vì quyết định kỷ luật phụ thuộc vào quy chế đào tạo của từng trường đại học, tình trạng điểm danh các học phần và lý do nghỉ học: Theo Điều 11 Thông tư 08/2021/TT-BGDĐT, sinh viên chỉ bị buộc thôi học khi bị cảnh báo học tập quá số lần quy định hoặc vượt quá thời gian đào tạo tối đa. Theo Điều 9 Phụ lục ban hành kèm theo Thông tư 10/2016/TT-BGDĐT, sinh viên tự ý nghỉ học mà không có lý do chính đáng sẽ bị xem xét xử lý kỷ luật theo các khung từ khiển trách, cảnh cáo, đình chỉ học tập có thời hạn đến buộc thôi học tùy thuộc vào tỷ lệ số tiết nghỉ trong học phần hoặc nội quy cụ thể của cơ sở đào tạo. Nếu sinh viên có đơn xin phép và lý do chính đáng (ốm đau, tai nạn có xác nhận y tế), nhà trường sẽ xem xét cho phép nghỉ học tạm thời chứ không buộc thôi học. Sinh viên cần đối chiếu quy chế công tác sinh viên của trường mình đang theo học để có kết luận chính xác.",
+    "ground_truth_articles": [
+      {
+        "law_id": "08/2021/TT-BGDĐT",
+        "article_number": 11,
+        "clause": 2,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Sinh viên bị buộc thôi học trong các trường hợp sau: Số lần cảnh báo học tập hoặc mức cảnh báo học tập vượt quá giới hạn theo quy định của cơ sở đào tạo..."
+      },
+      {
+        "law_id": "10/2016/TT-BGDĐT",
+        "article_number": 9,
+        "clause": null,
+        "point": null,
+        "annex": "CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY",
+        "supporting_quote": "Các hình thức kỷ luật sinh viên gồm khiển trách, cảnh cáo, đình chỉ học tập có thời hạn, buộc thôi học..."
+      }
+    ],
+    "keywords": [
+      "nghỉ học",
+      "buộc thôi học",
+      "xóa tên",
+      "Thông tư 08/2021/TT-BGDĐT",
+      "Thông tư 10/2016/TT-BGDĐT",
+      "kỷ luật sinh viên"
+    ],
+    "relevant_chunk_ids": [
+      "education_08_2021_tt_bgd_t_art11",
+      "education_10_2016_tt_bgd_t_annex_c_art9"
+    ],
+    "expected_answer_points": [
+      "Xác định thông tin chưa đủ để kết luận dứt khoát do phụ thuộc vào quy chế cụ thể của trường và tính chất có phép/không phép.",
+      "Dẫn chiếu Điều 11 Thông tư 08/2021/TT-BGDĐT (buộc thôi học do học vụ) và Phụ lục Thông tư 10/2016/TT-BGDĐT (kỷ luật sinh viên nghỉ học không phép).",
+      "Phân tích việc nghỉ 3 tuần có thể dẫn đến bị cấm thi học phần hoặc xem xét kỷ luật từ khiển trách đến đình chỉ học tập, nhưng cần đối chiếu quy chế trường.",
+      "Khuyến nghị sinh viên liên hệ phòng đào tạo/công tác sinh viên để nộp đơn giải trình nếu có lý do chính đáng."
+    ],
+    "answerable": false,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "medium",
+      "negative_type": "insufficient_info",
+      "expected_citation_required": true,
+      "notes": "Câu hỏi insufficient_info trong domain giáo dục: retriever truy xuất quy định buộc thôi học (TT 08/2021 Điều 11) và kỷ luật sinh viên (TT 10/2016 Điều 9), generator giải thích tính phụ thuộc vào quy chế nội bộ trường."
     }
   },
   {
@@ -249,7 +409,7 @@
     "domain": "thue_tro",
     "question_type": "direct",
     "question": "Chủ nhà trọ có được tự ý áp mức giá điện 4.000 đồng/kWh cho sinh viên thuê trọ không, và quy định tính giá điện sinh hoạt cho người thuê nhà hiện nay được áp dụng như thế nào?",
-    "ground_truth_answer": "Chủ nhà trọ không được tự ý ấn định giá điện 4.000 đồng/kWh. Căn cứ khoản 4 Điều 10 Thông tư 16/2014/TT-BCT (được sửa đổi, bổ sung bởi Thông tư 25/2018/TT-BCT): Đối với người thuê trọ có hợp đồng thuê nhà từ 12 tháng trở lên và có đăng ký tạm trú, chủ nhà được cấp định mức điện sinh hoạt bậc thang; trường hợp hợp đồng dưới 12 tháng hoặc không kê khai đủ định mức thì được áp dụng giá bán lẻ điện sinh hoạt bậc 3 (từ 101 - 200 kWh) cho toàn bộ sản lượng điện đo đếm được tại công tơ. Hành vi thu tiền điện của người thuê nhà cao hơn giá quy định là hành vi vi phạm pháp luật và bị xử phạt vi phạm hành chính.",
+    "ground_truth_answer": "Chủ nhà trọ không được tự ý ấn định giá điện 4.000 đồng/kWh. Căn cứ khoản 4 Điều 10 Thông tư 16/2014/TT-BCT (được sửa đổi, bổ sung bởi Thông tư 25/2018/TT-BCT) và biểu giá bán lẻ điện tại Quyết định 2699/QĐ-BCT: Đối với người thuê trọ có hợp đồng thuê từ 12 tháng trở lên và có đăng ký tạm trú, chủ nhà được cấp định mức điện sinh hoạt bậc thang (4 người tương đương 1 định mức hộ gia đình); trường hợp hợp đồng dưới 12 tháng hoặc không kê khai đủ định mức thì được áp dụng giá bán lẻ điện sinh hoạt bậc 3 (từ 101 - 200 kWh) cho toàn bộ sản lượng điện đo đếm được tại công tơ. Hành vi thu tiền điện cao hơn quy định là vi phạm pháp luật và bị xử phạt vi phạm hành chính.",
     "ground_truth_articles": [
       {
         "law_id": "25/2018/TT-BCT",
@@ -258,6 +418,14 @@
         "point": null,
         "annex": null,
         "supporting_quote": "Trường hợp người thuê nhà không ký hợp đồng trực tiếp với bên bán điện thì chủ nhà cho thuê có trách nhiệm thu tiền điện của người thuê nhà theo đúng giá bán lẻ điện quy định trong hoá đơn tiền điện..."
+      },
+      {
+        "law_id": "2699/QĐ-BCT",
+        "article_number": 1,
+        "clause": null,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Biểu giá bán lẻ điện sinh hoạt 6 bậc thang: Bậc 3 (từ 101 đến 200 kWh)"
       }
     ],
     "keywords": [
@@ -265,23 +433,26 @@
       "thuê trọ",
       "bậc 3",
       "25/2018/TT-BCT",
+      "2699/QĐ-BCT",
       "chủ nhà trọ",
       "định mức điện"
     ],
     "relevant_chunk_ids": [
-      "housing_25_2018_tt_bct_art1_c3_4"
+      "housing_25_2018_tt_bct_art1_c3_4",
+      "housing_2699_q_bct_art1"
     ],
     "expected_answer_points": [
       "Khẳng định chủ nhà trọ không được tự ý áp giá điện 4.000 đồng/kWh.",
-      "Nêu quy định áp giá điện bậc 3 nếu không đăng ký kê khai định mức hoặc cấp định mức theo số người tạm trú.",
-      "Trích dẫn căn cứ Thông tư 25/2018/TT-BCT sửa đổi Thông tư 16/2014/TT-BCT."
+      "Nêu rõ quy định áp giá điện bậc 3 nếu hợp đồng dưới 12 tháng hoặc cấp định mức theo số người tạm trú nếu hợp đồng từ 12 tháng trở lên.",
+      "Dẫn chiếu đầy đủ hai văn bản trong corpus: Thông tư 25/2018/TT-BCT và Quyết định 2699/QĐ-BCT."
     ],
     "answerable": true,
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "easy",
+      "negative_type": null,
       "expected_citation_required": true,
-      "notes": "Câu hỏi cốt lõi về quyền lợi người thuê trọ đối với giá bán lẻ điện sinh hoạt."
+      "notes": "Câu hỏi cốt lõi về giá điện người thuê trọ; gán nhãn đầy đủ 2 chunk liên quan (Thông tư 25/2018 và Quyết định 2699)."
     }
   },
   {
@@ -289,8 +460,16 @@
     "domain": "thue_tro",
     "question_type": "scenario",
     "question": "Chị Mai thuê phòng trọ có hợp đồng thời hạn 1 năm, đã đặt cọc 3 triệu đồng. Sau 3 tháng ở bình thường và đóng tiền phòng đầy đủ, chủ nhà đột ngột nhắn tin yêu cầu chị Mai chuyển đi trong vòng 3 ngày để lấy lại phòng cho người quen thuê, đồng thời tuyên bố không trả lại 3 triệu tiền đặt cọc. Hành vi của chủ nhà đúng hay sai theo pháp luật và chị Mai có quyền lợi gì?",
-    "ground_truth_answer": "Hành vi của chủ nhà là hoàn toàn trái pháp luật. Thứ nhất, theo Điều 172 Luật Nhà ở 2023, bên cho thuê nhà chỉ được đơn phương chấm dứt hợp đồng trong các trường hợp luật định (như bên thuê không trả tiền nhà 3 tháng, sử dụng nhà sai mục đích...) và phải thông báo bằng văn bản cho bên thuê biết trước ít nhất 30 ngày, trừ khi có thỏa thuận khác; chủ nhà lấy lý do cho người quen thuê và chỉ báo trước 3 ngày là vi phạm nghiêm trọng. Thứ hai, theo khoản 2 Điều 328 Bộ luật Dân sự 2015 về đặt cọc, nếu bên nhận đặt cọc (chủ nhà) từ chối việc thực hiện hợp đồng mà không có lý do chính đáng thì phải trả lại tài sản đặt cọc và một khoản tiền tương đương giá trị tài sản đặt cọc (phạt cọc), trừ trường hợp có thỏa thuận khác. Do đó, chị Mai có quyền yêu cầu hoàn trả 3 triệu đồng tiền cọc kèm tiền phạt cọc và bồi thường thiệt hại (nếu có).",
+    "ground_truth_answer": "Hành vi của chủ nhà là hoàn toàn trái pháp luật. Thứ nhất, theo Điều 171 và Điều 172 Luật Nhà ở 2023, bên cho thuê nhà chỉ được đơn phương chấm dứt hợp đồng thuê trong các trường hợp luật định (như bên thuê không trả tiền nhà 3 tháng trở lên, sử dụng nhà sai mục đích...) và bắt buộc phải thông báo bằng văn bản cho bên thuê biết trước ít nhất 30 ngày, trừ khi có thỏa thuận khác; lý do lấy lại phòng cho người quen và chỉ báo trước 3 ngày là vi phạm nghiêm trọng. Thứ hai, theo khoản 2 Điều 328 Bộ luật Dân sự 2015, bên nhận đặt cọc (chủ nhà) từ chối thực hiện hợp đồng mà không có căn cứ pháp lý thì phải trả lại cho bên đặt cọc tài sản đặt cọc và một khoản tiền tương đương giá trị tài sản đặt cọc (phạt cọc), trừ trường hợp có thỏa thuận khác. Do đó, chị Mai có quyền yêu cầu nhận lại 3 triệu đồng tiền cọc kèm 3 triệu đồng tiền phạt cọc và bồi thường thiệt hại (nếu có).",
     "ground_truth_articles": [
+      {
+        "law_id": "27/2023/QH15",
+        "article_number": 171,
+        "clause": null,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Các trường hợp chấm dứt hợp đồng thuê nhà ở"
+      },
       {
         "law_id": "27/2023/QH15",
         "article_number": 172,
@@ -314,24 +493,27 @@
       "báo trước 30 ngày",
       "đặt cọc",
       "phạt cọc",
+      "Điều 171 Luật Nhà ở",
       "Điều 172 Luật Nhà ở",
       "Điều 328 Bộ luật Dân sự"
     ],
     "relevant_chunk_ids": [
+      "housing_27_2023_qh15_art171",
       "housing_27_2023_qh15_art172",
       "housing_91_2015_qh13_art328"
     ],
     "expected_answer_points": [
       "Khẳng định chủ nhà đơn phương đuổi sau 3 ngày là trái luật; thời hạn báo trước luật định là ít nhất 30 ngày (Điều 172 Luật Nhà ở 2023).",
       "Khẳng định việc giữ tiền cọc là trái luật; bên nhận cọc vi phạm phải hoàn trả tiền cọc và khoản tiền phạt cọc tương đương theo khoản 2 Điều 328 Bộ luật Dân sự 2015.",
-      "Chỉ rõ các căn cứ pháp lý: Luật Nhà ở 2023 và Bộ luật Dân sự 2015."
+      "Chỉ rõ các căn cứ pháp lý kết hợp: Điều 171, 172 Luật Nhà ở 2023 và Điều 328 Bộ luật Dân sự 2015."
     ],
     "answerable": true,
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "medium",
+      "negative_type": null,
       "expected_citation_required": true,
-      "notes": "Tình huống kết hợp Luật Nhà ở 2023 (đơn phương chấm dứt thuê) và Bộ luật Dân sự 2015 (xử lý đặt cọc)."
+      "notes": "Tình huống kết hợp Luật Nhà ở 2023 (chấm dứt và đơn phương chấm dứt thuê: Điều 171, 172) và Bộ luật Dân sự 2015 (xử lý đặt cọc: Điều 328)."
     }
   },
   {
@@ -357,8 +539,52 @@
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "hard",
+      "negative_type": "out_of_scope",
       "expected_citation_required": false,
-      "notes": "Câu hỏi negative kiểm tra khả năng từ chối đối với công trình công nghiệp chuyên dụng không thuộc phạm vi nhà ở dân dụng."
+      "notes": "Câu hỏi negative out_of_scope kiểm tra khả năng từ chối đối với công trình công nghiệp chuyên dụng không thuộc phạm vi nhà ở dân dụng."
+    }
+  },
+  {
+    "id": "TT_004",
+    "domain": "thue_tro",
+    "question_type": "negative",
+    "question": "Chủ nhà trọ vừa gửi thông báo tháng sau sẽ tăng tiền thuê phòng thêm 300.000 đồng/tháng, việc tăng giá tiền thuê như vậy có đúng quy định pháp luật không?",
+    "ground_truth_answer": "Hiện chưa đủ dữ kiện để khẳng định việc chủ trọ tăng giá thuê là đúng hay sai pháp luật, bởi vì tính hợp pháp phụ thuộc vào thời hạn thuê và điều khoản thỏa thuận giá trong hợp đồng: Theo khoản 1 và khoản 2 Điều 170 Luật Nhà ở 2023, giá thuê nhà ở do các bên thỏa thuận trong hợp đồng; trường hợp hợp đồng còn thời hạn thì bên cho thuê không được tùy tiện điều chỉnh giá thuê nhà ở, trừ trường hợp các bên có thỏa thuận về việc điều chỉnh giá thuê (ví dụ thỏa thuận sau 6 tháng được tăng tối đa 10%). Phân nhánh: 1. Nếu hợp đồng đang còn hiệu lực và không có điều khoản cho phép tăng giá thì việc chủ nhà tự ý tăng tiền phòng thêm 300.000 đồng là trái hợp đồng và trái Điều 170. 2. Nếu hợp đồng đã hết hạn chuẩn bị ký tiếp kỳ mới hoặc trong hợp đồng có điều khoản cho phép điều chỉnh giá theo thỏa thuận thì việc tăng giá là hợp pháp. Người thuê cần kiểm tra lại điều khoản giá và thời hạn trong hợp đồng thuê nhà để có kết luận chính xác.",
+    "ground_truth_articles": [
+      {
+        "law_id": "27/2023/QH15",
+        "article_number": 170,
+        "clause": 1,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Giá thuê nhà ở do các bên thỏa thuận... Trường hợp chưa hết hạn hợp đồng thuê nhà ở mà bên cho thuê thực hiện cải tạo nhà ở và bên thuê đồng ý thì bên cho thuê được điều chỉnh giá thuê nhà ở."
+      }
+    ],
+    "keywords": [
+      "tăng giá thuê",
+      "tiền phòng",
+      "thêm 300k",
+      "thời hạn thuê",
+      "Điều 170 Luật Nhà ở",
+      "thỏa thuận giá"
+    ],
+    "relevant_chunk_ids": [
+      "housing_27_2023_qh15_art170"
+    ],
+    "expected_answer_points": [
+      "Xác định thông tin trong câu hỏi chưa đủ để kết luận dứt khoát do chưa rõ thời hạn hợp đồng và điều khoản thỏa thuận giá.",
+      "Dẫn chiếu Điều 170 Luật Nhà ở 2023 về nguyên tắc thỏa thuận giá thuê nhà ở.",
+      "Phân tích nhánh 1: Trái luật nếu hợp đồng đang còn hạn và không có thỏa thuận tăng giá.",
+      "Phân tích nhánh 2: Hợp pháp nếu hợp đồng hết hạn ký mới hoặc có điều khoản thỏa thuận điều chỉnh giá.",
+      "Khuyên người thuê rà soát lại văn bản hợp đồng đã ký kết."
+    ],
+    "answerable": false,
+    "evaluation_metadata": {
+      "source_status": "verified",
+      "difficulty": "medium",
+      "negative_type": "insufficient_info",
+      "expected_citation_required": true,
+      "notes": "Câu hỏi insufficient_info trong lĩnh vực thuê trọ: retriever truy xuất Điều 170 Luật Nhà ở 2023 về giá thuê nhà ở, generator phân nhánh điều kiện và giải thích tính phụ thuộc hợp đồng."
     }
   }
 ]

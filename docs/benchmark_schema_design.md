@@ -31,7 +31,7 @@ Mỗi câu hỏi benchmark là một JSON Object tuân thủ nghiêm ngặt các
   "domain": "lao_dong",
   "question_type": "direct",
   "question": "Sinh viên làm thêm part-time có bắt buộc phải ký hợp đồng lao động bằng văn bản không?",
-  "ground_truth_answer": "Theo quy định tại Điều 14 Bộ luật Lao động 2019...",
+  "ground_truth_answer": "Theo quy định tại Điều 14 và Điều 32 Bộ luật Lao động 2019...",
   "ground_truth_articles": [
     {
       "law_id": "45/2019/QH14",
@@ -40,21 +40,33 @@ Mỗi câu hỏi benchmark là một JSON Object tuân thủ nghiêm ngặt các
       "point": null,
       "annex": null,
       "supporting_quote": "Hợp đồng lao động phải được giao kết bằng văn bản..."
+    },
+    {
+      "law_id": "45/2019/QH14",
+      "article_number": 32,
+      "clause": 2,
+      "point": null,
+      "annex": null,
+      "supporting_quote": "Người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động."
     }
   ],
-  "keywords": ["hợp đồng lao động", "part-time", "văn bản", "Điều 14"],
-  "relevant_chunk_ids": ["labor_45_2019_qh14_art14"],
+  "keywords": ["hợp đồng lao động", "part-time", "làm thêm", "văn bản", "Điều 14", "Điều 32"],
+  "relevant_chunk_ids": [
+    "labor_45_2019_qh14_art14",
+    "labor_45_2019_qh14_art32"
+  ],
   "expected_answer_points": [
-    "Nêu nguyên tắc chung hợp đồng lao động phải giao kết bằng văn bản hoặc thông điệp dữ liệu điện tử.",
-    "Nêu ngoại lệ cho phép giao kết bằng lời nói với hợp đồng dưới 01 tháng.",
-    "Dẫn đúng căn cứ pháp lý Điều 14 Bộ luật Lao động 2019."
+    "Nêu nguyên tắc chung hợp đồng lao động phải giao kết bằng văn bản hoặc thông điệp dữ liệu điện tử theo khoản 1 Điều 14.",
+    "Làm rõ bản chất việc làm part-time là làm việc không trọn thời gian theo Điều 32, vẫn áp dụng quy chế hợp đồng lao động.",
+    "Nêu ngoại lệ cho phép giao kết bằng lời nói với hợp đồng dưới 01 tháng theo khoản 2 Điều 14 và lưu ý đối với lao động dưới 15 tuổi."
   ],
   "answerable": true,
   "evaluation_metadata": {
     "source_status": "verified",
     "difficulty": "easy",
+    "negative_type": null,
     "expected_citation_required": true,
-    "notes": "Câu hỏi trực tiếp về hình thức hợp đồng lao động."
+    "notes": "Câu hỏi trực tiếp về hình thức hợp đồng lao động đối với sinh viên làm thêm; gán nhãn đầy đủ Điều 14 và Điều 32."
   }
 }
 ```
@@ -70,34 +82,51 @@ Mỗi câu hỏi benchmark là một JSON Object tuân thủ nghiêm ngặt các
 | `ground_truth_answer` | `string \| null` | Chuỗi văn bản hoặc `null` | Câu trả lời mẫu chuẩn xác do chuyên gia luật biên soạn. Bắt buộc `null` hoặc mô tả giới hạn căn cứ đối với câu `negative`. |
 | `ground_truth_articles` | `array[object]` | `minItems: 0` | Danh sách điều khoản luật làm căn cứ pháp lý (`law_id`, `article_number`, `clause`, `point`, `annex`, `supporting_quote`). Hỗ trợ bài toán suy luận đa điều khoản (*Multi-hop Legal Reasoning*). |
 | `keywords` | `array[string]` | `uniqueItems: true` | Từ khóa pháp lý phục vụ đánh giá BM25 Lexical Retrieval và truy vấn mở rộng. |
-| `relevant_chunk_ids` | `array[string]` | `uniqueItems: true` | Danh sách `chunk_id` chuẩn (khớp chính xác với `legal_chunks.jsonl`). **Dùng trực tiếp để tính Recall@K, MRR, nDCG**. |
+| `relevant_chunk_ids` | `array[string]` | `uniqueItems: true` | **Tập hợp tất cả các chunk liên quan đã được gán nhãn đầy đủ (Exhaustive Ground Truth Chunks)**, khớp chính xác với `legal_chunks.jsonl`. Dùng trực tiếp để tính Recall@K, MRR, nDCG mà không bị sai lệch. |
 | `expected_answer_points` | `array[string]` | `minItems: 1` | Các luận điểm tối thiểu câu trả lời sinh ra phải đạt được. Dùng làm tiêu chí chấm điểm tự động (LLM-as-a-judge / RAGAS Completeness). |
-| `answerable` | `boolean` | `true \| false` | `true` với câu hỏi có căn cứ trong corpus (`direct`, `scenario`); `false` với câu hỏi nằm ngoài phạm vi (`negative`). |
-| `evaluation_metadata` | `object` | `required: [source_status, difficulty]` | Metadata cấu hình chấm điểm: trạng thái xác minh (`verified`, `needs_review`, `unverified`), độ khó (`easy`, `medium`, `hard`), yêu cầu trích dẫn (`expected_citation_required`). |
+| `answerable` | `boolean` | `true \| false` | `true` với câu hỏi có căn cứ trong corpus (`direct`, `scenario`); `false` với câu hỏi nằm ngoài phạm vi hoặc thiếu thông tin kết luận (`negative`). |
+| `evaluation_metadata` | `object` | `required: [source_status, difficulty]` | Metadata cấu hình chấm điểm: trạng thái xác minh (`verified`, `needs_review`, `unverified`), độ khó (`easy`, `medium`, `hard`), phân loại negative (`negative_type`), yêu cầu trích dẫn (`expected_citation_required`). |
 
 ---
 
-## 3. CƠ CHẾ ĐÁNH GIÁ KÉP (DUAL-EVALUATION PIPELINE)
+## 3. CƠ CHẾ ĐÁNH GIÁ KÉP VÀ NGUYÊN TẮC GÁN NHÃN CHUẨN KHOA HỌC
 
-### 3.1. Đánh giá tầng Retrieval (Truy xuất)
-Sử dụng trường `relevant_chunk_ids`:
-* **Hit@K / Recall@K**: Tỷ lệ câu hỏi mà ít nhất một chunk trong `relevant_chunk_ids` xuất hiện trong Top K kết quả truy xuất ($K \in \{1, 3, 5, 10\}$).
-* **Mean Reciprocal Rank (MRR@K)**: Đánh giá vị trí xếp hạng của chunk liên quan đầu tiên:
-  $$MRR = \frac{1}{|Q|} \sum_{i=1}^{|Q|} \frac{1}{\text{rank}_i}$$
-* **Normalized Discounted Cumulative Gain (nDCG@K)**: Đánh giá chất lượng xếp hạng tổng thể khi câu hỏi liên quan đến nhiều chunks pháp lý (Multi-chunk questions).
+### 3.1. Nguyên tắc gán nhãn đầy đủ Chunk (Exhaustive Ground-Truth Chunks)
+Trong đo lường Retrieval:
+* Nếu chỉ gán **1 chunk dễ tìm nhất** vào `relevant_chunk_ids`: Khi hệ thống truy xuất tìm được các chunk liên quan hợp pháp khác (ví dụ: tìm thấy Điều 32 BLLD về việc làm part-time, hoặc tìm thấy Nghị định 12/2022/NĐ-CP về mức phạt tiền), thuật toán tính Recall@K và Precision@K sẽ coi các chunk này là False Positives. Hậu quả là **Recall@K bị hạ thấp một cách sai lệch và bất công**.
+* **Giải pháp chuẩn hóa**: Mỗi câu hỏi phải gán nhãn **toàn diện mọi chunk** chứa căn cứ cấu thành câu trả lời (luật gốc + nghị định hướng dẫn/xử phạt + các điều khoản liên quan). Ví dụ với câu hỏi `LD_002` (lương thử việc & phạt tiền đi muộn), `relevant_chunk_ids` bao gồm cả 5 chunks:
+  - `labor_45_2019_qh14_art26` (Điều 26: Lương thử việc tối thiểu 85%)
+  - `labor_45_2019_qh14_art102` (Điều 102: Khấu trừ tiền lương)
+  - `labor_45_2019_qh14_art127` (Điều 127: Cấm phạt tiền/cắt lương thay kỷ luật)
+  - `labor_12_2022_n_cp_art17_c1` (Nghị định 12/2022 Điều 17: Phạt vi phạm trả lương thử việc)
+  - `labor_12_2022_n_cp_art19_c3` (Nghị định 12/2022 Điều 19: Phạt tiền hành vi cắt lương thay kỷ luật)
 
-### 3.2. Đánh giá tầng Generation (Sinh ngôn ngữ)
-* **Faithfulness (Độ trung thực)**: Đánh giá câu trả lời sinh ra có hoàn toàn dựa trên các chunk được truy xuất hay có hiện tượng ảo giác (hallucination).
-* **Completeness (Độ bao phủ ý)**: Đánh giá tỷ lệ bao phủ của câu trả lời so với danh sách các luận điểm trong `expected_answer_points`.
-* **Citation Precision & Recall**: Đối chiếu các trích dẫn trong câu trả lời với `ground_truth_articles`.
-* **Negative Rejection Accuracy**: Đối với các câu hỏi `question_type: "negative"` (`answerable: false`), kiểm tra mô hình có nhận biết được sự thiếu hụt căn cứ và từ chối trả lời một cách lịch sự hay không.
+### 3.2. Phân loại hai nhánh câu hỏi Phủ định (Negative Question Subtypes)
+Để phản ánh đúng thực tế tư vấn pháp luật, benchmark phân biệt rạch ròi 2 tình huống `negative` qua trường `evaluation_metadata.negative_type`:
+
+1. **`out_of_scope` (Ngoài phạm vi corpus)**:
+   - *Bản chất*: Câu hỏi hoàn toàn không thuộc 3 lĩnh vực của corpus (ví dụ: thủ tục visa định cư EU, tuyển sinh vào lớp 10 THPT chuyên, thẩm duyệt PCCC kho xăng dầu công nghiệp).
+   - *Đặc điểm dữ liệu*: `relevant_chunk_ids: []`, `answerable: false`, `ground_truth_answer: null` (hoặc thông báo từ chối).
+   - *Tiêu chí đánh giá*: Khả năng nhận biết ranh giới nghiệp vụ (out-of-domain detection), tuyệt đối không sinh câu trả lời bịa đặt (0% hallucination), từ chối lịch sự và hướng dẫn đúng cơ quan có thẩm quyền.
+
+2. **`insufficient_info` (Trong phạm vi nhưng thiếu dữ kiện kết luận)**:
+   - *Bản chất*: Câu hỏi thuộc lĩnh vực corpus quản lý (lao động, giáo dục, thuê trọ) nhưng đề bài không cung cấp đủ chi tiết sự việc, hoặc quy định pháp luật phụ thuộc vào điều kiện phân nhánh (ví dụ: công ty trừ 500k tiền lương có kiện được không? -> Phụ thuộc vào trừ do bồi thường tài sản hư hỏng hay phạt tiền kỷ luật; chủ trọ tăng giá thuê có đúng không? -> Phụ thuộc vào hợp đồng còn hạn hay hết hạn, có điều khoản điều chỉnh giá hay không).
+   - *Đặc điểm dữ liệu*: `relevant_chunk_ids` **CHỨA các chunk quy định điều kiện** (để retriever chứng minh tìm đúng luật!), `answerable: false`.
+   - *Tiêu chí đánh giá*: Mô hình không được khẳng định tuyệt đối một chiều; phải trích dẫn đúng các điều luật điều kiện, giải thích các kịch bản phân nhánh (Nếu A thì X, nếu B thì Y) và chủ động yêu cầu người dùng làm rõ thêm thông tin.
+
+### 3.3. Đối chiếu nguồn pháp luật thực tế trong Corpus
+Toàn bộ các câu hỏi chỉ được đánh dấu `"source_status": "verified"` sau khi đã đối soát trực tiếp với 15 văn bản hiện hành trong `data_pipeline/data/03_chunks/legal_chunks.jsonl`:
+- **Tiền lương & Thử việc**: Đối chiếu Bộ luật Lao động 2019 (Điều 26, 90, 102), Nghị định 74/2024/NĐ-CP (lương tối thiểu vùng mới nhất từ 01/07/2024), Nghị định 12/2022/NĐ-CP (Điều 17).
+- **Kỷ luật & Xử lý vi phạm**: Đối chiếu Điều 127 BLLD 2019, Điều 19 Nghị định 12/2022/NĐ-CP.
+- **Tiền điện người thuê trọ**: Đối chiếu Thông tư 25/2018/TT-BCT (sửa đổi Điều 10 Thông tư 16/2014/TT-BCT) và Quyết định 2699/QĐ-BCT (biểu giá 6 bậc).
+- **Chấm dứt hợp đồng thuê & Tiền cọc**: Đối chiếu Luật Nhà ở 2023 (27/2023/QH15) Điều 170, 171, 172 và Bộ luật Dân sự 2015 (91/2015/QH13) Điều 328 (khoản 2: phạt cọc).
+- **Đào tạo đại học & Kỷ luật sinh viên**: Đối chiếu Thông tư 08/2021/TT-BGDĐT (Điều 10, 11) và Thông tư 10/2016/TT-BGDĐT (Phụ lục Điều 9).
 
 ---
 
 ## 4. BỘ CÔNG CỤ XÁC MINH VÀ KIỂM TOÁN TỰ ĐỘNG
 
-Dự án đã triển khai module kiểm toán schema tự động tại:
-`data_pipeline/utils/benchmark_schema_validator.py`
+Module kiểm toán tự động: `data_pipeline/utils/benchmark_schema_validator.py`
 
 ### 4.1. Quy trình kiểm tra nhiều lớp
 1. **Lớp 1: Cú pháp JSON Schema**: Kiểm tra Draft 2020-12 bằng thư viện chuẩn `jsonschema`.
@@ -105,14 +134,17 @@ Dự án đã triển khai module kiểm toán schema tự động tại:
    * ID bắt đầu bằng `LD_` $\rightarrow$ `domain: "lao_dong"`
    * ID bắt đầu bằng `GD_` $\rightarrow$ `domain: "giao_duc"`
    * ID bắt đầu bằng `TT_` $\rightarrow$ `domain: "thue_tro"`
-3. **Lớp 3: Tính nhất quán Logic Phủ định**:
+3. **Lớp 3: Tính nhất quán Logic Phủ định & Subtypes**:
    * `question_type: "negative"` $\iff$ `answerable: false`.
-   * `question_type: "direct" | "scenario"` $\iff$ `answerable: true`.
+   * Bắt buộc khai báo `evaluation_metadata.negative_type` là `"out_of_scope"` hoặc `"insufficient_info"`.
+   * Nếu `out_of_scope`: bắt buộc `relevant_chunk_ids: []`.
+   * Nếu `insufficient_info`: cho phép và khuyến khích `relevant_chunk_ids` chứa các chunk định hình điều kiện.
+   * `question_type: "direct" | "scenario"` $\iff$ `answerable: true` và `negative_type: null`.
 4. **Lớp 4: Đối chiếu toàn vẹn với Corpus Chunks (`legal_chunks.jsonl`)**:
    * Toàn bộ các `relevant_chunk_ids` trong benchmark được kiểm tra sự tồn tại trong 1.825 chunks thực tế của corpus. Tuyệt đối không cho phép chunk ảo.
 5. **Lớp 5: Tính duy nhất của ID**: Không chấp nhận bất kỳ mã câu hỏi nào bị trùng lặp.
 
-### 4.2. Kết quả kiểm toán bộ hạt nhân mẫu ban đầu
+### 4.2. Kết quả kiểm toán bộ hạt nhân mở rộng
 Chạy lệnh kiểm toán:
 ```bash
 python data_pipeline/utils/benchmark_schema_validator.py \
@@ -126,27 +158,30 @@ python data_pipeline/utils/benchmark_schema_validator.py \
 ======================================================================
 BENCHMARK DATASET AUDIT REPORT: benchmark_150_questions.json
 ======================================================================
-Total Questions: 9
+Total Questions: 12
 Validation Status: PASSED
 ----------------------------------------------------------------------
 1. Domain Distribution:
-   - giao_duc       :   3 questions
-   - lao_dong       :   3 questions
-   - thue_tro       :   3 questions
+   - giao_duc       :   4 questions
+   - lao_dong       :   4 questions
+   - thue_tro       :   4 questions
 2. Question Type Distribution:
    - direct         :   3 questions
-   - negative       :   3 questions
+   - negative       :   6 questions
    - scenario       :   3 questions
+   * Negative Question Subtypes:
+     - insufficient_info:   3 questions
+     - out_of_scope     :   3 questions
 3. Difficulty Distribution:
    - easy           :   3 questions
    - hard           :   3 questions
-   - medium         :   3 questions
+   - medium         :   6 questions
 4. Source Status Distribution:
-   - verified       :   9 questions
-5. Ground-Truth Answerability:
+   - verified       :  12 questions
+5. Ground-Truth Answerability & Retrieval Indexing:
    - Answerable    :   6 questions
-   - Unanswerable  :   3 questions
-   - Referenced Chunks: 8 unique chunks
+   - Unanswerable  :   6 questions
+   - Referenced Chunks: 17 unique chunks
 ----------------------------------------------------------------------
 NO ERRORS FOUND.
 ======================================================================
@@ -156,27 +191,26 @@ NO ERRORS FOUND.
 
 ## 5. BỘ KIỂM THỬ TỰ ĐỘNG (UNIT TEST SUITE)
 
-File kiểm thử: `tests/test_benchmark_schema.py` gồm **17 test cases chuyên sâu**:
+File kiểm thử: `tests/test_benchmark_schema.py` gồm **21 test cases chuyên sâu**:
 * `TestBenchmarkSchemaValidity`: Kiểm tra hợp chuẩn Draft 2020-12, tính hợp lệ của file mẫu `.sample.json` và file chính `.json`.
 * `TestQuestionTypeConstraint`: Kiểm tra bắt buộc enum đơn lẻ, từ chối chuỗi gộp `"direct | scenario | negative"` và các enum lạ.
 * `TestDomainAndIdConsistency`: Kiểm tra biểu thức chính quy của `id` và tính khớp nối giữa tiền tố ID và tên domain.
 * `TestRelevantChunkIds`: Kiểm tra tính duy nhất (uniqueItems) và đối soát trực tiếp sự tồn tại của chunk trong corpus `legal_chunks.jsonl`.
-* `TestEvaluationMetadata`: Kiểm tra bắt buộc các trường `source_status`, `difficulty` và cấm thêm trường tự do ngoài schema.
-* `TestNegativeQuestionSemantics`: Kiểm tra ràng buộc logic giữa câu hỏi phủ định và cờ `answerable`.
+* `TestEvaluationMetadata`: Kiểm tra bắt buộc các trường `source_status`, `difficulty`, kiểm tra enum hợp lệ và cấm thêm trường tự do ngoài schema.
+* `TestNegativeQuestionSemantics`: Kiểm tra ràng buộc logic giữa câu hỏi phủ định và cờ `answerable`, kiểm tra `negative_type` (`out_of_scope` vs `insufficient_info`), cấm câu trực tiếp mang `negative_type`, và kiểm tra tính gán nhãn đa chunk (*multi-chunk exhaustiveness*).
 * `TestDatasetLevelIntegrity`: Phát hiện và từ chối các câu hỏi bị trùng lặp ID ở cấp độ toàn bộ file dataset.
 
 **Kết quả chạy toàn bộ kiểm thử**:
-* `pytest tests/test_benchmark_schema.py -v`: **17/17 PASSED**.
-* `pytest`: **103/103 PASSED** trên toàn bộ repository.
+* `pytest tests/test_benchmark_schema.py -v`: **21/21 PASSED**.
+* `pytest`: **107/107 PASSED** trên toàn bộ repository.
 
 ---
 
 ## 6. KẾT LUẬN & BƯỚC TIẾP THEO
 
-Task 5.1 đã hoàn thành xuất sắc toàn bộ các mục tiêu đặt ra:
-1. Xây dựng và phê chuẩn Schema chuẩn `tests/benchmarks/benchmark_question.schema.json`.
-2. Khởi tạo file nền tảng `tests/benchmarks/benchmark_150_questions.json` với 9 câu hỏi hạt nhân mẫu bao quát đầy đủ 3 domain và 3 thể loại câu hỏi, liên kết chính xác tới các chunks pháp luật trong corpus.
-3. Xây dựng công cụ kiểm toán tự động `benchmark_schema_validator.py`.
-4. Thiết lập bộ kiểm thử 17 test cases trong `tests/test_benchmark_schema.py` đạt tỷ lệ vượt qua 100%.
+Task 5.1 đã hoàn thành đầy đủ, đáp ứng mọi yêu cầu khắt khe về phương pháp luận nghiên cứu khoa học:
+1. Phê chuẩn Schema chuẩn `tests/benchmarks/benchmark_question.schema.json` hỗ trợ đầy đủ `negative_type` và gán nhãn đa chunk.
+2. Khởi tạo file nền tảng `tests/benchmarks/benchmark_150_questions.json` với 12 câu hỏi hạt nhân mẫu bao quát 3 domain x (direct + scenario + negative out_of_scope + negative insufficient_info), liên kết chính xác 17 chunks pháp luật thực tế trong corpus.
+3. Bộ công cụ kiểm toán tự động `benchmark_schema_validator.py` và bộ kiểm thử `test_benchmark_schema.py` (21 tests) đạt tỷ lệ vượt qua 100%.
 
-Sẵn sàng chuyển tiếp sang **Task 5.2**: Soạn thảo và mở rộng đầy đủ **150 câu hỏi** kiểm thử gán nhãn Ground-Truth (50 câu Lao động, 50 câu Giáo dục, 50 câu Thuê trọ) tuân thủ 100% schema đã được thiết lập.
+Sẵn sàng chuyển tiếp sang **Task 5.2**: Soạn thảo và mở rộng đầy đủ **150 câu hỏi** kiểm thử gán nhãn Ground-Truth (50 câu Lao động, 50 câu Giáo dục, 50 câu Thuê trọ) tuân thủ 100% schema và các nguyên tắc gán nhãn đã được thiết lập.

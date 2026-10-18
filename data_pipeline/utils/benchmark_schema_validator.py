@@ -97,29 +97,46 @@ def validate_single_question(
                 f"Prefix mismatch for {qid}: prefix '{prefix}' requires domain '{expected_domain}', got '{domain}'"
             )
 
-    # 3. Question type vs Answerability consistency
+    # 3. Question type vs Answerability & Negative type consistency
     q_type = question.get("question_type")
     answerable = question.get("answerable")
+    eval_meta = question.get("evaluation_metadata", {})
+    neg_type = eval_meta.get("negative_type") if isinstance(eval_meta, dict) else None
+
     if q_type == "negative":
         if answerable is not False:
             errors.append(
                 f"Consistency error for {qid}: question_type is 'negative' but answerable is {answerable} (must be False)"
             )
-        # For negative questions, relevant_chunk_ids should typically be empty
-        chunk_ids = question.get("relevant_chunk_ids", [])
-        if chunk_ids:
-            warnings.append(
-                f"Notice for negative question {qid}: relevant_chunk_ids is non-empty ({chunk_ids}). Verify if chunks are intentional distractors."
+        if neg_type not in ("out_of_scope", "insufficient_info"):
+            errors.append(
+                f"Negative type error for {qid}: negative questions must specify evaluation_metadata.negative_type as 'out_of_scope' or 'insufficient_info', got '{neg_type}'"
             )
+        elif neg_type == "out_of_scope":
+            chunk_ids = question.get("relevant_chunk_ids", [])
+            if chunk_ids:
+                errors.append(
+                    f"Out-of-scope error for {qid}: out_of_scope question must have empty relevant_chunk_ids [], got {chunk_ids}"
+                )
+        elif neg_type == "insufficient_info":
+            chunk_ids = question.get("relevant_chunk_ids", [])
+            if not chunk_ids:
+                warnings.append(
+                    f"Notice for {qid}: insufficient_info question has empty relevant_chunk_ids. Ground-truth chunks for retrieval evaluation should be labeled."
+                )
     elif q_type in ("direct", "scenario"):
         if answerable is not True:
             errors.append(
                 f"Consistency error for {qid}: question_type is '{q_type}' but answerable is {answerable} (must be True)"
             )
+        if neg_type is not None:
+            errors.append(
+                f"Type error for {qid}: {q_type} question must not specify negative_type (got '{neg_type}')"
+            )
         chunk_ids = question.get("relevant_chunk_ids", [])
         if not chunk_ids:
             warnings.append(
-                f"Warning for {qid}: relevant_chunk_ids is empty for answerable {q_type} question. Needs chunk ground-truth labeling."
+                f"Warning for {qid}: relevant_chunk_ids is empty for answerable {q_type} question. Needs exhaustive chunk ground-truth labeling."
             )
 
     # 4. Check relevant_chunk_ids existence against legal corpus
@@ -184,6 +201,7 @@ def validate_benchmark_dataset(
     type_counts: Dict[str, int] = {}
     difficulty_counts: Dict[str, int] = {}
     status_counts: Dict[str, int] = {}
+    negative_type_counts: Dict[str, int] = {}
     answerable_counts: Dict[str, int] = {"answerable": 0, "unanswerable": 0}
 
     all_errors: List[str] = []
@@ -224,6 +242,10 @@ def validate_benchmark_dataset(
         status = eval_meta.get("source_status", "missing") if isinstance(eval_meta, dict) else "missing"
         status_counts[status] = status_counts.get(status, 0) + 1
 
+        if qtype == "negative":
+            ntype = eval_meta.get("negative_type", "unspecified") if isinstance(eval_meta, dict) else "unspecified"
+            negative_type_counts[ntype] = negative_type_counts.get(ntype, 0) + 1
+
         if question.get("answerable") is True:
             answerable_counts["answerable"] += 1
         elif question.get("answerable") is False:
@@ -240,6 +262,7 @@ def validate_benchmark_dataset(
         "duplicate_ids": duplicate_ids,
         "domain_counts": domain_counts,
         "type_counts": type_counts,
+        "negative_type_counts": negative_type_counts,
         "difficulty_counts": difficulty_counts,
         "status_counts": status_counts,
         "answerable_counts": answerable_counts,
@@ -269,6 +292,12 @@ def format_summary_report(results: Dict[str, Any], file_path: Path) -> str:
     for qt, cnt in sorted(results.get("type_counts", {}).items()):
         lines.append(f"   - {qt:<15}: {cnt:>3} questions")
 
+    neg_counts = results.get("negative_type_counts", {})
+    if neg_counts:
+        lines.append("   * Negative Question Subtypes:")
+        for nt, cnt in sorted(neg_counts.items()):
+            lines.append(f"     - {nt:<13}: {cnt:>3} questions")
+
     lines.append("3. Difficulty Distribution:")
     for diff, cnt in sorted(results.get("difficulty_counts", {}).items()):
         lines.append(f"   - {diff:<15}: {cnt:>3} questions")
@@ -277,7 +306,7 @@ def format_summary_report(results: Dict[str, Any], file_path: Path) -> str:
     for st, cnt in sorted(results.get("status_counts", {}).items()):
         lines.append(f"   - {st:<15}: {cnt:>3} questions")
 
-    lines.append("5. Ground-Truth Answerability:")
+    lines.append("5. Ground-Truth Answerability & Retrieval Indexing:")
     lines.append(f"   - Answerable    : {results.get('answerable_counts', {}).get('answerable', 0):>3} questions")
     lines.append(f"   - Unanswerable  : {results.get('answerable_counts', {}).get('unanswerable', 0):>3} questions")
     lines.append(f"   - Referenced Chunks: {results.get('total_unique_chunks_referenced', 0)} unique chunks")

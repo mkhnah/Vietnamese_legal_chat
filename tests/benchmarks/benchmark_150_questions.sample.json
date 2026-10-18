@@ -4,7 +4,7 @@
     "domain": "lao_dong",
     "question_type": "direct",
     "question": "Sinh viên làm thêm part-time có bắt buộc phải ký hợp đồng lao động bằng văn bản không?",
-    "ground_truth_answer": "Cần xác định hình thức giao kết theo Điều 14 Bộ luật Lao động 2019 và đối chiếu các ngoại lệ áp dụng. Khi hoàn thiện benchmark, câu trả lời chuẩn phải được kiểm tra trực tiếp với văn bản pháp luật trong corpus; không suy diễn chỉ từ câu hỏi.",
+    "ground_truth_answer": "Theo Điều 14 và Điều 32 Bộ luật Lao động 2019, người lao động làm việc không trọn thời gian (part-time) thỏa thuận với người sử dụng lao động khi giao kết hợp đồng lao động. Nguyên tắc chung hợp đồng lao động phải được giao kết bằng văn bản hoặc thông điệp dữ liệu điện tử (khoản 1 Điều 14). Trường hợp hợp đồng có thời hạn dưới 01 tháng thì hai bên có thể giao kết bằng lời nói (khoản 2 Điều 14), trừ trường hợp người chưa đủ 15 tuổi làm việc bắt buộc phải ký bằng văn bản cùng người đại diện theo pháp luật (điểm a khoản 1 Điều 145).",
     "ground_truth_articles": [
       {
         "law_id": "45/2019/QH14",
@@ -12,7 +12,23 @@
         "clause": 1,
         "point": null,
         "annex": null,
-        "supporting_quote": null
+        "supporting_quote": "Hợp đồng lao động phải được giao kết bằng văn bản và được làm thành 02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường hợp quy định tại khoản 2 Điều này."
+      },
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 14,
+        "clause": 2,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng..."
+      },
+      {
+        "law_id": "45/2019/QH14",
+        "article_number": 32,
+        "clause": 2,
+        "point": null,
+        "annex": null,
+        "supporting_quote": "Người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động."
       }
     ],
     "keywords": [
@@ -20,22 +36,25 @@
       "part-time",
       "làm thêm",
       "văn bản",
-      "Điều 14"
+      "Điều 14",
+      "Điều 32"
     ],
     "relevant_chunk_ids": [
-      "labor_45_2019_qh14_art14"
+      "labor_45_2019_qh14_art14",
+      "labor_45_2019_qh14_art32"
     ],
     "expected_answer_points": [
-      "Nêu quy định về hình thức giao kết hợp đồng lao động",
-      "Xác định ngoại lệ nếu có và điều kiện áp dụng",
-      "Dẫn đúng căn cứ pháp lý"
+      "Nêu nguyên tắc chung hợp đồng lao động phải giao kết bằng văn bản hoặc thông điệp dữ liệu điện tử (khoản 1 Điều 14).",
+      "Nêu rõ làm việc part-time là làm việc không trọn thời gian theo Điều 32, vẫn áp dụng đầy đủ quy định về hình thức hợp đồng.",
+      "Nêu ngoại lệ cho phép giao kết bằng lời nói đối với hợp đồng thời hạn dưới 01 tháng (khoản 2 Điều 14) và ngoại lệ đặc biệt với người dưới 15 tuổi."
     ],
     "answerable": true,
     "evaluation_metadata": {
       "source_status": "verified",
       "difficulty": "easy",
+      "negative_type": null,
       "expected_citation_required": true,
-      "notes": "Câu hỏi mẫu đạt chuẩn schema đã gán relevant_chunk_id chính xác vào Điều 14 BLLD 2019."
+      "notes": "Mẫu câu hỏi chuẩn gán nhãn đầy đủ các chunk liên quan (exhaustive chunks: Điều 14 và Điều 32) nhằm phục vụ tính toán Recall@K chính xác."
     }
   }
 ]

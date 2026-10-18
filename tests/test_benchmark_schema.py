@@ -247,6 +247,8 @@ class TestNegativeQuestionSemantics:
         q = copy.deepcopy(valid_question_template)
         q["question_type"] = "negative"
         q["answerable"] = True  # Conflict!
+        q["evaluation_metadata"]["negative_type"] = "out_of_scope"
+        q["relevant_chunk_ids"] = []
         is_valid, errors, _ = validate_single_question(q, validator)
         assert not is_valid
         assert any("question_type is 'negative' but answerable is True" in err for err in errors)
@@ -259,6 +261,53 @@ class TestNegativeQuestionSemantics:
         is_valid, errors, _ = validate_single_question(q, validator)
         assert not is_valid
         assert any("question_type is 'direct' but answerable is False" in err for err in errors)
+
+    def test_negative_subtypes_out_of_scope(self, schema_and_validator, valid_question_template):
+        _, validator = schema_and_validator
+        q = copy.deepcopy(valid_question_template)
+        q["question_type"] = "negative"
+        q["answerable"] = False
+        q["evaluation_metadata"]["negative_type"] = "out_of_scope"
+        q["relevant_chunk_ids"] = []
+        is_valid, errors, _ = validate_single_question(q, validator)
+        assert is_valid
+
+        # out_of_scope with non-empty chunks should fail
+        q_bad = copy.deepcopy(q)
+        q_bad["relevant_chunk_ids"] = ["labor_45_2019_qh14_art14"]
+        is_valid_bad, errors_bad, _ = validate_single_question(q_bad, validator)
+        assert not is_valid_bad
+        assert any("Out-of-scope error" in err for err in errors_bad)
+
+    def test_negative_subtypes_insufficient_info(self, schema_and_validator, valid_question_template, known_chunks):
+        _, validator = schema_and_validator
+        q = copy.deepcopy(valid_question_template)
+        q["question_type"] = "negative"
+        q["answerable"] = False
+        q["evaluation_metadata"]["negative_type"] = "insufficient_info"
+        q["relevant_chunk_ids"] = ["labor_45_2019_qh14_art102", "labor_45_2019_qh14_art127"]
+        is_valid, errors, _ = validate_single_question(q, validator, known_chunk_ids=known_chunks)
+        assert is_valid
+
+    def test_direct_question_forbids_negative_type(self, schema_and_validator, valid_question_template):
+        _, validator = schema_and_validator
+        q = copy.deepcopy(valid_question_template)
+        q["question_type"] = "direct"
+        q["evaluation_metadata"]["negative_type"] = "out_of_scope"
+        is_valid, errors, _ = validate_single_question(q, validator)
+        assert not is_valid
+        assert any("must not specify negative_type" in err for err in errors)
+
+    def test_multi_chunk_exhaustiveness_for_complex_questions(self, known_chunks):
+        with open(DEFAULT_BENCHMARK_PATH, "r", encoding="utf-8") as f:
+            questions = {q["id"]: q for q in json.load(f)}
+
+        # LD_001 has multiple chunks (Art 14 & Art 32)
+        assert len(questions["LD_001"]["relevant_chunk_ids"]) >= 2
+        # LD_002 has multiple chunks (Art 26, 102, 127 + Decree 12 Art 17, 19)
+        assert len(questions["LD_002"]["relevant_chunk_ids"]) >= 4
+        # TT_002 has multiple chunks (Housing Law Art 171, 172 + Civil Code Art 328)
+        assert len(questions["TT_002"]["relevant_chunk_ids"]) >= 3
 
 
 class TestDatasetLevelIntegrity:

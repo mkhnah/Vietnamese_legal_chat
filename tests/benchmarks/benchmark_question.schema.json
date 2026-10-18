@@ -115,7 +115,7 @@
         "type": "string"
       },
       "uniqueItems": true,
-      "description": "Chunk chuẩn có liên quan, dùng cho Recall@K, Precision@K, MRR và nDCG. Có thể rỗng nếu chưa gán nhãn."
+      "description": "Tập hợp tất cả các chunk liên quan đã được gán nhãn đầy đủ (exhaustive ground-truth chunks), dùng cho Recall@K, Precision@K, MRR và nDCG. Cần bao gồm toàn bộ chunk chứa căn cứ pháp lý để tránh làm sai lệch Recall@K."
     },
     "expected_answer_points": {
       "type": "array",
@@ -151,6 +151,18 @@
             "medium",
             "hard"
           ]
+        },
+        "negative_type": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "out_of_scope",
+            "insufficient_info",
+            null
+          ],
+          "description": "Phân loại câu hỏi negative: 'out_of_scope' (hoàn toàn ngoài phạm vi corpus) hoặc 'insufficient_info' (trong phạm vi nhưng thiếu dữ kiện/căn cứ để kết luận dứt khoát)."
         },
         "expected_citation_required": {
           "type": "boolean"
