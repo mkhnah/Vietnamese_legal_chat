@@ -99,12 +99,12 @@ class TestBenchmarkSchemaValidity:
             chunks_path=DEFAULT_CHUNKS_PATH,
         )
         assert res["success"] is True, f"Benchmark dataset validation failed: {res.get('errors')}"
-        assert res["total_questions"] >= 9
+        assert res["total_questions"] == 150
         assert len(res["duplicate_ids"]) == 0
-        # Check all 3 domains are present
-        assert set(res["domain_counts"].keys()) == {"lao_dong", "giao_duc", "thue_tro"}
-        # Check all 3 question types are present
-        assert set(res["type_counts"].keys()) == {"direct", "scenario", "negative"}
+        # Check all 3 domains have exactly 50 questions
+        assert res["domain_counts"] == {"lao_dong": 50, "giao_duc": 50, "thue_tro": 50}
+        # Check all 3 question types match the 60/60/30 distribution
+        assert res["type_counts"] == {"direct": 60, "scenario": 60, "negative": 30}
 
 
 class TestQuestionTypeConstraint:
@@ -302,12 +302,14 @@ class TestNegativeQuestionSemantics:
         with open(DEFAULT_BENCHMARK_PATH, "r", encoding="utf-8") as f:
             questions = {q["id"]: q for q in json.load(f)}
 
-        # LD_001 has multiple chunks (Art 14 & Art 32)
-        assert len(questions["LD_001"]["relevant_chunk_ids"]) >= 2
-        # LD_002 has multiple chunks (Art 26, 102, 127 + Decree 12 Art 17, 19)
-        assert len(questions["LD_002"]["relevant_chunk_ids"]) >= 4
-        # TT_002 has multiple chunks (Housing Law Art 171, 172 + Civil Code Art 328)
-        assert len(questions["TT_002"]["relevant_chunk_ids"]) >= 3
+        # Direct questions requiring multiple articles (e.g., LD_002 has Art 24, 25, 26)
+        assert len(questions["LD_002"]["relevant_chunk_ids"]) >= 3
+        # LD_021 is a multi-step labor scenario (Art 24, 26, Decree 12 Art 17, Decree 74 Art 3)
+        assert len(questions["LD_021"]["relevant_chunk_ids"]) >= 4
+        # TT_021 is a multi-step housing scenario (Housing Law Art 172, Civil Code Art 328, 418)
+        assert len(questions["TT_021"]["relevant_chunk_ids"]) >= 3
+        # GD_022 is an education scenario (Education Law Art 85, Circular 10 Arts 14, 15)
+        assert len(questions["GD_022"]["relevant_chunk_ids"]) >= 3
 
 
 class TestDatasetLevelIntegrity:

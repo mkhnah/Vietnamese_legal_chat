@@ -522,14 +522,34 @@ legal_chatbot_nckh/
   - `docs/benchmark_schema_design.md`
 * **Tiêu chí hoàn thành**: 100% test cases kiểm thử schema và tính toàn vẹn dữ liệu vượt qua, sẵn sàng cho Task 5.2.
 
-### Task 5.2: Soạn thảo 150 câu hỏi kiểm thử gán nhãn Ground-Truth
-* **Nhiệm vụ**: Xây dựng bộ test set chất lượng cao, bao quát cả 3 lĩnh vực (mỗi lĩnh vực 50 câu).
-* **Chi tiết kỹ thuật**:
-  - **Lao động (50 câu)**: 20 câu tra cứu trực tiếp, 20 câu tình huống thực tế (lương thử việc, trừ tiền đi trễ, sa thải trái luật), 10 câu bẫy/ngoài phạm vi.
-  - **Giáo dục (50 câu)**: 20 câu quy chế tín chỉ/điểm rèn luyện, 20 câu tình huống (bị buộc thôi học, bảo lưu điểm, nợ học phí, xét học bổng), 10 câu bẫy/ngoài phạm vi.
-  - **Thuê trọ (50 câu)**: 20 câu tra cứu giá điện/tiền cọc, 20 câu tình huống (chủ nhà đuổi đột ngột, tự ý tăng giá điện, không trả tiền cọc), 10 câu bẫy/ngoài phạm vi.
-* **Output**: `tests/benchmarks/benchmark_150_questions.json` hoàn chỉnh.
-* **Tiêu chí hoàn thành**: 150 câu hỏi có đáp án và căn cứ pháp lý được kiểm chứng chính xác 100%.
+### Task 5.2: Soạn thảo 150 câu hỏi kiểm thử gán nhãn Ground-Truth [x] (ĐÃ HOÀN THÀNH)
+* **Nhiệm vụ**: Xây dựng bộ test set chất lượng cao, bao quát cả 3 lĩnh vực (mỗi lĩnh vực đúng 50 câu; tổng cộng đúng 150 câu).
+* **Chi tiết kỹ thuật & Ma trận phân bổ**:
+  - **Lao động (50 câu - LD_001 -> LD_050)**:
+    + 20 câu tra cứu trực tiếp (`LD_001` - `LD_020`): Hình thức hợp đồng, thử việc, kỳ hạn lương, khấu trừ, nghỉ phép, đơn phương chấm dứt, kỷ luật lao động, mức lương tối thiểu Vùng (Nghị định 74/2024/NĐ-CP).
+    + 20 câu tình huống thực tế (`LD_021` - `LD_040`): Trả lương thử việc dưới 85%, trừ lương đi trễ, sa thải không lập biên bản, nợ lương khi nghỉ việc, bồi thường chi phí đào tạo, đơn phương chấm dứt không báo trước.
+    + 10 câu negative (`LD_041` - `LD_050`): Ngoài phạm vi (Luật lao động Nhật Bản, Pháp luật EU, bảo hiểm xã hội tự nguyện ngoài corpus) và Thiếu dữ kiện (không rõ loại hợp đồng, chưa đủ căn cứ quy kết trách nhiệm).
+  - **Giáo dục (50 câu - GD_001 -> GD_050)**:
+    + 20 câu tra cứu trực tiếp (`GD_001` - `GD_020`): Quy chế đào tạo đại học (Thông tư 08/2021/TT-BGDĐT), đánh giá rèn luyện (Thông tư 10/2016/TT-BGDĐT), miễn giảm học phí (Nghị định 81/2021/NĐ-CP), quyền/nghĩa vụ người học (Luật Giáo dục 2019).
+    + 20 câu tình huống thực tế (`GD_021` - `GD_040`): Cảnh báo học tập mức 2, bảo lưu kết quả điều trị bệnh, nợ học phí bị cấm thi, khiếu nại điểm rèn luyện, chuyển trường/chuyển ngành đào tạo.
+    + 10 câu negative (`GD_041` - `GD_050`): Ngoài phạm vi (học bổng Fulbright/Erasmus Mundus, quy chế trường chuyên THPT, chứng chỉ tiếng Anh IELTS quốc tế) và Thiếu dữ kiện (chưa biết khung điểm rèn luyện cấp khoa, thiếu quy chế nội bộ trường).
+  - **Thuê trọ (50 câu - TT_001 -> TT_050)**:
+    + 20 câu tra cứu trực tiếp (`TT_001` - `TT_020`): Hợp đồng thuê nhà ở theo Luật Nhà ở 2023, đặt cọc theo Điều 328 BLDS 2015, đơn phương chấm dứt và thời hạn báo trước 30 ngày (Điều 172 Luật Nhà ở), biểu giá bán lẻ điện sinh hoạt cho người thuê nhà (Thông tư 25/2018/TT-BCT & Quyết định 2699/QĐ-BCT bậc 3 là 2.271 đ/kWh).
+    + 20 câu tình huống thực tế (`TT_021` - `TT_040`): Chủ nhà đuổi đột ngột không báo trước 30 ngày, tự ý thu tiền điện 4.000 đ/kWh, giữ tiền cọc vô lý, tự ý tăng giá thuê giữa chừng, cắt điện nước gây áp lực, người thuê trả phòng trước hạn.
+    + 10 câu negative (`TT_041` - `TT_050`): Ngoài phạm vi (quy chuẩn PCCC kho xăng dầu, thuế GTGT hộ kinh doanh cá thể, cấp phép xây dựng nhà ở xã hội) và Thiếu dữ kiện (hợp đồng miệng không thỏa thuận thời hạn, bên làm hư hỏng thiết bị không có biên bản bàn giao).
+* **Quy chuẩn chất lượng & Kiểm chứng**:
+  - 100% (150/150) câu hỏi được thẩm định nguồn trực tiếp từ 15 văn bản pháp luật chuẩn và 80 chunks thực tế trong `legal_chunks.jsonl`.
+  - Toàn bộ `relevant_chunk_ids` tồn tại thực tế trong corpus, zero fake ID.
+  - Phân tách chặt chẽ `negative_type`: 15 câu `out_of_scope` (relevant_chunk_ids = []) và 15 câu `insufficient_info` (có trỏ chunks liên quan một phần nhưng không đủ kết luận).
+  - Kiểm tra trùng lặp Jaccard & n-gram: 0 câu trùng lặp chính xác, 0 câu cận trùng lặp (near-duplicates).
+  - 100% tuân thủ JSON Schema Draft 2020-12 (21/21 pytest test cases pass).
+* **Output**:
+  - `tests/benchmarks/benchmark_150_questions.json` (150 câu chuẩn, UTF-8, cấu trúc JSON Array).
+  - `tests/benchmarks/generate_benchmark_150.py` (Script tổng hợp & thẩm định tự động).
+  - `tests/benchmarks/data_labor.py` (Module 50 câu Lao động).
+  - `tests/benchmarks/data_education.py` (Module 50 câu Giáo dục).
+  - `tests/benchmarks/data_housing.py` (Module 50 câu Thuê trọ).
+* **Tiêu chí hoàn thành**: 150 câu hỏi có đáp án, căn cứ pháp lý và chunk ID được kiểm chứng chính xác 100%, vượt qua toàn bộ test suite. (Đã hoàn thành)
 
 ### Task 5.3: Viết script sinh tập dữ liệu huấn luyện SFT (`create_sft_dataset.py`)
 * **Nhiệm vụ**: Tự động sinh tập dữ liệu SFT chất lượng cao phục vụ Fine-tuning SLM theo phong cách tư vấn chuẩn luật sư.
