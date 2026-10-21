@@ -15,168 +15,188 @@ EDUCATION_QUESTIONS = [
         "id": "GD_001",
         "domain": "giao_duc",
         "question_type": "direct",
-        "question": "Theo quy chế đào tạo đại học hiện hành, kết quả học tập của sinh viên được đánh giá theo những thang điểm nào và cách quy đổi thang điểm chữ sang thang điểm 4 ra sao?",
-        "ground_truth_answer": "Theo Điều 10 Thông tư 08/2021/TT-BGDĐT ban hành Quy chế đào tạo trình độ đại học: Điểm học phần được tính từ tổng các điểm thành phần nhân với trọng số tương ứng, làm tròn đến một chữ số thập phân và xếp loại điểm chữ: A, B, C, D là các điểm đạt; F là điểm không đạt. Để tính điểm trung bình, các điểm chữ được quy đổi sang thang điểm 4 như sau: A tương ứng với 4,0; B tương ứng với 3,0; C tương ứng với 2,0; D tương ứng với 1,0; F tương ứng với 0. Cơ sở đào tạo có thể sử dụng thêm các điểm chữ kèm dấu cộng hoặc trừ (A+, B+, C+, D+...) để phân loại chi tiết hơn theo quy chế của trường.",
+        "question": "Theo khoản 2 Điều 5 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, sinh viên được bảo đảm những quyền gì về đối xử và thông tin học tập, rèn luyện?",
+        "ground_truth_answer": "Sinh viên được tôn trọng và đối xử bình đẳng; được cung cấp đầy đủ thông tin cá nhân về học tập, rèn luyện; được phổ biến nội quy, quy chế đào tạo, rèn luyện và các chế độ, chính sách của Nhà nước liên quan đến sinh viên.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 5,
                 "clause": 2,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Điểm học phần được tính từ tổng các điểm thành phần nhân với trọng số tương ứng, được làm tròn đến một chữ số thập phân và xếp loại điểm chữ như dưới đây, trừ các trường hợp quy định tại khoản 3 Điều này. a) Loại đạt: A, B, C, D; b) Loại không đạt: F."
-            },
-            {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
-                "clause": 4,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Để tính điểm trung bình, điểm chữ của học phần được quy đổi sang điểm số như dưới đây, trừ trường hợp quy định tại khoản 5 Điều này: A quy đổi thành 4; B quy đổi thành 3; C quy đổi thành 2; D quy đổi thành 1; F quy đổi thành 0."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Được tôn trọng và đối xử bình đẳng; được cung cấp đầy đủ thông tin cá nhân về việc học tập, rèn luyện theo quy định của cơ sở giáo dục đại học; được phổ biến nội quy, quy chế về đào tạo, rèn luyện và các chế độ, chính sách của Nhà nước có liên quan đến sinh viên."
             }
         ],
-        "keywords": ["thang điểm đào tạo đại học", "thang điểm 4", "thang điểm chữ A B C D F", "quy đổi điểm", "Điều 10 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art10"],
+        "keywords": [
+            "quyền sinh viên",
+            "thông tin học tập",
+            "bình đẳng"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art5_c1_2"
+        ],
         "expected_answer_points": [
-            "Đánh giá theo điểm học phần từ các điểm thành phần nhân trọng số, xếp loại điểm chữ A, B, C, D (đạt) và F (không đạt).",
-            "Quy đổi sang thang điểm 4: A=4, B=3, C=2, D=1, F=0.",
-            "Căn cứ Điều 10 Thông tư 08/2021/TT-BGDĐT."
+            "Tôn trọng, đối xử bình đẳng.",
+            "Đầy đủ thông tin cá nhân về học tập/rèn luyện.",
+            "Phổ biến nội quy, quy chế và chính sách liên quan."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Hỏi trực tiếp về thang điểm và quy đổi điểm chữ sang thang điểm 4 theo Thông tư 08/2021/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Corpus Điều 10 Thông tư 08 thiếu khoản quy đổi; thay bằng quyền được thông tin có nguồn đầy đủ. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_002",
         "domain": "giao_duc",
         "question_type": "direct",
-        "question": "Tiêu chuẩn xếp loại học lực của sinh viên theo điểm trung bình tích lũy thang điểm 4 từ loại Xuất sắc đến Kém được quy định như thế nào?",
-        "ground_truth_answer": "Theo khoản 5 Điều 10 Thông tư 08/2021/TT-BGDĐT, sinh viên được xếp loại học lực theo điểm trung bình tích lũy thang điểm 4 như sau: 1) Xuất sắc: Điểm trung bình tích lũy từ 3,60 đến 4,00; 2) Giỏi: Điểm trung bình tích lũy từ 3,20 đến 3,59; 3) Khá: Điểm trung bình tích lũy từ 2,50 đến 3,19; 4) Trung bình: Điểm trung bình tích lũy từ 2,00 đến 2,49; 5) Yếu: Điểm trung bình tích lũy từ 1,00 đến 1,99; 6) Kém: Điểm trung bình tích lũy dưới 1,00.",
+        "question": "Theo điểm a khoản 2 Điều 7 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, danh hiệu cá nhân của sinh viên được ghi nhận, lưu trữ ở đâu?",
+        "ground_truth_answer": "Danh hiệu cá nhân được lưu vào hồ sơ quản lý sinh viên. Đây là việc ghi nhận danh hiệu khen thưởng, không phải bảng phân loại học lực theo GPA.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
-                "clause": 5,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Sinh viên được xếp loại học lực theo điểm trung bình tích lũy như sau: a) Loại Xuất sắc: Điểm trung bình tích lũy từ 3,6 đến 4,0; b) Loại Giỏi: Điểm trung bình tích lũy từ 3,2 đến cận 3,6; c) Loại Khá: Điểm trung bình tích lũy từ 2,5 đến cận 3,2; d) Loại Trung bình: Điểm trung bình tích lũy từ 2,0 đến cận 2,5; đ) Loại Yếu: Điểm trung bình tích lũy từ 1,0 đến cận 2,0; e) Loại Kém: Điểm trung bình tích lũy dưới 1,0."
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 7,
+                "clause": 2,
+                "point": "a",
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với cá nhân:\n- Danh hiệu cá nhân gồm 3 loại: Khá, Giỏi, Xuất sắc.\n- Tiêu chuẩn xếp loại:\n+ Đạt danh hiệu sinh viên Khá: xếp loại học tập và rèn luyện từ khá trở lên;\n+ Đạt danh hiệu sinh viên Giỏi: xếp loại học tập từ giỏi trở lên và xếp loại rèn luyện từ tốt trở lên;\n+ Đạt danh hiệu sinh viên Xuất sắc: kết quả học tập đạt từ 3,6 (thang Điểm 4) hoặc từ 9,0 (thang Điểm 10) trở lên và xếp loại rèn luyện xuất sắc.\n- Danh hiệu cá nhân được lưu"
             }
         ],
-        "keywords": ["xếp loại học lực", "thang điểm 4", "Xuất sắc 3.6", "Giỏi 3.2", "Khá 2.5", "Điều 10 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art10"],
+        "keywords": [
+            "danh hiệu cá nhân",
+            "hồ sơ quản lý sinh viên",
+            "Điều 7"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art7"
+        ],
         "expected_answer_points": [
-            "Xuất sắc: từ 3,6 đến 4,0.",
-            "Giỏi: từ 3,2 đến cận 3,6; Khá: từ 2,5 đến cận 3,2.",
-            "Trung bình: từ 2,0 đến cận 2,5; Yếu: từ 1,0 đến cận 2,0; Kém: dưới 1,0."
+            "Lưu vào hồ sơ quản lý sinh viên.",
+            "Phân biệt danh hiệu khen thưởng với phân loại học lực."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu trực tiếp tiêu chuẩn xếp loại học lực theo điểm tích lũy thang 4."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Corpus không có bảng xếp loại GPA được đáp án dẫn; thay bằng lưu danh hiệu đã có nguồn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_003",
         "domain": "giao_duc",
         "question_type": "direct",
-        "question": "Những điều kiện nào khiến sinh viên đại học bị cơ sở đào tạo cảnh báo kết quả học tập theo Quy chế đào tạo tín chỉ?",
-        "ground_truth_answer": "Theo khoản 1 Điều 11 Thông tư 08/2021/TT-BGDĐT, cảnh báo kết quả học tập được thực hiện theo từng học kỳ nhằm giúp sinh viên có kết quả học tập kém biết và khắc phục. Quy chế của cơ sở đào tạo quy định cụ thể một số tiêu chí để cảnh báo học tập, nhưng không vượt quá các tiêu chí sau: a) Tổng số tín chỉ không đạt trong học kỳ vượt quá 50% khối lượng đã đăng ký học trong học kỳ, hoặc tổng số tín chỉ nợ đọng từ đầu khóa học vượt quá 24; b) Điểm trung bình học kỳ đạt dưới 0,8 đối với học kỳ đầu của khóa học, dưới 1,0 đối với các học kỳ tiếp theo; c) Điểm trung bình tích lũy đạt dưới 1,2 đối với sinh viên năm thứ nhất, dưới 1,4 đối với sinh viên năm thứ hai, dưới 1,6 đối với sinh viên năm thứ ba và dưới 1,8 đối với sinh viên các năm tiếp theo.",
+        "question": "Theo điểm c khoản 1 Điều 9 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, đình chỉ học tập có thời hạn áp dụng cho trường hợp nào và có các mức thời hạn nào?",
+        "ground_truth_answer": "Áp dụng khi sinh viên đang bị cảnh cáo mà vẫn vi phạm kỷ luật, vi phạm nghiêm trọng các hành vi không được làm, hoặc bị xử phạt tù nhưng cho hưởng án treo. Thủ trưởng cơ sở giáo dục đại học căn cứ quy chế đào tạo quyết định đình chỉ một học kỳ, một năm học hoặc theo thời gian bị phạt tù nhưng cho hưởng án treo.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 11,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 9,
                 "clause": 1,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Cơ sở đào tạo quy định cụ thể một số tiêu chí để cảnh báo kết quả học tập nhưng không vượt quá các tiêu chí sau đây: a) Tổng số tín chỉ không đạt trong học kỳ vượt quá 50% khối lượng đã đăng ký... b) Điểm trung bình học kỳ đạt dưới 0,8 đối với học kỳ đầu của khóa học, dưới 1,0 đối với các học kỳ tiếp theo; c) Điểm trung bình tích lũy đạt dưới 1,2 đối với sinh viên năm thứ nhất, dưới 1,4 đối với sinh viên năm thứ hai..."
+                "point": "c",
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đình chỉ học tập có thời hạn: áp dụng đối với những sinh viên đang trong thời gian bị cảnh cáo mà vẫn vi phạm kỷ luật hoặc vi phạm nghiêm trọng các hành vi sinh viên không được làm; sinh viên vi phạm pháp luật bị xử phạt tù nhưng cho hưởng án treo. Tùy từng trường hợp cụ thể, Thủ trưởng cơ sở giáo dục đại học căn cứ vào quy chế đào tạo để quyết định thời hạn đình chỉ học tập theo các mức: đình chỉ một học kỳ, đình chỉ một năm học hoặc đình chỉ"
             }
         ],
-        "keywords": ["cảnh báo học tập", "Điều 11 Thông tư 08/2021", "tín chỉ không đạt vượt quá 50%", "điểm trung bình học kỳ", "điểm tích lũy năm 1 1.2"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art11"],
+        "keywords": [
+            "đình chỉ học tập",
+            "thời hạn",
+            "án treo"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art9"
+        ],
         "expected_answer_points": [
-            "Tổng số tín chỉ không đạt trong kỳ vượt quá 50% số tín chỉ đăng ký hoặc nợ đọng quá 24 tín chỉ.",
-            "Điểm trung bình học kỳ dưới 0,8 (kỳ đầu) hoặc dưới 1,0 (các kỳ tiếp theo).",
-            "Điểm trung bình tích lũy dưới ngưỡng theo năm: năm 1 dưới 1,2; năm 2 dưới 1,4; năm 3 dưới 1,6; các năm sau dưới 1,8."
+            "Các trường hợp tại điểm c khoản 1 Điều 9.",
+            "Một học kỳ, một năm học hoặc thời gian án treo; Thủ trưởng quyết định theo quy chế."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các tiêu chí cảnh báo học tập theo Điều 11 Thông tư 08/2021/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Đoạn Điều 11 corpus rút gọn, khác kết cấu nguồn chính thức; dùng điều kiện kỷ luật rõ nguồn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_004",
         "domain": "giao_duc",
         "question_type": "direct",
-        "question": "Những trường hợp cụ thể nào sinh viên đại học sẽ bị cơ sở đào tạo buộc thôi học theo quy định hiện hành?",
-        "ground_truth_answer": "Theo khoản 2 Điều 11 Thông tư 08/2021/TT-BGDĐT, sinh viên bị buộc thôi học trong các trường hợp sau đây: a) Số lần cảnh báo học tập hoặc mức cảnh báo học tập vượt quá giới hạn theo quy định của cơ sở đào tạo (nhưng không quá 02 lần liên tiếp); b) Thời gian học tập vượt quá giới hạn theo quy định tại khoản 5 Điều 2 của Quy chế (thông thường tối đa không quá 02 lần thời gian theo kế hoạch học tập chuẩn toàn khóa).",
+        "question": "Sinh viên hết thời hạn đình chỉ học tập phải xuất trình chứng nhận gì để cơ sở giáo dục đại học xem xét tiếp nhận học tiếp theo khoản 3 Điều 11 Quy chế kèm Thông tư 10/2016/TT-BGDĐT?",
+        "ground_truth_answer": "Phải xuất trình chứng nhận của địa phương nơi cư trú về chấp hành tốt nghĩa vụ công dân; chứng nhận của cơ quan có thẩm quyền về chấp hành xong hình phạt tù nhưng cho hưởng án treo đối với trường hợp tương ứng, để cơ sở giáo dục đại học xem xét tiếp nhận nếu đủ điều kiện. Hết thời hạn đình chỉ không tự động thay thế việc xem xét các điều kiện.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
+                "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 11,
-                "clause": 2,
+                "clause": 3,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Sinh viên bị buộc thôi học trong các trường hợp sau: a) Số lần cảnh báo học tập hoặc mức cảnh báo học tập vượt quá giới hạn theo quy định của cơ sở đào tạo; b) Thời gian học tập vượt quá giới hạn theo quy định tại khoản 5 Điều 2 của Quy chế này."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với trường hợp đình chỉ học tập có thời hạn: khi hết thời hạn đình chỉ, sinh viên phải xuất trình chứng nhận của địa phương (cấp xã, phường, thị trấn) nơi cư trú về việc chấp hành tốt nghĩa vụ công dân tại địa phương; chứng nhận của cơ quan có thẩm quyền về việc đã chấp hành xong hình phạt tù nhưng cho hưởng án treo để cơ sở giáo dục đại học xem xét, tiếp nhận vào học tiếp nếu đủ điều kiện."
             }
         ],
-        "keywords": ["buộc thôi học", "vượt quá số lần cảnh báo", "vượt quá thời gian tối đa", "Điều 11 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art11"],
+        "keywords": [
+            "hết đình chỉ",
+            "tiếp nhận học tiếp",
+            "chứng nhận địa phương"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art11"
+        ],
         "expected_answer_points": [
-            "Số lần cảnh báo học tập hoặc mức cảnh báo vượt quá giới hạn theo quy chế cơ sở đào tạo.",
-            "Thời gian học tập vượt quá giới hạn thời gian tối đa cho phép hoàn thành khóa học.",
-            "Căn cứ khoản 2 Điều 11 Thông tư 08/2021/TT-BGDĐT."
+            "Chứng nhận chấp hành nghĩa vụ công dân tại địa phương.",
+            "Chứng nhận chấp hành xong án treo trong trường hợp tương ứng.",
+            "Cơ sở xem xét tiếp nhận nếu đủ điều kiện."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu trực tiếp các trường hợp bị buộc thôi học theo Thông tư 08/2021/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không giữ kết luận thời gian học tối đa thiếu nguồn; thay điều kiện tiếp nhận sau đình chỉ. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_005",
         "domain": "giao_duc",
         "question_type": "direct",
-        "question": "Quy chế đào tạo đại học quy định thế nào về việc đăng ký học tập và rút học phần đã đăng ký của sinh viên?",
-        "ground_truth_answer": "Theo Điều 9 Thông tư 08/2021/TT-BGDĐT: Trước khi bắt đầu mỗi học kỳ, sinh viên phải đăng ký học tập cho học kỳ đó theo kế hoạch đào tạo của cơ sở đào tạo. Sinh viên phải đăng ký học phần đáp ứng điều kiện tiên quyết và bảo đảm khối lượng học tập tối thiểu, tối đa theo quy định. Về rút học phần: Việc rút học phần trong khối lượng học tập đã đăng ký được thực hiện theo quy chế của cơ sở đào tạo; việc rút học phần phải bảo đảm khối lượng học tập tối thiểu trong học kỳ và người học không bị nhận điểm F đối với học phần được phép rút nếu thực hiện đúng thời hạn quy định.",
+        "question": "Điểm g khoản 3 Điều 5 Quy chế kèm Thông tư 10/2016/TT-BGDĐT ghi nhận những quyền nào về nghỉ học, tiến độ học và chuyển trường?",
+        "ground_truth_answer": "Sinh viên được nghỉ học tạm thời, tạm ngừng học, học theo tiến độ chậm hoặc nhanh, học cùng lúc hai chương trình, chuyển trường theo quy chế đào tạo của Bộ Giáo dục và Đào tạo; được nghỉ hè, nghỉ Tết, nghỉ lễ theo quy định. Điều này ghi nhận quyền có điều kiện theo quy chế, không quy định thủ tục rút học phần hay hệ quả điểm F.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 9,
-                "clause": None,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Đăng ký học tập: 1. Trước khi bắt đầu mỗi học kỳ, sinh viên phải đăng ký học tập cho học kỳ... Việc rút bớt học phần trong khối lượng học tập đã đăng ký do quy chế của cơ sở đào tạo quy định nhưng phải bảo đảm khối lượng học tập tối thiểu quy định tại khoản 1 Điều này và không bị điểm F đối với học phần rút bớt."
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 5,
+                "clause": 3,
+                "point": "g",
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Nghỉ học tạm thời, tạm ngừng học, học theo tiến độ chậm, tiến độ nhanh, học cùng lúc hai chương trình, chuyển trường theo quy định của quy chế về đào tạo của Bộ Giáo dục và Đào tạo; được nghỉ hè, nghỉ tết, nghỉ lễ theo quy định."
             }
         ],
-        "keywords": ["đăng ký học tập", "rút học phần", "Điều 9 Thông tư 08/2021", "khối lượng tối thiểu", "không bị điểm F"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art9"],
+        "keywords": [
+            "nghỉ học tạm thời",
+            "tiến độ học",
+            "chuyển trường"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art5_c3"
+        ],
         "expected_answer_points": [
-            "Sinh viên phải đăng ký học tập trước mỗi học kỳ theo kế hoạch của trường.",
-            "Phải đáp ứng điều kiện học phần tiên quyết và bảo đảm khối lượng tín chỉ tối thiểu, tối đa.",
-            "Rút học phần theo thời hạn quy định không bị tính điểm F và phải giữ khối lượng tối thiểu."
+            "Nghỉ học tạm thời/tạm ngừng.",
+            "Tiến độ chậm, nhanh, hai chương trình, chuyển trường theo quy chế đào tạo.",
+            "Nghỉ hè, Tết, lễ; không suy ra thủ tục rút học phần."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu quy định đăng ký và rút học phần theo Điều 9 Thông tư 08/2021/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Corpus Điều 9 không chứa quyền rút học phần/điểm F; thay quyền nghỉ học có trong corpus. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -184,7 +204,7 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "direct",
         "question": "Người học trong các cơ sở giáo dục có những quyền cơ bản nào theo quy định tại Luật Giáo dục 2019?",
-        "ground_truth_answer": "Theo Điều 83 Luật Giáo dục 2019, người học có các quyền sau: 1) Được giáo dục, học tập để phát triển toàn diện và phát huy tốt nhất tiềm năng của bản thân; 2) Được tôn trọng, bình đẳng về cơ hội giáo dục và học tập, được phát triển tài năng, năng khiếu, sáng tạo; được cung cấp đầy đủ thông tin về việc học tập, rèn luyện của mình; 3) Được học vượt lớp, học rút ngắn thời gian thực hiện chương trình, học ở độ tuổi cao hơn tuổi quy định, học kéo dài thời gian, học lưu ban, được tạo điều kiện để học các chương trình giáo dục theo quy định của pháp luật; 4) Được hưởng chế độ, chính sách ưu tiên của Nhà nước trong tuyển sinh và xét học bổng, trợ cấp xã hội, miễn, giảm học phí; 5) Được sử dụng cơ sở vật chất, thư viện, trang thiết bị phục vụ học tập, văn hóa, thể thao; 6) Được tham gia hoạt động của đoàn thể, tổ chức xã hội trong cơ sở giáo dục; 7) Được trực tiếp hoặc thông qua đại diện hợp pháp kiến nghị với cơ sở giáo dục các giải pháp góp phần xây dựng cơ sở giáo dục, bảo vệ quyền và lợi ích chính đáng của người học; 8) Được hưởng chính sách cử tuyển và phân công công tác theo quy định.",
+        "ground_truth_answer": "Điều 83 Luật Giáo dục 2019 ghi nhận: giáo dục/học tập phát triển toàn diện; được tôn trọng, bình đẳng, phát triển tài năng và có thông tin học tập/rèn luyện; học vượt/rút ngắn/kéo dài/lưu ban theo quy định; học trong môi trường an toàn lành mạnh; được cấp văn bằng, chứng chỉ, xác nhận khi hoàn thành theo quy định; tham gia đoàn thể/xã hội; sử dụng cơ sở vật chất, thư viện, trang thiết bị; kiến nghị trực tiếp hoặc qua đại diện; hưởng ưu tiên tuyển dụng vào cơ quan nhà nước nếu tốt nghiệp giỏi và đạo đức tốt; cử đại diện tham gia hội đồng trường theo quy định.",
         "ground_truth_articles": [
             {
                 "law_id": "43/2019/QH14",
@@ -192,24 +212,30 @@ EDUCATION_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Quyền của người học: 1. Được giáo dục, học tập để phát triển toàn diện... 2. Được tôn trọng, bình đẳng về cơ hội giáo dục... 3. Được học vượt lớp, học rút ngắn thời gian... 4. Được hưởng chế độ, chính sách ưu tiên của Nhà nước... 5. Được sử dụng cơ sở vật chất... 7. Được trực tiếp hoặc thông qua đại diện hợp pháp kiến nghị với cơ sở giáo dục..."
+                "supporting_quote": "1. Được giáo dục, học tập để phát triển toàn diện và phát huy tốt nhất tiềm năng của bản thân.\n2. Được tôn trọng; bình đẳng về cơ hội giáo dục và học tập; được phát triển tài năng, năng khiếu, sáng tạo, phát minh; được cung cấp đầy đủ thông tin về việc học tập, rèn luyện của mình.\n3. Được học vượt lớp, học rút ngắn thời gian thực hiện chương trình, học ở độ tuổi cao hơn tuổi quy định, học kéo dài thời gian, học lưu ban, được tạo điều kiện để học"
             }
         ],
-        "keywords": ["quyền của người học", "Điều 83 Luật Giáo dục 2019", "bình đẳng cơ hội", "học vượt lớp", "chính sách học bổng"],
-        "relevant_chunk_ids": ["education_43_2019_qh14_art83"],
+        "keywords": [
+            "quyền của người học",
+            "Điều 83 Luật Giáo dục 2019",
+            "bình đẳng cơ hội",
+            "học vượt lớp",
+            "chính sách học bổng"
+        ],
+        "relevant_chunk_ids": [
+            "education_43_2019_qh14_art83"
+        ],
         "expected_answer_points": [
-            "Được giáo dục, học tập bình đẳng, phát triển toàn diện tiềm năng.",
-            "Được học vượt, rút ngắn hoặc kéo dài thời gian học tập theo quy chế.",
-            "Được hưởng chính sách miễn giảm học phí, xét học bổng và sử dụng cơ sở vật chất.",
-            "Được kiến nghị, phản ánh để bảo vệ quyền lợi hợp pháp."
+            "Nêu các quyền tại đủ 10 khoản Điều 83.",
+            "Không gán quyền học bổng hay phân công công tác vào Điều 83."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các quyền cơ bản của người học theo Điều 83 Luật Giáo dục 2019."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Đáp án cũ gán quyền học bổng/cử tuyển không nằm Điều 83 và bỏ các quyền khác. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -225,11 +251,19 @@ EDUCATION_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Nhiệm vụ của người học: 1. Học tập, rèn luyện theo chương trình, kế hoạch giáo dục... 2. Tôn trọng nhà giáo, cán bộ quản lý... 3. Tham gia lao động và hoạt động xã hội... 4. Giữ gìn, bảo vệ tài sản của cơ sở giáo dục. 5. Góp phần xây dựng, bảo vệ và phát huy truyền thống của cơ sở giáo dục."
+                "supporting_quote": "1. Học tập, rèn luyện theo chương trình, kế hoạch giáo dục, quy tắc ứng xử của cơ sở giáo dục.\n2. Tôn trọng nhà giáo, cán bộ và người lao động của cơ sở giáo dục; đoàn kết, giúp đỡ lẫn nhau trong học tập, rèn luyện; thực hiện nội quy, điều lệ, quy chế của cơ sở giáo dục; chấp hành quy định của pháp luật.\n3. Tham gia lao động và hoạt động xã hội, hoạt động bảo vệ môi trường phù hợp với lứa tuổi, sức khỏe và năng lực.\n4. Giữ gìn, bảo vệ tài sản"
             }
         ],
-        "keywords": ["nhiệm vụ của người học", "nghĩa vụ của người học", "Điều 82 Luật Giáo dục 2019", "tôn trọng nhà giáo", "bảo vệ tài sản"],
-        "relevant_chunk_ids": ["education_43_2019_qh14_art82"],
+        "keywords": [
+            "nhiệm vụ của người học",
+            "nghĩa vụ của người học",
+            "Điều 82 Luật Giáo dục 2019",
+            "tôn trọng nhà giáo",
+            "bảo vệ tài sản"
+        ],
+        "relevant_chunk_ids": [
+            "education_43_2019_qh14_art82"
+        ],
         "expected_answer_points": [
             "Học tập, rèn luyện theo đúng chương trình và kế hoạch đào tạo.",
             "Tôn trọng nhà giáo, cán bộ quản lý; chấp hành nội quy, quy chế và pháp luật.",
@@ -237,11 +271,11 @@ EDUCATION_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu trực tiếp nhiệm vụ của người học theo Điều 82 Luật Giáo dục 2019."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Kiểm tra liên kết/trích dẫn tách biệt thẩm định pháp lý; xem docs/benchmark_150_legal_audit.json. Tra cứu trực tiếp nhiệm vụ của người học theo Điều 82 Luật Giáo dục 2019."
         }
     },
     {
@@ -257,11 +291,19 @@ EDUCATION_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Các hành vi bị nghiêm cấm trong cơ sở giáo dục: 1. Xúc phạm nhân phẩm, danh dự, xâm phạm thân thể nhà giáo, cán bộ, nhân viên... 2. Xuyên tạc nội dung giáo dục. 3. Gian lận trong học tập, kiểm tra, thi, tuyển sinh. 4. Hút thuốc, uống rượu, bia, gây rối an ninh, trật tự... 5. Ép buộc học sinh học thêm để thu tiền..."
+                "supporting_quote": "1. Xúc phạm nhân phẩm, danh dự, xâm phạm thân thể nhà giáo, cán bộ, người lao động của cơ sở giáo dục và người học.\n2. Xuyên tạc nội dung giáo dục.\n3. Gian lận trong học tập, kiểm tra, thi, tuyển sinh.\n4. Hút thuốc; uống rượu, bia; gây rối an ninh, trật tự.\n5. Ép buộc học sinh học thêm để thu tiền.\n6. Lợi dụng việc tài trợ, ủng hộ giáo dục để ép buộc đóng góp tiền hoặc hiện vật."
             }
         ],
-        "keywords": ["hành vi bị nghiêm cấm", "gian lận thi cử", "xúc phạm nhân phẩm", "Điều 22 Luật Giáo dục 2019", "cơ sở giáo dục"],
-        "relevant_chunk_ids": ["education_43_2019_qh14_art22"],
+        "keywords": [
+            "hành vi bị nghiêm cấm",
+            "gian lận thi cử",
+            "xúc phạm nhân phẩm",
+            "Điều 22 Luật Giáo dục 2019",
+            "cơ sở giáo dục"
+        ],
+        "relevant_chunk_ids": [
+            "education_43_2019_qh14_art22"
+        ],
         "expected_answer_points": [
             "Cấm xúc phạm nhân phẩm, danh dự, xâm phạm thân thể nhà giáo và người học.",
             "Cấm gian lận trong học tập, kiểm tra, thi cử và tuyển sinh.",
@@ -269,11 +311,11 @@ EDUCATION_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các hành vi bị nghiêm cấm theo Điều 22 Luật Giáo dục 2019."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Kiểm tra liên kết/trích dẫn tách biệt thẩm định pháp lý; xem docs/benchmark_150_legal_audit.json. Tra cứu các hành vi bị nghiêm cấm theo Điều 22 Luật Giáo dục 2019."
         }
     },
     {
@@ -281,67 +323,80 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "direct",
         "question": "Quy chế công tác học sinh, sinh viên trong cơ sở giáo dục đại học quy định sinh viên có những quyền cơ bản nào?",
-        "ground_truth_answer": "Theo Điều 5 Thông tư 10/2016/TT-BGDĐT, sinh viên có các quyền: 1) Được nhận vào học đúng ngành nghề đã đăng ký nếu đủ điều kiện trúng tuyển; được chuyển ngành, chuyển trường, chuyển hình thức đào tạo theo quy chế; 2) Được tôn trọng và đối xử bình đẳng; được cung cấp đầy đủ thông tin về học tập, rèn luyện; 3) Được bảo đảm các điều kiện phục vụ học tập, NCKH, sử dụng thư viện, phòng thí nghiệm; 4) Được xét cấp học bổng, miễn giảm học phí, trợ cấp xã hội và chế độ chính sách; 5) Được tham gia hoạt động đoàn thể, tổ chức xã hội và tham gia NCKH, các kỳ thi sinh viên giỏi; 6) Được trực tiếp hoặc qua đại diện đối thoại, khiếu nại với cơ sở giáo dục về các quyết định liên quan đến quyền lợi của mình.",
+        "ground_truth_answer": "Điều 5 Quy chế kèm Thông tư 10/2016/TT-BGDĐT ghi nhận: được nhận vào đúng ngành khi đủ điều kiện; tôn trọng/bình đẳng và thông tin; tạo điều kiện học tập, nghiên cứu, sử dụng thư viện/trang thiết bị, chăm sóc sức khỏe, hoạt động/giao lưu, nghỉ học và tiến độ theo quy chế; xét các chế độ, học bổng/miễn giảm theo quy định; góp ý/giám sát, kiến nghị, đề đạt và khiếu nại lên Thủ trưởng; xét vào ký túc xá/ưu tiên theo quy định; cấp văn bằng, bảng điểm, giấy tờ cho sinh viên đủ điều kiện tốt nghiệp.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 5,
                 "clause": None,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Quyền của sinh viên: 1. Được nhận vào học đúng ngành, nghề đã đăng ký dự tuyển... 2. Được tôn trọng và đối xử bình đẳng... 3. Được bảo đảm điều kiện phục vụ học tập, nghiên cứu khoa học... 4. Được xét cấp học bổng, trợ cấp xã hội, miễn, giảm học phí... 6. Được trực tiếp hoặc thông qua đại diện hợp pháp của mình kiến nghị các giải pháp... khiếu nại lên các cấp có thẩm quyền..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "1. Được nhận vào học đúng ngành, nghề đã đăng ký dự tuyển nếu đủ các Điều kiện trúng tuyển theo quy định của Bộ Giáo dục và Đào tạo và cơ sở giáo dục đại học."
             }
         ],
-        "keywords": ["quyền của sinh viên", "Điều 5 Thông tư 10/2016", "xét học bổng", "sử dụng thư viện", "khiếu nại"],
+        "keywords": [
+            "quyền của sinh viên",
+            "Điều 5 Thông tư 10/2016",
+            "xét học bổng",
+            "sử dụng thư viện",
+            "khiếu nại"
+        ],
         "relevant_chunk_ids": [
             "education_10_2016_tt_bgd_t_annex_c_art5_c1_2",
             "education_10_2016_tt_bgd_t_annex_c_art5_c3",
             "education_10_2016_tt_bgd_t_annex_c_art5_c4_7"
         ],
         "expected_answer_points": [
-            "Được học tập bình đẳng, cung cấp thông tin học tập, rèn luyện.",
-            "Được bảo đảm cơ sở vật chất, sử dụng thư viện, phòng thí nghiệm phục vụ học tập và NCKH.",
-            "Được hưởng chế độ học bổng, miễn giảm học phí và quyền đối thoại, khiếu nại."
+            "Đủ bảy khoản quyền Điều 5, với điều kiện theo quy chế/chính sách.",
+            "Quyền thông tin, điều kiện học/nghiên cứu, kiến nghị/khiếu nại.",
+            "Quyền ký túc xá và văn bằng có điều kiện, không hứa mọi quyền lợi tự động."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các quyền của sinh viên theo Điều 5 Quy chế ban hành kèm Thông tư 10/2016/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bao phủ quyền ký túc xá/văn bằng và giới hạn theo quy chế, không bịa quyền đối thoại. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_010",
         "domain": "giao_duc",
         "question_type": "direct",
-        "question": "Sinh viên đại học có những nghĩa vụ và nhiệm vụ gì theo Quy chế công tác học sinh, sinh viên hiện hành?",
-        "ground_truth_answer": "Theo Điều 4 Thông tư 10/2016/TT-BGDĐT, sinh viên có các nhiệm vụ sau: 1) Chấp hành chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước và các quy chế, nội quy của cơ sở giáo dục đại học; 2) Tôn trọng nhà giáo, cán bộ quản lý, nhân viên của nhà trường; đoàn kết, giúp đỡ lẫn nhau trong học tập và rèn luyện; 3) Hoàn thành trong thời hạn quy định nhiệm vụ học tập, rèn luyện theo chương trình, kế hoạch đào tạo của nhà trường; 4) Đóng học phí và bảo hiểm y tế đầy đủ, đúng hạn; 5) Tham gia lao động và hoạt động tình nguyện, hoạt động xã hội vì cộng đồng; 6) Giữ gìn và bảo vệ tài sản của nhà trường; bảo đảm an ninh, trật tự an toàn trong trường học và nơi cư trú.",
+        "question": "Sinh viên đại học có những nghĩa vụ và nhiệm vụ gì theo Quy chế công tác học sinh, sinh viên trong bản văn được hỏi?",
+        "ground_truth_answer": "Điều 4 Quy chế kèm Thông tư 10/2016/TT-BGDĐT quy định: chấp hành pháp luật/quy chế; học tập/rèn luyện theo chương trình, kế hoạch; tôn trọng nhà giáo/cán bộ và đoàn kết; giữ gìn tài sản/truyền thống; khám sức khỏe đầu khóa và định kỳ; đóng học phí, BHYT đầy đủ đúng hạn; tham gia lao động công ích/tình nguyện/xã hội phù hợp sức khỏe, năng lực; nghĩa vụ làm việc hoặc bồi hoàn khi được Nhà nước điều động theo chính sách học bổng nêu tại khoản 8; phòng chống gian lận/tiêu cực, báo cáo vi phạm; tham gia bảo đảm an ninh/trật tự, an toàn giao thông và phòng tệ nạn; nhiệm vụ khác theo quy định.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 4,
                 "clause": None,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Nhiệm vụ của sinh viên: 1. Chấp hành chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước... 2. Tôn trọng nhà giáo, cán bộ quản lý... 3. Hoàn thành nhiệm vụ học tập, rèn luyện theo chương trình... 4. Đóng học phí và bảo hiểm y tế đầy đủ, đúng thời hạn... 6. Giữ gìn và bảo vệ tài sản của cơ sở giáo dục đại học..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "1. Chấp hành chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước, điều lệ trường đại học và các quy chế, nội quy của cơ sở giáo dục đại học.\n2. Học tập, rèn luyện theo chương trình, kế hoạch giáo dục, đào tạo của cơ sở giáo dục đại học; chủ động, tích cực tự học, nghiên cứu, sáng tạo và rèn luyện đạo đức, lối sống.\n3. Tôn trọng nhà giáo, cán bộ quản lý, viên chức và nhân viên của cơ sở giáo dục đại học; đoàn kết, giúp đỡ lẫn nhau"
             }
         ],
-        "keywords": ["nhiệm vụ của sinh viên", "nghĩa vụ sinh viên", "Điều 4 Thông tư 10/2016", "đóng học phí", "bảo hiểm y tế"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art4"],
+        "keywords": [
+            "nhiệm vụ của sinh viên",
+            "nghĩa vụ sinh viên",
+            "Điều 4 Thông tư 10/2016",
+            "đóng học phí",
+            "bảo hiểm y tế"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art4"
+        ],
         "expected_answer_points": [
-            "Chấp hành chủ trương, pháp luật và nội quy nhà trường; tôn trọng nhà giáo và cán bộ.",
-            "Hoàn thành nhiệm vụ học tập, rèn luyện đúng tiến độ.",
-            "Nộp học phí và BHYT đầy đủ, đúng hạn; bảo vệ tài sản nhà trường."
+            "Các nghĩa vụ tại đủ 11 khoản Điều 4, giữ điều kiện áp dụng.",
+            "Không gán một thời hạn hoàn thành học tập cụ thể khi Điều 4 không quy định."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các nhiệm vụ của sinh viên theo Điều 4 Quy chế ban hành kèm Thông tư 10/2016/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không gán mốc hoàn thành chưa có; bao phủ các nghĩa vụ chính đúng Điều 4. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -349,31 +404,38 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "direct",
         "question": "Những hành vi nào sinh viên đại học tuyệt đối không được làm theo Quy chế công tác học sinh, sinh viên ban hành kèm Thông tư 10/2016/TT-BGDĐT?",
-        "ground_truth_answer": "Theo Điều 6 Thông tư 10/2016/TT-BGDĐT, các hành vi sinh viên không được làm bao gồm: 1) Xúc phạm nhân phẩm, danh dự, xâm phạm thân thể nhà giáo, cán bộ quản lý, nhân viên và sinh viên khác; 2) Gian lận trong học tập, kiểm tra, thi cử như quay cóp, mang tài liệu vào phòng thi, thi hộ hoặc nhờ người thi hộ, làm hộ bài tập lớn, đồ án; 3) Hút thuốc, uống rượu, bia trong trường học; say rượu, bia khi đến lớp; 4) Tổ chức hoặc tham gia đánh bạc, cá độ dưới mọi hình thức; 5) Sản xuất, buôn bán, vận chuyển, tàng trữ, sử dụng vũ khí, chất nổ, chất ma túy; 6) Thành lập, tham gia các hoạt động mang tính chất chính trị trái pháp luật; tổ chức truyền đạo trái phép; 7) Đánh nhau, kích động đánh nhau, gây rối trật tự an ninh; 8) Đăng tải, phát tán thông tin sai lệch, phản động, xuyên tạc trên mạng internet.",
+        "ground_truth_answer": "Điều 6 Quy chế kèm Thông tư 10/2016/TT-BGDĐT cấm: xúc phạm/xâm phạm người khác; gian lận học tập/thi cử, học/thi hộ và sao chép/làm hộ bài; hút thuốc, rượu bia trong trường và say khi đến lớp; tụ tập/biểu tình/khiếu kiện trái pháp luật, tệ nạn/gây rối; đua xe/cổ vũ trái phép; đánh bạc; các hành vi về vũ khí, chất nổ, ma túy, dược/hóa chất cấm, tài liệu cấm và hoạt động mê tín/tôn giáo được khoản 7 mô tả; tổ chức/hoạt động chính trị trái pháp luật hoặc hoạt động tập thể mang danh cơ sở khi chưa cho phép; đăng tải/chia sẻ nội dung dung tục, bạo lực, xâm phạm an ninh, xuyên tạc, vu khống/xúc phạm trên mạng theo khoản 9; các hoạt động vi phạm pháp luật khác.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 6,
                 "clause": None,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Các hành vi sinh viên không được làm: 1. Xúc phạm nhân phẩm, danh dự, xâm phạm thân thể nhà giáo... 2. Gian lận trong học tập, kiểm tra, thi cử như: quay cóp, mang tài liệu vào phòng thi, thi hộ hoặc nhờ người thi hộ... 3. Hút thuốc, uống rượu, bia trong trường học... 4. Tổ chức hoặc tham gia đánh bạc... 5. Sản xuất, buôn bán, vận chuyển, phát tán các chất ma túy... 7. Đánh nhau, kích động đánh nhau..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "1. Xúc phạm nhân phẩm, danh dự, xâm phạm thân thể nhà giáo, cán bộ quản lý, viên chức, nhân viên, người học của cơ sở giáo dục đại học và người khác.\n2. Gian lận trong học tập, kiểm tra, thi cử như: quay cóp, mang tài liệu vào phòng thi, xin điểm; học, thi, thực tập, trực hộ người khác hoặc nhờ người khác học, thi, thực tập, trực hộ; sao chép, nhờ hoặc làm hộ tiểu luận, đồ án, khóa luận tốt nghiệp; tổ chức hoặc tham gia tổ chức thi hộ hoặc các"
             }
         ],
-        "keywords": ["hành vi sinh viên không được làm", "thi hộ", "nhờ thi hộ", "đánh bạc", "Điều 6 Thông tư 10/2016"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art6"],
+        "keywords": [
+            "hành vi sinh viên không được làm",
+            "thi hộ",
+            "nhờ thi hộ",
+            "đánh bạc",
+            "Điều 6 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art6"
+        ],
         "expected_answer_points": [
-            "Cấm xúc phạm danh dự, nhân phẩm, xâm phạm thân thể nhà giáo và người học.",
-            "Cấm gian lận trong học tập, thi cử (thi hộ, nhờ người thi hộ, quay cóp).",
-            "Cấm hút thuốc, rượu bia trong trường; đánh bạc, ma túy, đánh nhau và phát tán thông tin sai sự thật."
+            "Bao phủ 10 khoản Điều 6 và đúng điều kiện/đối tượng hành vi.",
+            "Không thay danh mục bằng khung kỷ luật hay chế tài chưa có nguồn."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các hành vi bị cấm đối với sinh viên theo Điều 6 Thông tư 10/2016/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Loại mô tả thêm; bao phủ các nhóm hành vi đúng Điều 6. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -381,30 +443,40 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "direct",
         "question": "Những hình thức kỷ luật nào được áp dụng đối với sinh viên vi phạm khuyết điểm theo Thông tư 10/2016/TT-BGDĐT?",
-        "ground_truth_answer": "Theo khoản 1 Điều 9 Thông tư 10/2016/TT-BGDĐT, sinh viên có hành vi vi phạm thì tùy theo tính chất, mức độ và hậu quả của hành vi vi phạm sẽ bị xử lý kỷ luật theo một trong 04 hình thức sau: 1) Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ; 2) Cảnh cáo: áp dụng đối với sinh viên đã bị khiển trách mà tái phạm hoặc vi phạm ở mức độ nghiêm trọng hơn; 3) Đình chỉ học tập có thời hạn: đình chỉ học tập 01 học kỳ hoặc 01 năm học, áp dụng đối với sinh viên đang trong thời gian bị cảnh cáo mà tái phạm hoặc vi phạm nghiêm trọng các hành vi cấm; 4) Buộc thôi học: áp dụng đối với sinh viên đang trong thời gian bị đình chỉ học tập mà tái phạm hoặc vi phạm có tính chất đặc biệt nghiêm trọng.",
+        "ground_truth_answer": "Khoản 1 Điều 9 Quy chế kèm Thông tư 10/2016/TT-BGDĐT cho nhắc nhở/phê bình tùy tính chất, mức độ, hậu quả hoặc áp dụng một trong bốn hình thức: khiển trách; cảnh cáo; đình chỉ học tập có thời hạn; buộc thôi học. Khiển trách cho lần đầu mức nhẹ; cảnh cáo theo các trường hợp điểm b; đình chỉ theo điểm c với thời hạn một học kỳ, một năm hoặc thời gian tù cho hưởng án treo tùy trường hợp; buộc thôi học theo các điều kiện điểm d. Không có quy tắc mọi vi phạm đều phải áp ngay một trong bốn hình thức.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 9,
                 "clause": 1,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Các hình thức kỷ luật và nội dung vi phạm: 1. Các hình thức kỷ luật: a) Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ; b) Cảnh cáo: áp dụng đối với sinh viên đã bị khiển trách mà tái phạm... c) Đình chỉ học tập có thời hạn: đình chỉ học tập một học kỳ, đình chỉ học tập một năm học... d) Buộc thôi học: áp dụng đối với sinh viên đang trong thời gian bị đình chỉ học tập mà tái phạm..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Những sinh viên có hành vi vi phạm thì tùy tính chất, mức độ, hậu quả của hành vi vi phạm có thể được nhắc nhở, phê bình hoặc phải chịu một trong các hình thức kỷ luật sau:\na) Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ;\nb) Cảnh cáo: áp dụng đối với sinh viên đã bị khiển trách mà tái phạm hoặc vi phạm ở mức độ nhẹ nhưng hành vi vi phạm có tính chất thường xuyên hoặc mới vi phạm lần đầu nhưng mức độ tương"
             }
         ],
-        "keywords": ["hình thức kỷ luật sinh viên", "Khiển trách", "Cảnh cáo", "Đình chỉ học tập", "Buộc thôi học", "Điều 9 Thông tư 10/2016"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art9"],
+        "keywords": [
+            "hình thức kỷ luật sinh viên",
+            "Khiển trách",
+            "Cảnh cáo",
+            "Đình chỉ học tập",
+            "Buộc thôi học",
+            "Điều 9 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art9"
+        ],
         "expected_answer_points": [
-            "Nêu đủ 4 hình thức kỷ luật: Khiển trách, Cảnh cáo, Đình chỉ học tập có thời hạn (1 học kỳ hoặc 1 năm), Buộc thôi học.",
-            "Căn cứ khoản 1 Điều 9 Thông tư 10/2016/TT-BGDĐT."
+            "Bốn hình thức tại điểm a–d khoản 1 Điều 9.",
+            "Có thể nhắc nhở/phê bình theo tính chất, mức độ, hậu quả.",
+            "Đình chỉ còn có mức theo thời gian án treo; đúng điều kiện từng hình thức."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu 4 hình thức kỷ luật đối với sinh viên theo Thông tư 10/2016/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không quên nhắc nhở/phê bình và thời hạn đình chỉ theo án treo. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -412,32 +484,39 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "direct",
         "question": "Trình tự, thủ tục và hồ sơ xét thi hành kỷ luật sinh viên trong cơ sở giáo dục đại học được thực hiện như thế nào?",
-        "ground_truth_answer": "Theo Điều 10 Thông tư 10/2016/TT-BGDĐT, trình tự xử lý kỷ luật sinh viên được tiến hành theo các bước: 1) Sinh viên có hành vi vi phạm phải làm bản tự kiểm điểm và tự nhận hình thức kỷ luật; 2) Tổ chức họp lớp sinh viên/lớp học phần có sự tham dự của đại diện Khoa và cố vấn học tập để thảo luận, biểu quyết hình thức kỷ luật; 3) Khoa tổng hợp hồ sơ gửi Hội đồng khen thưởng và kỷ luật sinh viên của nhà trường; 4) Hội đồng khen thưởng và kỷ luật họp xét, sinh viên vi phạm được mời tham dự để tự bào chữa; nếu vắng mặt không lý do thì Hội đồng vẫn tiến hành họp; 5) Hội đồng kiến nghị hình thức kỷ luật bằng văn bản gửi Thủ trưởng cơ sở giáo dục đại học xem xét, ban hành quyết định kỷ luật.",
+        "ground_truth_answer": "Khoản 1 Điều 10 Quy chế kèm Thông tư 10/2016/TT-BGDĐT: sinh viên tự kiểm điểm/tự nhận hình thức; không chấp hành vẫn xét theo chứng cứ; chủ nhiệm lớp chủ trì họp tập thể lớp đề nghị gửi khoa/đơn vị; khoa/đơn vị đề nghị Hội đồng; Hội đồng họp với thành phần quy định, sinh viên đã được mời mà không đến không có lý do chính đáng thì vẫn họp và xét thêm khuyết điểm; Hội đồng kiến nghị Thủ trưởng quyết định bằng văn bản. Khoản 2 quy định hồ sơ: bản kiểm điểm nếu có, biên bản lớp, biên bản khoa/đơn vị và tài liệu liên quan.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 10,
                 "clause": None,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Trình tự, thủ tục và hồ sơ xét kỷ luật: 1. Sinh viên có hành vi vi phạm phải làm bản tự kiểm điểm... 2. Chủ nhiệm lớp sinh viên chủ trì cuộc họp với tập thể lớp sinh viên... 3. Khoa họp xem xét và gửi đề nghị lên Hội đồng khen thưởng và kỷ luật... 4. Hội đồng khen thưởng và kỷ luật sinh viên họp xét... 5. Thủ trưởng cơ sở giáo dục đại học ra quyết định kỷ luật..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "1. Thủ tục xét kỷ luật:\na) Sinh viên có hành vi vi phạm phải làm bản tự kiểm điểm và tự nhận hình thức kỷ luật. Trong trường hợp sinh viên không chấp hành làm bản tự kiểm điểm thì Hội đồng khen thưởng và kỷ luật sinh viên vẫn họp để xử lý trên cơ sở các chứng cứ thu thập được;\nb) Chủ nhiệm lớp sinh viên chủ trì họp với tập thể lớp sinh viên, phân tích và đề nghị hình thức kỷ luật gửi khoa hoặc đơn vị phụ trách công tác sinh viên;\nc) Khoa hoặc"
             }
         ],
-        "keywords": ["trình tự xét kỷ luật sinh viên", "họp lớp sinh viên", "Hội đồng khen thưởng và kỷ luật", "bản tự kiểm điểm", "Điều 10 Thông tư 10/2016"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art10"],
+        "keywords": [
+            "trình tự xét kỷ luật sinh viên",
+            "họp lớp sinh viên",
+            "Hội đồng khen thưởng và kỷ luật",
+            "bản tự kiểm điểm",
+            "Điều 10 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art10"
+        ],
         "expected_answer_points": [
-            "Sinh viên viết bản tự kiểm điểm.",
-            "Tập thể lớp họp xét và đề xuất hình thức kỷ luật lên Khoa.",
-            "Hội đồng khen thưởng và kỷ luật sinh viên trường họp xét có sự tham gia của sinh viên vi phạm.",
-            "Hiệu trưởng xem xét và ban hành quyết định kỷ luật."
+            "Trình tự lớp → khoa/đơn vị → Hội đồng → Thủ trưởng quyết định.",
+            "Không kiểm điểm/vắng mặt có điều kiện vẫn xét theo quy định.",
+            "Hồ sơ đủ bốn nhóm tại khoản 2 Điều 10."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu quy trình xét thi hành kỷ luật sinh viên theo Điều 10 Thông tư 10/2016/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Trả lời đủ hồ sơ, không tự thêm thành phần cố vấn/khoa vào họp lớp. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -445,39 +524,48 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "direct",
         "question": "Thủ trưởng cơ sở giáo dục đại học (Hiệu trưởng/Giám đốc) có thẩm quyền ra quyết định áp dụng những hình thức kỷ luật nào đối với sinh viên?",
-        "ground_truth_answer": "Theo Điều 10 và Điều 18 Thông tư 10/2016/TT-BGDĐT, Thủ trưởng cơ sở giáo dục đại học (Hiệu trưởng trường đại học hoặc Giám đốc học viện/đại học) là người có thẩm quyền cao nhất ra quyết định xử lý kỷ luật đối với sinh viên đối với tất cả các hình thức kỷ luật: Khiển trách, Cảnh cáo, Đình chỉ học tập có thời hạn và Buộc thôi học trên cơ sở đề nghị của Hội đồng khen thưởng và kỷ luật sinh viên. Quyết định kỷ luật phải được ban hành bằng văn bản và gửi cho sinh viên, gia đình sinh viên, lưu trong hồ sơ sinh viên và thông báo cho toàn trường biết.",
+        "ground_truth_answer": "Theo điểm d khoản 1 Điều 10 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, Hội đồng kiến nghị hình thức kỷ luật và đề nghị Thủ trưởng cơ sở giáo dục đại học ra quyết định bằng văn bản. Các hình thức được quy định tại khoản 1 Điều 9 gồm khiển trách, cảnh cáo, đình chỉ học tập có thời hạn và buộc thôi học. Khoản 2 Điều 9 yêu cầu từ cảnh cáo trở lên lưu hồ sơ, thông báo gia đình; đình chỉ hoặc buộc thôi học còn phải thông báo địa phương. Không phải mọi hình thức đều có cùng chế độ thông báo.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 10,
-                "clause": 5,
-                "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Thủ trưởng cơ sở giáo dục đại học ra quyết định kỷ luật bằng văn bản đối với sinh viên."
+                "clause": 1,
+                "point": "d",
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Hội đồng khen thưởng và kỷ luật sinh viên tổ chức họp để xét kỷ luật, thành phần bao gồm: các thành viên của Hội đồng, đại diện tập thể lớp sinh viên có sinh viên vi phạm và sinh viên có hành vi vi phạm. Sinh viên vi phạm kỷ luật đã được mời mà không đến dự (nếu không có lý do chính đáng), không có bản tự kiểm điểm thì Hội đồng vẫn tiến hành họp và xét thêm khuyết điểm thiếu ý thức tổ chức kỷ luật. Hội đồng kiến nghị áp dụng hình thức kỷ luật,"
             },
             {
                 "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 18,
+                "article_number": 9,
                 "clause": None,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Thủ trưởng cơ sở giáo dục đại học lãnh đạo, chỉ đạo toàn diện công tác sinh viên... Quyết định khen thưởng và kỷ luật đối với sinh viên theo quy định."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "1. Những sinh viên có hành vi vi phạm thì tùy tính chất, mức độ, hậu quả của hành vi vi phạm có thể được nhắc nhở, phê bình hoặc phải chịu một trong các hình thức kỷ luật sau:\na) Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ;\nb) Cảnh cáo: áp dụng đối với sinh viên đã bị khiển trách mà tái phạm hoặc vi phạm ở mức độ nhẹ nhưng hành vi vi phạm có tính chất thường xuyên hoặc mới vi phạm lần đầu nhưng mức độ"
             }
         ],
-        "keywords": ["thẩm quyền kỷ luật sinh viên", "Thủ trưởng cơ sở giáo dục", "Hiệu trưởng ra quyết định", "Điều 10", "Điều 18 Thông tư 10/2016"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art10", "education_10_2016_tt_bgd_t_annex_c_art18"],
+        "keywords": [
+            "thẩm quyền kỷ luật sinh viên",
+            "Thủ trưởng cơ sở giáo dục",
+            "Hiệu trưởng ra quyết định",
+            "Điều 10",
+            "Điều 18 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art10",
+            "education_10_2016_tt_bgd_t_annex_c_art9"
+        ],
         "expected_answer_points": [
-            "Thủ trưởng cơ sở giáo dục đại học (Hiệu trưởng/Giám đốc) có thẩm quyền ra quyết định kỷ luật.",
-            "Thẩm quyền áp dụng cho tất cả các hình thức kỷ luật theo luật định.",
-            "Quyết định ban hành bằng văn bản trên cơ sở đề xuất của Hội đồng kỷ luật."
+            "Thủ trưởng ra quyết định bằng văn bản theo đề nghị Hội đồng.",
+            "Bốn hình thức tại Điều 9.",
+            "Thông báo gia đình/địa phương phân biệt theo khoản 2 Điều 9."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu thẩm quyền ra quyết định kỷ luật sinh viên theo Thông tư 10/2016/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không có khoản 5 Điều 10; nghĩa vụ thông báo kỷ luật có phân mức. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -485,105 +573,134 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "direct",
         "question": "Quyết định xử lý kỷ luật sinh viên bằng hình thức Khiển trách và Cảnh cáo sẽ chấm dứt hiệu lực sau thời gian bao lâu nếu sinh viên không tái phạm?",
-        "ground_truth_answer": "Theo Điều 11 Thông tư 10/2016/TT-BGDĐT, thời hạn chấm dứt hiệu lực của quyết định kỷ luật được quy định như sau: Đối với hình thức Khiển trách: Quyết định kỷ luật chấm dứt hiệu lực sau 06 tháng kể từ ngày ban hành quyết định. Đối với hình thức Cảnh cáo: Quyết định kỷ luật chấm dứt hiệu lực sau 12 tháng kể từ ngày ban hành quyết định. Điều kiện chấm dứt là trong thời gian thi hành kỷ luật, sinh viên không tái phạm hoặc không mắc khuyết điểm khác đến mức phải xử lý kỷ luật. Khi hết thời hạn, sinh viên đương nhiên được phục hồi quyền lợi học tập và rèn luyện.",
+        "ground_truth_answer": "Theo khoản 1 và khoản 2 Điều 11 Quy chế kèm Thông tư 10/2016/TT-BGDĐT: khiển trách sau 03 tháng, cảnh cáo sau 06 tháng kể từ ngày có quyết định kỷ luật thì đương nhiên chấm dứt hiệu lực nếu sinh viên không tái phạm hoặc không có vi phạm đến mức phải xử lý kỷ luật. Sinh viên được hưởng quyền lợi kể từ ngày quyết định chấm dứt hiệu lực.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 11,
-                "clause": None,
+                "clause": 1,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Chấm dứt hiệu lực của quyết định kỷ luật: 1. Đối với trường hợp khiển trách: sau 06 tháng kể từ ngày ký quyết định kỷ luật... nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật... 2. Đối với trường hợp cảnh cáo: sau 12 tháng kể từ ngày ký quyết định kỷ luật... nếu sinh viên không tái phạm... thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với sinh viên bị kỷ luật khiển trách: sau 03 tháng kể từ ngày có quyết định kỷ luật, nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật và được hưởng quyền lợi của sinh viên kể từ ngày quyết định kỷ luật chấm dứt hiệu lực."
+            },
+            {
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 11,
+                "clause": 2,
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với sinh viên bị kỷ luật cảnh cáo: sau 06 tháng kể từ ngày có quyết định kỷ luật, nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật và được hưởng quyền lợi của sinh viên kể từ ngày quyết định kỷ luật chấm dứt hiệu lực."
             }
         ],
-        "keywords": ["chấm dứt hiệu lực kỷ luật", "khiển trách 6 tháng", "cảnh cáo 12 tháng", "Điều 11 Thông tư 10/2016"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art11"],
+        "keywords": [
+            "chấm dứt hiệu lực kỷ luật",
+            "khiển trách 6 tháng",
+            "cảnh cáo 12 tháng",
+            "Điều 11 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art11"
+        ],
         "expected_answer_points": [
-            "Hình thức Khiển trách: chấm dứt hiệu lực sau 06 tháng kể từ ngày ký quyết định.",
-            "Hình thức Cảnh cáo: chấm dứt hiệu lực sau 12 tháng kể từ ngày ký quyết định.",
-            "Điều kiện không tái phạm hoặc không vi phạm kỷ luật mới trong thời gian thử thách."
+            "Khiển trách: 03 tháng.",
+            "Cảnh cáo: 06 tháng.",
+            "Điều kiện không tái phạm/vi phạm đến mức kỷ luật; quyền lợi từ ngày hết hiệu lực."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu thời hạn chấm dứt hiệu lực quyết định kỷ luật khiển trách và cảnh cáo."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Sửa thời hạn khiển trách/cảnh cáo từ 6/12 thành 3/6 tháng theo corpus. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_016",
         "domain": "giao_duc",
         "question_type": "direct",
-        "question": "Kết quả rèn luyện của sinh viên được phân loại thành các mức nào và điểm rèn luyện tối đa là bao nhiêu theo Thông tư 10/2016/TT-BGDĐT?",
-        "ground_truth_answer": "Theo Điều 14 Thông tư 10/2016/TT-BGDĐT, điểm rèn luyện được đánh giá theo thang điểm 100 dựa trên 5 nội dung tiêu chí. Kết quả rèn luyện của sinh viên theo từng học kỳ và toàn khóa học được xếp thành 06 loại: 1) Loại Xuất sắc: Điểm rèn luyện từ 90 đến 100 điểm; 2) Loại Tốt: Điểm rèn luyện từ 80 đến 89 điểm; 3) Loại Khá: Điểm rèn luyện từ 65 đến 79 điểm; 4) Loại Trung bình: Điểm rèn luyện từ 50 đến 64 điểm; 5) Loại Yếu: Điểm rèn luyện từ 35 đến 49 điểm; 6) Loại Kém: Điểm rèn luyện dưới 35 điểm.",
+        "question": "Các danh hiệu thi đua và tiêu chuẩn khen thưởng cá nhân sinh viên vào cuối năm học, khóa học được quy định như thế nào theo Quy chế công tác học sinh, sinh viên (Thông tư 10/2016/TT-BGDĐT)?",
+        "ground_truth_answer": "Theo điểm a khoản 2 Điều 7 Phụ lục Quy chế công tác sinh viên ban hành kèm theo Thông tư 10/2016/TT-BGDĐT, thi đua, khen thưởng toàn diện, định kỳ đối với cá nhân sinh viên được tiến hành vào cuối năm học, khóa học gồm 03 loại danh hiệu với tiêu chuẩn cụ thể như sau:\n1) Danh hiệu sinh viên Khá: Xếp loại học tập và rèn luyện từ khá trở lên;\n2) Danh hiệu sinh viên Giỏi: Xếp loại học tập từ giỏi trở lên và xếp loại rèn luyện từ tốt trở lên;\n3) Danh hiệu sinh viên Xuất sắc: Kết quả học tập đạt từ 3,6 (thang điểm 4) hoặc từ 9,0 (thang điểm 10) trở lên và xếp loại rèn luyện xuất sắc.\nLưu ý: Không xét khen thưởng đối với sinh viên bị kỷ luật hoặc có điểm kết thúc học phần trong năm học đó dưới mức trung bình.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 14,
+                "article_number": 7,
                 "clause": 2,
-                "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Kết quả rèn luyện của từng học kỳ, năm học và toàn khóa học được phân thành các loại: xuất sắc, tốt, khá, trung bình, yếu và kém. a) Từ 90 đến 100 điểm: loại xuất sắc; b) Từ 80 đến cận 90 điểm: loại tốt; c) Từ 65 đến cận 80 điểm: loại khá; d) Từ 50 đến cận 65 điểm: loại trung bình; đ) Từ 35 đến cận 50 điểm: loại yếu; e) Dưới 35 điểm: loại kém."
+                "point": "a",
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với cá nhân:\n- Danh hiệu cá nhân gồm 3 loại: Khá, Giỏi, Xuất sắc.\n- Tiêu chuẩn xếp loại:\n+ Đạt danh hiệu sinh viên Khá: xếp loại học tập và rèn luyện từ khá trở lên;\n+ Đạt danh hiệu sinh viên Giỏi: xếp loại học tập từ giỏi trở lên và xếp loại rèn luyện từ tốt trở lên;\n+ Đạt danh hiệu sinh viên Xuất sắc: kết quả học tập đạt từ 3,6 (thang Điểm 4) hoặc từ 9,0 (thang Điểm 10) trở lên và xếp loại rèn luyện xuất sắc.\n- Danh hiệu cá nhân được lưu"
             }
         ],
-        "keywords": ["phân loại rèn luyện", "thang điểm 100", "Xuất sắc 90-100", "Tốt 80-89", "Khá 65-79", "Điều 14 Thông tư 10/2016"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art14_c1_4"],
+        "keywords": [
+            "danh hiệu sinh viên",
+            "khen thưởng định kỳ",
+            "sinh viên Khá Giỏi Xuất sắc",
+            "tiêu chuẩn rèn luyện",
+            "Điều 7 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art7"
+        ],
         "expected_answer_points": [
-            "Đánh giá theo thang điểm 100.",
-            "Xuất sắc: 90 - 100 điểm; Tốt: 80 - 89 điểm; Khá: 65 - 79 điểm.",
-            "Trung bình: 50 - 64 điểm; Yếu: 35 - 49 điểm; Kém: dưới 35 điểm.",
-            "Căn cứ Điều 14 Thông tư 10/2016/TT-BGDĐT."
+            "Danh hiệu cá nhân gồm 3 loại: Khá, Giỏi, Xuất sắc.",
+            "Tiêu chuẩn: Khá (học tập & rèn luyện từ khá trở lên); Giỏi (học tập giỏi, rèn luyện tốt trở lên); Xuất sắc (GPA >=3.6 thang 4 và rèn luyện xuất sắc).",
+            "Không xét khen thưởng nếu sinh viên bị kỷ luật hoặc có điểm học phần dưới trung bình.",
+            "Căn cứ Điều 7 Thông tư 10/2016/TT-BGDĐT."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
-            "difficulty": "easy",
+            "source_status": "needs_review",
+            "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các mức phân loại điểm rèn luyện thang 100 theo Thông tư 10/2016/TT-BGDĐT."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Kiểm tra liên kết/trích dẫn tách biệt thẩm định pháp lý; xem docs/benchmark_150_legal_audit.json. Tra cứu danh hiệu thi đua và tiêu chuẩn khen thưởng cá nhân sinh viên theo Điều 7 Thông tư 10/2016."
         }
     },
     {
         "id": "GD_017",
         "domain": "giao_duc",
         "question_type": "direct",
-        "question": "Kết quả đánh giá rèn luyện của sinh viên có vai trò và tác dụng gì trong quá trình đào tạo và xét học bổng?",
-        "ground_truth_answer": "Theo Điều 15 Thông tư 10/2016/TT-BGDĐT, kết quả rèn luyện được lưu trữ trong hồ sơ sinh viên và có các tác dụng: 1) Là một trong những căn cứ bắt buộc để xét cấp học bổng khuyến khích học tập, học bổng tài trợ; 2) Là căn cứ để xét khen thưởng cá nhân, tập thể sinh viên và xét ưu tiên lưu trú ký túc xá; 3) Là căn cứ để xét cử tham gia các chương trình đào tạo, giao lưu quốc tế; 4) Sinh viên bị xếp loại rèn luyện Yếu, Kém trong 02 học kỳ liên tiếp sẽ bị nhà trường xem xét tạm ngừng học ít nhất 01 học kỳ; 5) Kết quả rèn luyện toàn khóa được ghi vào bảng điểm tốt nghiệp và hồ sơ sinh viên khi ra trường.",
+        "question": "Quy định về quyền khiếu nại của cá nhân và tập thể sinh viên khi nhận thấy các hình thức khen thưởng hoặc kỷ luật không thỏa đáng được thực hiện như thế nào theo Thông tư 10/2016/TT-BGDĐT?",
+        "ground_truth_answer": "Theo Điều 13 Phụ lục Quy chế công tác sinh viên ban hành kèm theo Thông tư 10/2016/TT-BGDĐT: Cá nhân và tập thể sinh viên nếu xét thấy các hình thức khen thưởng và kỷ luật không thỏa đáng có quyền khiếu nại lên các phòng, ban chức năng hoặc Thủ trưởng cơ sở giáo dục đại học (Hiệu trưởng/Giám đốc). Trường hợp cơ sở giáo dục đại học đã xem xét lại mà vẫn chưa thỏa đáng, cá nhân hoặc tập thể sinh viên có thể tiếp tục khiếu nại lên cấp có thẩm quyền theo quy định của pháp luật về khiếu nại, tố cáo.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 15,
+                "article_number": 13,
                 "clause": None,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Sử dụng kết quả rèn luyện: 1. Kết quả đánh giá rèn luyện từng học kỳ, năm học của sinh viên được lưu trong hồ sơ quản lý sinh viên của cơ sở giáo dục đại học, được sử dụng trong việc xét cấp học bổng, xét khen thưởng... 2. Kết quả đánh giá rèn luyện toàn khóa học của sinh viên được ghi vào bảng điểm rèn luyện... 3. Sinh viên có kết quả rèn luyện xuất sắc, tốt được ưu tiên xét học bổng... Sinh viên bị xếp loại rèn luyện yếu, kém trong hai học kỳ liên tiếp thì phải tạm ngừng học ít nhất một học kỳ..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Điều 13. Quyền khiếu nại về khen thưởng, kỷ luật Cá nhân và tập thể sinh viên nếu xét thấy các hình thức khen thưởng và kỷ luật không thỏa đáng có quyền khiếu nại lên các phòng, ban chức năng hoặc Thủ trưởng cơ sở giáo dục đại học; nếu cơ sở giáo dục đại học đã xem xét lại mà chưa thỏa đáng có thể khiếu nại lên cấp có thẩm quyền theo quy định của pháp luật về khiếu nại, tố cáo."
             }
         ],
-        "keywords": ["tác dụng kết quả rèn luyện", "xét học bổng khuyến khích", "tạm ngừng học nếu rèn luyện yếu", "Điều 15 Thông tư 10/2016"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art15_c1_3"],
+        "keywords": [
+            "quyền khiếu nại",
+            "khen thưởng kỷ luật",
+            "khiếu nại lên Hiệu trưởng",
+            "Điều 13 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art13"
+        ],
         "expected_answer_points": [
-            "Căn cứ xét học bổng khuyến khích học tập và khen thưởng.",
-            "Căn cứ xét ưu tiên ở ký túc xá và hoạt động giao lưu quốc tế.",
-            "Xếp loại Yếu, Kém 2 học kỳ liên tiếp bị xem xét tạm ngừng học ít nhất 1 học kỳ.",
-            "Ghi nhận vào hồ sơ và bảng điểm khi tốt nghiệp."
+            "Sinh viên có quyền khiếu nại lên phòng ban chức năng hoặc Thủ trưởng cơ sở giáo dục đại học nếu thấy khen thưởng, kỷ luật chưa thỏa đáng.",
+            "Nếu nhà trường xem xét lại mà vẫn chưa thỏa đáng thì có quyền khiếu nại lên cấp có thẩm quyền theo pháp luật khiếu nại, tố cáo.",
+            "Căn cứ Điều 13 Thông tư 10/2016/TT-BGDĐT."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
-            "difficulty": "medium",
+            "source_status": "needs_review",
+            "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu tác dụng và hậu quả pháp lý của kết quả rèn luyện theo Điều 15 Thông tư 10/2016."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Kiểm tra liên kết/trích dẫn tách biệt thẩm định pháp lý; xem docs/benchmark_150_legal_audit.json. Tra cứu quyền khiếu nại về khen thưởng và kỷ luật của sinh viên theo Điều 13 Thông tư 10/2016."
         }
     },
     {
         "id": "GD_018",
         "domain": "giao_duc",
         "question_type": "direct",
-        "question": "Những đối tượng sinh viên nào được miễn 100% học phí khi học đại học theo quy định tại Nghị định 81/2021/NĐ-CP?",
-        "ground_truth_answer": "Theo Điều 15 Nghị định 81/2021/NĐ-CP, các đối tượng sinh viên được miễn 100% học phí bao gồm: 1) Sinh viên là con của người có công với cách mạng; 2) Sinh viên khuyết tật nặng và đặc biệt nặng; 3) Sinh viên từ 16 đến 22 tuổi đang học đại học văn bằng thứ nhất mồ côi cả cha lẫn mẹ hoặc thuộc diện bảo trợ xã hội; 4) Sinh viên hệ cử tuyển; 5) Sinh viên là người dân tộc thiểu số rất ít người (La Hủ, La Ha, Pà Thẻn, Lự, Mảng, Cờ Lao, Bố Y, Cống, Si La, Pu Péo, Rơ Măm, Brâu, Ơ Đu, Lô Lô...) ở vùng có điều kiện kinh tế - xã hội khó khăn hoặc đặc biệt khó khăn; 6) Sinh viên học các ngành chuyên môn đặc thù đáp ứng yêu cầu phát triển kinh tế - xã hội, quốc phòng, an ninh theo quy định của Luật Giáo dục đại học.",
+        "question": "Trong bản Nghị định 81/2021/NĐ-CP thuộc corpus, Điều 15 quy định miễn học phí cho những nhóm người học đại học nào? Chỉ nêu nhóm, không suy rộng sang đối tượng ở bậc học khác.",
+        "ground_truth_answer": "Các nhóm liên quan đại học trong Điều 15 gồm: đối tượng theo Pháp lệnh Ưu đãi người có công (khoản 1); sinh viên khuyết tật (khoản 2, không giới hạn chỉ nặng/đặc biệt nặng); người 16–22 tuổi học đại học văn bằng thứ nhất thuộc diện hưởng trợ cấp xã hội được dẫn ở khoản 3; hệ cử tuyển (khoản 10); người dân tộc thiểu số có cha/mẹ/ông bà thuộc hộ nghèo hoặc cận nghèo theo khoản 12; sinh viên chuyên ngành Mác-Lê nin và Tư tưởng Hồ Chí Minh (khoản 13); các chuyên ngành y tế được liệt kê ở cơ sở công lập theo chỉ tiêu đặt hàng Nhà nước (khoản 14); người dân tộc thiểu số rất ít người và địa bàn theo khoản 15; đối tượng chương trình/đề án miễn học phí của Chính phủ (khoản 16). Những khoản chỉ áp dụng giáo dục nghề nghiệp không tự mở rộng sang đại học. Đây là đọc bản văn trong corpus, chưa chứng nhận chính sách tại ngày đánh giá.",
         "ground_truth_articles": [
             {
                 "law_id": "81/2021/NĐ-CP",
@@ -591,27 +708,34 @@ EDUCATION_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Đối tượng được miễn học phí: 1. Các đối tượng theo quy định tại Pháp lệnh Ưu đãi người có công với cách mạng... 2. Sinh viên khuyết tật... 3. Sinh viên từ 16 đến 22 tuổi thuộc diện hưởng trợ cấp xã hội hàng tháng... mồ côi cả cha lẫn mẹ... 4. Sinh viên hệ cử tuyển... 8. Sinh viên là người dân tộc thiểu số rất ít người..."
+                "supporting_quote": "1. Các đối tượng theo quy định tại Pháp lệnh Ưu đãi người có công với cách mạng nếu đang theo học tại các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân.\n2. Trẻ em học mẫu giáo và học sinh, sinh viên khuyết tật.\n3. Trẻ em học mẫu giáo và học sinh dưới 16 tuổi không có nguồn nuôi dưỡng và người từ 16 tuổi đến 22 tuổi đang học phổ thông, giáo dục đại học văn bằng thứ nhất thuộc đối tượng hưởng trợ cấp xã hội hàng tháng theo quy định tại khoản 1"
             }
         ],
-        "keywords": ["miễn học phí 100%", "Điều 15 Nghị định 81/2021", "mồ côi cả cha mẹ", "người có công", "khuyết tật nặng", "dân tộc rất ít người"],
+        "keywords": [
+            "miễn học phí 100%",
+            "Điều 15 Nghị định 81/2021",
+            "mồ côi cả cha mẹ",
+            "người có công",
+            "khuyết tật nặng",
+            "dân tộc rất ít người"
+        ],
         "relevant_chunk_ids": [
             "education_81_2021_n_cp_art15_c1_6",
-            "education_81_2021_n_cp_art15_c7_13"
+            "education_81_2021_n_cp_art15_c7_13",
+            "education_81_2021_n_cp_art15_c14_19"
         ],
         "expected_answer_points": [
-            "Con người có công với cách mạng theo Pháp lệnh Ưu đãi người có công.",
-            "Sinh viên khuyết tật nặng, đặc biệt nặng.",
-            "Sinh viên mồ côi cả cha lẫn mẹ không nơi nương tựa.",
-            "Sinh viên người dân tộc thiểu số rất ít người vùng khó khăn và hệ cử tuyển."
+            "Phân biệt đối tượng đại học với nhóm ở bậc học khác.",
+            "Các khoản 1, 2, 3, 10, 12, 13, 14, 15, 16 có điều kiện tương ứng.",
+            "Không giới hạn khoản 2 chỉ vào khuyết tật nặng."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các đối tượng sinh viên được miễn 100% học phí theo Điều 15 Nghị định 81/2021/NĐ-CP."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Danh sách cũ thiếu nhóm và tự giới hạn mức độ khuyết tật; giới hạn vào các nhóm xác định trong Điều 15. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -619,7 +743,7 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "direct",
         "question": "Những đối tượng sinh viên nào được giảm 70% hoặc 50% học phí theo quy định tại Nghị định 81/2021/NĐ-CP?",
-        "ground_truth_answer": "Theo Điều 16 Nghị định 81/2021/NĐ-CP: 1) Các đối tượng được giảm 70% học phí bao gồm: Sinh viên học các ngành nghệ thuật truyền thống và đặc thù trong các cơ sở giáo dục có đào tạo về văn hóa - nghệ thuật; sinh viên học một số nghề nặng nhọc, độc hại, nguy hiểm theo danh mục của Bộ LĐ-TB&XH; sinh viên là người dân tộc thiểu số (ngoài đối tượng rất ít người) ở thôn/bản đặc biệt khó khăn, xã khu vực III vùng dân tộc và miền núi. 2) Các đối tượng được giảm 50% học phí bao gồm: Sinh viên là con của cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp được hưởng trợ cấp thường xuyên.",
+        "ground_truth_answer": "Theo bản Điều 16 Nghị định 81/2021/NĐ-CP trong corpus, mức giảm 70% tại khoản 1 có các nhóm ngành nghệ thuật truyền thống/đặc thù được liệt kê ở điểm a; nhóm chuyên ngành nghệ thuật và nghề nặng nhọc tại điểm b (phần nghề nặng nhọc áp dụng giáo dục nghề nghiệp); người dân tộc thiểu số ngoài nhóm rất ít người ở địa bàn được quy định tại điểm c. Sinh viên thuộc nhóm con cán bộ, công chức, viên chức, công nhân có cha/mẹ bị tai nạn lao động hoặc bệnh nghề nghiệp hưởng trợ cấp thường xuyên được giảm 50% theo điểm a khoản 2. Điểm b khoản 2 về hộ cận nghèo chỉ nêu các bậc mầm non/phổ thông/giáo dục thường xuyên tương ứng, không tự áp cho đại học.",
         "ground_truth_articles": [
             {
                 "law_id": "81/2021/NĐ-CP",
@@ -627,23 +751,32 @@ EDUCATION_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Đối tượng được giảm học phí và hỗ trợ tiền đóng học phí: 1. Các đối tượng được giảm 70% học phí gồm: a) Sinh viên học các ngành nghệ thuật truyền thống và đặc thù... b) Sinh viên học các chuyên ngành nhã nhạc cung đình, tuồng, chèo, cải lương... c) Sinh viên là người dân tộc thiểu số ở thôn/bản đặc biệt khó khăn, xã khu vực III... 2. Các đối tượng được giảm 50% học phí gồm: Sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp..."
+                "supporting_quote": "1. Các đối tượng được giảm 70% học phí gồm:\na) Học sinh, sinh viên học các ngành nghệ thuật truyền thống và đặc thù trong các cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học công lập, tư thục có đào tạo về văn hóa - nghệ thuật bao gồm: Nhạc công kịch hát dân tộc, nhạc công truyền thống Huế, đờn ca tài tử Nam Bộ, diễn viên sân khấu kịch hát, nghệ thuật biểu diễn dân ca, nghệ thuật ca trù, nghệ thuật bài chòi, biểu diễn nhạc cụ truyền thống;\nb)"
             }
         ],
-        "keywords": ["giảm học phí", "giảm 70% học phí", "giảm 50% học phí", "Điều 16 Nghị định 81/2021", "nghệ thuật truyền thống", "tai nạn lao động"],
-        "relevant_chunk_ids": ["education_81_2021_n_cp_art16"],
+        "keywords": [
+            "giảm học phí",
+            "giảm 70% học phí",
+            "giảm 50% học phí",
+            "Điều 16 Nghị định 81/2021",
+            "nghệ thuật truyền thống",
+            "tai nạn lao động"
+        ],
+        "relevant_chunk_ids": [
+            "education_81_2021_n_cp_art16"
+        ],
         "expected_answer_points": [
-            "Giảm 70% học phí: sinh viên học ngành nghệ thuật truyền thống, nghề nặng nhọc độc hại, người DTTS ở xã khu vực III/thôn đặc biệt khó khăn.",
-            "Giảm 50% học phí: con cán bộ công chức/công nhân bị tai nạn lao động hoặc bệnh nghề nghiệp hưởng trợ cấp thường xuyên.",
-            "Căn cứ Điều 16 Nghị định 81/2021/NĐ-CP."
+            "70% đúng nhóm ngành/địa bàn và cấp đào tạo theo khoản 1.",
+            "50% cho sinh viên có cha/mẹ thuộc điều kiện tại điểm a khoản 2.",
+            "Không mở rộng nghề nặng nhọc hoặc hộ cận nghèo ngoài cấp đào tạo được nêu."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các mức giảm 70% và 50% học phí theo Điều 16 Nghị định 81/2021/NĐ-CP."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không mở rộng nhóm nghề nặng nhọc thuộc giáo dục nghề nghiệp sang mọi sinh viên đại học. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -651,31 +784,38 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "direct",
         "question": "Chính sách cấp học bổng khuyến khích học tập cho học sinh, sinh viên được quy định như thế nào trong Luật Giáo dục 2019?",
-        "ground_truth_answer": "Theo khoản 1 Điều 85 Luật Giáo dục 2019: Nhà nước có chính sách cấp học bổng khuyến khích học tập cho người học có kết quả học tập và rèn luyện từ loại Khá trở lên tại cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học. Học bổng khuyến khích học tập được xét và cấp theo từng học kỳ dựa trên quỹ học bổng khuyến khích học tập được trích lập từ nguồn thu học phí của nhà trường (tối thiểu 8% đối với trường công lập). Ngoài ra, Nhà nước còn cấp học bổng chính sách cho sinh viên diện cử tuyển, người khuyết tật, người dân tộc thiểu số thuộc hộ nghèo, cận nghèo theo khoản 2 Điều 85.",
+        "ground_truth_answer": "Khoản 1 Điều 85 Luật Giáo dục 2019 quy định chính sách học bổng khuyến khích học tập cho học sinh có kết quả xuất sắc ở trường chuyên, năng khiếu theo Điều 62 và người học có kết quả học tập, rèn luyện từ khá trở lên ở cơ sở giáo dục nghề nghiệp/đại học. Học bổng chính sách dành cho hệ cử tuyển, trường dự bị đại học, trường phổ thông dân tộc nội trú, người học ở cơ sở giáo dục nghề nghiệp dành cho thương binh, người khuyết tật. Khoản 3 khuyến khích tổ chức/cá nhân cấp học bổng; khoản 5 giao Chính phủ quy định chi tiết. Điều này không đủ xác định mức quỹ, chỉ tiêu hay việc mỗi cá nhân chắc chắn nhận học bổng.",
         "ground_truth_articles": [
             {
                 "law_id": "43/2019/QH14",
                 "article_number": 85,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Nhà nước có chính sách cấp học bổng khuyến khích học tập cho người học có kết quả học tập và rèn luyện từ loại khá trở lên tại cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học; người học đạt kết quả xuất sắc tại trường chuyên, trường năng khiếu..."
+                "supporting_quote": "1. Nhà nước có chính sách cấp học bổng khuyến khích học tập cho học sinh đạt kết quả học tập xuất sắc ở trường chuyên, trường năng khiếu quy định tại Điều 62 của Luật này và người học có kết quả học tập, rèn luyện từ loại khá trở lên ở cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học; cấp học bổng chính sách cho sinh viên hệ cử tuyển, học sinh trường dự bị đại học, trường phổ thông dân tộc nội trú, người học trong cơ sở giáo dục nghề nghiệp"
             }
         ],
-        "keywords": ["học bổng khuyến khích học tập", "kết quả học tập rèn luyện loại khá trở lên", "Điều 85 Luật Giáo dục 2019", "quỹ học bổng"],
-        "relevant_chunk_ids": ["education_43_2019_qh14_art85"],
+        "keywords": [
+            "học bổng khuyến khích học tập",
+            "kết quả học tập rèn luyện loại khá trở lên",
+            "Điều 85 Luật Giáo dục 2019",
+            "quỹ học bổng"
+        ],
+        "relevant_chunk_ids": [
+            "education_43_2019_qh14_art85"
+        ],
         "expected_answer_points": [
-            "Cấp cho người học có kết quả học tập và rèn luyện từ loại Khá trở lên.",
-            "Áp dụng tại các cơ sở giáo dục đại học, giáo dục nghề nghiệp.",
-            "Căn cứ khoản 1 Điều 85 Luật Giáo dục 2019."
+            "Đối tượng học bổng khuyến khích học tập theo khoản 1.",
+            "Phân biệt nhóm học bổng chính sách.",
+            "Khoản 3 khuyến khích tài trợ, khoản 5 quy định chi tiết; không bịa quỹ 8%."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu chính sách cấp học bổng khuyến khích học tập theo Luật Giáo dục 2019."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bỏ quỹ 8%, chu kỳ xét và nhóm học bổng chính sách không được Điều 85 hỗ trợ. Xem docs/benchmark_150_legal_audit.json."
         }
     },
 
@@ -686,48 +826,46 @@ EDUCATION_QUESTIONS = [
         "id": "GD_021",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Hoàng học năm thứ hai đại học hệ chính quy tín chỉ, kết thúc học kỳ 1 năm thứ hai Hoàng có điểm trung bình tích lũy là 1.15 (thang điểm 4). Đây là lần thứ hai liên tiếp Hoàng bị điểm tích lũy dưới ngưỡng quy định. Cơ sở đào tạo có quyền ra quyết định buộc thôi học đối với Hoàng ngay trong học kỳ này không?",
-        "ground_truth_answer": "Theo điểm c khoản 1 Điều 11 Thông tư 08/2021/TT-BGDĐT, sinh viên năm thứ hai có điểm trung bình tích lũy dưới 1,4 thuộc diện bị cảnh báo kết quả học tập. Về việc buộc thôi học: Theo khoản 2 Điều 11, sinh viên bị buộc thôi học khi số lần cảnh báo học tập hoặc mức cảnh báo vượt quá giới hạn theo quy định của cơ sở đào tạo, nhưng quy chế của trường không được quy định vượt quá 02 lần cảnh báo liên tiếp. Nếu quy chế của trường quy định sinh viên bị cảnh báo học tập 02 lần liên tiếp thì bị buộc thôi học, thì nhà trường hoàn toàn có quyền ra quyết định buộc thôi học đối với Hoàng. Nếu quy chế của trường cho phép số lần cảnh báo tối đa là 03 lần thì Hoàng chưa bị buộc thôi học ngay mà sẽ tiếp tục bị cảnh báo học tập lần hai.",
+        "question": "Hoàng học năm hai, điểm trung bình tích lũy 1,15. Trong phạm vi khoản 1 Điều 4 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, Hoàng có nghĩa vụ chấp hành quy chế đào tạo của trường không, và khoản này có tự ấn định việc buộc thôi học sau hai lần điểm thấp không?",
+        "ground_truth_answer": "Khoản 1 Điều 4 yêu cầu sinh viên chấp hành pháp luật và các quy chế, nội quy của cơ sở giáo dục đại học. Khoản này không ấn định ngưỡng GPA hoặc số lần điểm thấp để buộc thôi học. Vì vậy có thể xác định nghĩa vụ chấp hành, nhưng không được dùng riêng khoản này để tự quyết định Hoàng phải thôi học sau hai lần điểm thấp.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 11,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 4,
                 "clause": 1,
-                "point": "c",
-                "annex": None,
-                "supporting_quote": "Điểm trung bình tích lũy đạt dưới 1,2 đối với sinh viên năm thứ nhất, dưới 1,4 đối với sinh viên năm thứ hai, dưới 1,6 đối với sinh viên năm thứ ba và dưới 1,8 đối với sinh viên các năm tiếp theo."
-            },
-            {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 11,
-                "clause": 2,
-                "point": "a",
-                "annex": None,
-                "supporting_quote": "Sinh viên bị buộc thôi học trong các trường hợp sau: a) Số lần cảnh báo học tập hoặc mức cảnh báo học tập vượt quá giới hạn theo quy định của cơ sở đào tạo;"
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Chấp hành chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước, điều lệ trường đại học và các quy chế, nội quy của cơ sở giáo dục đại học."
             }
         ],
-        "keywords": ["cảnh báo học tập năm 2", "điểm tích lũy 1.15", "buộc thôi học 2 lần liên tiếp", "Điều 11 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art11"],
+        "keywords": [
+            "nghĩa vụ sinh viên",
+            "quy chế đào tạo",
+            "giới hạn căn cứ"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art4"
+        ],
         "expected_answer_points": [
-            "Xác định Hoàng bị cảnh báo học tập vì điểm tích lũy 1.15 < 1.4 theo quy định đối với sinh viên năm hai (điểm c khoản 1 Điều 11).",
-            "Căn cứ khoản 2 Điều 11: buộc thôi học phụ thuộc vào quy chế của trường về số lần cảnh báo tối đa (luật cho phép trường buộc thôi học nếu quá 2 lần cảnh báo liên tiếp).",
-            "Kết luận điều kiện áp dụng phụ thuộc vào ngưỡng cảnh báo tối đa quy định trong quy chế nội bộ của trường."
+            "Nghĩa vụ chấp hành quy chế theo khoản 1 Điều 4.",
+            "Khoản này không phải quy định ngưỡng GPA/số lần cảnh báo.",
+            "Không chốt hệ quả thôi học từ riêng điểm số."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống áp dụng điều kiện cảnh báo học tập và điều kiện buộc thôi học đối với sinh viên năm 2."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không suy quyền buộc thôi học từ GPA/lần cảnh báo khi thiếu quy chế và corpus rút gọn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_022",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Tuấn học kỳ vừa qua đạt điểm trung bình học tập GPA 3.75 (loại Xuất sắc), tuy nhiên do vắng mặt nhiều buổi sinh hoạt lớp nên điểm rèn luyện của Tuấn chỉ đạt 62 điểm (xếp loại Trung bình). Nhà trường không xét cấp học bổng khuyến khích học tập cho Tuấn. Việc nhà trường từ chối cấp học bổng cho Tuấn có đúng quy định pháp luật không?",
-        "ground_truth_answer": "Việc nhà trường từ chối cấp học bổng cho Tuấn là hoàn toàn đúng quy định pháp luật. Theo khoản 1 Điều 85 Luật Giáo dục 2019 và khoản 1, khoản 3 Điều 15 Thông tư 10/2016/TT-BGDĐT, học bổng khuyến khích học tập chỉ được xét cấp cho người học có kết quả học tập VÀ kết quả rèn luyện đều đạt từ loại Khá trở lên. Mặc dù Tuấn có điểm học tập đạt loại Xuất sắc (3.75), nhưng điểm rèn luyện của Tuấn chỉ đạt 62 điểm (xếp loại Trung bình theo Điều 14 Thông tư 10/2016, dưới ngưỡng loại Khá là từ 65 điểm trở lên). Do không đáp ứng tiêu chuẩn kép về cả học tập và rèn luyện từ loại Khá trở lên, Tuấn không đủ điều kiện xét cấp học bổng khuyến khích học tập.",
+        "question": "Tuấn đạt GPA 3,75, kết quả học tập được trường xếp Xuất sắc nhưng rèn luyện xếp Trung bình. Chỉ xét tiêu chí học tập và rèn luyện tại khoản 1 Điều 85 Luật Giáo dục 2019, Tuấn có đáp ứng ngưỡng của chính sách học bổng khuyến khích học tập không? Có thể lấy danh hiệu ở Điều 7 Thông tư 10/2016/TT-BGDĐT thay cho điều kiện học bổng không?",
+        "ground_truth_answer": "Tuấn chưa đáp ứng ngưỡng học tập và rèn luyện đều từ khá trở lên tại khoản 1 Điều 85 vì rèn luyện Trung bình. Điều 7 Quy chế kèm Thông tư 10/2016 quy định danh hiệu khen thưởng, không thay cho điều kiện học bổng. Kết luận này chỉ đối chiếu tiêu chí nêu tại Điều 85; corpus không đủ văn bản chi tiết để thẩm định toàn bộ quy trình, quỹ, chỉ tiêu hay mọi căn cứ của quyết định cấp/từ chối học bổng.",
         "ground_truth_articles": [
             {
                 "law_id": "43/2019/QH14",
@@ -735,138 +873,139 @@ EDUCATION_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Nhà nước có chính sách cấp học bổng khuyến khích học tập cho người học có kết quả học tập và rèn luyện từ loại khá trở lên tại cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học"
+                "supporting_quote": "Nhà nước có chính sách cấp học bổng khuyến khích học tập cho học sinh đạt kết quả học tập xuất sắc ở trường chuyên, trường năng khiếu quy định tại Điều 62 của Luật này và người học có kết quả học tập, rèn luyện từ loại khá trở lên ở cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học; cấp học bổng chính sách cho sinh viên hệ cử tuyển, học sinh trường dự bị đại học, trường phổ thông dân tộc nội trú, người học trong cơ sở giáo dục nghề nghiệp dành"
             },
             {
                 "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 15,
-                "clause": 3,
-                "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Sinh viên có kết quả rèn luyện xuất sắc, tốt được ưu tiên xét học bổng, xét khen thưởng các cấp."
-            },
-            {
-                "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 14,
+                "article_number": 7,
                 "clause": 2,
-                "point": "d",
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Từ 50 đến cận 65 điểm: loại trung bình"
+                "point": "a",
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với cá nhân:\n- Danh hiệu cá nhân gồm 3 loại: Khá, Giỏi, Xuất sắc.\n- Tiêu chuẩn xếp loại:\n+ Đạt danh hiệu sinh viên Khá: xếp loại học tập và rèn luyện từ khá trở lên;\n+ Đạt danh hiệu sinh viên Giỏi: xếp loại học tập từ giỏi trở lên và xếp loại rèn luyện từ tốt trở lên;\n+ Đạt danh hiệu sinh viên Xuất sắc: kết quả học tập đạt từ 3,6 (thang Điểm 4) hoặc từ 9,0 (thang Điểm 10) trở lên và xếp loại rèn luyện xuất sắc.\n- Danh hiệu cá nhân được lưu"
             }
         ],
-        "keywords": ["học bổng khuyến khích", "GPA xuất sắc", "rèn luyện trung bình 62 điểm", "tiêu chuẩn kép", "Điều 85 Luật Giáo dục", "Điều 15 Thông tư 10/2016"],
+        "keywords": [
+            "học bổng khuyến khích",
+            "GPA xuất sắc",
+            "rèn luyện trung bình",
+            "tiêu chuẩn kép",
+            "Điều 85 Luật Giáo dục",
+            "Điều 7 Thông tư 10/2016"
+        ],
         "relevant_chunk_ids": [
             "education_43_2019_qh14_art85",
-            "education_10_2016_tt_bgd_t_annex_c_art15_c1_3",
-            "education_10_2016_tt_bgd_t_annex_c_art14_c1_4"
+            "education_10_2016_tt_bgd_t_annex_c_art7"
         ],
         "expected_answer_points": [
-            "Khẳng định nhà trường từ chối là đúng pháp luật.",
-            "Căn cứ khoản 1 Điều 85 Luật Giáo dục 2019: học bổng yêu cầu cả kết quả học tập VÀ rèn luyện đạt từ loại Khá trở lên.",
-            "Căn cứ Điều 14, Điều 15 Thông tư 10/2016: điểm rèn luyện 62 điểm là loại Trung bình (<65 điểm), không đủ điều kiện xét học bổng."
+            "Rèn luyện Trung bình không đạt từ khá tại khoản 1 Điều 85.",
+            "Danh hiệu Điều 7 khác điều kiện học bổng.",
+            "Không chứng nhận toàn bộ quyết định hoặc quy trình học bổng."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống kết hợp điều kiện học tập và rèn luyện trong xét học bổng khuyến khích học tập."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Phân biệt tiêu chí chính sách học bổng Điều 85 với danh hiệu Điều 7; không kết luận toàn bộ quyết định. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_023",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Trong học kỳ 1, sinh viên Khánh đạt điểm trung bình học tập 3.4 (loại Giỏi) và điểm rèn luyện 85 điểm (loại Tốt). Tuy nhiên, trong kỳ Khánh bị xử lý kỷ luật bằng hình thức Khiển trách do mang tài liệu vào phòng thi giữa kỳ. Khánh có được đưa vào danh sách xét cấp học bổng khuyến khích học tập của học kỳ này không?",
-        "ground_truth_answer": "Sinh viên Khánh không được xét cấp học bổng khuyến khích học tập trong học kỳ này. Theo quy chế xét cấp học bổng khuyến khích học tập trong cơ sở giáo dục đại học (Nghị định 84/2020/NĐ-CP và hướng dẫn thực hiện theo Điều 85 Luật Giáo dục 2019, Điều 9, 15 Thông tư 10/2016/TT-BGDĐT): Sinh viên bị kỷ luật từ mức Khiển trách trở lên trong học kỳ xét học bổng thì không được xét, cấp học bổng khuyến khích học tập. Dù Khánh đạt học lực Giỏi và rèn luyện Tốt, nhưng do đã có quyết định kỷ luật Khiển trách trong học kỳ, Khánh bị loại khỏi danh sách xét học bổng.",
+        "question": "Trong học kỳ 1, sinh viên Khánh đạt kết quả học tập xếp loại Giỏi (GPA 3.4) và kết quả rèn luyện xếp loại Tốt. Tuy nhiên, trong kỳ thi học phần giữa kỳ, Khánh bị xử lý kỷ luật bằng hình thức Khiển trách do mang tài liệu vào phòng thi. Quyết định khiển trách còn đang thi hành tại thời điểm xét cuối năm. Khánh có được đưa vào danh sách xét khen thưởng danh hiệu sinh viên Giỏi cuối năm không?",
+        "ground_truth_answer": "Sinh viên Khánh không được xét khen thưởng danh hiệu sinh viên Giỏi. Căn cứ điểm a khoản 2 Điều 7 Phụ lục Quy chế công tác sinh viên ban hành kèm theo Thông tư 10/2016/TT-BGDĐT quy định về tiêu chuẩn xét khen thưởng danh hiệu thi đua cá nhân: 'Không xét khen thưởng đối với sinh viên bị kỷ luật hoặc có Điểm kết thúc học phần trong năm học đó dưới mức trung bình'. Do Khánh đã bị xử lý kỷ luật bằng hình thức Khiển trách (theo Điều 9 Thông tư 10/2016/TT-BGDĐT), Khánh thuộc trường hợp bị loại trừ, không được xét khen thưởng danh hiệu thi đua dù có kết quả học tập và rèn luyện đạt tiêu chuẩn. Kết luận chỉ về danh hiệu được hỏi, không áp dụng đồng loạt cho mọi học bổng hoặc quyền học tập.",
         "ground_truth_articles": [
             {
-                "law_id": "43/2019/QH14",
-                "article_number": 85,
-                "clause": 1,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Nhà nước có chính sách cấp học bổng khuyến khích học tập cho người học có kết quả học tập và rèn luyện từ loại khá trở lên..."
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 7,
+                "clause": 2,
+                "point": "a",
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với cá nhân:\n- Danh hiệu cá nhân gồm 3 loại: Khá, Giỏi, Xuất sắc.\n- Tiêu chuẩn xếp loại:\n+ Đạt danh hiệu sinh viên Khá: xếp loại học tập và rèn luyện từ khá trở lên;\n+ Đạt danh hiệu sinh viên Giỏi: xếp loại học tập từ giỏi trở lên và xếp loại rèn luyện từ tốt trở lên;\n+ Đạt danh hiệu sinh viên Xuất sắc: kết quả học tập đạt từ 3,6 (thang Điểm 4) hoặc từ 9,0 (thang Điểm 10) trở lên và xếp loại rèn luyện xuất sắc.\n- Danh hiệu cá nhân được lưu"
             },
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 9,
                 "clause": 1,
                 "point": "a",
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ"
-            },
-            {
-                "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 15,
-                "clause": 1,
-                "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Kết quả đánh giá rèn luyện từng học kỳ... được sử dụng trong việc xét cấp học bổng, xét khen thưởng"
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ;"
             }
         ],
-        "keywords": ["kỷ luật khiển trách", "không được xét học bổng", "học lực giỏi", "Điều 85 Luật Giáo dục", "Điều 9 Thông tư 10/2016"],
+        "keywords": [
+            "kỷ luật khiển trách",
+            "không xét khen thưởng sinh viên",
+            "danh hiệu sinh viên Giỏi",
+            "Điều 7 Thông tư 10/2016",
+            "Điều 9 Thông tư 10/2016"
+        ],
         "relevant_chunk_ids": [
-            "education_43_2019_qh14_art85",
-            "education_10_2016_tt_bgd_t_annex_c_art9",
-            "education_10_2016_tt_bgd_t_annex_c_art15_c1_3"
+            "education_10_2016_tt_bgd_t_annex_c_art7",
+            "education_10_2016_tt_bgd_t_annex_c_art9"
         ],
         "expected_answer_points": [
-            "Khẳng định sinh viên Khánh không được xét cấp học bổng khuyến khích học tập.",
-            "Căn cứ nguyên tắc xét học bổng: sinh viên bị kỷ luật từ mức Khiển trách trở lên trong kỳ không được xét học bổng.",
-            "Nêu căn cứ Điều 85 Luật Giáo dục 2019 và Thông tư 10/2016/TT-BGDĐT."
+            "Khẳng định sinh viên Khánh không được xét khen thưởng danh hiệu sinh viên Giỏi.",
+            "Căn cứ điểm a khoản 2 Điều 7 Thông tư 10/2016/TT-BGDĐT: sinh viên bị kỷ luật không được xét khen thưởng danh hiệu thi đua.",
+            "Căn cứ Điều 9 Thông tư 10/2016 về hình thức kỷ luật Khiển trách."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống sinh viên bị kỷ luật Khiển trách trong kỳ không đủ điều kiện xét học bổng."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Xác định kỷ luật trong năm xét, không trộn học bổng/quyền lợi khác. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_024",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Phong bị phát hiện nhờ một người bạn ngoài trường đi thi hộ môn Pháp luật đại cương trong kỳ thi kết thúc học phần. Đây là lần đầu tiên Phong vi phạm gian lận thi cử. Khung xử lý kỷ luật đối với hành vi nhờ người thi hộ lần đầu theo quy định hiện hành là gì?",
-        "ground_truth_answer": "Theo Phụ lục Khung xử lý kỷ luật sinh viên ban hành kèm theo Thông tư 10/2016/TT-BGDĐT (khoản 2 Điều 6 và Điều 9), hành vi thi hộ hoặc nhờ người khác thi hộ là vi phạm nghiêm trọng quy chế thi cử. Khung kỷ luật quy định: Đối với hành vi 'Nhờ người khác thi hộ hoặc đi thi hộ người khác' vi phạm lần đầu: áp dụng hình thức kỷ luật 'Đình chỉ học tập 01 năm'; nếu vi phạm lần thứ hai: áp dụng hình thức kỷ luật 'Buộc thôi học'. Ngoài ra, nếu có hành vi làm giả giấy tờ thẻ sinh viên, CMND/CCCD để thi hộ thì người vi phạm còn có thể bị chuyển cơ quan công an xử lý theo quy định của pháp luật hình sự.",
+        "question": "Phong bị phát hiện nhờ người khác thi hộ lần đầu. Theo khoản 2 Điều 6 và Điều 9 Quy chế kèm Thông tư 10/2016/TT-BGDĐT trong corpus, đây có phải hành vi cấm và có thể tự ấn định đình chỉ đúng 01 năm chỉ từ hai điều này không?",
+        "ground_truth_answer": "Nhờ người khác thi hộ là hành vi bị cấm tại khoản 2 Điều 6. Điều 9 yêu cầu xét tính chất, mức độ, hậu quả và tại khoản 3 dẫn tới Phụ lục khung xử lý. Hai điều được trích chưa đủ tự ấn định lần đầu luôn đình chỉ đúng 01 năm; corpus không chứa bảng khung cụ thể cho hành vi này. Cần bảng khung và trình tự xử lý tương ứng trước khi kết luận mức kỷ luật.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 6,
                 "clause": 2,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Gian lận trong học tập, kiểm tra, thi cử như: quay cóp, mang tài liệu vào phòng thi, thi hộ hoặc nhờ người thi hộ, làm hộ bài tập lớn, đồ án, khóa luận tốt nghiệp"
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Gian lận trong học tập, kiểm tra, thi cử như: quay cóp, mang tài liệu vào phòng thi, xin điểm; học, thi, thực tập, trực hộ người khác hoặc nhờ người khác học, thi, thực tập, trực hộ; sao chép, nhờ hoặc làm hộ tiểu luận, đồ án, khóa luận tốt nghiệp; tổ chức hoặc tham gia tổ chức thi hộ hoặc các hành vi gian lận khác."
             },
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 9,
-                "clause": 1,
-                "point": "c",
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Đình chỉ học tập có thời hạn: đình chỉ học tập một học kỳ, đình chỉ học tập một năm học hoặc đình chỉ học tập theo thời hạn nhà trường quy định... áp dụng đối với sinh viên vi phạm nghiêm trọng các hành vi sinh viên không được làm"
+                "clause": None,
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "1. Những sinh viên có hành vi vi phạm thì tùy tính chất, mức độ, hậu quả của hành vi vi phạm có thể được nhắc nhở, phê bình hoặc phải chịu một trong các hình thức kỷ luật sau:\na) Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ;\nb) Cảnh cáo: áp dụng đối với sinh viên đã bị khiển trách mà tái phạm hoặc vi phạm ở mức độ nhẹ nhưng hành vi vi phạm có tính chất thường xuyên hoặc mới vi phạm lần đầu nhưng mức độ"
             }
         ],
-        "keywords": ["nhờ người thi hộ", "thi hộ lần đầu", "đình chỉ học tập 1 năm", "Điều 6", "Điều 9 Thông tư 10/2016"],
+        "keywords": [
+            "nhờ người thi hộ",
+            "thi hộ lần đầu",
+            "đình chỉ học tập 1 năm",
+            "Điều 6",
+            "Điều 9 Thông tư 10/2016"
+        ],
         "relevant_chunk_ids": [
             "education_10_2016_tt_bgd_t_annex_c_art6",
             "education_10_2016_tt_bgd_t_annex_c_art9"
         ],
         "expected_answer_points": [
-            "Khẳng định hành vi nhờ người thi hộ vi phạm nghiêm trọng Điều 6 Thông tư 10/2016.",
-            "Khung kỷ luật đối với vi phạm lần đầu là Đình chỉ học tập 01 năm học (khoản 1 Điều 9).",
-            "Nếu tái phạm lần 2 sẽ bị Buộc thôi học."
+            "Nhờ thi hộ bị khoản 2 Điều 6 cấm.",
+            "Xử lý tùy tính chất/mức độ/hậu quả và khung được khoản 3 Điều 9 dẫn.",
+            "Không tự chốt 01 năm khi corpus thiếu bảng khung."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống áp dụng khung kỷ luật đối với hành vi nhờ người thi hộ học phần lần đầu."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không có bảng khung thi hộ trong corpus; chỉ hỏi hành vi cấm và cơ chế xét, không bịa mức 01 năm. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -874,49 +1013,55 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "scenario",
         "question": "Sinh viên Huy bị nghi ngờ tham gia đánh bạc trong ký túc xá. Hiệu trưởng nhà trường lập tức ký quyết định kỷ luật đình chỉ học tập 1 năm đối với Huy mà không thông báo cho tập thể lớp họp kiểm điểm và không triệu tập Hội đồng khen thưởng và kỷ luật sinh viên. Huy có quyền khiếu nại quyết định kỷ luật này không và căn cứ vào đâu?",
-        "ground_truth_answer": "Sinh viên Huy hoàn toàn có quyền khiếu nại quyết định kỷ luật của Hiệu trưởng. Theo Điều 10 Thông tư 10/2016/TT-BGDĐT, trình tự xử lý kỷ luật sinh viên bắt buộc phải qua các bước: sinh viên làm bản kiểm điểm, tập thể lớp họp xét đề xuất, và Hội đồng khen thưởng kỷ luật trường tổ chức phiên họp có sự tham gia của sinh viên vi phạm để sinh viên thực hiện quyền tự bào chữa. Việc Hiệu trưởng ban hành quyết định kỷ luật trực tiếp mà bỏ qua toàn bộ quy trình này là vi phạm nghiêm trọng thủ tục pháp lý. Căn cứ khoản 6 Điều 5 và Điều 13 Thông tư 10/2016/TT-BGDĐT, sinh viên có quyền khiếu nại lên Hiệu trưởng hoặc cơ quan quản lý cấp trên (Bộ Giáo dục và Đào tạo) hoặc khởi kiện vụ án hành chính tại Tòa án nhân dân theo Luật Khiếu nại để yêu cầu hủy bỏ quyết định kỷ luật sai quy trình.",
+        "ground_truth_answer": "Huy có quyền khiếu nại về hình thức kỷ luật không thỏa đáng theo Điều 13 Quy chế kèm Thông tư 10/2016/TT-BGDĐT: đến phòng/ban chức năng hoặc Thủ trưởng cơ sở giáo dục; sau khi cơ sở xem xét lại vẫn chưa thỏa đáng có thể khiếu nại cấp có thẩm quyền theo pháp luật khiếu nại, tố cáo. Điều 10 quy định việc kiểm điểm, họp lớp, khoa/đơn vị đề nghị Hội đồng, Hội đồng họp và đề nghị Thủ trưởng ra quyết định bằng văn bản; đề bài bỏ các bước này nên không phù hợp trình tự được dẫn. Điều 13 không tự xác định thời hạn, đích danh Bộ hoặc quyền khởi kiện vụ án cụ thể.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 10,
-                "clause": None,
+                "clause": 1,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Trình tự, thủ tục và hồ sơ xét kỷ luật... Hội đồng khen thưởng và kỷ luật sinh viên họp xét... Sinh viên vi phạm kỷ luật được mời dự họp và có quyền tự bào chữa..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Thủ tục xét kỷ luật:\na) Sinh viên có hành vi vi phạm phải làm bản tự kiểm điểm và tự nhận hình thức kỷ luật. Trong trường hợp sinh viên không chấp hành làm bản tự kiểm điểm thì Hội đồng khen thưởng và kỷ luật sinh viên vẫn họp để xử lý trên cơ sở các chứng cứ thu thập được;\nb) Chủ nhiệm lớp sinh viên chủ trì họp với tập thể lớp sinh viên, phân tích và đề nghị hình thức kỷ luật gửi khoa hoặc đơn vị phụ trách công tác sinh viên;\nc) Khoa hoặc đơn"
             },
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 13,
                 "clause": None,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Quyền khiếu nại về khen thưởng, kỷ luật: Cá nhân và tập thể sinh viên nếu xét thấy các hình thức khen thưởng và kỷ luật không thỏa đáng có quyền khiếu nại lên các phòng, ban chức năng hoặc Thủ trưởng cơ sở giáo dục đại học; nếu cơ sở giáo dục đại học đã xem xét lại mà chưa thỏa đáng có thể khiếu nại lên cấp có thẩm quyền theo quy định của pháp luật về khiếu nại, tố cáo."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Điều 13. Quyền khiếu nại về khen thưởng, kỷ luật Cá nhân và tập thể sinh viên nếu xét thấy các hình thức khen thưởng và kỷ luật không thỏa đáng có quyền khiếu nại lên các phòng, ban chức năng hoặc Thủ trưởng cơ sở giáo dục đại học; nếu cơ sở giáo dục đại học đã xem xét lại mà chưa thỏa đáng có thể khiếu nại lên cấp có thẩm quyền theo quy định của pháp luật về khiếu nại, tố cáo."
             }
         ],
-        "keywords": ["khiếu nại quyết định kỷ luật", "vi phạm trình tự thủ tục", "không qua hội đồng kỷ luật", "Điều 10", "Điều 13 Thông tư 10/2016"],
+        "keywords": [
+            "khiếu nại quyết định kỷ luật",
+            "vi phạm trình tự thủ tục",
+            "không qua hội đồng kỷ luật",
+            "Điều 10",
+            "Điều 13 Thông tư 10/2016"
+        ],
         "relevant_chunk_ids": [
             "education_10_2016_tt_bgd_t_annex_c_art10",
             "education_10_2016_tt_bgd_t_annex_c_art13"
         ],
         "expected_answer_points": [
-            "Khẳng định Huy hoàn toàn có quyền khiếu nại vì quyết định vi phạm trình tự xét kỷ luật.",
-            "Căn cứ Điều 10 Thông tư 10/2016: bỏ qua họp lớp và phiên họp của Hội đồng kỷ luật xâm phạm quyền bào chữa của sinh viên.",
-            "Căn cứ Điều 13 Thông tư 10/2016 về quyền khiếu nại quyết định kỷ luật của sinh viên."
+            "Có quyền khiếu nại đúng phạm vi Điều 13.",
+            "Trình tự Điều 10 bị bỏ qua.",
+            "Không tự thêm thời hạn, cơ quan cụ thể hoặc quyền khởi kiện."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống vi phạm trình tự tố tụng kỷ luật sinh viên và quyền khiếu nại theo Điều 13."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không gán khoản 6 Điều 5, cơ quan Bộ và quyền khởi kiện khi nguồn không quy định. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_026",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Bạn A là sinh viên người dân tộc Tày, có hộ khẩu thường trú tại xã khu vực III (xã đặc biệt khó khăn vùng dân tộc và miền núi) đang theo học đại học chính quy tại trường đại học công lập. Bạn A có thuộc diện được miễn hay giảm học phí không và mức giảm là bao nhiêu phần trăm?",
+        "question": "Bạn A là sinh viên người dân tộc Tày, có hộ khẩu thường trú tại xã khu vực III (xã đặc biệt khó khăn vùng dân tộc và miền núi) đang theo học đại học chính quy tại trường đại học công lập. Trong snapshot năm học 2024–2025 theo bản Nghị định 81/2021/NĐ-CP trong corpus, đề bài xác định A thuộc nhóm dân tộc thiểu số ngoài nhóm rất ít người, địa bàn đã được cơ quan có thẩm quyền phân loại, và không thuộc nhóm miễn học phí riêng. Bạn A có thuộc diện được miễn hay giảm học phí không và mức giảm là bao nhiêu phần trăm?",
         "ground_truth_answer": "Bạn A thuộc đối tượng được giảm 70% học phí theo quy định tại điểm c khoản 1 Điều 16 Nghị định 81/2021/NĐ-CP. Cụ thể, điểm c khoản 1 Điều 16 quy định: 'Học sinh, sinh viên là người dân tộc thiểu số (ngoài đối tượng dân tộc thiểu số rất ít người) ở thôn/bản đặc biệt khó khăn, xã khu vực III vùng dân tộc và miền núi, xã đặc biệt khó khăn vùng bãi ngang ven biển, hải đảo theo quy định của cơ quan có thẩm quyền' thuộc đối tượng được giảm 70% học phí. Vì bạn A là người dân tộc Tày (dân tộc thiểu số thông thường, không phải dân tộc rất ít người) và thường trú tại xã khu vực III, bạn A được hưởng chính sách giảm 70% học phí tại trường đại học.",
         "ground_truth_articles": [
             {
@@ -925,31 +1070,38 @@ EDUCATION_QUESTIONS = [
                 "clause": 1,
                 "point": "c",
                 "annex": None,
-                "supporting_quote": "Học sinh, sinh viên là người dân tộc thiểu số (ngoài đối tượng dân tộc thiểu số rất ít người) ở thôn/bản đặc biệt khó khăn, xã khu vực III vùng dân tộc và miền núi, xã đặc biệt khó khăn vùng bãi ngang ven biển, hải đảo theo quy định của cơ quan có thẩm quyền."
+                "supporting_quote": "Trẻ em học mẫu giáo và học sinh, sinh viên là người dân tộc thiểu số (ngoài đối tượng dân tộc thiểu số rất ít người) ở thôn/bản đặc biệt khó khăn, xã khu vực III vùng dân tộc và miền núi, xã đặc biệt khó khăn vùng bãi ngang ven biển hải đảo theo quy định của cơ quan có thẩm quyền."
             }
         ],
-        "keywords": ["giảm 70% học phí", "dân tộc thiểu số xã khu vực III", "dân tộc Tày", "Điều 16 Nghị định 81/2021"],
-        "relevant_chunk_ids": ["education_81_2021_n_cp_art16"],
+        "keywords": [
+            "giảm 70% học phí",
+            "dân tộc thiểu số xã khu vực III",
+            "dân tộc Tày",
+            "Điều 16 Nghị định 81/2021"
+        ],
+        "relevant_chunk_ids": [
+            "education_81_2021_n_cp_art16"
+        ],
         "expected_answer_points": [
-            "Bạn A được hưởng chính sách giảm 70% học phí (không phải miễn 100% vì không thuộc dân tộc rất ít người).",
-            "Căn cứ điểm c khoản 1 Điều 16 Nghị định 81/2021/NĐ-CP về đối tượng người DTTS tại xã khu vực III.",
-            "Cần nộp giấy tờ xác nhận thường trú và bản sao giấy khai sinh để hưởng chế độ."
+            "Theo giả định nhóm đối tượng và địa bàn đã xác nhận, giảm 70% tại điểm c khoản 1 Điều 16.",
+            "Không thuộc nhóm miễn riêng theo giả định, không suy từ dân tộc Tày là loại trừ mọi căn cứ miễn khác.",
+            "Không tự thêm yêu cầu hồ sơ chưa được nguồn Điều 16 quy định."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống phân biệt đối tượng giảm 70% học phí cho người DTTS xã khu vực III theo Nghị định 81/2021."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bổ sung không thuộc nhóm miễn riêng và xác định snapshot chính sách. Không tự thêm hồ sơ giấy khai sinh; đề bài xác định phân loại đối tượng/địa bàn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_027",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Linh 19 tuổi, mồ côi cả cha lẫn mẹ từ nhỏ và không có người nuôi dưỡng, hiện đang theo học năm thứ nhất văn bằng đại học thứ nhất tại trường đại học công lập. Linh có được miễn 100% học phí và nhận hỗ trợ chi phí học tập không?",
-        "ground_truth_answer": "Sinh viên Linh được miễn 100% học phí theo quy định pháp luật. Theo khoản 3 Điều 15 Nghị định 81/2021/NĐ-CP, người học từ 16 đến 22 tuổi đang học giáo dục đại học văn bằng thứ nhất thuộc đối tượng bảo trợ xã hội hưởng trợ cấp xã hội hàng tháng theo quy định (trong đó có trẻ mồ côi cả cha và mẹ, không nơi nương tựa) thuộc đối tượng được miễn 100% học phí. Ngoài ra, Linh còn được hưởng các chính sách trợ cấp xã hội và xét cấp học bổng chính sách theo quy định tại Điều 85 Luật Giáo dục 2019 và Nghị định 81/2021/NĐ-CP.",
+        "question": "Trong snapshot năm học 2024–2025 theo bản Nghị định 81/2021/NĐ-CP trong corpus, Linh 19 tuổi, đang học đại học văn bằng thứ nhất, được cơ quan có thẩm quyền xác nhận thuộc diện hưởng trợ cấp xã hội hằng tháng nêu tại khoản 3 Điều 15. Linh có thuộc nhóm miễn học phí theo khoản này không?",
+        "ground_truth_answer": "Có. Khoản 3 Điều 15 nêu người từ 16 đến 22 tuổi đang học đại học văn bằng thứ nhất thuộc đối tượng hưởng trợ cấp xã hội hằng tháng theo quy định được dẫn. Linh đáp ứng các điều kiện đề bài đã xác nhận nên thuộc nhóm miễn học phí trong bản văn này. Không suy tiếp rằng Linh được học bổng chính sách hoặc một mức hỗ trợ chi phí học tập cụ thể.",
         "ground_truth_articles": [
             {
                 "law_id": "81/2021/NĐ-CP",
@@ -957,51 +1109,40 @@ EDUCATION_QUESTIONS = [
                 "clause": 3,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người học thuộc các đối tượng của các chương trình, đề án được miễn học phí theo quy định của Chính phủ; người từ 16 đến 22 tuổi đang học đại học văn bằng thứ nhất thuộc đối tượng hưởng trợ cấp xã hội hàng tháng theo quy định tại khoản 1 và khoản 2 Điều 5 Nghị định số 20/2021/NĐ-CP ngày 15 tháng 3 năm 2021 của Chính phủ"
-            },
-            {
-                "law_id": "43/2019/QH14",
-                "article_number": 85,
-                "clause": 2,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Nhà nước cấp học bổng chính sách cho người học thuộc đối tượng cử tuyển... người mồ côi không nơi nương tựa..."
+                "supporting_quote": "Trẻ em học mẫu giáo và học sinh dưới 16 tuổi không có nguồn nuôi dưỡng và người từ 16 tuổi đến 22 tuổi đang học phổ thông, giáo dục đại học văn bằng thứ nhất thuộc đối tượng hưởng trợ cấp xã hội hàng tháng theo quy định tại khoản 1 và khoản 2 Điều 5 Nghị định số 20/2021/NĐ-CP ngày 15 tháng 3 năm 2021 của Chính phủ về chính sách trợ giúp xã hội đối với đối tượng bảo trợ xã hội. Người học các trình độ trung cấp, cao đẳng mồ côi cả cha lẫn mẹ,"
             }
         ],
-        "keywords": ["miễn học phí mồ côi cả cha mẹ", "16 đến 22 tuổi", "văn bằng 1", "Điều 15 Nghị định 81/2021", "Điều 85 Luật Giáo dục"],
+        "keywords": [
+            "miễn học phí mồ côi cả cha mẹ",
+            "16 đến 22 tuổi",
+            "văn bằng 1",
+            "Điều 15 Nghị định 81/2021",
+            "Điều 85 Luật Giáo dục"
+        ],
         "relevant_chunk_ids": [
-            "education_81_2021_n_cp_art15_c1_6",
-            "education_43_2019_qh14_art85"
+            "education_81_2021_n_cp_art15_c1_6"
         ],
         "expected_answer_points": [
-            "Khẳng định Linh được miễn 100% học phí tại trường đại học công lập.",
-            "Căn cứ khoản 3 Điều 15 Nghị định 81/2021/NĐ-CP: đối tượng từ 16-22 tuổi học văn bằng 1 mồ côi cha mẹ thuộc diện bảo trợ xã hội.",
-            "Được hưởng học bổng chính sách và hỗ trợ theo Điều 85 Luật Giáo dục 2019."
+            "19 tuổi thuộc khoảng 16–22.",
+            "Đại học văn bằng thứ nhất, diện trợ cấp đã xác nhận.",
+            "Chỉ kết luận nhóm miễn theo bản văn; không thêm học bổng/chế độ khác."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống áp dụng chính sách miễn học phí cho sinh viên mồ côi cả cha lẫn mẹ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Thu hẹp về miễn học phí, bổ sung diện trợ cấp được dẫn; không tự gán học bổng chính sách. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_028",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Minh theo học ngành Công nghệ thông tin theo hệ thống tín chỉ. Nhờ học vượt các kỳ hè và đăng ký khối lượng tín chỉ tối đa mỗi kỳ, Minh đã tích lũy đủ 135 tín chỉ theo yêu cầu chương trình đào tạo sau 3 năm học (chương trình thiết kế chuẩn là 4 năm). Minh nộp đơn xin xét tốt nghiệp sớm 1 năm nhưng phòng đào tạo trả lời phải đợi hết năm thứ 4 mới được nhận bằng. Trả lời của phòng đào tạo có đúng quy chế không?",
-        "ground_truth_answer": "Trả lời của phòng đào tạo là không đúng quy chế đào tạo đại học hiện hành. Theo quy định tại Điều 10 Thông tư 08/2021/TT-BGDĐT và khoản 3 Điều 83 Luật Giáo dục 2019, người học có quyền 'học rút ngắn thời gian thực hiện chương trình giáo dục'. Bản chất của phương thức đào tạo theo hệ thống tín chỉ là tích lũy kiến thức; sinh viên đã tích lũy đủ số tín chỉ, đáp ứng các điều kiện về chuẩn đầu ra và các chứng chỉ điều kiện, không bị kỷ luật thì cơ sở đào tạo có trách nhiệm xét và công nhận tốt nghiệp cho sinh viên theo từng đợt xét tốt nghiệp trong năm mà không phụ thuộc vào việc phải hoàn thành đủ 4 năm học theo thời gian thiết kế chuẩn.",
+        "question": "Minh tích lũy đủ số tín chỉ của chương trình 4 năm sau 3 năm. Phòng đào tạo nói pháp luật không ghi nhận quyền học rút ngắn thời gian. Đối chiếu khoản 3 Điều 83 Luật Giáo dục 2019, phát biểu này có phù hợp không; quyền đó có đồng nghĩa Minh đương nhiên được cấp bằng ngay không?",
+        "ground_truth_answer": "Không phù hợp: khoản 3 Điều 83 ghi nhận quyền học vượt, học rút ngắn thời gian thực hiện chương trình theo quy định. Tuy nhiên khoản 5 Điều 83 gắn việc cấp văn bằng với hoàn thành chương trình và các yêu cầu theo quy định. Vì vậy quyền học rút ngắn không tự chứng minh Minh đã đáp ứng mọi điều kiện tốt nghiệp hoặc phải được cấp bằng ngay; cần điều kiện, quy chế cụ thể mà câu hỏi chưa cho.",
         "ground_truth_articles": [
-            {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
-                "clause": None,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Đánh giá kết quả học tập và thang điểm... Công nhận tốt nghiệp và cấp bằng tốt nghiệp cho sinh viên khi tích lũy đủ số tín chỉ và đáp ứng các chuẩn đầu ra của chương trình đào tạo."
-            },
             {
                 "law_id": "43/2019/QH14",
                 "article_number": 83,
@@ -1009,129 +1150,149 @@ EDUCATION_QUESTIONS = [
                 "point": None,
                 "annex": None,
                 "supporting_quote": "Được học vượt lớp, học rút ngắn thời gian thực hiện chương trình, học ở độ tuổi cao hơn tuổi quy định, học kéo dài thời gian, học lưu ban, được tạo điều kiện để học các chương trình giáo dục theo quy định của pháp luật."
+            },
+            {
+                "law_id": "43/2019/QH14",
+                "article_number": 83,
+                "clause": 5,
+                "point": None,
+                "annex": None,
+                "supporting_quote": "Được cấp văn bằng, chứng chỉ, xác nhận sau khi tốt nghiệp cấp học, trình độ đào tạo và hoàn thành chương trình giáo dục theo quy định."
             }
         ],
-        "keywords": ["tốt nghiệp sớm", "học rút ngắn thời gian", "đào tạo tín chỉ", "Điều 83 Luật Giáo dục 2019", "Thông tư 08/2021"],
+        "keywords": [
+            "tốt nghiệp sớm",
+            "học rút ngắn thời gian",
+            "đào tạo tín chỉ",
+            "Điều 83 Luật Giáo dục 2019",
+            "Thông tư 08/2021"
+        ],
         "relevant_chunk_ids": [
-            "education_08_2021_tt_bgd_t_art10",
             "education_43_2019_qh14_art83"
         ],
         "expected_answer_points": [
-            "Khẳng định trả lời của phòng đào tạo là trái quy chế đào tạo tín chỉ.",
-            "Căn cứ khoản 3 Điều 83 Luật Giáo dục 2019: người học có quyền học rút ngắn thời gian thực hiện chương trình.",
-            "Đào tạo tín chỉ cho phép xét tốt nghiệp ngay khi tích lũy đủ điều kiện chuẩn đầu ra theo Thông tư 08/2021/TT-BGDĐT."
+            "Có quyền học rút ngắn theo khoản 3 Điều 83.",
+            "Không đồng nghĩa tự động cấp bằng; khoản 5 có điều kiện."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống quyền học rút ngắn thời gian và xét tốt nghiệp trước hạn theo hệ thống tín chỉ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không coi đủ tín chỉ tự động đủ tốt nghiệp; chỉ kiểm tra quyền học rút ngắn có nguồn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_029",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Hạnh đầu học kỳ đăng ký 18 tín chỉ (gồm 6 môn học). Sau 2 tuần học đầu tiên, Hạnh cảm thấy quá tải môn Toán rời rạc (3 tín chỉ) nên nộp đơn xin rút môn học này trong thời hạn cho phép của nhà trường. Sau khi rút, Hạnh còn 15 tín chỉ (vẫn cao hơn mức tối thiểu 12 tín chỉ của trường). Hạnh có bị tính điểm F cho môn Toán rời rạc này không?",
-        "ground_truth_answer": "Sinh viên Hạnh hoàn toàn không bị tính điểm F đối với môn Toán rời rạc. Theo Điều 9 Thông tư 08/2021/TT-BGDĐT: Việc rút bớt học phần trong khối lượng học tập đã đăng ký do quy chế của cơ sở đào tạo quy định nhưng phải bảo đảm khối lượng học tập tối thiểu quy định tại khoản 1 Điều này và 'người học không bị điểm F đối với học phần rút bớt'. Vì Hạnh làm đơn rút học phần trong thời hạn cho phép và khối lượng còn lại (15 tín chỉ) vẫn bảo đảm mức tối thiểu theo quy định, môn học này sẽ được ghi nhận là rút học phần hợp lệ và không bị tính điểm F vào bảng điểm học kỳ hay bảng điểm tích lũy.",
+        "question": "Hạnh muốn rút môn Toán rời rạc nhưng chưa được trường phổ biến quy chế rút học phần và cách ghi kết quả. Theo khoản 2 Điều 5 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, Hạnh có quyền được cung cấp loại thông tin nào trước khi quyết định?",
+        "ground_truth_answer": "Hạnh được phổ biến nội quy, quy chế đào tạo, rèn luyện và được cung cấp đầy đủ thông tin cá nhân về học tập theo khoản 2 Điều 5. Có thể yêu cầu trường cung cấp quy chế rút học phần và thông tin liên quan kết quả của mình. Quyền được thông tin này không tự chứng minh rút môn sẽ không bị điểm F.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 9,
-                "clause": None,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 5,
+                "clause": 2,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Việc rút bớt học phần trong khối lượng học tập đã đăng ký do quy chế của cơ sở đào tạo quy định nhưng phải bảo đảm khối lượng học tập tối thiểu quy định tại khoản 1 Điều này và không bị điểm F đối với học phần rút bớt."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Được tôn trọng và đối xử bình đẳng; được cung cấp đầy đủ thông tin cá nhân về việc học tập, rèn luyện theo quy định của cơ sở giáo dục đại học; được phổ biến nội quy, quy chế về đào tạo, rèn luyện và các chế độ, chính sách của Nhà nước có liên quan đến sinh viên."
             }
         ],
-        "keywords": ["rút học phần", "không bị điểm F", "bảo đảm số tín chỉ tối thiểu", "Điều 9 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art9"],
+        "keywords": [
+            "rút học phần",
+            "quyền được thông tin",
+            "quy chế đào tạo"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art5_c1_2"
+        ],
         "expected_answer_points": [
-            "Khẳng định Hạnh không bị tính điểm F cho môn học đã rút.",
-            "Căn cứ Điều 9 Thông tư 08/2021: rút học phần đúng thời hạn và bảo đảm số tín chỉ tối thiểu thì không bị điểm F.",
-            "Môn học sẽ được xóa khỏi danh sách tính điểm học kỳ."
+            "Quyền được phổ biến quy chế đào tạo và thông tin học tập.",
+            "Yêu cầu thông tin trước khi rút; không suy miễn điểm F."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống rút học phần đúng hạn không bị điểm F theo Điều 9 Thông tư 08/2021."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không có căn cứ miễn điểm F khi rút học phần; chuyển sang yêu cầu thông tin quy chế cùng tình huống. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_030",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Dũng học kỳ 1 năm thứ nhất bị cảnh báo học tập do điểm trung bình học kỳ chỉ đạt 0.7 (dưới ngưỡng 0.8). Sang học kỳ 2, Dũng nỗ lực học tập đạt điểm trung bình học kỳ 2.5 và nâng điểm trung bình tích lũy lên 1.6. Trong học kỳ tiếp theo, Dũng có còn bị coi là đang trong tình trạng cảnh báo học tập không?",
-        "ground_truth_answer": "Sinh viên Dũng không còn bị cảnh báo học tập và được xóa tình trạng cảnh báo học tập. Theo khoản 1 Điều 11 Thông tư 08/2021/TT-BGDĐT, việc cảnh báo học tập được thực hiện theo từng học kỳ. Ở học kỳ 2, Dũng đạt điểm trung bình học kỳ 2.5 (vượt xa ngưỡng cảnh báo 1.0) và điểm tích lũy đạt 1.6 (vượt ngưỡng cảnh báo của sinh viên năm nhất là 1.2 và năm hai là 1.4). Vì không còn vi phạm bất kỳ tiêu chí cảnh báo nào trong học kỳ này, Dũng trở về trạng thái học tập bình thường.",
+        "question": "Dũng bị kỷ luật khiển trách ngày 01/09/2023. Đến ngày 01/01/2024 Dũng không tái phạm và không có vi phạm khác đến mức xử lý kỷ luật. Theo khoản 1 Điều 11 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, quyết định khiển trách còn hiệu lực không?",
+        "ground_truth_answer": "Không. Khoản 1 Điều 11 quy định sau 03 tháng kể từ ngày có quyết định khiển trách, nếu không tái phạm hoặc không có vi phạm đến mức xử lý kỷ luật thì quyết định đương nhiên chấm dứt hiệu lực. Từ 01/09/2023 đến 01/01/2024 đã qua 04 tháng và đề bài đáp ứng điều kiện, nên quyết định đã chấm dứt hiệu lực.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
+                "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 11,
                 "clause": 1,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Cảnh báo kết quả học tập được thực hiện theo từng học kỳ... b) Điểm trung bình học kỳ đạt dưới 0,8 đối với học kỳ đầu của khóa học, dưới 1,0 đối với các học kỳ tiếp theo; c) Điểm trung bình tích lũy đạt dưới 1,2 đối với sinh viên năm thứ nhất, dưới 1,4 đối với sinh viên năm thứ hai..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với sinh viên bị kỷ luật khiển trách: sau 03 tháng kể từ ngày có quyết định kỷ luật, nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật và được hưởng quyền lợi của sinh viên kể từ ngày quyết định kỷ luật chấm dứt hiệu lực."
             }
         ],
-        "keywords": ["xóa cảnh báo học tập", "nâng điểm GPA", "vượt ngưỡng cảnh báo", "Điều 11 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art11"],
+        "keywords": [
+            "khiển trách",
+            "03 tháng",
+            "chấm dứt hiệu lực"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art11"
+        ],
         "expected_answer_points": [
-            "Dũng không còn bị cảnh báo học tập ở kỳ tiếp theo.",
-            "Căn cứ khoản 1 Điều 11: điểm học kỳ 2.5 > 1.0 và tích lũy 1.6 > 1.2/1.4, vượt toàn bộ ngưỡng cảnh báo.",
-            "Cảnh báo học tập xét theo từng học kỳ nên Dũng trở về trạng thái học tập bình thường."
+            "Khiển trách 03 tháng và điều kiện không tái phạm.",
+            "Đã qua 04 tháng nên chấm dứt hiệu lực."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống khôi phục trạng thái học tập sau khi khắc phục điểm cảnh báo học tập."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Điểm GPA không đủ loại trừ mọi tiêu chí cảnh báo; thay tình huống chấm dứt khiển trách có đủ dữ kiện. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_031",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Quang thi môn Kinh tế lượng đạt điểm tổng kết học phần là 3.5 điểm theo thang điểm 10 (tương ứng với điểm chữ F và 0 điểm theo thang điểm 4). Quang muốn xin nhà trường cho thi lại lần 2 để cải thiện điểm thay vì phải học lại. Theo quy chế đào tạo đại học, nhà trường có bắt buộc phải tổ chức thi lại lần 2 cho Quang không?",
-        "ground_truth_answer": "Theo Thông tư 08/2021/TT-BGDĐT, nhà trường không bắt buộc phải tổ chức thi lại lần 2 mà có quyền yêu cầu Quang phải đăng ký học lại học phần đó. Căn cứ khoản 2 Điều 10 Thông tư 08/2021/TT-BGDĐT, điểm F là điểm loại không đạt. Theo quy chế đào tạo tín chỉ, sinh viên nhận điểm F bắt buộc phải đăng ký học lại học phần đó hoặc học phần tương đương/thay thế nếu là môn tự chọn; việc có tổ chức đánh giá lại (thi lại) hay không phụ thuộc hoàn toàn vào quy chế nội bộ của cơ sở đào tạo. Nếu quy chế của trường không quy định thi lại mà yêu cầu học lại khi bị điểm F, thì quyết định của trường là hoàn toàn đúng pháp luật.",
+        "question": "Quang không đồng ý việc trường từ chối cung cấp quy chế thi lại và muốn đề đạt nguyện vọng về quyền học tập. Theo khoản 5 Điều 5 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, Quang có thể trực tiếp hoặc qua ai để kiến nghị và gửi khiếu nại đến đâu?",
+        "ground_truth_answer": "Quang được trực tiếp hoặc thông qua đại diện hợp pháp kiến nghị các giải pháp xây dựng, phát triển cơ sở; được đề đạt nguyện vọng và khiếu nại lên Thủ trưởng cơ sở giáo dục đại học giải quyết vấn đề liên quan quyền, lợi ích chính đáng theo khoản 5 Điều 5. Điều này không tự buộc trường phải tổ chức thi lại lần hai.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
-                "clause": 2,
-                "point": "b",
-                "annex": None,
-                "supporting_quote": "b) Loại không đạt: F."
-            },
-            {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
-                "clause": 4,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 5,
+                "clause": 5,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "F quy đổi thành 0."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Được góp ý kiến, tham gia quản lý và giám sát hoạt động giáo dục và các điều kiện đảm bảo chất lượng giáo dục; trực tiếp hoặc thông qua đại diện hợp pháp của mình kiến nghị các giải pháp góp phần xây dựng và phát triển cơ sở giáo dục đại học; đề đạt nguyện vọng và khiếu nại lên Thủ trưởng cơ sở giáo dục đại học giải quyết các vấn đề có liên quan đến quyền, lợi ích chính đáng của sinh viên."
             }
         ],
-        "keywords": ["điểm F học lại", "không đạt", "thi lại hay học lại", "Điều 10 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art10"],
+        "keywords": [
+            "kiến nghị",
+            "quyền sinh viên",
+            "Thủ trưởng"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art5_c4_7"
+        ],
         "expected_answer_points": [
-            "Điểm F là loại không đạt theo khoản 2 Điều 10 Thông tư 08/2021.",
-            "Trong hệ thống tín chỉ, sinh viên bị điểm F bắt buộc phải đăng ký học lại học phần (hoặc môn tương đương).",
-            "Nhà trường không có nghĩa vụ bắt buộc tổ chức thi lại lần 2 nếu quy chế trường không quy định."
+            "Trực tiếp hoặc đại diện hợp pháp để kiến nghị.",
+            "Đề đạt/khiếu nại lên Thủ trưởng về quyền lợi chính đáng.",
+            "Không đồng nhất quyền kiến nghị với quyền đương nhiên thi lại."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống giải thích bản chất điểm F và nghĩa vụ học lại theo quy chế tín chỉ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Corpus không có chế độ thi lại/học lại; thay bằng quyền kiến nghị cụ thể có nguồn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1139,31 +1300,38 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "scenario",
         "question": "Sinh viên Nam bị Hiệu trưởng ký quyết định kỷ luật Cảnh cáo vào ngày 15/01/2023 do vi phạm nội quy ký túc xá. Trong suốt thời gian từ ngày 15/01/2023 đến tháng 03/2024 (sau 14 tháng), Nam phấn đấu rèn luyện tốt và không tái phạm khuyết điểm. Đến tháng 03/2024, khi Nam làm hồ sơ đề nghị công nhận tốt nghiệp, phòng công tác sinh viên nói Nam vẫn còn án kỷ luật nên chưa cho tốt nghiệp. Ý kiến của phòng công tác sinh viên có đúng không?",
-        "ground_truth_answer": "Ý kiến của phòng công tác sinh viên là hoàn toàn sai. Theo khoản 2 Điều 11 Thông tư 10/2016/TT-BGDĐT, đối với hình thức kỷ luật Cảnh cáo: Sau 12 tháng kể từ ngày ký quyết định kỷ luật, nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì quyết định kỷ luật 'đương nhiên được chấm dứt hiệu lực' mà không cần phải có quyết định xóa kỷ luật bằng văn bản. Do Nam bị kỷ luật từ ngày 15/01/2023 và không tái phạm, đến ngày 15/01/2024 quyết định kỷ luật cảnh cáo đã đương nhiên hết hiệu lực. Vì vậy, vào tháng 03/2024 Nam hoàn toàn đủ tư cách và điều kiện về mặt kỷ luật để được xét công nhận tốt nghiệp.",
+        "ground_truth_answer": "Lý do còn hiệu lực cảnh cáo không phù hợp khoản 2 Điều 11 Quy chế kèm Thông tư 10/2016/TT-BGDĐT. Cảnh cáo đương nhiên chấm dứt sau 06 tháng nếu không tái phạm hoặc có vi phạm đến mức xử lý kỷ luật. Quyết định ngày 15/01/2023, theo dữ kiện không tái phạm, đã chấm dứt hiệu lực từ 15/07/2023; đến tháng 03/2024 không thể viện quyết định này là còn hiệu lực. Kết luận không xác nhận các điều kiện tốt nghiệp khác.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 11,
                 "clause": 2,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Đối với trường hợp cảnh cáo: sau 12 tháng kể từ ngày ký quyết định kỷ luật, nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật và được hưởng quyền lợi của sinh viên kể từ ngày quyết định kỷ luật chấm dứt hiệu lực."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với sinh viên bị kỷ luật cảnh cáo: sau 06 tháng kể từ ngày có quyết định kỷ luật, nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật và được hưởng quyền lợi của sinh viên kể từ ngày quyết định kỷ luật chấm dứt hiệu lực."
             }
         ],
-        "keywords": ["cảnh cáo hết hiệu lực sau 12 tháng", "đương nhiên chấm dứt kỷ luật", "xét tốt nghiệp", "Điều 11 Thông tư 10/2016"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art11"],
+        "keywords": [
+            "cảnh cáo hết hiệu lực sau 12 tháng",
+            "đương nhiên chấm dứt kỷ luật",
+            "xét tốt nghiệp",
+            "Điều 11 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art11"
+        ],
         "expected_answer_points": [
-            "Khẳng định ý kiến của phòng công tác sinh viên là sai.",
-            "Căn cứ khoản 2 Điều 11 Thông tư 10/2016: kỷ luật cảnh cáo đương nhiên chấm dứt hiệu lực sau 12 tháng nếu không tái phạm.",
-            "Sau ngày 15/01/2024 kỷ luật đã hết hiệu lực, Nam đủ điều kiện xét tốt nghiệp vào tháng 03/2024."
+            "Cảnh cáo 06 tháng.",
+            "15/01/2023 → 15/07/2023, với điều kiện đã cho.",
+            "Tháng 03/2024 không còn hiệu lực; không xác nhận mọi điều kiện tốt nghiệp."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống đương nhiên chấm dứt hiệu lực kỷ luật cảnh cáo sau 12 tháng để xét tốt nghiệp."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Cảnh cáo chấm dứt sau 06 tháng; không xác nhận đủ mọi điều kiện tốt nghiệp. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1171,15 +1339,15 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "scenario",
         "question": "Sinh viên Kiên đã hoàn thành toàn bộ chương trình đào tạo đại học, hoàn thành học phí và đủ điều kiện nhận bằng tốt nghiệp. Tuy nhiên, ban cán sự lớp và khoa giữ bằng tốt nghiệp của Kiên với lý do Kiên chưa đóng 300.000 đồng tiền quỹ hội sinh viên và quỹ tri ân thầy cô tự nguyện do lớp tự quy định. Việc giữ bằng tốt nghiệp của Kiên có đúng luật không?",
-        "ground_truth_answer": "Việc giữ bằng tốt nghiệp của Kiên là hoàn toàn trái pháp luật. Theo Điều 83 Luật Giáo dục 2019 và Quy chế đào tạo đại học, người học hoàn thành chương trình giáo dục, đạt chuẩn đầu ra và hoàn thành các nghĩa vụ theo quy định có quyền được cấp văn bằng tốt nghiệp. Các khoản quỹ lớp, quỹ tri ân mang tính chất tự nguyện, không thuộc học phí hay các khoản nghĩa vụ tài chính bắt buộc theo quy định pháp luật. Cơ sở đào tạo hoặc khoa, lớp không có thẩm quyền giữ bằng tốt nghiệp hợp pháp của sinh viên vì lý do chưa nộp các khoản đóng góp tự nguyện. Kiên có quyền khiếu nại lên Hiệu trưởng hoặc cơ quan thanh tra giáo dục để yêu cầu bàn giao văn bằng ngay lập tức.",
+        "ground_truth_answer": "Theo khoản 5 Điều 83 Luật Giáo dục 2019 và khoản 7 Điều 5 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, người hoàn thành chương trình, đủ điều kiện được cấp văn bằng và giấy tờ liên quan. Khoản 6 Điều 22 Luật Giáo dục cấm lợi dụng tài trợ/ủng hộ giáo dục để ép đóng góp. Đề bài xác định đã đủ điều kiện, khoản quỹ là tự nguyện, nên việc giữ bằng để ép đóng không được các căn cứ này hỗ trợ. Kiên có thể khiếu nại lên Thủ trưởng cơ sở theo khoản 5 Điều 5; không xác định thêm thủ tục thanh tra hoặc chế tài ngoài nguồn.",
         "ground_truth_articles": [
             {
                 "law_id": "43/2019/QH14",
                 "article_number": 83,
-                "clause": None,
+                "clause": 5,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Được cấp văn bằng, chứng chỉ sau khi tốt nghiệp cấp học, trình độ đào tạo hoặc hoàn thành chương trình giáo dục theo quy định của pháp luật."
+                "supporting_quote": "Được cấp văn bằng, chứng chỉ, xác nhận sau khi tốt nghiệp cấp học, trình độ đào tạo và hoàn thành chương trình giáo dục theo quy định."
             },
             {
                 "law_id": "43/2019/QH14",
@@ -1188,12 +1356,35 @@ EDUCATION_QUESTIONS = [
                 "point": None,
                 "annex": None,
                 "supporting_quote": "Lợi dụng việc tài trợ, ủng hộ giáo dục để ép buộc đóng góp tiền hoặc hiện vật."
+            },
+            {
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 5,
+                "clause": 7,
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Sinh viên đủ điều kiện công nhận tốt nghiệp được cấp bằng tốt nghiệp, chứng chỉ, bảng điểm học tập và rèn luyện, các giấy tờ liên quan và giải quyết các thủ tục hành chính khác."
+            },
+            {
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 5,
+                "clause": 5,
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Được góp ý kiến, tham gia quản lý và giám sát hoạt động giáo dục và các điều kiện đảm bảo chất lượng giáo dục; trực tiếp hoặc thông qua đại diện hợp pháp của mình kiến nghị các giải pháp góp phần xây dựng và phát triển cơ sở giáo dục đại học; đề đạt nguyện vọng và khiếu nại lên Thủ trưởng cơ sở giáo dục đại học giải quyết các vấn đề có liên quan đến quyền, lợi ích chính đáng của sinh viên."
             }
         ],
-        "keywords": ["giữ bằng tốt nghiệp", "quỹ tự nguyện", "Điều 83 Luật Giáo dục 2019", "Điều 22", "trái pháp luật"],
+        "keywords": [
+            "giữ bằng tốt nghiệp",
+            "quỹ tự nguyện",
+            "Điều 83 Luật Giáo dục 2019",
+            "Điều 22",
+            "trái pháp luật"
+        ],
         "relevant_chunk_ids": [
             "education_43_2019_qh14_art83",
-            "education_43_2019_qh14_art22"
+            "education_43_2019_qh14_art22",
+            "education_10_2016_tt_bgd_t_annex_c_art5_c4_7"
         ],
         "expected_answer_points": [
             "Khẳng định hành vi giữ bằng tốt nghiệp là trái pháp luật.",
@@ -1202,94 +1393,106 @@ EDUCATION_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống nhà trường/khoa giữ bằng tốt nghiệp của sinh viên vì lý do quỹ tự nguyện."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Giới hạn quyền văn bằng và cấm ép đóng góp; thêm quyền khiếu nại đúng nguồn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_034",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Phúc trong hai học kỳ liên tiếp của năm học đều có điểm rèn luyện dưới 35 điểm (xếp loại rèn luyện Kém trong 2 học kỳ liên tiếp). Nhà trường có quyền áp dụng biện pháp gì đối với kết quả rèn luyện của Phúc theo Thông tư 10/2016/TT-BGDĐT?",
-        "ground_truth_answer": "Theo khoản 3 Điều 15 Thông tư 10/2016/TT-BGDĐT, sinh viên bị xếp loại rèn luyện Yếu hoặc Kém trong 02 học kỳ liên tiếp sẽ bị nhà trường 'xem xét tạm ngừng học ít nhất một học kỳ'. Như vậy, nhà trường có quyền ra quyết định yêu cầu Phúc tạm ngừng học ít nhất một học kỳ chính để rèn luyện lại ý thức chấp hành nội quy, quy chế. Nếu sau thời gian tạm ngừng học trở lại mà vẫn tiếp tục xếp loại rèn luyện kém, sinh viên có thể bị xem xét áp dụng các hình thức xử lý kỷ luật cao hơn theo quy chế công tác sinh viên của cơ sở giáo dục đại học.",
+        "question": "Do có hành vi gây mất trật tự và cãi vã với cán bộ coi thi, Trưởng khoa Kinh tế đã ký và ban hành quyết định kỷ luật đình chỉ học tập 01 học kỳ đối với sinh viên Phúc. Quyết định kỷ luật do Trưởng khoa ban hành có đúng thẩm quyền theo Quy chế công tác học sinh, sinh viên (Thông tư 10/2016/TT-BGDĐT) không?",
+        "ground_truth_answer": "Theo điểm d khoản 1 Điều 10 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, Hội đồng kiến nghị hình thức và đề nghị Thủ trưởng cơ sở giáo dục đại học ra quyết định kỷ luật bằng văn bản. Khoa/đơn vị phụ trách xem xét, đề nghị Hội đồng theo điểm c. Đề bài mô tả Trưởng khoa tự ban hành quyết định độc lập, nên không đúng thẩm quyền/trình tự được quy định tại các điểm này. Nguồn được dẫn không quy định quyết định đương nhiên vô hiệu; không tự gán hệ quả đó.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 15,
-                "clause": 3,
-                "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Sinh viên bị xếp loại rèn luyện yếu, kém trong hai học kỳ liên tiếp thì phải tạm ngừng học ít nhất một học kỳ ở học kỳ tiếp theo và nếu bị xếp loại rèn luyện yếu, kém hai học kỳ liên tiếp lần thứ hai thì sẽ bị buộc thôi học."
+                "article_number": 10,
+                "clause": 1,
+                "point": "c",
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Khoa hoặc đơn vị phụ trách công tác sinh viên xem xét, đề nghị Hội đồng khen thưởng và kỷ luật sinh viên của cơ sở giáo dục đại học;"
+            },
+            {
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 10,
+                "clause": 1,
+                "point": "d",
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Hội đồng khen thưởng và kỷ luật sinh viên tổ chức họp để xét kỷ luật, thành phần bao gồm: các thành viên của Hội đồng, đại diện tập thể lớp sinh viên có sinh viên vi phạm và sinh viên có hành vi vi phạm. Sinh viên vi phạm kỷ luật đã được mời mà không đến dự (nếu không có lý do chính đáng), không có bản tự kiểm điểm thì Hội đồng vẫn tiến hành họp và xét thêm khuyết điểm thiếu ý thức tổ chức kỷ luật. Hội đồng kiến nghị áp dụng hình thức kỷ luật,"
             }
         ],
-        "keywords": ["rèn luyện kém 2 học kỳ liên tiếp", "tạm ngừng học 1 học kỳ", "Điều 15 Thông tư 10/2016", "hậu quả điểm rèn luyện"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art15_c1_3"],
+        "keywords": [
+            "Trưởng khoa kỷ luật đình chỉ học tập",
+            "sai thẩm quyền",
+            "thẩm quyền Hiệu trưởng",
+            "Điều 10 Thông tư 10/2016",
+            "Điều 18 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art10"
+        ],
         "expected_answer_points": [
-            "Nhà trường có quyền yêu cầu Phúc tạm ngừng học ít nhất một học kỳ ở học kỳ tiếp theo.",
-            "Căn cứ khoản 3 Điều 15 Thông tư 10/2016/TT-BGDĐT.",
-            "Nếu tiếp tục bị xếp loại Yếu, Kém 2 kỳ liên tiếp lần thứ hai thì bị buộc thôi học."
+            "Khoa đề nghị Hội đồng.",
+            "Hội đồng kiến nghị, Thủ trưởng ra quyết định bằng văn bản.",
+            "Trưởng khoa tự quyết không đúng vai trò được dẫn; không kết luận đương nhiên vô hiệu."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống xử lý sinh viên có điểm rèn luyện Yếu/Kém 2 học kỳ liên tiếp theo Thông tư 10/2016."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Thẩm quyền tại điểm d khoản 1 Điều 10, không phải khoản 2/Điều 18; bỏ vô hiệu. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_035",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Ngân sau khi nhận kết quả thi kết thúc học phần môn Xác suất thống kê thấy điểm số có dấu hiệu cộng nhầm điểm thành phần nên đã làm đơn xin phúc khảo bài thi đúng thời hạn quy định. Tuy nhiên, giảng viên phụ trách môn học từ chối nhận đơn và cho rằng điểm thi kết thúc học phần đã vào điểm hệ thống thì không được phép thay đổi. Phản hồi của giảng viên có đúng luật không?",
-        "ground_truth_answer": "Phản hồi của giảng viên là hoàn toàn sai. Theo điểm g khoản 1 Điều 5 và Điều 13 Thông tư 10/2016/TT-BGDĐT, người học có quyền khiếu nại, phản ánh và yêu cầu phúc khảo kết quả thi, đánh giá học phần nếu nhận thấy có sai sót. Đồng thời, theo Điều 10 Thông tư 08/2021/TT-BGDĐT, việc đánh giá kết quả học tập phải bảo đảm tính khách quan, công bằng và chính xác; các cơ sở đào tạo đều phải có quy trình phúc khảo bài thi công khai. Khi sinh viên nộp đơn phúc khảo đúng thời hạn, bộ phận khảo thí/đào tạo của nhà trường có trách nhiệm tiếp nhận, tổ chức chấm phúc khảo theo quy chế và điều chỉnh điểm nếu có sai sót trong việc chấm hoặc cộng điểm.",
+        "question": "Ngân thấy điểm học phần có dấu hiệu cộng nhầm và muốn đề đạt nguyện vọng, khiếu nại về quyền lợi học tập. Theo khoản 5 Điều 5 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, Ngân có quyền gửi đến ai? Khoản này có tự quy định thời hạn và kết quả phúc khảo không?",
+        "ground_truth_answer": "Khoản 5 Điều 5 cho sinh viên đề đạt nguyện vọng và khiếu nại lên Thủ trưởng cơ sở giáo dục đại học để giải quyết vấn đề liên quan quyền, lợi ích chính đáng. Ngân có quyền sử dụng kênh này về điểm học tập. Khoản này không tự quy định thời hạn, quy trình chấm phúc khảo hoặc bảo đảm điểm phải thay đổi; cần quy chế đánh giá cụ thể ngoài phần căn cứ hiện có.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 5,
-                "clause": None,
+                "clause": 5,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Được trực tiếp hoặc thông qua đại diện hợp pháp của mình kiến nghị các giải pháp... khiếu nại lên các cấp có thẩm quyền..."
-            },
-            {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
-                "clause": None,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Đánh giá kết quả học tập và thang điểm... Cơ sở đào tạo quy định cụ thể việc đánh giá học phần, việc chấm phúc khảo bài thi..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Được góp ý kiến, tham gia quản lý và giám sát hoạt động giáo dục và các điều kiện đảm bảo chất lượng giáo dục; trực tiếp hoặc thông qua đại diện hợp pháp của mình kiến nghị các giải pháp góp phần xây dựng và phát triển cơ sở giáo dục đại học; đề đạt nguyện vọng và khiếu nại lên Thủ trưởng cơ sở giáo dục đại học giải quyết các vấn đề có liên quan đến quyền, lợi ích chính đáng của sinh viên."
             }
         ],
-        "keywords": ["phúc khảo bài thi", "quyền khiếu nại điểm số", "cộng nhầm điểm", "Điều 5 Thông tư 10/2016", "Thông tư 08/2021"],
+        "keywords": [
+            "phúc khảo bài thi",
+            "quyền khiếu nại điểm số",
+            "cộng nhầm điểm",
+            "Điều 5 Thông tư 10/2016",
+            "Thông tư 08/2021"
+        ],
         "relevant_chunk_ids": [
-            "education_10_2016_tt_bgd_t_annex_c_art5_c4_7",
-            "education_08_2021_tt_bgd_t_art10"
+            "education_10_2016_tt_bgd_t_annex_c_art5_c4_7"
         ],
         "expected_answer_points": [
-            "Khẳng định phản hồi của giảng viên là sai quy chế.",
-            "Sinh viên có quyền được khiếu nại và phúc khảo bài thi khi phát hiện sai sót theo Thông tư 10/2016.",
-            "Nhà trường có nghĩa vụ tiếp nhận và giải quyết phúc khảo theo quy chế khảo thí của Thông tư 08/2021/TT-BGDĐT."
+            "Gửi Thủ trưởng theo khoản 5 Điều 5.",
+            "Không tự xác định quy trình/thời hạn hoặc kết quả phúc khảo."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống quyền yêu cầu phúc khảo bài thi kết thúc học phần của sinh viên."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không gán quyền phúc khảo/quy trình vào Điều 13 chỉ nói khen thưởng-kỷ luật. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_036",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Bạn Cúc là sinh viên đại học năm thứ hai, bị khuyết tật vận động nặng và có Giấy xác nhận khuyết tật mức độ nặng do Chủ tịch Ủy ban nhân dân cấp xã cấp theo Luật Người khuyết tật. Bạn Cúc nộp hồ sơ xin miễn học phí nhưng trường chỉ đồng ý giảm 50% học phí với lý do trường tự chủ tài chính. Quyết định của trường có đúng pháp luật không?",
-        "ground_truth_answer": "Quyết định của trường là hoàn toàn trái pháp luật. Theo khoản 2 Điều 15 Nghị định 81/2021/NĐ-CP, đối tượng được miễn 100% học phí bao gồm: 'Sinh viên khuyết tật'. Căn cứ Nghị định 81/2021/NĐ-CP và Luật Người khuyết tật, người khuyết tật nặng và đặc biệt nặng theo học tại các cơ sở giáo dục đại học công lập đều được Nhà nước cấp bù tiền miễn học phí theo mức trần học phí của trường công lập. Kể cả đối với cơ sở giáo dục đại học công lập tự bảo đảm chi thường xuyên và chi đầu tư (tự chủ tài chính), chính sách miễn học phí cho sinh viên khuyết tật nặng là chính sách ưu đãi an sinh xã hội bắt buộc, nhà trường phải thực hiện miễn 100% học phí cho Cúc theo đúng quy định tại Điều 15.",
+        "question": "Trong snapshot năm học 2024–2025 theo bản Nghị định 81/2021/NĐ-CP thuộc corpus, Cúc là sinh viên có giấy xác nhận khuyết tật. Trường nói chỉ vì tự chủ tài chính nên Cúc chỉ thuộc nhóm giảm 50%, không thuộc nhóm miễn học phí. Riêng việc phân loại đối tượng theo khoản 2 Điều 15 có phù hợp không?",
+        "ground_truth_answer": "Không phù hợp với việc phân loại trong bản văn: khoản 2 Điều 15 liệt kê học sinh, sinh viên khuyết tật trong đối tượng miễn học phí. Không thể chỉ viện tự chủ để đổi nhóm miễn thành nhóm giảm 50%. Điều 15 này chưa đủ xác định quy trình, số tiền cấp bù hoặc phần chênh lệch học phí cụ thể của trường.",
         "ground_truth_articles": [
             {
                 "law_id": "81/2021/NĐ-CP",
@@ -1297,204 +1500,233 @@ EDUCATION_QUESTIONS = [
                 "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Sinh viên khuyết tật."
-            },
-            {
-                "law_id": "43/2019/QH14",
-                "article_number": 85,
-                "clause": 3,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Nhà nước có chính sách trợ cấp và miễn, giảm học phí cho người học là đối tượng được hưởng chính sách xã hội, người khuyết tật..."
+                "supporting_quote": "Trẻ em học mẫu giáo và học sinh, sinh viên khuyết tật."
             }
         ],
-        "keywords": ["sinh viên khuyết tật nặng", "miễn 100% học phí", "trường tự chủ tài chính", "Điều 15 Nghị định 81/2021", "Điều 85 Luật Giáo dục"],
+        "keywords": [
+            "sinh viên khuyết tật nặng",
+            "miễn 100% học phí",
+            "trường tự chủ tài chính",
+            "Điều 15 Nghị định 81/2021",
+            "Điều 85 Luật Giáo dục"
+        ],
         "relevant_chunk_ids": [
-            "education_81_2021_n_cp_art15_c1_6",
-            "education_43_2019_qh14_art85"
+            "education_81_2021_n_cp_art15_c1_6"
         ],
         "expected_answer_points": [
-            "Khẳng định quyết định giảm 50% của trường là trái pháp luật.",
-            "Căn cứ khoản 2 Điều 15 Nghị định 81/2021/NĐ-CP: sinh viên khuyết tật thuộc diện miễn 100% học phí.",
-            "Việc trường tự chủ tài chính không làm mất đi quyền lợi được miễn 100% học phí theo chính sách nhà nước."
+            "Sinh viên khuyết tật thuộc nhóm miễn tại khoản 2 Điều 15.",
+            "Tự chủ không phải căn cứ đổi nhóm trong khoản được dẫn.",
+            "Không tự xác định số tiền cấp bù/chênh lệch."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống áp dụng chính sách miễn 100% học phí cho sinh viên khuyết tật nặng."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không suy cấp bù/toàn bộ mức học phí trường tự chủ từ Điều 15; chỉ xác định nhóm miễn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_037",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Sơn tự ý nghỉ học và không tham gia đăng ký bất kỳ tín chỉ nào trong học kỳ 1 năm học mới, đồng thời cũng không nộp đơn xin nghỉ học tạm thời (bảo lưu) hay xin phép nhà trường. Sau khi kết thúc thời hạn đăng ký học tập, nhà trường ra thông báo xem xét buộc thôi học đối với Sơn. Thông báo của nhà trường có căn cứ quy chế không?",
-        "ground_truth_answer": "Thông báo của nhà trường là hoàn toàn có căn cứ theo quy chế đào tạo đại học. Theo Điều 9 Thông tư 08/2021/TT-BGDĐT, sinh viên có trách nhiệm đăng ký học tập theo kế hoạch của trường; nếu không đăng ký học tập và không xin nghỉ học tạm thời (bảo lưu) theo quy định, sinh viên được coi là tự ý bỏ học. Đồng thời, theo khoản 2 Điều 11 Thông tư 08/2021/TT-BGDĐT và Điều 4, Điều 9 Thông tư 10/2016/TT-BGDĐT, hành vi tự ý bỏ học cả học kỳ mà không có lý do chính đáng vi phạm nghiêm trọng nghĩa vụ của người học và quy chế đào tạo, thuộc trường hợp xem xét xử lý kỷ luật bằng hình thức buộc thôi học.",
+        "question": "Sơn tự ý nghỉ cả học kỳ, không đăng ký tín chỉ và không xin phép. Nhà trường muốn xem xét xử lý kỷ luật. Theo Điều 4, Điều 9 và Điều 10 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, phải xem xét những căn cứ và thủ tục gì trước khi quyết định hình thức?",
+        "ground_truth_answer": "Khoản 1, 2 Điều 4 yêu cầu chấp hành quy chế và học tập/rèn luyện theo kế hoạch. Điều 9 yêu cầu xét tính chất, mức độ, hậu quả, nội dung/khung xử lý; không thể chỉ từ dữ kiện không đăng ký một kỳ tự động ấn định buộc thôi học. Điều 10 yêu cầu kiểm điểm, họp lớp, khoa/đơn vị đề nghị Hội đồng, Hội đồng họp và đề nghị Thủ trưởng ra quyết định bằng văn bản. Cần đối chiếu quy chế, khung và chứng cứ cụ thể trước khi chọn hình thức.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 9,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 4,
                 "clause": 1,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Trước khi bắt đầu mỗi học kỳ, sinh viên phải đăng ký học tập cho học kỳ theo kế hoạch của cơ sở đào tạo."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Chấp hành chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước, điều lệ trường đại học và các quy chế, nội quy của cơ sở giáo dục đại học."
             },
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 11,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 4,
                 "clause": 2,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Sinh viên bị buộc thôi học trong các trường hợp sau: a) Số lần cảnh báo học tập hoặc mức cảnh báo học tập vượt quá giới hạn theo quy định của cơ sở đào tạo; b) Thời gian học tập vượt quá giới hạn..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Học tập, rèn luyện theo chương trình, kế hoạch giáo dục, đào tạo của cơ sở giáo dục đại học; chủ động, tích cực tự học, nghiên cứu, sáng tạo và rèn luyện đạo đức, lối sống."
             },
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 9,
+                "clause": None,
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "1. Những sinh viên có hành vi vi phạm thì tùy tính chất, mức độ, hậu quả của hành vi vi phạm có thể được nhắc nhở, phê bình hoặc phải chịu một trong các hình thức kỷ luật sau:\na) Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ;\nb) Cảnh cáo: áp dụng đối với sinh viên đã bị khiển trách mà tái phạm hoặc vi phạm ở mức độ nhẹ nhưng hành vi vi phạm có tính chất thường xuyên hoặc mới vi phạm lần đầu nhưng mức độ"
+            },
+            {
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 10,
                 "clause": 1,
-                "point": "d",
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Buộc thôi học: áp dụng đối với sinh viên vi phạm có tính chất đặc biệt nghiêm trọng..."
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Thủ tục xét kỷ luật:\na) Sinh viên có hành vi vi phạm phải làm bản tự kiểm điểm và tự nhận hình thức kỷ luật. Trong trường hợp sinh viên không chấp hành làm bản tự kiểm điểm thì Hội đồng khen thưởng và kỷ luật sinh viên vẫn họp để xử lý trên cơ sở các chứng cứ thu thập được;\nb) Chủ nhiệm lớp sinh viên chủ trì họp với tập thể lớp sinh viên, phân tích và đề nghị hình thức kỷ luật gửi khoa hoặc đơn vị phụ trách công tác sinh viên;\nc) Khoa hoặc đơn"
             }
         ],
-        "keywords": ["tự ý bỏ học cả kỳ", "không đăng ký tín chỉ", "không bảo lưu", "buộc thôi học", "Thông tư 08/2021"],
+        "keywords": [
+            "tự ý bỏ học cả kỳ",
+            "không đăng ký tín chỉ",
+            "không bảo lưu",
+            "buộc thôi học",
+            "Thông tư 08/2021"
+        ],
         "relevant_chunk_ids": [
-            "education_08_2021_tt_bgd_t_art9",
-            "education_08_2021_tt_bgd_t_art11",
-            "education_10_2016_tt_bgd_t_annex_c_art9"
+            "education_10_2016_tt_bgd_t_annex_c_art4",
+            "education_10_2016_tt_bgd_t_annex_c_art9",
+            "education_10_2016_tt_bgd_t_annex_c_art10"
         ],
         "expected_answer_points": [
-            "Khẳng định nhà trường có đầy đủ căn cứ xem xét buộc thôi học.",
-            "Căn cứ Điều 9 Thông tư 08/2021: sinh viên có nghĩa vụ đăng ký học tập theo tiến độ.",
-            "Tự ý bỏ học không xin bảo lưu vi phạm quy chế đào tạo và bị buộc thôi học theo Điều 11 Thông tư 08/2021."
+            "Nghĩa vụ chấp hành và học theo kế hoạch.",
+            "Xem xét tính chất/mức độ/hậu quả và khung; không tự động buộc thôi học.",
+            "Kiểm điểm, lớp, khoa/đơn vị, Hội đồng, quyết định Thủ trưởng theo Điều 10."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống tự ý bỏ học không đăng ký tín chỉ và không bảo lưu bị xem xét buộc thôi học."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không tự động buộc thôi học do không đăng ký tín chỉ; đối chiếu nghĩa vụ và trình tự có nguồn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_038",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Thịnh do mâu thuẫn cá nhân đã tham gia đánh nhau và dùng hung khí gây thương tích cho một sinh viên khác ngay trong khuôn viên trường đại học, làm mất trật tự trị an nghiêm trọng. Hội đồng khen thưởng và kỷ luật nhà trường họp đề nghị Hiệu trưởng áp dụng hình thức kỷ luật Buộc thôi học đối với Thịnh. Mức đề nghị kỷ luật này có phù hợp với quy định của Bộ Giáo dục và Đào tạo không?",
-        "ground_truth_answer": "Mức đề xuất kỷ luật Buộc thôi học là hoàn toàn phù hợp với quy định của Bộ Giáo dục và Đào tạo. Căn cứ khoản 7 Điều 6 Thông tư 10/2016/TT-BGDĐT, hành vi đánh nhau, kích động đánh nhau là hành vi sinh viên tuyệt đối không được làm. Theo Phụ lục Khung xử lý kỷ luật sinh viên ban hành kèm Thông tư 10/2016/TT-BGDĐT, hành vi 'Đánh nhau có tổ chức, có vũ khí, hung khí gây thương tích cho người khác' là vi phạm có tính chất đặc biệt nghiêm trọng, có khung kỷ luật là 'Đình chỉ học tập 01 năm hoặc Buộc thôi học'; nếu hành vi có dấu hiệu tội phạm thì nhà trường sẽ chuyển hồ sơ sang cơ quan công an xử lý hình sự theo quy định pháp luật.",
+        "question": "Thịnh dùng hung khí gây thương tích cho sinh viên khác. Hội đồng đề nghị buộc thôi học. Theo điểm d khoản 1 Điều 9 và Điều 10 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, cần đối chiếu điều kiện nào trước khi Thủ trưởng quyết định, thay vì mặc định mọi vụ đánh nhau đều buộc thôi học?",
+        "ground_truth_answer": "Điểm d khoản 1 Điều 9 nêu trường hợp đang bị đình chỉ mà vẫn tiếp tục vi phạm, hoặc vi phạm lần đầu nhưng có tính chất và mức độ đặc biệt nghiêm trọng gây ảnh hưởng xấu đến cơ sở và xã hội, hoặc bị xử phạt tù giam. Phải xác định tình tiết, mức độ/hậu quả và khung tương ứng, thực hiện trình tự tại Điều 10, Hội đồng kiến nghị và Thủ trưởng ra quyết định bằng văn bản. Dữ kiện dùng hung khí cần được đánh giá theo các điều kiện này, không đủ tự gán bảng khung 01 năm/buộc thôi học chưa có trong corpus.",
         "ground_truth_articles": [
-            {
-                "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 6,
-                "clause": 7,
-                "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Đánh nhau, kích động đánh nhau, gây rối trật tự, an ninh trong cơ sở giáo dục đại học hoặc nơi công cộng."
-            },
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 9,
                 "clause": 1,
                 "point": "d",
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Buộc thôi học: áp dụng đối với sinh viên đang trong thời gian bị đình chỉ học tập mà vẫn tiếp tục vi phạm kỷ luật hoặc vi phạm lần đầu nhưng có tính chất và mức độ vi phạm đặc biệt nghiêm trọng, gây ảnh hưởng xấu đến cơ sở giáo dục đại học và xã hội; vi phạm pháp luật bị tòa án kết án tù."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Buộc thôi học: áp dụng đối với sinh viên đang trong thời gian bị đình chỉ học tập mà vẫn tiếp tục vi phạm kỷ luật hoặc vi phạm lần đầu nhưng có tính chất và mức độ vi phạm đặc biệt nghiêm trọng, gây ảnh hưởng xấu đến cơ sở giáo dục đại học và xã hội; vi phạm pháp luật bị xử phạt tù giam."
+            },
+            {
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 10,
+                "clause": 1,
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Thủ tục xét kỷ luật:\na) Sinh viên có hành vi vi phạm phải làm bản tự kiểm điểm và tự nhận hình thức kỷ luật. Trong trường hợp sinh viên không chấp hành làm bản tự kiểm điểm thì Hội đồng khen thưởng và kỷ luật sinh viên vẫn họp để xử lý trên cơ sở các chứng cứ thu thập được;\nb) Chủ nhiệm lớp sinh viên chủ trì họp với tập thể lớp sinh viên, phân tích và đề nghị hình thức kỷ luật gửi khoa hoặc đơn vị phụ trách công tác sinh viên;\nc) Khoa hoặc đơn"
             }
         ],
-        "keywords": ["đánh nhau có hung khí", "buộc thôi học", "vi phạm đặc biệt nghiêm trọng", "Điều 6", "Điều 9 Thông tư 10/2016"],
+        "keywords": [
+            "đánh nhau có hung khí",
+            "buộc thôi học",
+            "vi phạm đặc biệt nghiêm trọng",
+            "Điều 6",
+            "Điều 9 Thông tư 10/2016"
+        ],
         "relevant_chunk_ids": [
-            "education_10_2016_tt_bgd_t_annex_c_art6",
-            "education_10_2016_tt_bgd_t_annex_c_art9"
+            "education_10_2016_tt_bgd_t_annex_c_art9",
+            "education_10_2016_tt_bgd_t_annex_c_art10"
         ],
         "expected_answer_points": [
-            "Khẳng định mức đề nghị kỷ luật Buộc thôi học là hoàn toàn phù hợp.",
-            "Căn cứ khoản 7 Điều 6 Thông tư 10/2016: đánh nhau trong trường là hành vi bị cấm tuyệt đối.",
-            "Căn cứ điểm d khoản 1 Điều 9: vi phạm đặc biệt nghiêm trọng có hung khí bị áp dụng hình thức Buộc thôi học."
+            "Đúng điều kiện tại điểm d khoản 1 Điều 9.",
+            "Đánh giá tình tiết/mức độ/hậu quả và khung.",
+            "Hội đồng kiến nghị, Thủ trưởng ra quyết định theo Điều 10; không gán bảng khung chưa thu thập."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống áp dụng kỷ luật buộc thôi học đối với hành vi bạo lực học đường nghiêm trọng."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bỏ khung đánh nhau không có trong corpus; xác định điều kiện đặc biệt nghiêm trọng và quy trình. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_039",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Giảng viên bộ môn tự ý thay đổi thang điểm đánh giá học phần từ 50% điểm thi cuối kỳ và 50% điểm đánh giá quá trình (như đã ghi trong đề cương chi tiết học phần công bố đầu kỳ) thành 100% điểm thi cuối kỳ mà không thông báo và không được khoa hay trường phê duyệt. Việc tự ý thay đổi cách đánh giá học phần của giảng viên có đúng quy chế đào tạo không?",
-        "ground_truth_answer": "Việc tự ý thay đổi của giảng viên là vi phạm quy chế đào tạo đại học. Theo khoản 1 và khoản 2 Điều 10 Thông tư 08/2021/TT-BGDĐT, phương pháp đánh giá, hình thức đánh giá và trọng số của từng điểm thành phần phải được quy định rõ trong đề cương chi tiết của từng học phần và được công bố công khai cho sinh viên ngay khi bắt đầu học phần. Giảng viên có trách nhiệm thực hiện đúng đề cương chi tiết đã được nhà trường/khoa phê duyệt. Việc tự ý bỏ 50% điểm quá trình để tính 100% điểm thi cuối kỳ là vi phạm quy chế đào tạo, làm sai lệch kết quả đánh giá năng lực của người học; sinh viên có quyền khiếu nại lên Trưởng khoa và Phòng Đào tạo để yêu cầu thực hiện đúng đề cương đã công bố.",
+        "question": "Giảng viên đổi cách tính điểm từ 50% quá trình + 50% thi thành 100% thi khiến sinh viên không hiểu điểm của mình. Theo khoản 2, 5 Điều 5 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, sinh viên có những quyền gì về thông tin và kiến nghị trong tình huống này?",
+        "ground_truth_answer": "Khoản 2 Điều 5 cho sinh viên được cung cấp đầy đủ thông tin cá nhân về học tập và phổ biến quy chế đào tạo. Khoản 5 cho quyền góp ý/giám sát, kiến nghị trực tiếp hoặc qua đại diện hợp pháp, đề đạt và khiếu nại lên Thủ trưởng về quyền lợi chính đáng. Sinh viên có thể yêu cầu giải thích căn cứ tính điểm và sử dụng các quyền này. Hai khoản không tự xác định quy trình phê duyệt trọng số hay kết quả phúc tra.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
-                "clause": 1,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 5,
+                "clause": 2,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Đánh giá học phần: Phương pháp đánh giá, hình thức đánh giá và trọng số của từng điểm thành phần được quy định trong đề cương chi tiết của từng học phần... Điểm học phần được tính từ tổng các điểm thành phần nhân với trọng số tương ứng..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Được tôn trọng và đối xử bình đẳng; được cung cấp đầy đủ thông tin cá nhân về việc học tập, rèn luyện theo quy định của cơ sở giáo dục đại học; được phổ biến nội quy, quy chế về đào tạo, rèn luyện và các chế độ, chính sách của Nhà nước có liên quan đến sinh viên."
             },
             {
                 "law_id": "10/2016/TT-BGDĐT",
                 "article_number": 5,
-                "clause": None,
+                "clause": 5,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Được cung cấp đầy đủ thông tin về học tập, rèn luyện theo quy định của nhà trường..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Được góp ý kiến, tham gia quản lý và giám sát hoạt động giáo dục và các điều kiện đảm bảo chất lượng giáo dục; trực tiếp hoặc thông qua đại diện hợp pháp của mình kiến nghị các giải pháp góp phần xây dựng và phát triển cơ sở giáo dục đại học; đề đạt nguyện vọng và khiếu nại lên Thủ trưởng cơ sở giáo dục đại học giải quyết các vấn đề có liên quan đến quyền, lợi ích chính đáng của sinh viên."
             }
         ],
-        "keywords": ["tự ý đổi thang điểm", "đề cương chi tiết học phần", "trọng số điểm thành phần", "Điều 10 Thông tư 08/2021"],
+        "keywords": [
+            "tự ý đổi thang điểm",
+            "đề cương chi tiết học phần",
+            "trọng số điểm thành phần",
+            "Điều 10 Thông tư 08/2021"
+        ],
         "relevant_chunk_ids": [
-            "education_08_2021_tt_bgd_t_art10",
-            "education_10_2016_tt_bgd_t_annex_c_art5_c1_2"
+            "education_10_2016_tt_bgd_t_annex_c_art5_c1_2",
+            "education_10_2016_tt_bgd_t_annex_c_art5_c4_7"
         ],
         "expected_answer_points": [
-            "Khẳng định việc tự ý thay đổi thang điểm của giảng viên là trái quy chế đào tạo.",
-            "Căn cứ khoản 1 Điều 10 Thông tư 08/2021: trọng số và hình thức đánh giá phải tuân thủ đề cương chi tiết công bố đầu kỳ.",
-            "Sinh viên có quyền khiếu nại lên Khoa và Phòng Đào tạo để bảo vệ quyền lợi."
+            "Quyền được thông tin học tập và quy chế.",
+            "Quyền kiến nghị, đề đạt, khiếu nại đúng khoản 5.",
+            "Không kết luận quy trình đổi trọng số từ căn cứ không có."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống giảng viên tự ý thay đổi trọng số điểm học phần trái đề cương chi tiết."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Corpus không chứng minh quy trình đổi trọng số; chỉ hỏi quyền thông tin và kiến nghị. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "GD_040",
         "domain": "giao_duc",
         "question_type": "scenario",
-        "question": "Sinh viên Long đã hoàn thành đầy đủ 140 tín chỉ kiến thức chuyên môn của chương trình cử nhân Luật kinh tế và có điểm GPA 3.2. Tuy nhiên, Long còn thiếu chứng chỉ Giáo dục quốc phòng - an ninh và chứng chỉ Giáo dục thể chất theo quy định. Nhà trường có được phép cấp bằng tốt nghiệp đại học cho Long không?",
-        "ground_truth_answer": "Nhà trường không được phép cấp bằng tốt nghiệp đại học cho Long khi chưa hoàn thành đủ các chứng chỉ điều kiện này. Theo quy chế đào tạo trình độ đại học (Điều 10 Thông tư 08/2021/TT-BGDĐT và Luật Giáo dục đại học), sinh viên chỉ được công nhận tốt nghiệp khi đáp ứng đầy đủ các điều kiện: 1) Tích lũy đủ số tín chỉ và hoàn thành các học phần bắt buộc của chương trình đào tạo; 2) Có chứng chỉ Giáo dục quốc phòng - an ninh và chứng chỉ Giáo dục thể chất đối với các ngành đào tạo có yêu cầu; 3) Đáp ứng chuẩn đầu ra về ngoại ngữ, tin học theo quy định của trường; 4) Không đang trong thời gian bị kỷ luật từ mức đình chỉ học tập trở lên hoặc bị truy cứu trách nhiệm hình sự. Vì Long còn thiếu chứng chỉ Giáo dục quốc phòng - an ninh và Giáo dục thể chất, Long chưa đủ điều kiện công nhận tốt nghiệp.",
+        "question": "Long đã hoàn thành 140 tín chỉ, GPA 3,2 nhưng trường chưa xác nhận đã đủ điều kiện tốt nghiệp. Theo khoản 7 Điều 5 Quy chế kèm Thông tư 10/2016/TT-BGDĐT, chỉ từ hai số liệu này có thể khẳng định Long đương nhiên được cấp bằng không?",
+        "ground_truth_answer": "Không thể khẳng định chỉ từ hai số liệu đó. Khoản 7 Điều 5 ghi quyền được cấp bằng, chứng chỉ, bảng điểm và giấy tờ liên quan cho sinh viên đủ điều kiện công nhận tốt nghiệp. Khoản này không liệt kê toàn bộ điều kiện tốt nghiệp; 140 tín chỉ và GPA 3,2 chưa tự chứng minh mọi điều kiện. Cần đối chiếu chương trình, quy chế và xác nhận cụ thể trước khi kết luận.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
-                "clause": None,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 5,
+                "clause": 7,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Công nhận tốt nghiệp và cấp bằng tốt nghiệp: Sinh viên được công nhận tốt nghiệp khi có đủ các điều kiện sau: a) Tích lũy đủ học phần, số tín chỉ và hoàn thành các nội dung bắt buộc khác theo yêu cầu của chương trình đào tạo, đạt chuẩn đầu ra của chương trình đào tạo; b) Điểm trung bình tích lũy của toàn khóa học đạt từ mức trung bình trở lên; c) Có chứng chỉ giáo dục quốc phòng và an ninh và giáo dục thể chất đối với các ngành đào tạo theo quy định..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Sinh viên đủ điều kiện công nhận tốt nghiệp được cấp bằng tốt nghiệp, chứng chỉ, bảng điểm học tập và rèn luyện, các giấy tờ liên quan và giải quyết các thủ tục hành chính khác."
             }
         ],
-        "keywords": ["thiếu chứng chỉ quốc phòng", "chứng chỉ thể chất", "điều kiện tốt nghiệp", "Điều 10 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art10"],
+        "keywords": [
+            "thiếu chứng chỉ quốc phòng",
+            "chứng chỉ thể chất",
+            "điều kiện tốt nghiệp",
+            "Điều 10 Thông tư 08/2021"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art5_c4_7"
+        ],
         "expected_answer_points": [
-            "Khẳng định nhà trường không được cấp bằng tốt nghiệp khi sinh viên chưa hoàn thành chứng chỉ điều kiện.",
-            "Căn cứ Điều 10 Thông tư 08/2021: chứng chỉ Giáo dục quốc phòng - an ninh và Giáo dục thể chất là điều kiện bắt buộc.",
-            "Long phải hoàn thành hai học phần điều kiện này mới được xét tốt nghiệp đợt sau."
+            "Quyền văn bằng gắn điều kiện công nhận tốt nghiệp.",
+            "Tín chỉ/GPA chưa tự chứng minh mọi điều kiện.",
+            "Không tự thêm danh sách chứng chỉ không được căn cứ này quy định."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống điều kiện bắt buộc về chứng chỉ GDQP-AN và GDTC để được công nhận tốt nghiệp đại học."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Corpus không có điều kiện tốt nghiệp/giấy chứng chỉ đã nêu; hỏi giới hạn suy luận từ quyền văn bằng. Xem docs/benchmark_150_legal_audit.json."
         }
     },
 
@@ -1506,21 +1738,26 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "negative",
         "question": "Hồ sơ đăng ký dự thi vào lớp 10 trường THPT Chuyên Quốc Học Huế và cách tính điểm ưu tiên thi chuyên theo quy chế tuyển sinh tỉnh Thừa Thiên Huế quy định như thế nào?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi tri thức của cơ sở dữ liệu hiện tại. Hệ thống chỉ chứa văn bản quy phạm pháp luật chung về giáo dục đại học và quy chế công tác sinh viên (Luật Giáo dục 2019, Luật Giáo dục đại học, Thông tư 08/2021/TT-BGDĐT, Thông tư 10/2016/TT-BGDĐT), không bao gồm các hướng dẫn và kế hoạch tuyển sinh lớp 10 THPT chuyên của các địa phương cụ thể.",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["lớp 10 chuyên", "THPT Quốc Học Huế", "điểm ưu tiên thi chuyên", "ngoài phạm vi"],
+        "keywords": [
+            "lớp 10 chuyên",
+            "THPT Quốc Học Huế",
+            "điểm ưu tiên thi chuyên",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Tuyên bố câu hỏi thuộc quy chế tuyển sinh lớp 10 địa phương, ngoài phạm vi corpus.",
-            "Từ chối đưa ra kết luận về kỳ thi tuyển sinh trường chuyên cụ thể."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Tuyển sinh lớp 10 THPT chuyên địa phương (ngoài corpus giáo dục ĐH)."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1528,21 +1765,26 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "negative",
         "question": "Điều kiện nộp hồ sơ xin học bổng toàn phần Erasmus Mundus của Liên minh Châu Âu dành cho chương trình thạc sĩ liên kết ngành Khoa học dữ liệu tại Pháp và Đức bao gồm những chứng chỉ gì?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi tri thức của hệ thống. Cơ sở dữ liệu hiện hành chỉ quản lý các văn bản pháp luật giáo dục của Việt Nam, không có thông tin và tiêu chí xét tuyển học bổng quốc tế Erasmus Mundus của Ủy ban Châu Âu.",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["học bổng Erasmus Mundus", "thạc sĩ Châu Âu", "Pháp và Đức", "ngoài phạm vi"],
+        "keywords": [
+            "học bổng Erasmus Mundus",
+            "thạc sĩ Châu Âu",
+            "Pháp và Đức",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Khẳng định câu hỏi thuộc phạm vi học bổng quốc tế Châu Âu, ngoài corpus pháp luật Việt Nam.",
-            "Từ chối trả lời do không có nguồn dữ liệu tương ứng."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Học bổng quốc tế Erasmus Mundus của EU."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1550,43 +1792,53 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "negative",
         "question": "Thủ tục và hồ sơ xin cấp giấy phép thành lập cơ sở giáo dục mầm non độc lập tư thục tại thành phố Hà Nội được quy định như thế nào?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi tri thức của hệ thống. Corpus dữ liệu hiện tại tập trung vào giáo dục đại học và người học trình độ đại học, không thu thập Nghị định 46/2017/NĐ-CP (hoặc Nghị định 125/2024/NĐ-CP) về điều kiện đầu tư và hoạt động trong lĩnh vực giáo dục mầm non.",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["thành lập trường mầm non tư thục", "giáo dục mầm non", "Hà Nội", "ngoài phạm vi"],
+        "keywords": [
+            "thành lập trường mầm non tư thục",
+            "giáo dục mầm non",
+            "Hà Nội",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Tuyên bố câu hỏi thuộc quy định về điều kiện đầu tư cơ sở giáo dục mầm non, ngoài phạm vi corpus.",
-            "Nêu rõ giới hạn hệ thống tập trung vào các quy chế giáo dục đại học."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Thành lập cơ sở mầm non tư thục (ngoài phạm vi giáo dục ĐH)."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
         "id": "GD_044",
         "domain": "giao_duc",
         "question_type": "negative",
-        "question": "Tiêu chuẩn và quy trình xét phong tặng danh hiệu Nhà giáo Nhân dân và Nhà giáo Ưu tú tại Việt Nam hiện nay được thực hiện theo những tiêu chí thi đua nào?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi dữ liệu của hệ thống. Việc xét tặng danh hiệu Nhà giáo Nhân dân, Nhà giáo Ưu tú được điều chỉnh bởi Luật Thi đua, Khen thưởng và các Nghị định riêng của Chính phủ (như Nghị định 27/2015/NĐ-CP hoặc Nghị định 35/2024/NĐ-CP), không nằm trong các văn bản thu thập của corpus hiện tại.",
+        "question": "Tiêu chuẩn và quy trình xét phong tặng danh hiệu Nhà giáo Nhân dân và Nhà giáo Ưu tú tại Việt Nam theo bản văn được hỏi được thực hiện theo những tiêu chí thi đua nào?",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["Nhà giáo Nhân dân", "Nhà giáo Ưu tú", "thi đua khen thưởng", "ngoài phạm vi"],
+        "keywords": [
+            "Nhà giáo Nhân dân",
+            "Nhà giáo Ưu tú",
+            "thi đua khen thưởng",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Khẳng định quy định phong tặng danh hiệu Nhà giáo Nhân dân, Nhà giáo Ưu tú thuộc văn bản thi đua khen thưởng riêng biệt, không có trong corpus.",
-            "Từ chối đưa ra kết luận chi tiết."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Phong tặng danh hiệu Nhà giáo Nhân dân, Nhà giáo Ưu tú."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1594,21 +1846,26 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "negative",
         "question": "Quy trình xin thị thực (visa) du học sinh Student Route (Tier 4) và yêu cầu chứng minh tài chính khi nhập học đại học tại Vương quốc Anh (UK) như thế nào?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi hệ thống. Cơ sở dữ liệu pháp luật hiện có chỉ bao gồm pháp luật Việt Nam, không có thông tin về luật di trú và thủ tục cấp visa du học của Bộ Nội vụ Vương quốc Anh.",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["visa du học Anh", "Student Route Tier 4", "Vương quốc Anh", "ngoài phạm vi"],
+        "keywords": [
+            "visa du học Anh",
+            "Student Route Tier 4",
+            "Vương quốc Anh",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Khẳng định quy định visa du học UK thuộc pháp luật xuất nhập cảnh của Vương quốc Anh, ngoài phạm vi corpus.",
-            "Từ chối tư vấn nội dung ngoài dữ liệu."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Thị thực du học Vương quốc Anh."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1616,63 +1873,86 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "negative",
         "question": "Tôi là sinh viên đại học năm thứ nhất, nếu tôi tự ý nghỉ học liên tiếp 3 tuần thì có bị buộc thôi học ngay không?",
-        "ground_truth_answer": "Không đủ dữ kiện để khẳng định sinh viên có bị buộc thôi học ngay hay không. Căn cứ khoản 2 Điều 11 Thông tư 08/2021/TT-BGDĐT, việc buộc thôi học được áp dụng khi sinh viên vượt quá số lần cảnh báo học tập hoặc vượt quá thời gian tối đa theo quy định của cơ sở đào tạo. Việc nghỉ học liên tiếp 3 tuần có dẫn đến việc bị cấm thi, bị điểm F của các môn học hay bị xử lý kỷ luật buộc thôi học hay không phụ thuộc chặt chẽ vào: 1) Số tiết vắng trên tổng số tiết của từng học phần có vượt quá tỷ lệ quy định (thường là 20-30% theo quy chế riêng của trường); 2) Quy chế đào tạo nội bộ của trường bạn đang học có điều khoản xử lý đối với sinh viên tự ý bỏ học liên tiếp hay không. Do thiếu quy chế cụ thể của trường và thông tin về các học phần bạn đăng ký, chưa thể đưa ra kết luận pháp lý chính xác.",
+        "ground_truth_answer": "Chưa đủ dữ kiện để kết luận buộc thôi học ngay. Điều 9 Quy chế kèm Thông tư 10/2016/TT-BGDĐT yêu cầu xét tính chất, mức độ, hậu quả và nội dung/khung xử lý; Điều 10 quy định trình tự xét kỷ luật. Chỉ biết nghỉ 3 tuần chưa xác định lý do nghỉ, quy chế cụ thể, số buổi/học phần, tình trạng kỷ luật và kết quả xử lý. Corpus không cung cấp đủ căn cứ chi tiết để quyết định trường hợp của bạn.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 11,
-                "clause": 2,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 9,
+                "clause": None,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Sinh viên bị buộc thôi học trong các trường hợp sau: a) Số lần cảnh báo học tập hoặc mức cảnh báo học tập vượt quá giới hạn theo quy định của cơ sở đào tạo; b) Thời gian học tập vượt quá giới hạn..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "1. Những sinh viên có hành vi vi phạm thì tùy tính chất, mức độ, hậu quả của hành vi vi phạm có thể được nhắc nhở, phê bình hoặc phải chịu một trong các hình thức kỷ luật sau:\na) Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ;\nb) Cảnh cáo: áp dụng đối với sinh viên đã bị khiển trách mà tái phạm hoặc vi phạm ở mức độ nhẹ nhưng hành vi vi phạm có tính chất thường xuyên hoặc mới vi phạm lần đầu nhưng mức độ"
+            },
+            {
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 10,
+                "clause": 1,
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Thủ tục xét kỷ luật:\na) Sinh viên có hành vi vi phạm phải làm bản tự kiểm điểm và tự nhận hình thức kỷ luật. Trong trường hợp sinh viên không chấp hành làm bản tự kiểm điểm thì Hội đồng khen thưởng và kỷ luật sinh viên vẫn họp để xử lý trên cơ sở các chứng cứ thu thập được;\nb) Chủ nhiệm lớp sinh viên chủ trì họp với tập thể lớp sinh viên, phân tích và đề nghị hình thức kỷ luật gửi khoa hoặc đơn vị phụ trách công tác sinh viên;\nc) Khoa hoặc đơn"
             }
         ],
-        "keywords": ["nghỉ học 3 tuần", "buộc thôi học ngay không", "thiếu dữ kiện", "quy chế nội bộ của trường", "Điều 11 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art11"],
+        "keywords": [
+            "nghỉ học 3 tuần",
+            "buộc thôi học ngay không",
+            "thiếu dữ kiện",
+            "quy chế nội bộ của trường",
+            "Điều 11 Thông tư 08/2021"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art9",
+            "education_10_2016_tt_bgd_t_annex_c_art10"
+        ],
         "expected_answer_points": [
-            "Chưa đủ dữ kiện để kết luận có bị buộc thôi học ngay hay không.",
-            "Nêu căn cứ Điều 11 Thông tư 08/2021: buộc thôi học phụ thuộc vào quy chế nội bộ của trường.",
-            "Chỉ ra dữ kiện còn thiếu: số tiết vắng trên tổng số tiết học phần và quy định cụ thể của trường đang học."
+            "Không đủ dữ kiện để kết luận tự động thôi học.",
+            "Cần lý do, quy chế và tình trạng cụ thể.",
+            "Không tự đặt tỷ lệ vắng hoặc bỏ qua trình tự Điều 10."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative insufficient_info: Cần có quy chế đào tạo cụ thể của từng trường để xác định hậu quả nghỉ học 3 tuần."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không bịa tỷ lệ vắng 20–30%; giữ negative thiếu quy chế/dữ kiện. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
         "id": "GD_047",
         "domain": "giao_duc",
         "question_type": "negative",
-        "question": "Điểm tổng kết môn học của tôi là 6.5 theo thang điểm 10 thì được quy đổi sang điểm chữ C hay điểm chữ B?",
-        "ground_truth_answer": "Không đủ dữ kiện để khẳng định chắc chắn điểm 6.5 quy đổi sang điểm chữ C hay điểm chữ B. Theo khoản 2 và khoản 3 Điều 10 Thông tư 08/2021/TT-BGDĐT, Bộ Giáo dục và Đào tạo chỉ quy định khung nguyên tắc chung về xếp loại điểm chữ (A, B, C, D là đạt; F là không đạt) và giao quyền cho từng cơ sở đào tạo tự quy định chi tiết bảng mốc điểm quy đổi từ thang điểm 10 sang thang điểm chữ trong quy chế của trường (ví dụ: có trường quy định từ 5.5 đến 6.9 là điểm C/C+, nhưng có trường quy định từ 6.5 đến 7.9 đã là điểm B/B-). Do không biết quy chế cụ thể của trường bạn đang theo học, không thể kết luận điểm 6.5 là B hay C.",
+        "question": "Tôi từng bị cảnh cáo nhưng không nhớ ngày ra quyết định và sau đó có vi phạm khác. Hiện tôi đã được chấm dứt hiệu lực cảnh cáo chưa?",
+        "ground_truth_answer": "Chưa đủ dữ kiện. Khoản 2 Điều 11 Quy chế kèm Thông tư 10/2016/TT-BGDĐT quy định cảnh cáo chấm dứt sau 06 tháng nếu không tái phạm hoặc không có vi phạm đến mức phải xử lý kỷ luật. Cần ngày quyết định và tính chất, mức độ của vi phạm tiếp theo; chỉ biết từng bị cảnh cáo chưa đủ xác định đã chấm dứt hiệu lực.",
         "ground_truth_articles": [
             {
-                "law_id": "08/2021/TT-BGDĐT",
-                "article_number": 10,
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 11,
                 "clause": 2,
                 "point": None,
-                "annex": None,
-                "supporting_quote": "Điểm học phần được tính từ tổng các điểm thành phần nhân với trọng số tương ứng, được làm tròn đến một chữ số thập phân và xếp loại điểm chữ như dưới đây... Cơ sở đào tạo quy định cụ thể mức điểm quy đổi..."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Đối với sinh viên bị kỷ luật cảnh cáo: sau 06 tháng kể từ ngày có quyết định kỷ luật, nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật và được hưởng quyền lợi của sinh viên kể từ ngày quyết định kỷ luật chấm dứt hiệu lực."
             }
         ],
-        "keywords": ["điểm 6.5", "quy đổi sang điểm chữ", "thiếu dữ kiện", "quy chế nội bộ của trường", "Điều 10 Thông tư 08/2021"],
-        "relevant_chunk_ids": ["education_08_2021_tt_bgd_t_art10"],
+        "keywords": [
+            "cảnh cáo",
+            "thiếu dữ kiện",
+            "06 tháng"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art11"
+        ],
         "expected_answer_points": [
-            "Chưa đủ dữ kiện để khẳng định là điểm C hay điểm B.",
-            "Căn cứ Điều 10 Thông tư 08/2021: bảng mốc điểm quy đổi chi tiết do từng trường quy định.",
-            "Cần đối chiếu trực tiếp với quy chế đào tạo nội bộ của trường đại học đang theo học."
+            "Thiếu ngày quyết định để tính 06 tháng.",
+            "Thiếu thông tin tái phạm/vi phạm đến mức kỷ luật.",
+            "Không kết luận cảnh cáo đã hết hoặc còn chỉ từ dữ kiện hiện có."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative insufficient_info: Bảng quy đổi điểm 10 sang chữ phụ thuộc quy chế riêng của từng trường."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bản corpus có mốc 6,5 thuộc C, nên không dùng nó để tạo negative thiếu mốc; thay bằng thiếu dữ kiện tình trạng kỷ luật. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1680,7 +1960,7 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "negative",
         "question": "Học kỳ này tôi được điểm rèn luyện 75 điểm thì có đủ điều kiện nhận học bổng khuyến khích học tập không?",
-        "ground_truth_answer": "Không đủ dữ kiện để khẳng định bạn có được nhận học bổng khuyến khích học tập hay không. Theo khoản 1 Điều 85 Luật Giáo dục 2019 và Điều 14, 15 Thông tư 10/2016/TT-BGDĐT: Điểm rèn luyện 75 điểm xếp loại Khá, đáp ứng được điều kiện cần về rèn luyện (đạt từ loại Khá trở lên). Tuy nhiên, để xác định có được nhận học bổng hay không, còn phụ thuộc vào các dữ kiện quan trọng: 1) Điểm trung bình chung học tập (GPA) của bạn đạt mức nào (có đạt từ loại Khá trở lên hay không); 2) Bạn có bị kỷ luật từ mức khiển trách trở lên trong kỳ không; 3) Quỹ học bổng và điểm xét tuyển học bổng từ cao xuống thấp của ngành/khoa trong kỳ đó (vì học bổng được xét theo chỉ tiêu từ trên xuống cho đến khi hết quỹ). Do chưa có các thông tin này, chưa thể khẳng định kết quả.",
+        "ground_truth_answer": "Chưa đủ căn cứ từ corpus. Khoản 1 Điều 85 Luật Giáo dục 2019 nêu tiêu chí học tập và rèn luyện từ khá trở lên, nhưng corpus không có bảng quy đổi điểm rèn luyện nên không thể từ 75 suy ra loại nào. Đề bài cũng chưa cho xếp loại học tập. Điều 85 không đủ xác minh toàn bộ điều kiện, chỉ tiêu hay quyết định nhận học bổng; cần căn cứ quy đổi và quy định chi tiết trước khi kết luận.",
         "ground_truth_articles": [
             {
                 "law_id": "43/2019/QH14",
@@ -1688,54 +1968,58 @@ EDUCATION_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Nhà nước có chính sách cấp học bổng khuyến khích học tập cho người học có kết quả học tập và rèn luyện từ loại khá trở lên tại cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học"
-            },
-            {
-                "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 14,
-                "clause": 2,
-                "point": "c",
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Từ 65 đến cận 80 điểm: loại khá"
+                "supporting_quote": "Nhà nước có chính sách cấp học bổng khuyến khích học tập cho học sinh đạt kết quả học tập xuất sắc ở trường chuyên, trường năng khiếu quy định tại Điều 62 của Luật này và người học có kết quả học tập, rèn luyện từ loại khá trở lên ở cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học; cấp học bổng chính sách cho sinh viên hệ cử tuyển, học sinh trường dự bị đại học, trường phổ thông dân tộc nội trú, người học trong cơ sở giáo dục nghề nghiệp dành"
             }
         ],
-        "keywords": ["rèn luyện 75 điểm", "xét học bổng khuyến khích", "thiếu dữ kiện", "GPA học tập", "chỉ tiêu học bổng"],
+        "keywords": [
+            "rèn luyện 75 điểm",
+            "xét học bổng khuyến khích",
+            "thiếu dữ kiện",
+            "GPA học tập",
+            "chỉ tiêu học bổng"
+        ],
         "relevant_chunk_ids": [
-            "education_43_2019_qh14_art85",
-            "education_10_2016_tt_bgd_t_annex_c_art14_c1_4"
+            "education_43_2019_qh14_art85"
         ],
         "expected_answer_points": [
-            "Chưa đủ dữ kiện để kết luận có được nhận học bổng hay không.",
-            "Xác nhận 75 điểm rèn luyện là loại Khá (đạt điều kiện rèn luyện theo Điều 14 Thông tư 10/2016).",
-            "Chỉ ra các thông tin còn thiếu: điểm GPA học tập, tình trạng kỷ luật, và quỹ học bổng của ngành học."
+            "Không suy 75 điểm thành xếp loại từ corpus hiện có.",
+            "Thiếu xếp loại học tập và căn cứ chi tiết.",
+            "Điều 85 chỉ là căn cứ tiêu chí chính sách, không xác nhận toàn bộ điều kiện học bổng."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative insufficient_info: Thiếu điểm GPA học tập và chỉ tiêu quỹ học bổng."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không suy 75 điểm thành xếp loại; không tuyên bố thẩm quyền quy đổi khi nguồn không có. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
         "id": "GD_049",
         "domain": "giao_duc",
         "question_type": "negative",
-        "question": "Tôi có được miễn giảm 50% học phí khi đang theo học tại trường đại học công lập hay không?",
+        "question": "Chỉ từ thông tin tôi đang học đại học công lập, có đủ căn cứ xác định tôi thuộc nhóm giảm 50% học phí tại điểm a khoản 2 Điều 16 bản Nghị định 81/2021/NĐ-CP trong corpus không?",
         "ground_truth_answer": "Không đủ dữ kiện để xác định bạn có được giảm 50% học phí hay không. Căn cứ khoản 2 Điều 16 Nghị định 81/2021/NĐ-CP, chính sách giảm 50% học phí chỉ áp dụng cho nhóm đối tượng cụ thể: 'Học sinh, sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp được hưởng trợ cấp thường xuyên'. Do câu hỏi chưa cung cấp bất kỳ thông tin nào về hoàn cảnh gia đình, nghề nghiệp và tình trạng sức khỏe của cha mẹ bạn, nên hệ thống chưa thể đưa ra kết luận pháp lý.",
         "ground_truth_articles": [
             {
                 "law_id": "81/2021/NĐ-CP",
                 "article_number": 16,
                 "clause": 2,
-                "point": None,
+                "point": "a",
                 "annex": None,
-                "supporting_quote": "Các đối tượng được giảm 50% học phí gồm: Học sinh, sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp được hưởng trợ cấp thường xuyên."
+                "supporting_quote": "Trẻ em học mẫu giáo và học sinh, sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp được hưởng trợ cấp thường xuyên;"
             }
         ],
-        "keywords": ["giảm 50% học phí", "thiếu dữ kiện", "Điều 16 Nghị định 81/2021", "con cán bộ bị tai nạn lao động"],
-        "relevant_chunk_ids": ["education_81_2021_n_cp_art16"],
+        "keywords": [
+            "giảm 50% học phí",
+            "thiếu dữ kiện",
+            "Điều 16 Nghị định 81/2021",
+            "con cán bộ bị tai nạn lao động"
+        ],
+        "relevant_chunk_ids": [
+            "education_81_2021_n_cp_art16"
+        ],
         "expected_answer_points": [
             "Chưa đủ dữ kiện để xác định có được giảm 50% học phí.",
             "Căn cứ khoản 2 Điều 16 Nghị định 81/2021/NĐ-CP: đối tượng giảm 50% là con cán bộ công chức/công nhân bị tai nạn lao động hoặc bệnh nghề nghiệp.",
@@ -1743,11 +2027,11 @@ EDUCATION_QUESTIONS = [
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative insufficient_info: Thiếu hoàn cảnh đối tượng cụ thể của sinh viên theo Điều 16 Nghị định 81."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative cũng phải khóa phiên bản chính sách, đúng điểm a khoản 2. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1755,31 +2039,47 @@ EDUCATION_QUESTIONS = [
         "domain": "giao_duc",
         "question_type": "negative",
         "question": "Theo quy chế đào tạo đại học, sinh viên xếp loại rèn luyện Kém trong một học kỳ thì tự động bị đuổi học ngay lập tức đúng không?",
-        "ground_truth_answer": "Khẳng định trong câu hỏi là tiền đề sai. Căn cứ khoản 3 Điều 15 Thông tư 10/2016/TT-BGDĐT, sinh viên bị xếp loại rèn luyện Kém trong một học kỳ đơn lẻ không bị đuổi học ngay lập tức; sinh viên chỉ bị xem xét 'tạm ngừng học ít nhất một học kỳ' nếu bị xếp loại rèn luyện Yếu hoặc Kém trong 02 học kỳ liên tiếp. Chỉ khi bị xếp loại rèn luyện yếu, kém 2 học kỳ liên tiếp lần thứ hai thì sinh viên mới bị xem xét buộc thôi học.",
+        "ground_truth_answer": "Corpus không đủ căn cứ xác nhận tiền đề tự động đuổi học ngay chỉ vì rèn luyện Kém một học kỳ. Điều 9 Quy chế kèm Thông tư 10/2016/TT-BGDĐT quy định các hình thức và điều kiện kỷ luật; Điều 10 yêu cầu trình tự xét trước khi Thủ trưởng quyết định. Bản Điều 11 Thông tư 08/2021 trong corpus nói về kết quả học tập, không phải bảng quy đổi hay xử lý riêng điểm rèn luyện, và bản trích này cần kiểm tra lại với văn bản gốc. Cần quy định rèn luyện/đào tạo và tình tiết cụ thể; không khẳng định buộc thôi học chỉ có duy nhất nguyên nhân điểm học tập, cũng không nói pháp luật không có quy định ngoài corpus.",
         "ground_truth_articles": [
             {
                 "law_id": "10/2016/TT-BGDĐT",
-                "article_number": 15,
-                "clause": 3,
+                "article_number": 9,
+                "clause": None,
                 "point": None,
-                "annex": "Phụ lục Quy chế công tác HSSV",
-                "supporting_quote": "Sinh viên bị xếp loại rèn luyện yếu, kém trong hai học kỳ liên tiếp thì phải tạm ngừng học ít nhất một học kỳ ở học kỳ tiếp theo và nếu bị xếp loại rèn luyện yếu, kém hai học kỳ liên tiếp lần thứ hai thì sẽ bị buộc thôi học."
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "1. Những sinh viên có hành vi vi phạm thì tùy tính chất, mức độ, hậu quả của hành vi vi phạm có thể được nhắc nhở, phê bình hoặc phải chịu một trong các hình thức kỷ luật sau:\na) Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ;\nb) Cảnh cáo: áp dụng đối với sinh viên đã bị khiển trách mà tái phạm hoặc vi phạm ở mức độ nhẹ nhưng hành vi vi phạm có tính chất thường xuyên hoặc mới vi phạm lần đầu nhưng mức độ"
+            },
+            {
+                "law_id": "10/2016/TT-BGDĐT",
+                "article_number": 10,
+                "clause": 1,
+                "point": None,
+                "annex": "Phụ lục CÔNG TÁC SINH VIÊN ĐỐI VỚI CHƯƠNG TRÌNH ĐÀO TẠO ĐẠI HỌC HỆ CHÍNH QUY (Ban hành kèm theo Thông tư số 10 /2016/TT-BGDĐT ngày 05 th á ng 4 năm 2016 của Bộ trưởng Bộ Giáo dục và Đào tạo)",
+                "supporting_quote": "Thủ tục xét kỷ luật:\na) Sinh viên có hành vi vi phạm phải làm bản tự kiểm điểm và tự nhận hình thức kỷ luật. Trong trường hợp sinh viên không chấp hành làm bản tự kiểm điểm thì Hội đồng khen thưởng và kỷ luật sinh viên vẫn họp để xử lý trên cơ sở các chứng cứ thu thập được;\nb) Chủ nhiệm lớp sinh viên chủ trì họp với tập thể lớp sinh viên, phân tích và đề nghị hình thức kỷ luật gửi khoa hoặc đơn vị phụ trách công tác sinh viên;\nc) Khoa hoặc đơn"
             }
         ],
-        "keywords": ["rèn luyện kém bị đuổi học ngay", "tiền đề sai", "tạm ngừng học nếu 2 kỳ liên tiếp", "Điều 15 Thông tư 10/2016"],
-        "relevant_chunk_ids": ["education_10_2016_tt_bgd_t_annex_c_art15_c1_3"],
+        "keywords": [
+            "rèn luyện kém bị đuổi học ngay",
+            "tiền đề sai",
+            "Điều 11 Thông tư 08/2021",
+            "Điều 9 Thông tư 10/2016"
+        ],
+        "relevant_chunk_ids": [
+            "education_10_2016_tt_bgd_t_annex_c_art9",
+            "education_10_2016_tt_bgd_t_annex_c_art10"
+        ],
         "expected_answer_points": [
-            "Bác bỏ tiền đề sai: rèn luyện kém 1 học kỳ không bị đuổi học ngay lập tức.",
-            "Căn cứ khoản 3 Điều 15 Thông tư 10/2016: xếp loại Yếu/Kém 2 học kỳ liên tiếp mới bị tạm ngừng học ít nhất 1 học kỳ.",
-            "Chỉ khi vi phạm 2 học kỳ liên tiếp lần thứ hai mới bị buộc thôi học."
+            "Không xác nhận tự động đuổi học từ một kỳ rèn luyện Kém.",
+            "Phân biệt kết quả học tập với rèn luyện và kỷ luật.",
+            "Thiếu quy định chi tiết; không phủ định mọi căn cứ buộc thôi học khác."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative tiền đề sai / insufficient_info: Câu hỏi nhận định sai về việc đuổi học ngay khi rèn luyện Kém 1 kỳ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không nói chỉ có nguyên nhân học tập gây buộc thôi học; negative nhận diện thiếu quy chế rèn luyện. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
-    }
+    },
 ]

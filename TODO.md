@@ -526,30 +526,30 @@ legal_chatbot_nckh/
 * **Nhiệm vụ**: Xây dựng bộ test set chất lượng cao, bao quát cả 3 lĩnh vực (mỗi lĩnh vực đúng 50 câu; tổng cộng đúng 150 câu).
 * **Chi tiết kỹ thuật & Ma trận phân bổ**:
   - **Lao động (50 câu - LD_001 -> LD_050)**:
-    + 20 câu tra cứu trực tiếp (`LD_001` - `LD_020`): Hình thức hợp đồng, thử việc, kỳ hạn lương, khấu trừ, nghỉ phép, đơn phương chấm dứt, kỷ luật lao động, mức lương tối thiểu Vùng (Nghị định 74/2024/NĐ-CP).
-    + 20 câu tình huống thực tế (`LD_021` - `LD_040`): Trả lương thử việc dưới 85%, trừ lương đi trễ, sa thải không lập biên bản, nợ lương khi nghỉ việc, bồi thường chi phí đào tạo, đơn phương chấm dứt không báo trước.
+    + 20 câu tra cứu trực tiếp (`LD_001` - `LD_020`): Hình thức hợp đồng, thử việc, kỳ hạn lương, khấu trừ, nghỉ phép, đơn phương chấm dứt, kỷ luật lao động, mức lương tối thiểu Vùng theo Nghị định 74/2024/NĐ-CP (ghi rõ mốc thời gian áp dụng snapshot từ 01/07/2024).
+    + 20 câu tình huống thực tế (`LD_021` - `LD_040`): Trả lương thử việc dưới 85%, trừ lương đi trễ, sa thải không lập biên bản, nợ lương khi nghỉ việc, bồi thường chi phí đào tạo, đơn phương chấm dứt không báo trước, thỏa thuận lương thấp hơn mức tối thiểu Vùng I năm 2024.
     + 10 câu negative (`LD_041` - `LD_050`): Ngoài phạm vi (Luật lao động Nhật Bản, Pháp luật EU, bảo hiểm xã hội tự nguyện ngoài corpus) và Thiếu dữ kiện (không rõ loại hợp đồng, chưa đủ căn cứ quy kết trách nhiệm).
   - **Giáo dục (50 câu - GD_001 -> GD_050)**:
-    + 20 câu tra cứu trực tiếp (`GD_001` - `GD_020`): Quy chế đào tạo đại học (Thông tư 08/2021/TT-BGDĐT), đánh giá rèn luyện (Thông tư 10/2016/TT-BGDĐT), miễn giảm học phí (Nghị định 81/2021/NĐ-CP), quyền/nghĩa vụ người học (Luật Giáo dục 2019).
-    + 20 câu tình huống thực tế (`GD_021` - `GD_040`): Cảnh báo học tập mức 2, bảo lưu kết quả điều trị bệnh, nợ học phí bị cấm thi, khiếu nại điểm rèn luyện, chuyển trường/chuyển ngành đào tạo.
-    + 10 câu negative (`GD_041` - `GD_050`): Ngoài phạm vi (học bổng Fulbright/Erasmus Mundus, quy chế trường chuyên THPT, chứng chỉ tiếng Anh IELTS quốc tế) và Thiếu dữ kiện (chưa biết khung điểm rèn luyện cấp khoa, thiếu quy chế nội bộ trường).
+    + 20 câu tra cứu trực tiếp (`GD_001` - `GD_020`): Sau audit, thay/thu hẹp các câu không được bản Thông tư 08 trong corpus hỗ trợ; tập trung Quy chế công tác sinh viên (Thông tư 10/2016/TT-BGDĐT: Điều 7 thi đua khen thưởng, Điều 9 kỷ luật, Điều 13 khiếu nại), miễn giảm học phí (Nghị định 81/2021/NĐ-CP), quyền/nghĩa vụ người học (Luật Giáo dục 2019). Đã rà soát loại bỏ hoàn toàn nhầm lẫn với Thông tư 16/2015.
+    + 20 câu tình huống (`GD_021` - `GD_040`): Nghĩa vụ chấp hành quy chế, quyền được thông tin/kiến nghị, điều kiện và trình tự kỷ luật; thẩm quyền tại điểm d khoản 1 Điều 10 TT 10/2016; phân biệt tiêu chí học bổng Điều 85 Luật Giáo dục với danh hiệu Điều 7 TT 10/2016; không suy đủ điều kiện tốt nghiệp chỉ từ tín chỉ/GPA.
+    + 10 câu negative (`GD_041` - `GD_050`): Ngoài phạm vi (học bổng Fulbright/Erasmus Mundus, quy chế trường chuyên THPT, chứng chỉ tiếng Anh IELTS quốc tế) và Thiếu dữ kiện / Tiền đề sai (hỏi chi tiết thang điểm rèn luyện khi Thông tư 16/2015 không có trong corpus; tiền đề sai về việc tự động buộc thôi học vì điểm rèn luyện kém 1 kỳ theo TT 08/2021).
   - **Thuê trọ (50 câu - TT_001 -> TT_050)**:
-    + 20 câu tra cứu trực tiếp (`TT_001` - `TT_020`): Hợp đồng thuê nhà ở theo Luật Nhà ở 2023, đặt cọc theo Điều 328 BLDS 2015, đơn phương chấm dứt và thời hạn báo trước 30 ngày (Điều 172 Luật Nhà ở), biểu giá bán lẻ điện sinh hoạt cho người thuê nhà (Thông tư 25/2018/TT-BCT & Quyết định 2699/QĐ-BCT bậc 3 là 2.271 đ/kWh).
-    + 20 câu tình huống thực tế (`TT_021` - `TT_040`): Chủ nhà đuổi đột ngột không báo trước 30 ngày, tự ý thu tiền điện 4.000 đ/kWh, giữ tiền cọc vô lý, tự ý tăng giá thuê giữa chừng, cắt điện nước gây áp lực, người thuê trả phòng trước hạn.
-    + 10 câu negative (`TT_041` - `TT_050`): Ngoài phạm vi (quy chuẩn PCCC kho xăng dầu, thuế GTGT hộ kinh doanh cá thể, cấp phép xây dựng nhà ở xã hội) và Thiếu dữ kiện (hợp đồng miệng không thỏa thuận thời hạn, bên làm hư hỏng thiết bị không có biên bản bàn giao).
+    + 20 câu tra cứu trực tiếp (`TT_001` - `TT_020`): Hợp đồng thuê nhà ở theo Luật Nhà ở 2023, đặt cọc theo Điều 328 BLDS 2015, đơn phương chấm dứt và thời hạn báo trước 30 ngày (Điều 172 Luật Nhà ở), biểu giá bán lẻ điện sinh hoạt 6 bậc thang theo Quyết định 2699/QĐ-BCT (áp dụng từ 11/10/2024 trong snapshot corpus) và điều kiện cấp định mức/áp giá Bậc 3 (2.271 đ/kWh chưa VAT) theo Thông tư 25/2018/TT-BCT.
+    + 20 câu tình huống thực tế (`TT_021` - `TT_040`): Chủ nhà đuổi đột ngột không báo trước 30 ngày, tự ý thu tiền điện 4.500 đ/kWh, giữ tiền cọc vô lý lấy cớ sơn tường hao mòn tự nhiên, tự ý tăng giá thuê giữa chừng, cắt điện nước gây áp lực, người thuê trả phòng trước hạn.
+    + 10 câu negative (`TT_041` - `TT_050`): Ngoài phạm vi (quy chuẩn PCCC kho xăng dầu, thuế GTGT hộ kinh doanh cá thể, cấp phép xây dựng nhà ở xã hội) và Thiếu dữ kiện / Tiền đề sai (tiền điện 800k thiếu chỉ số kWh; tiền đề sai người thuê chuyển đi chỉ báo trước 24 giờ).
 * **Quy chuẩn chất lượng & Kiểm chứng**:
-  - 100% (150/150) câu hỏi được thẩm định nguồn trực tiếp từ 15 văn bản pháp luật chuẩn và 80 chunks thực tế trong `legal_chunks.jsonl`.
+  - 150/150 câu vượt kiểm tra kỹ thuật về nguồn và trích dẫn sau audit 21/10/2026; 79 chunk thực tế được dùng. Cả 150 câu còn `needs_review` về thẩm định pháp lý độc lập; corpus không được chứng nhận là pháp luật áp dụng tại ngày đánh giá.
   - Toàn bộ `relevant_chunk_ids` tồn tại thực tế trong corpus, zero fake ID.
   - Phân tách chặt chẽ `negative_type`: 15 câu `out_of_scope` (relevant_chunk_ids = []) và 15 câu `insufficient_info` (có trỏ chunks liên quan một phần nhưng không đủ kết luận).
   - Kiểm tra trùng lặp Jaccard & n-gram: 0 câu trùng lặp chính xác, 0 câu cận trùng lặp (near-duplicates).
-  - 100% tuân thủ JSON Schema Draft 2020-12 (21/21 pytest test cases pass).
+  - Tuân thủ JSON Schema Draft 2020-12; kết quả test mới và phạm vi bảo đảm ghi trong `docs/benchmark_150_legal_audit_report.md`.
 * **Output**:
   - `tests/benchmarks/benchmark_150_questions.json` (150 câu chuẩn, UTF-8, cấu trúc JSON Array).
   - `tests/benchmarks/generate_benchmark_150.py` (Script tổng hợp & thẩm định tự động).
   - `tests/benchmarks/data_labor.py` (Module 50 câu Lao động).
   - `tests/benchmarks/data_education.py` (Module 50 câu Giáo dục).
   - `tests/benchmarks/data_housing.py` (Module 50 câu Thuê trọ).
-* **Tiêu chí hoàn thành**: 150 câu hỏi có đáp án, căn cứ pháp lý và chunk ID được kiểm chứng chính xác 100%, vượt qua toàn bộ test suite. (Đã hoàn thành)
+* **Tiêu chí hoàn thành**: Đã sửa và tái sinh 150 câu, giữ phân bố/ID; kiểm tra kỹ thuật và corpus đã thực hiện. Thẩm định pháp lý độc lập và xác minh hiệu lực còn chờ; không kết luận đúng pháp luật 100% từ test. Xem `docs/benchmark_150_legal_audit_report.md`.
 
 ### Task 5.3: Viết script sinh tập dữ liệu huấn luyện SFT (`create_sft_dataset.py`)
 * **Nhiệm vụ**: Tự động sinh tập dữ liệu SFT chất lượng cao phục vụ Fine-tuning SLM theo phong cách tư vấn chuẩn luật sư.

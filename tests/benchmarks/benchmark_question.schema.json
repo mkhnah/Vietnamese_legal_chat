@@ -115,7 +115,7 @@
         "type": "string"
       },
       "uniqueItems": true,
-      "description": "Tập hợp tất cả các chunk liên quan đã được gán nhãn đầy đủ (exhaustive ground-truth chunks), dùng cho Recall@K, Precision@K, MRR và nDCG. Cần bao gồm toàn bộ chunk chứa căn cứ pháp lý để tránh làm sai lệch Recall@K."
+      "description": "Các chunk thực tế hỗ trợ phạm vi câu trả lời/rubric đã gán nhãn. Với negative insufficient_info chỉ hỗ trợ điều kiện/giới hạn, không chứng minh kết luận cá nhân. Chưa chứng nhận exhaustiveness theo ngữ nghĩa trên toàn corpus; xem audit trước khi tính retrieval metrics."
     },
     "expected_answer_points": {
       "type": "array",
@@ -142,7 +142,8 @@
             "verified",
             "needs_review",
             "unverified"
-          ]
+          ],
+          "description": "verified: thẩm định pháp lý độc lập có người thẩm định/bằng chứng trong legal_review.json; needs_review: đã kiểm tra kỹ thuật/corpus nhưng còn cần thẩm định; unverified: chưa đối soát. Không đồng nghĩa hiệu lực tại ngày đánh giá."
         },
         "difficulty": {
           "type": "string",

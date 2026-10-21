@@ -15,6 +15,13 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 import jsonschema
 from jsonschema import Draft202012Validator
 
+if str(Path(__file__).resolve().parents[2]) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from data_pipeline.utils.benchmark_legal_audit import (
+    load_corpus, check_question_sources, check_temporal_language,
+)
+
 logger = logging.getLogger(__name__)
 
 # Constants
@@ -52,8 +59,7 @@ def load_known_chunk_ids(chunks_path: Optional[Path] = None) -> Set[str]:
     """
     path = chunks_path or DEFAULT_CHUNKS_PATH
     if not path.exists():
-        logger.warning(f"Chunks file not found at {path}. Chunk ID verification will be skipped.")
-        return set()
+        raise FileNotFoundError(f"Chunks file not found at: {path}")
 
     chunk_ids = set()
     with open(path, "r", encoding="utf-8") as f:
@@ -84,6 +90,10 @@ def validate_single_question(
     for err in schema_errors:
         path_str = ".".join(str(p) for p in err.path) if err.path else "root"
         errors.append(f"Schema error at [{path_str}]: {err.message}")
+
+    # Do not dereference ill-typed fields after schema rejection.
+    if errors:
+        return False, errors, warnings
 
     qid = question.get("id", "UNKNOWN")
 
@@ -140,7 +150,7 @@ def validate_single_question(
             )
 
     # 4. Check relevant_chunk_ids existence against legal corpus
-    if known_chunk_ids:
+    if known_chunk_ids is not None:
         chunk_ids = question.get("relevant_chunk_ids", [])
         for cid in chunk_ids:
             if cid not in known_chunk_ids:
@@ -174,7 +184,8 @@ def validate_benchmark_dataset(
         raise FileNotFoundError(f"Benchmark file not found at: {benchmark_path}")
 
     schema, validator = load_schema(schema_path)
-    known_chunk_ids = load_known_chunk_ids(chunks_path) if chunks_path else set()
+    corpus_chunks, corpus_articles, corpus_metadata = load_corpus(chunks_path or DEFAULT_CHUNKS_PATH)
+    known_chunk_ids = set(corpus_chunks)
 
     with open(benchmark_path, "r", encoding="utf-8") as f:
         try:
@@ -212,10 +223,11 @@ def validate_benchmark_dataset(
         qid = question.get("id") if isinstance(question, dict) else f"index_{idx}"
 
         # Duplicate ID check
-        if qid in seen_ids:
+        if isinstance(qid, str) and qid in seen_ids:
             duplicate_ids.append(qid)
             all_errors.append(f"Duplicate question ID found: {qid}")
-        seen_ids.add(qid)
+        if isinstance(qid, str):
+            seen_ids.add(qid)
 
         if not isinstance(question, dict):
             all_errors.append(f"Question at index {idx} is not a JSON object")
@@ -227,6 +239,11 @@ def validate_benchmark_dataset(
         )
         all_errors.extend(q_errors)
         all_warnings.extend(q_warnings)
+        if not is_valid:
+            continue
+        all_errors.extend(f"{qid}: {issue}" for issue in check_question_sources(
+            question, corpus_chunks, corpus_articles, corpus_metadata))
+        all_errors.extend(f"{qid}: {issue}" for issue in check_temporal_language(question))
 
         # Statistics accumulation
         domain = question.get("domain", "missing")

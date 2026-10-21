@@ -308,8 +308,10 @@ class TestNegativeQuestionSemantics:
         assert len(questions["LD_021"]["relevant_chunk_ids"]) >= 4
         # TT_021 is a multi-step housing scenario (Housing Law Art 172, Civil Code Art 328, 418)
         assert len(questions["TT_021"]["relevant_chunk_ids"]) >= 3
-        # GD_022 is an education scenario (Education Law Art 85, Circular 10 Arts 14, 15)
-        assert len(questions["GD_022"]["relevant_chunk_ids"]) >= 3
+        # GD_022 distinguishes scholarship policy (Art 85) from awards (Art 7).
+        assert len(questions["GD_022"]["relevant_chunk_ids"]) >= 2
+        # GD_037 now checks duties and discipline procedure (Circular 10 Arts 4, 9, 10).
+        assert len(questions["GD_037"]["relevant_chunk_ids"]) >= 3
 
 
 class TestDatasetLevelIntegrity:
@@ -326,3 +328,143 @@ class TestDatasetLevelIntegrity:
         assert res["success"] is False
         assert "LD_001" in res["duplicate_ids"]
         assert any("Duplicate question ID" in err for err in res["errors"])
+
+
+@pytest.fixture(scope="module")
+def audited_corpus():
+    from data_pipeline.utils.benchmark_legal_audit import load_corpus
+    return load_corpus()
+
+
+@pytest.fixture(scope="module")
+def audited_questions():
+    return {q["id"]: q for q in json.loads(DEFAULT_BENCHMARK_PATH.read_text())}
+
+
+class TestLegalEvidenceAudit:
+    def test_corpus_and_metadata_are_required(self, tmp_path):
+        with pytest.raises(FileNotFoundError):
+            load_known_chunk_ids(tmp_path / "missing.jsonl")
+
+    def test_explicit_empty_corpus_rejects_all_ids(self, schema_and_validator, valid_question_template):
+        ok, errors, _ = validate_single_question(valid_question_template, schema_and_validator[1], set())
+        assert not ok and any("Corpus mismatch" in error for error in errors)
+
+    @pytest.mark.parametrize("field,value", [("id", []), ("evaluation_metadata", []),
+                                              ("ground_truth_articles", "bad"), ("question", None)])
+    def test_bad_types_return_schema_errors_without_crashing(self, field, value, schema_and_validator,
+                                                            valid_question_template):
+        q = copy.deepcopy(valid_question_template)
+        q[field] = value
+        ok, errors, _ = validate_single_question(q, schema_and_validator[1], set())
+        assert not ok and any("Schema error" in error for error in errors)
+
+    @pytest.mark.parametrize("mutation,expected", [
+        ("wrong_law", "reference_without_chunk"),
+        ("wrong_clause", "missing_provision"),
+        ("wrong_point", "missing_provision"),
+        ("wrong_quote", "quote_not_in_provision"),
+        ("wrong_existing_chunk", "reference_without_chunk"),
+        ("missing_one_cited_law", "chunk_without_reference"),
+    ])
+    def test_reject_existing_but_unrelated_evidence(self, mutation, expected, audited_questions, audited_corpus):
+        from data_pipeline.utils.benchmark_legal_audit import check_question_sources
+        q = copy.deepcopy(audited_questions["LD_004"])
+        if mutation == "wrong_law":
+            q["ground_truth_articles"][0]["law_id"] = "91/2015/QH13"
+        elif mutation == "wrong_clause":
+            q["ground_truth_articles"][0]["clause"] = 999
+        elif mutation == "wrong_point":
+            q["ground_truth_articles"][1]["point"] = "z"
+        elif mutation == "wrong_quote":
+            q["ground_truth_articles"][0]["supporting_quote"] = "Đương nhiên được giữ bằng mười năm."
+        elif mutation == "wrong_existing_chunk":
+            q["relevant_chunk_ids"] = ["housing_91_2015_qh13_art328"]
+        else:
+            q["ground_truth_articles"].pop(0)
+        assert any(e.startswith(expected) for e in check_question_sources(q, *audited_corpus))
+
+    def test_point_text_checked_even_when_chunk_point_metadata_empty(self, audited_questions, audited_corpus):
+        from data_pipeline.utils.benchmark_legal_audit import check_question_sources
+        q = audited_questions["GD_016"]
+        assert not audited_corpus[0][q["relevant_chunk_ids"][0]]["point_ids"]
+        assert check_question_sources(q, *audited_corpus) == []
+
+    def test_quote_in_wrong_existing_clause_rejected(self, audited_questions, audited_corpus):
+        from data_pipeline.utils.benchmark_legal_audit import check_question_sources
+        q = copy.deepcopy(audited_questions["LD_004"])
+        q["ground_truth_articles"][0]["clause"] = 2  # valid clause, different prohibition
+        assert any(e.startswith("quote_not_in_provision") for e in check_question_sources(q, *audited_corpus))
+
+    def test_scope_negative_citations_cannot_be_presented_as_proof(self, audited_questions, audited_corpus):
+        from data_pipeline.utils.benchmark_legal_audit import check_question_sources
+        q = copy.deepcopy(audited_questions["LD_046"])
+        q["evaluation_metadata"]["negative_type"] = "out_of_scope"
+        assert "out_of_scope_with_citations" in check_question_sources(q, *audited_corpus)
+
+    def test_current_law_language_cannot_be_excused_by_notes(self, audited_questions):
+        from data_pipeline.utils.benchmark_legal_audit import check_temporal_language
+        q = copy.deepcopy(audited_questions["TT_019"])
+        q["question"] += " Đây là giá hiện hành đúng không?"
+        assert check_temporal_language(q) == ["unverified_current_law_language"]
+
+    def test_review_is_invalidated_by_answer_or_evidence_change(self, audited_questions, audited_corpus):
+        from data_pipeline.utils.benchmark_legal_audit import check_review
+        review = json.loads(Path("tests/benchmarks/legal_review.json").read_text())["questions"]["LD_005"]
+        q = copy.deepcopy(audited_questions["LD_005"])
+        q["ground_truth_answer"] = "Chỉ có lương tháng, không có lương giờ."
+        assert "stale_question_review" in check_review(q, review, audited_corpus[0])
+        chunks = copy.deepcopy(audited_corpus[0])
+        chunks[q["relevant_chunk_ids"][0]]["chunk_text"] += " changed"
+        assert "stale_evidence_review" in check_review(audited_questions["LD_005"], review, chunks)
+
+    def test_technical_checks_do_not_grant_verified_status(self, audited_questions, audited_corpus):
+        from data_pipeline.utils.benchmark_legal_audit import check_review
+        q = copy.deepcopy(audited_questions["LD_005"])
+        q["evaluation_metadata"]["source_status"] = "verified"
+        review = json.loads(Path("tests/benchmarks/legal_review.json").read_text())["questions"]["LD_005"]
+        assert "verified_without_expert_review" in check_review(q, review, audited_corpus[0])
+
+    def test_full_audit_covers_150_and_reports_unverified_legal_status(self):
+        from tests.benchmarks.audit_benchmark_150 import audit_dataset
+        audit = audit_dataset()
+        assert audit["structural_success"], audit["errors"]
+        assert audit["summary"]["technical_pass"] == 150
+        assert audit["summary"]["independently_legal_verified"] == 0
+        assert len(audit["summary"]["unresolved_independent_review_ids"]) == 150
+        assert len(audit["questions"]) == 150
+
+    def test_priority_wage_rubric_covers_both_units_and_all_regions(self, audited_questions, audited_corpus):
+        q = audited_questions["LD_005"]
+        source = audited_corpus[0]["labor_74_2024_n_cp_art3"]["chunk_text"]
+        for amount in ["4.960.000", "23.800", "4.410.000", "21.200", "3.860.000", "18.600", "3.450.000", "16.600"]:
+            assert amount in q["ground_truth_answer"] and amount in source
+            assert amount in " ".join(q["expected_answer_points"])
+
+    def test_scholarship_does_not_reuse_award_rule_as_eligibility(self, audited_questions):
+        q = audited_questions["GD_022"]
+        assert {(r["law_id"], r["article_number"]) for r in q["ground_truth_articles"]} == {
+            ("43/2019/QH14", 85), ("10/2016/TT-BGDĐT", 7)}
+        assert "không thay" in q["ground_truth_answer"]
+        q = audited_questions["GD_048"]
+        assert not q["answerable"] and "không thể từ 75 suy ra" in q["ground_truth_answer"]
+
+    def test_electricity_uses_conjunction_and_separate_snapshots(self, audited_questions):
+        q = audited_questions["TT_001"]
+        assert "VÀ" in q["ground_truth_answer"]
+        assert "chưa VAT" in q["ground_truth_answer"]
+        assert "hai bản văn snapshot khác thời điểm" in q["ground_truth_answer"]
+        for qid in ["TT_001", "TT_017", "TT_018", "TT_037", "TT_049"]:
+            refs = [r for r in audited_questions[qid]["ground_truth_articles"] if r["law_id"] == "25/2018/TT-BCT"]
+            assert refs and all(r["clause"] == 5 for r in refs)
+
+    def test_source_modules_and_generator_are_reproducible(self):
+        import subprocess
+        from tests.benchmarks.data_labor import LABOR_QUESTIONS
+        from tests.benchmarks.data_education import EDUCATION_QUESTIONS
+        from tests.benchmarks.data_housing import HOUSING_QUESTIONS
+        assert json.loads(DEFAULT_BENCHMARK_PATH.read_text()) == LABOR_QUESTIONS + EDUCATION_QUESTIONS + HOUSING_QUESTIONS
+        before = DEFAULT_BENCHMARK_PATH.read_bytes()
+        subprocess.run([sys.executable, str(WORKSPACE_ROOT / "tests/benchmarks/generate_benchmark_150.py")],
+                       cwd="/private/tmp", check=True, capture_output=True, text=True)
+        assert DEFAULT_BENCHMARK_PATH.read_bytes() == before

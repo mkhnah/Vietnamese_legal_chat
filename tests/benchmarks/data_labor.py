@@ -16,7 +16,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "direct",
         "question": "Sinh viên làm thêm part-time có bắt buộc phải ký hợp đồng lao động bằng văn bản không?",
-        "ground_truth_answer": "Theo quy định tại Điều 14 và Điều 32 Bộ luật Lao động 2019, người làm việc part-time (làm việc không trọn thời gian) khi xác lập quan hệ lao động phải giao kết hợp đồng lao động. Về hình thức, hợp đồng lao động phải được giao kết bằng văn bản hoặc phương tiện điện tử dưới hình thức thông điệp dữ liệu (khoản 1 Điều 14). Hai bên chỉ có thể giao kết bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng (khoản 2 Điều 14), trừ trường hợp người chưa đủ 15 tuổi làm việc bắt buộc phải ký bằng văn bản (điểm a khoản 1 Điều 145).",
+        "ground_truth_answer": "Theo Điều 14 và Điều 32 Bộ luật Lao động 2019, làm việc không trọn thời gian vẫn giao kết hợp đồng lao động. Hợp đồng bằng văn bản hoặc thông điệp dữ liệu điện tử có giá trị như văn bản. Hợp đồng dưới 01 tháng có thể giao kết bằng lời nói, trừ các trường hợp tại khoản 2 Điều 18, điểm a khoản 1 Điều 145 và khoản 1 Điều 162 được khoản 2 Điều 14 dẫn chiếu; vì vậy không thể chỉ dựa vào tên gọi part-time để kết luận hình thức hợp đồng.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -24,7 +24,7 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Hợp đồng lao động phải được giao kết bằng văn bản và được làm thành 02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường hợp quy định tại khoản 2 Điều này."
+                "supporting_quote": "Hợp đồng lao động phải được giao kết bằng văn bản và được làm thành 02 bản, người lao động giữ 01 bản, người sử dụng lao động giữ 01 bản, trừ trường hợp quy định tại khoản 2 Điều này.\nHợp đồng lao động được giao kết thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu theo quy định của pháp luật về giao dịch điện tử có giá trị như hợp đồng lao động bằng văn bản."
             },
             {
                 "law_id": "45/2019/QH14",
@@ -32,7 +32,7 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng..."
+                "supporting_quote": "Hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng, trừ trường hợp quy định tại khoản 2 Điều 18, điểm a khoản 1 Điều 145 và khoản 1 Điều 162 của Bộ luật này."
             },
             {
                 "law_id": "45/2019/QH14",
@@ -43,20 +43,30 @@ LABOR_QUESTIONS = [
                 "supporting_quote": "Người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động."
             }
         ],
-        "keywords": ["hợp đồng lao động", "part-time", "làm thêm", "văn bản", "Điều 14", "Điều 32"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art14", "labor_45_2019_qh14_art32"],
+        "keywords": [
+            "hợp đồng lao động",
+            "part-time",
+            "làm thêm",
+            "văn bản",
+            "Điều 14",
+            "Điều 32"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art14",
+            "labor_45_2019_qh14_art32"
+        ],
         "expected_answer_points": [
-            "Hợp đồng lao động phải giao kết bằng văn bản hoặc thông điệp dữ liệu điện tử theo khoản 1 Điều 14.",
-            "Làm việc part-time là làm việc không trọn thời gian theo Điều 32, vẫn áp dụng đầy đủ quy chuẩn hợp đồng lao động.",
-            "Cho phép giao kết bằng lời nói nếu hợp đồng có thời hạn dưới 01 tháng theo khoản 2 Điều 14."
+            "Part-time vẫn giao kết HĐLĐ theo Điều 32.",
+            "Văn bản hoặc thông điệp dữ liệu điện tử theo khoản 1 Điều 14.",
+            "Dưới 01 tháng có thể bằng lời nói, trừ đủ ba ngoại lệ được khoản 2 Điều 14 dẫn chiếu."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Hỏi trực tiếp về hình thức HĐLĐ cho sinh viên làm việc không trọn thời gian."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bổ sung đầy đủ ngoại lệ hình thức tại Điều 14, tránh chỉ nêu người dưới 15 tuổi. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -68,11 +78,19 @@ LABOR_QUESTIONS = [
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
+                "article_number": 24,
+                "clause": 3,
+                "point": None,
+                "annex": None,
+                "supporting_quote": "Không áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng."
+            },
+            {
+                "law_id": "45/2019/QH14",
                 "article_number": 25,
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Thời gian thử việc do hai bên thỏa thuận căn cứ vào tính chất và mức độ phức tạp của công việc nhưng chỉ được thử việc một lần đối với một công việc và bảo đảm điều kiện sau đây: 1. Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp... 2. Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên..."
+                "supporting_quote": "1. Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp, Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp;\n2. Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên;\n3. Không quá 30 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -80,11 +98,21 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
+                "supporting_quote": "Điều 26. Tiền lương thử việc Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
             }
         ],
-        "keywords": ["thời gian thử việc", "tiền lương thử việc", "85% mức lương", "Điều 25", "Điều 26"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art24", "labor_45_2019_qh14_art25", "labor_45_2019_qh14_art26"],
+        "keywords": [
+            "thời gian thử việc",
+            "tiền lương thử việc",
+            "85% mức lương",
+            "Điều 25",
+            "Điều 26"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art24",
+            "labor_45_2019_qh14_art25",
+            "labor_45_2019_qh14_art26"
+        ],
         "expected_answer_points": [
             "Thời gian thử việc tối đa: 180 ngày (quản lý), 60 ngày (trình độ cao đẳng trở lên), 30 ngày (trung cấp), 06 ngày (công việc khác).",
             "Nguyên tắc chỉ được thử việc một lần đối với một công việc.",
@@ -92,11 +120,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Hỏi trực tiếp về khung thời gian thử việc theo từng trình độ và tỷ lệ lương tối thiểu 85%."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Gắn thêm căn cứ Điều 24 cho ý không thử việc hợp đồng dưới một tháng. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -112,23 +140,32 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Hợp đồng lao động phải có những nội dung chủ yếu sau đây: a) Tên, địa chỉ của người sử dụng lao động... b) Họ tên, ngày tháng năm sinh... c) Công việc và địa điểm làm việc... đ) Mức lương theo công việc..."
+                "supporting_quote": "Hợp đồng lao động phải có những nội dung chủ yếu sau đây:\na) Tên, địa chỉ của người sử dụng lao động và họ tên, chức danh của người giao kết hợp đồng lao động bên phía người sử dụng lao động;\nb) Họ tên, ngày tháng năm sinh, giới tính, nơi cư trú, số thẻ Căn cước công dân, Chứng minh nhân dân hoặc hộ chiếu của người giao kết hợp đồng lao động bên phía người lao động;\nc) Công việc và địa điểm làm việc;\nd) Thời hạn của hợp đồng lao động;\nđ) Mức"
             }
         ],
-        "keywords": ["nội dung hợp đồng lao động", "Điều 21", "nội dung chủ yếu", "mức lương", "thời hạn hợp đồng"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art21"],
+        "keywords": [
+            "nội dung hợp đồng lao động",
+            "Điều 21",
+            "nội dung chủ yếu",
+            "mức lương",
+            "thời hạn hợp đồng"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art21"
+        ],
         "expected_answer_points": [
-            "Liệt kê các nội dung bắt buộc: thông tin hai bên, công việc, địa điểm, thời hạn.",
-            "Nội dung về tiền lương, hình thức trả lương, phụ cấp.",
-            "Nội dung về thời giờ làm việc, thời giờ nghỉ ngơi, trang bị bảo hộ lao động và BHXH, BHYT, BHTN."
+            "Thông tin hai bên; công việc, địa điểm, thời hạn.",
+            "Lương, hình thức/kỳ trả, phụ cấp và khoản bổ sung.",
+            "Nâng bậc/nâng lương; thời giờ làm/nghỉ; bảo hộ; các bảo hiểm.",
+            "Đào tạo/bồi dưỡng/nâng kỹ năng nghề."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu trực tiếp nội dung chủ yếu của HĐLĐ theo Điều 21."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bổ sung ý nâng lương và đào tạo vào rubric. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -136,7 +173,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "direct",
         "question": "Người sử dụng lao động có được quyền giữ bản chính văn bằng, chứng chỉ hoặc giấy tờ tùy thân của người lao động khi giao kết hợp đồng không?",
-        "ground_truth_answer": "Không. Theo khoản 1 Điều 17 Bộ luật Lao động 2019, một trong những hành vi người sử dụng lao động không được làm khi giao kết, thực hiện hợp đồng lao động là giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động. Hành vi này là vi phạm pháp luật và bị xử phạt vi phạm hành chính từ 20.000.000 đồng đến 25.000.000 đồng theo điểm a khoản 2 Điều 9 Nghị định 12/2022/NĐ-CP, đồng thời buộc phải hoàn trả lại bản chính cho người lao động.",
+        "ground_truth_answer": "Không. Khoản 1 Điều 17 Bộ luật Lao động 2019 cấm giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động khi giao kết, thực hiện hợp đồng. Điểm a khoản 2 Điều 9 Nghị định 12/2022/NĐ-CP quy định khung phạt 20–25 triệu đồng đối với cá nhân; khoản 1 Điều 6 quy định tổ chức bị phạt gấp 02 lần, tương ứng 40–50 triệu đồng. Điểm d khoản 3 Điều 9 buộc trả lại bản chính đã giữ.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -152,31 +189,58 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": "a",
                 "annex": None,
-                "supporting_quote": "Phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng đối với người sử dụng lao động có một trong các hành vi sau đây: a) Giữ bản chính giấy tờ tùy thân, văn bằng hoặc chứng chỉ của người lao động khi giao kết hoặc thực hiện hợp đồng lao động"
+                "supporting_quote": "Giữ bản chính giấy tờ tùy thân, văn bằng hoặc chứng chỉ của người lao động khi giao kết hoặc thực hiện hợp đồng lao động;"
+            },
+            {
+                "law_id": "12/2022/NĐ-CP",
+                "article_number": 6,
+                "clause": 1,
+                "point": None,
+                "annex": None,
+                "supporting_quote": "Mức phạt tiền quy định đối với các hành vi vi phạm quy định tại Chương II, Chương III và Chương IV Nghị định này là mức phạt đối với cá nhân, trừ trường hợp quy định tại khoản 1, 2, 3, 5 Điều 7; khoản 3, 4, 6 Điều 13; khoản 2 Điều 25; khoản 1 Điều 26; khoản 1, 5, 6, 7 Điều 27; khoản 8 Điều 39; khoản 5 Điều 41; khoản 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 Điều 42; khoản 1, 2, 3, 4, 5, 6, 7, 8 Điều 43; khoản 1, 2, 3, 4, 5, 6 Điều 45; khoản 3 Điều"
+            },
+            {
+                "law_id": "12/2022/NĐ-CP",
+                "article_number": 9,
+                "clause": 3,
+                "point": "d",
+                "annex": None,
+                "supporting_quote": "Buộc người sử dụng lao động trả lại bản chính giấy tờ tùy thân; văn bằng; chứng chỉ đã giữ của người lao động đối với hành vi vi phạm quy định tại điểm a khoản 2 Điều này;"
             }
         ],
-        "keywords": ["giữ bằng gốc", "giấy tờ tùy thân", "văn bằng chứng chỉ", "Điều 17", "Nghị định 12/2022"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art17", "labor_12_2022_n_cp_art9_c1_2"],
+        "keywords": [
+            "giữ bằng gốc",
+            "giấy tờ tùy thân",
+            "văn bằng chứng chỉ",
+            "Điều 17",
+            "Nghị định 12/2022"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art17",
+            "labor_12_2022_n_cp_art9_c1_2",
+            "labor_12_2022_n_cp_art6",
+            "labor_12_2022_n_cp_art9_c3"
+        ],
         "expected_answer_points": [
-            "Khẳng định rõ NSDLĐ hoàn toàn không có quyền giữ bản chính giấy tờ tùy thân hoặc văn bằng chứng chỉ theo khoản 1 Điều 17.",
-            "Nêu chế tài xử phạt hành chính từ 20 - 25 triệu đồng theo Nghị định 12/2022/NĐ-CP.",
-            "Buộc phải hoàn trả lại bản chính cho người lao động."
+            "Cấm giữ bản chính theo Điều 17.",
+            "Khung cá nhân 20–25 triệu; tổ chức 40–50 triệu theo Điều 6.",
+            "Buộc trả lại bản chính theo điểm d khoản 3 Điều 9."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu trực tiếp hành vi bị cấm theo Điều 17 BLLĐ và chế tài xử phạt theo Nghị định 12."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không đưa mức phạt thiếu phân biệt cá nhân/tổ chức và biện pháp chưa gán nguồn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "LD_005",
         "domain": "lao_dong",
         "question_type": "direct",
-        "question": "Mức lương tối thiểu vùng theo tháng và theo giờ hiện hành áp dụng từ ngày 01/07/2024 tại 4 vùng kinh tế là bao nhiêu?",
-        "ground_truth_answer": "Theo khoản 1 Điều 3 Nghị định 74/2024/NĐ-CP có hiệu lực từ ngày 01/07/2024 (thay thế Nghị định 38/2022/NĐ-CP), mức lương tối thiểu áp dụng đối với người lao động làm việc theo hợp đồng lao động tại 4 vùng như sau: Vùng I: 4.960.000 đồng/tháng (23.800 đồng/giờ); Vùng II: 4.410.000 đồng/tháng (21.200 đồng/giờ); Vùng III: 3.860.000 đồng/tháng (18.600 đồng/giờ); Vùng IV: 3.450.000 đồng/tháng (16.600 đồng/giờ).",
+        "question": "Theo Nghị định 74/2024/NĐ-CP trong snapshot tháng 08/2024, mức lương tối thiểu theo tháng và theo giờ tại bốn vùng là bao nhiêu?",
+        "ground_truth_answer": "Theo khoản 1 Điều 3 Nghị định 74/2024/NĐ-CP (văn bản quy định mức lương tối thiểu vùng áp dụng từ ngày 01/07/2024 trong cơ sở dữ liệu), mức lương tối thiểu áp dụng đối với người lao động làm việc theo hợp đồng lao động tại 4 vùng như sau: Vùng I: 4.960.000 đồng/tháng (23.800 đồng/giờ); Vùng II: 4.410.000 đồng/tháng (21.200 đồng/giờ); Vùng III: 3.860.000 đồng/tháng (18.600 đồng/giờ); Vùng IV: 3.450.000 đồng/tháng (16.600 đồng/giờ).",
         "ground_truth_articles": [
             {
                 "law_id": "74/2024/NĐ-CP",
@@ -184,23 +248,32 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Quy định mức lương tối thiểu tháng và mức lương tối thiểu giờ đối với người lao động làm việc cho người sử dụng lao động theo vùng như sau: Vùng I: Mức lương tối thiểu tháng 4.960.000 đồng, mức lương tối thiểu giờ 23.800 đồng... Vùng II: 4.410.000 đồng/tháng, 21.200 đồng/giờ... Vùng III: 3.860.000 đồng/tháng, 18.600 đồng/giờ... Vùng IV: 3.450.000 đồng/tháng, 16.600 đồng/giờ."
+                "supporting_quote": "Quy định mức lương tối thiểu tháng và mức lương tối thiểu giờ đối với người lao động làm việc cho người sử dụng lao động theo vùng như sau:\nVùng\nMức lương tối thiểu tháng (Đơn vị: đồng/tháng)\nMức lương tối thiểu giờ (Đơn vị: đồng/giờ) Vùng I 4.960.000 23.800 Vùng II 4.410.000 21.200 Vùng III 3.860.000 18.600 Vùng IV 3.450.000 16.600"
             }
         ],
-        "keywords": ["lương tối thiểu vùng", "Nghị định 74/2024", "Vùng I", "4.960.000", "01/07/2024"],
-        "relevant_chunk_ids": ["labor_74_2024_n_cp_art3"],
+        "keywords": [
+            "lương tối thiểu vùng",
+            "Nghị định 74/2024",
+            "Vùng I",
+            "4.960.000",
+            "01/07/2024"
+        ],
+        "relevant_chunk_ids": [
+            "labor_74_2024_n_cp_art3"
+        ],
         "expected_answer_points": [
-            "Căn cứ Nghị định 74/2024/NĐ-CP có hiệu lực từ 01/07/2024.",
-            "Nêu đủ mức lương tối thiểu tháng cho cả 4 vùng: Vùng I: 4.960.000đ; Vùng II: 4.410.000đ; Vùng III: 3.860.000đ; Vùng IV: 3.450.000đ.",
-            "Nêu mức lương tối thiểu giờ tương ứng: 23.800đ, 21.200đ, 18.600đ, 16.600đ/giờ."
+            "Vùng I: 4.960.000 đồng/tháng và 23.800 đồng/giờ.",
+            "Vùng II: 4.410.000 đồng/tháng và 21.200 đồng/giờ.",
+            "Vùng III: 3.860.000 đồng/tháng và 18.600 đồng/giờ.",
+            "Vùng IV: 3.450.000 đồng/tháng và 16.600 đồng/giờ."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu mức lương tối thiểu vùng hiện hành theo Nghị định 74/2024/NĐ-CP."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Giữ đủ tám mức lương đã có; khóa snapshot tại tháng 08/2024. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -224,11 +297,18 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người sử dụng lao động có quyền quy định thời giờ làm việc theo ngày hoặc theo tuần nhưng phải thông báo cho người lao động biết; trường hợp theo tuần thì thời giờ làm việc bình thường không quá 10 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần."
+                "supporting_quote": "Người sử dụng lao động có quyền quy định thời giờ làm việc theo ngày hoặc tuần nhưng phải thông báo cho người lao động biết; trường hợp theo tuần thì thời giờ làm việc bình thường không quá 10 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần.\nNhà nước khuyến khích người sử dụng lao động thực hiện tuần làm việc 40 giờ đối với người lao động."
             }
         ],
-        "keywords": ["thời giờ làm việc bình thường", "Điều 105", "8 giờ một ngày", "48 giờ một tuần"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art105"],
+        "keywords": [
+            "thời giờ làm việc bình thường",
+            "Điều 105",
+            "8 giờ một ngày",
+            "48 giờ một tuần"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art105"
+        ],
         "expected_answer_points": [
             "Thời giờ làm việc bình thường tối đa 08 giờ/ngày và 48 giờ/tuần theo khoản 1 Điều 105.",
             "Nếu làm việc theo tuần thì tối đa không quá 10 giờ/ngày và 48 giờ/tuần.",
@@ -236,18 +316,18 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu trực tiếp thời giờ làm việc chuẩn theo Điều 105 BLLĐ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Kiểm tra liên kết/trích dẫn tách biệt thẩm định pháp lý; xem docs/benchmark_150_legal_audit.json. Tra cứu trực tiếp thời giờ làm việc chuẩn theo Điều 105 BLLĐ."
         }
     },
     {
         "id": "LD_007",
         "domain": "lao_dong",
         "question_type": "direct",
-        "question": "Người sử dụng lao động được tổ chức làm thêm giờ khi đáp ứng những điều kiện nào và giới hạn số giờ làm thêm tối đa là bao nhiêu?",
+        "question": "Theo Điều 107 Bộ luật Lao động 2019, trong trường hợp làm thêm giờ thông thường, cần điều kiện gì và giới hạn giờ làm thêm theo ngày, tháng, năm là bao nhiêu?",
         "ground_truth_answer": "Theo Điều 107 Bộ luật Lao động 2019, người sử dụng lao động được sử dụng người lao động làm thêm giờ khi đáp ứng các điều kiện: 1) Phải được sự đồng ý của người lao động; 2) Bảo đảm số giờ làm thêm không quá 50% số giờ làm việc bình thường trong 01 ngày; trường hợp áp dụng thời giờ làm việc theo tuần thì tổng số giờ làm việc bình thường và làm thêm không quá 12 giờ trong 01 ngày; không quá 40 giờ trong 01 tháng; 3) Bảo đảm số giờ làm thêm không quá 200 giờ trong 01 năm, trừ một số ngành nghề, công việc đặc thù được làm thêm không quá 300 giờ trong 01 năm (khoản 3 Điều 107).",
         "ground_truth_articles": [
             {
@@ -256,11 +336,27 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người sử dụng lao động được sử dụng người lao động làm thêm giờ khi đáp ứng đầy đủ các điều kiện sau đây: a) Phải được sự đồng ý của người lao động; b) Bảo đảm số giờ làm thêm của người lao động không quá 50% số giờ làm việc bình thường trong 01 ngày... không quá 40 giờ trong 01 tháng; c) Bảo đảm số giờ làm thêm của người lao động không quá 200 giờ trong 01 năm, trừ trường hợp quy định tại khoản 3 Điều này."
+                "supporting_quote": "Người sử dụng lao động được sử dụng người lao động làm thêm giờ khi đáp ứng đầy đủ các yêu cầu sau đây:\na) Phải được sự đồng ý của người lao động;\nb) Bảo đảm số giờ làm thêm của người lao động không quá 50% số giờ làm việc bình thường trong 01 ngày; trường hợp áp dụng quy định thời giờ làm việc bình thường theo tuần thì tổng số giờ làm việc bình thường và số giờ làm thêm không quá 12 giờ trong 01 ngày; không quá 40 giờ trong 01 tháng;\nc) Bảo đảm"
+            },
+            {
+                "law_id": "45/2019/QH14",
+                "article_number": 107,
+                "clause": 3,
+                "point": None,
+                "annex": None,
+                "supporting_quote": "Người sử dụng lao động được sử dụng người lao động làm thêm không quá 300 giờ trong 01 năm trong một số ngành, nghề, công việc hoặc trường hợp sau đây:\na) Sản xuất, gia công xuất khẩu sản phẩm hàng dệt, may, da, giày, điện, điện tử, chế biến nông, lâm, diêm nghiệp, thủy sản;\nb) Sản xuất, cung cấp điện, viễn thông, lọc dầu; cấp, thoát nước;\nc) Trường hợp giải quyết công việc đòi hỏi lao động có trình độ chuyên môn, kỹ thuật cao mà thị trường lao"
             }
         ],
-        "keywords": ["làm thêm giờ", "Điều 107", "40 giờ một tháng", "200 giờ một năm", "sự đồng ý của người lao động"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art107"],
+        "keywords": [
+            "làm thêm giờ",
+            "Điều 107",
+            "40 giờ một tháng",
+            "200 giờ một năm",
+            "sự đồng ý của người lao động"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art107"
+        ],
         "expected_answer_points": [
             "Bắt buộc phải có sự đồng ý của người lao động.",
             "Giới hạn: không quá 50% số giờ bình thường/ngày, không quá 40 giờ/tháng.",
@@ -268,11 +364,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các điều kiện và trần giờ làm thêm theo Điều 107 BLLĐ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Giới hạn câu hỏi trong trường hợp làm thêm thông thường của Điều 107. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -285,14 +381,22 @@ LABOR_QUESTIONS = [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 98,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người lao động làm thêm giờ được trả lương tính theo đơn giá tiền lương hoặc tiền lương thực trả theo công việc đang làm như sau: a) Vào ngày thường, ít nhất bằng 150%; b) Vào ngày nghỉ hằng tuần, ít nhất bằng 200%; c) Vào ngày nghỉ lễ, tết, ngày nghỉ có hưởng lương, ít nhất bằng 300% chưa kể tiền lương ngày lễ, tết, ngày nghỉ có hưởng lương đối với người lao động hưởng lương ngày."
+                "supporting_quote": "1. Người lao động làm thêm giờ được trả lương tính theo đơn giá tiền lương hoặc tiền lương thực trả theo công việc đang làm như sau:\na) Vào ngày thường, ít nhất bằng 150%;\nb) Vào ngày nghỉ hằng tuần, ít nhất bằng 200%;\nc) Vào ngày nghỉ lễ, tết, ngày nghỉ có hưởng lương, ít nhất bằng 300% chưa kể tiền lương ngày lễ, tết, ngày nghỉ có hưởng lương đối với người lao động hưởng lương ngày.\n2. Người lao động làm việc vào ban đêm thì được trả thêm ít"
             }
         ],
-        "keywords": ["lương làm thêm giờ", "ngày thường 150%", "nghỉ hằng tuần 200%", "lễ tết 300%", "Điều 98"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art98"],
+        "keywords": [
+            "lương làm thêm giờ",
+            "ngày thường 150%",
+            "nghỉ hằng tuần 200%",
+            "lễ tết 300%",
+            "Điều 98"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art98"
+        ],
         "expected_answer_points": [
             "Ngày thường: ít nhất 150% tiền lương.",
             "Ngày nghỉ hằng tuần: ít nhất 200% tiền lương.",
@@ -300,11 +404,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu tỷ lệ phần trăm tính tiền lương làm thêm giờ theo Điều 98."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bao phủ các khoản về lương ban đêm đã nêu trong đáp án. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -320,7 +424,15 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": "a",
                 "annex": None,
-                "supporting_quote": "Người lao động làm việc đủ 12 tháng cho một người sử dụng lao động thì được nghỉ hằng năm, hưởng nguyên lương theo hợp đồng lao động như sau: a) 12 ngày làm việc đối với người làm công việc trong điều kiện bình thường"
+                "supporting_quote": "12 ngày làm việc đối với người làm công việc trong điều kiện bình thường;"
+            },
+            {
+                "law_id": "45/2019/QH14",
+                "article_number": 113,
+                "clause": 2,
+                "point": None,
+                "annex": None,
+                "supporting_quote": "Người lao động làm việc chưa đủ 12 tháng cho một người sử dụng lao động thì số ngày nghỉ hằng năm theo tỷ lệ tương ứng với số tháng làm việc."
             },
             {
                 "law_id": "45/2019/QH14",
@@ -328,22 +440,31 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Cứ đủ 05 năm làm việc cho một người sử dụng lao động thì số ngày nghỉ hằng năm của người lao động theo quy định tại khoản 1 Điều 113 của Bộ luật này được tăng thêm tương ứng 01 ngày."
+                "supporting_quote": "Điều 114. Ngày nghỉ hằng năm tăng thêm theo thâm niên làm việc Cứ đủ 05 năm làm việc cho một người sử dụng lao động thì số ngày nghỉ hằng năm của người lao động theo quy định tại khoản 1 Điều 113 của Bộ luật này được tăng thêm tương ứng 01 ngày."
             }
         ],
-        "keywords": ["nghỉ phép năm", "12 ngày phép", "thâm niên 5 năm tăng 1 ngày", "Điều 113", "Điều 114"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art113", "labor_45_2019_qh14_art114"],
+        "keywords": [
+            "nghỉ phép năm",
+            "12 ngày phép",
+            "thâm niên 5 năm tăng 1 ngày",
+            "Điều 113",
+            "Điều 114"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art113",
+            "labor_45_2019_qh14_art114"
+        ],
         "expected_answer_points": [
             "Người làm việc đủ 12 tháng trong điều kiện bình thường được nghỉ 12 ngày làm việc hưởng nguyên lương.",
             "Cứ đủ 05 năm làm việc thì được tăng thêm 01 ngày nghỉ phép năm theo Điều 114."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu số ngày nghỉ phép năm cơ bản và cơ chế cộng ngày theo thâm niên."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bao phủ khoản 2 về nghỉ tỷ lệ theo tháng. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -359,11 +480,18 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người lao động được nghỉ việc riêng mà vẫn hưởng nguyên lương và phải thông báo với người sử dụng lao động trong trường hợp sau đây: a) Kết hôn: nghỉ 03 ngày; b) Con đẻ, con nuôi kết hôn: nghỉ 01 ngày; c) Cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi; cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi của vợ hoặc chồng; vợ hoặc chồng; con đẻ, con nuôi chết: nghỉ 03 ngày."
+                "supporting_quote": "Người lao động được nghỉ việc riêng mà vẫn hưởng nguyên lương và phải thông báo với người sử dụng lao động trong trường hợp sau đây:\na) Kết hôn: nghỉ 03 ngày;\nb) Con đẻ, con nuôi kết hôn: nghỉ 01 ngày;\nc) Cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi; cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi của vợ hoặc chồng; vợ hoặc chồng; con đẻ, con nuôi chết: nghỉ 03 ngày."
             }
         ],
-        "keywords": ["nghỉ việc riêng hưởng nguyên lương", "kết hôn nghỉ 3 ngày", "tang chế nghỉ 3 ngày", "Điều 115"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art115"],
+        "keywords": [
+            "nghỉ việc riêng hưởng nguyên lương",
+            "kết hôn nghỉ 3 ngày",
+            "tang chế nghỉ 3 ngày",
+            "Điều 115"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art115"
+        ],
         "expected_answer_points": [
             "Kết hôn bản thân: nghỉ 03 ngày hưởng nguyên lương.",
             "Con đẻ, con nuôi kết hôn: nghỉ 01 ngày hưởng nguyên lương.",
@@ -371,11 +499,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các trường hợp nghỉ việc riêng có hưởng nguyên lương theo Điều 115."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Kiểm tra liên kết/trích dẫn tách biệt thẩm định pháp lý; xem docs/benchmark_150_legal_audit.json. Tra cứu các trường hợp nghỉ việc riêng có hưởng nguyên lương theo Điều 115."
         }
     },
     {
@@ -388,22 +516,31 @@ LABOR_QUESTIONS = [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 102,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này."
+                "supporting_quote": "1. Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này.\n2. Người lao động có quyền được biết lý do khấu trừ tiền lương của mình.\n3. Mức khấu trừ tiền lương hằng tháng không được quá 30% tiền lương thực trả hằng tháng của người lao động sau khi trích nộp các khoản bảo hiểm xã hội bắt buộc, bảo"
             },
             {
                 "law_id": "45/2019/QH14",
-                "article_number": 102,
-                "clause": 3,
+                "article_number": 127,
+                "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Mức khấu trừ tiền lương hằng tháng không được quá 30% tiền lương thực lĩnh hằng tháng của người lao động sau khi trích nộp các khoản bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp, thuế thu nhập cá nhân."
+                "supporting_quote": "Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
             }
         ],
-        "keywords": ["khấu trừ tiền lương", "tối đa 30%", "Điều 102", "Điều 129", "bồi thường thiệt hại"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art102"],
+        "keywords": [
+            "khấu trừ tiền lương",
+            "tối đa 30%",
+            "Điều 102",
+            "Điều 129",
+            "bồi thường thiệt hại"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art102",
+            "labor_45_2019_qh14_art127"
+        ],
         "expected_answer_points": [
             "Chỉ được khấu trừ tiền lương để bồi thường thiệt hại tài sản theo Điều 129.",
             "Mức khấu trừ tối đa hàng tháng không được vượt quá 30% tiền lương thực lĩnh.",
@@ -411,11 +548,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu giới hạn và điều kiện khấu trừ tiền lương theo Điều 102."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Ý cấm phạt lương phải có thêm khoản 2 Điều 127. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -431,22 +568,31 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Hình thức xử lý kỷ luật lao động: 1. Khiển trách. 2. Kéo dài thời hạn nâng lương không quá 06 tháng. 3. Cách chức. 4. Sa thải."
+                "supporting_quote": "1. Khiển trách.\n2. Kéo dài thời hạn nâng lương không quá 06 tháng.\n3. Cách chức.\n4. Sa thải."
             }
         ],
-        "keywords": ["hình thức kỷ luật lao động", "Khiển trách", "Kéo dài thời hạn nâng lương", "Cách chức", "Sa thải", "Điều 124"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art124"],
+        "keywords": [
+            "hình thức kỷ luật lao động",
+            "Khiển trách",
+            "Kéo dài thời hạn nâng lương",
+            "Cách chức",
+            "Sa thải",
+            "Điều 124"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art124"
+        ],
         "expected_answer_points": [
             "Nêu đầy đủ 4 hình thức: Khiển trách, Kéo dài thời hạn nâng lương tối đa 6 tháng, Cách chức, Sa thải.",
             "Chỉ được áp dụng các hình thức do luật định theo Điều 124."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu 4 hình thức xử lý kỷ luật lao động hợp pháp."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Kiểm tra liên kết/trích dẫn tách biệt thẩm định pháp lý; xem docs/benchmark_150_legal_audit.json. Tra cứu 4 hình thức xử lý kỷ luật lao động hợp pháp."
         }
     },
     {
@@ -462,11 +608,19 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Các hành vi bị nghiêm cấm khi xử lý kỷ luật lao động: 1. Xâm phạm sức khỏe, danh dự, tính mạng, uy tín, nhân phẩm của người lao động. 2. Dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động. 3. Xử lý kỷ luật lao động đối với người lao động có hành vi vi phạm không được quy định trong nội quy lao động..."
+                "supporting_quote": "1. Xâm phạm sức khỏe, danh dự, tính mạng, uy tín, nhân phẩm của người lao động.\n2. Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động.\n3. Xử lý kỷ luật lao động đối với người lao động có hành vi vi phạm không được quy định trong nội quy lao động hoặc không thỏa thuận trong hợp đồng lao động đã giao kết hoặc pháp luật về lao động không có quy định."
             }
         ],
-        "keywords": ["hành vi bị nghiêm cấm", "phạt tiền", "cắt lương", "kỷ luật lao động", "Điều 127"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art127"],
+        "keywords": [
+            "hành vi bị nghiêm cấm",
+            "phạt tiền",
+            "cắt lương",
+            "kỷ luật lao động",
+            "Điều 127"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art127"
+        ],
         "expected_answer_points": [
             "Cấm xâm phạm sức khỏe, danh dự, nhân phẩm của người lao động.",
             "Cấm dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật.",
@@ -474,11 +628,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu trực tiếp 3 hành vi bị cấm khi xử lý kỷ luật tại Điều 127."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Kiểm tra liên kết/trích dẫn tách biệt thẩm định pháp lý; xem docs/benchmark_150_legal_audit.json. Tra cứu trực tiếp 3 hành vi bị cấm khi xử lý kỷ luật tại Điều 127."
         }
     },
     {
@@ -486,7 +640,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "direct",
         "question": "Người sử dụng lao động được áp dụng hình thức xử lý kỷ luật sa thải trong những trường hợp cụ thể nào?",
-        "ground_truth_answer": "Theo Điều 125 Bộ luật Lao động 2019, hình thức kỷ luật sa thải chỉ được áp dụng trong các trường hợp: 1) Người lao động có hành vi trộm cắp, tham ô, đánh bạc, cố ý gây thương tích, sử dụng ma túy tại nơi làm việc; 2) Tiết lộ bí mật kinh doanh, bí mật công nghệ, xâm phạm quyền sở hữu trí tuệ của NSDLĐ, có hành vi gây thiệt hại nghiêm trọng hoặc đe dọa gây thiệt hại đặc biệt nghiêm trọng về tài sản, lợi ích của NSDLĐ hoặc quấy rối tình dục tại nơi làm việc; 3) Người lao động bị xử lý kỷ luật kéo dài thời hạn nâng lương hoặc cách chức mà tái phạm trong thời gian chưa xóa kỷ luật; 4) Người lao động tự ý bỏ việc 05 ngày làm việc cộng dồn trong thời hạn 30 ngày hoặc 20 ngày làm việc cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng.",
+        "ground_truth_answer": "Theo Điều 125 Bộ luật Lao động 2019, hình thức kỷ luật sa thải chỉ được áp dụng trong các trường hợp: 1) Người lao động có hành vi trộm cắp, tham ô, đánh bạc, cố ý gây thương tích, sử dụng ma túy tại nơi làm việc; 2) Tiết lộ bí mật kinh doanh, bí mật công nghệ, xâm phạm quyền sở hữu trí tuệ của NSDLĐ, có hành vi gây thiệt hại nghiêm trọng hoặc đe dọa gây thiệt hại đặc biệt nghiêm trọng về tài sản, lợi ích của NSDLĐ hoặc quấy rối tình dục tại nơi làm việc được quy định trong nội quy lao động; 3) Người lao động bị xử lý kỷ luật kéo dài thời hạn nâng lương hoặc cách chức mà tái phạm trong thời gian chưa xóa kỷ luật; 4) Người lao động tự ý bỏ việc 05 ngày làm việc cộng dồn trong thời hạn 30 ngày hoặc 20 ngày làm việc cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -494,11 +648,19 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Hình thức xử lý kỷ luật sa thải được người sử dụng lao động áp dụng trong trường hợp sau đây: 1. Người lao động có hành vi trộm cắp, tham ô... 2. Tiết lộ bí mật kinh doanh... 3. Người lao động bị xử lý kỷ luật kéo dài thời hạn nâng lương hoặc cách chức mà tái phạm... 4. Người lao động tự ý bỏ việc 05 ngày làm việc cộng dồn trong thời hạn 30 ngày hoặc 20 ngày làm việc cộng dồn trong thời hạn 365 ngày..."
+                "supporting_quote": "1. Người lao động có hành vi trộm cắp, tham ô, đánh bạc, cố ý gây thương tích, sử dụng ma túy tại nơi làm việc;\n2. Người lao động có hành vi tiết lộ bí mật kinh doanh, bí mật công nghệ, xâm phạm quyền sở hữu trí tuệ của người sử dụng lao động, có hành vi gây thiệt hại nghiêm trọng hoặc đe dọa gây thiệt hại đặc biệt nghiêm trọng về tài sản, lợi ích của người sử dụng lao động hoặc quấy rối tình dục tại nơi làm việc được quy định trong nội quy lao"
             }
         ],
-        "keywords": ["kỷ luật sa thải", "Điều 125", "trộm cắp", "tự ý bỏ việc 5 ngày", "tái phạm"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art125"],
+        "keywords": [
+            "kỷ luật sa thải",
+            "Điều 125",
+            "trộm cắp",
+            "tự ý bỏ việc 5 ngày",
+            "tái phạm"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art125"
+        ],
         "expected_answer_points": [
             "Hành vi trộm cắp, tham ô, đánh bạc, sử dụng ma túy, cố ý gây thương tích tại nơi làm việc.",
             "Tiết lộ bí mật, xâm phạm sở hữu trí tuệ, quấy rối tình dục, gây thiệt hại nghiêm trọng.",
@@ -507,11 +669,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các căn cứ luật định để áp dụng kỷ luật sa thải theo Điều 125."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bổ sung điều kiện quấy rối tình dục đã được quy định trong nội quy. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -519,15 +681,15 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "direct",
         "question": "Nguyên tắc và trình tự xử lý kỷ luật lao động đối với người lao động được quy định như thế nào?",
-        "ground_truth_answer": "Theo Điều 122 Bộ luật Lao động 2019 và Điều 70 Nghị định 145/2020/NĐ-CP, việc xử lý kỷ luật lao động phải tuân theo các nguyên tắc: 1) Người sử dụng lao động phải chứng minh được lỗi của người lao động; 2) Phải có sự tham gia của tổ chức đại diện người lao động tại cơ sở mà người lao động là thành viên; 3) Người lao động phải có mặt và có quyền tự bào chữa, nhờ luật sư hoặc tổ chức đại diện bào chữa (nếu là người chưa đủ 15 tuổi phải có người đại diện theo pháp luật); 4) Việc xử lý kỷ luật lao động phải được lập thành biên bản; 5) Không được áp dụng nhiều hình thức kỷ luật lao động cho một hành vi vi phạm; khi vi phạm nhiều hành vi chỉ áp dụng hình thức kỷ luật cao nhất; 6) Không được xử lý kỷ luật trong thời gian NLĐ nghỉ ốm đau, thai sản, nuôi con dưới 12 tháng tuổi hoặc đang bị tạm giữ, tạm giam.",
+        "ground_truth_answer": "Theo Điều 122 Bộ luật Lao động 2019: người sử dụng lao động phải chứng minh lỗi; bảo đảm thành phần đại diện người lao động mà người bị xử lý là thành viên, quyền bào chữa và đại diện theo pháp luật cho người dưới 15 tuổi; việc xử lý phải ghi thành biên bản. Khoản 2 cấm nhiều hình thức kỷ luật cho một hành vi; khoản 3 áp dụng hình thức cao nhất cho hành vi nặng nhất khi đồng thời có nhiều hành vi. Khoản 4 và khoản 5 quy định thời gian, tình trạng không được xử lý. Theo Điều 70 Nghị định 145/2020/NĐ-CP: lập biên bản nếu phát hiện tại thời điểm vi phạm, nếu phát hiện sau thì thu thập chứng cứ; thông báo họp trước ít nhất 05 ngày làm việc, xác nhận/thỏa thuận lịch họp theo khoản 2, có thể họp khi người được mời không xác nhận hoặc vắng mặt theo điểm c; lập biên bản cuộc họp theo khoản 3, người có thẩm quyền ban hành và gửi quyết định trong thời hiệu theo khoản 4.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 122,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Việc xử lý kỷ luật lao động được quy định như sau: a) Người sử dụng lao động phải chứng minh được lỗi của người lao động; b) Phải có sự tham gia của tổ chức đại diện người lao động tại cơ sở... c) Người lao động phải có mặt và có quyền tự bào chữa... d) Việc xử lý kỷ luật lao động phải được ghi thành biên bản."
+                "supporting_quote": "1. Việc xử lý kỷ luật lao động được quy định như sau:\na) Người sử dụng lao động phải chứng minh được lỗi của người lao động;\nb) Phải có sự tham gia của tổ chức đại diện người lao động tại cơ sở mà người lao động đang bị xử lý kỷ luật là thành viên;\nc) Người lao động phải có mặt và có quyền tự bào chữa, nhờ luật sư hoặc tổ chức đại diện người lao động bào chữa; trường hợp là người chưa đủ 15 tuổi thì phải có sự tham gia của người đại diện theo"
             },
             {
                 "law_id": "145/2020/NĐ-CP",
@@ -535,24 +697,36 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Trình tự, thủ tục xử lý kỷ luật lao động tại khoản 6 Điều 122 của Bộ luật Lao động được quy định như sau..."
+                "supporting_quote": "1. Khi phát hiện người lao động có hành vi vi phạm kỷ luật lao động tại thời điểm xảy ra hành vi vi phạm, người sử dụng lao động tiến hành lập biên bản vi phạm và thông báo đến tổ chức đại diện người lao động tại cơ sở mà người lao động là thành viên, người đại diện theo pháp luật của người lao động chưa đủ 15 tuổi. Trường hợp người sử dụng lao động phát hiện hành vi vi phạm kỷ luật lao động sau thời điểm hành vi vi phạm đã xảy ra thì thực hiện"
             }
         ],
-        "keywords": ["trình tự kỷ luật", "Điều 122", "chứng minh lỗi", "đại diện người lao động", "biên bản kỷ luật"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art122", "labor_145_2020_n_cp_art70_c1", "labor_145_2020_n_cp_art70_c2"],
+        "keywords": [
+            "trình tự kỷ luật",
+            "Điều 122",
+            "chứng minh lỗi",
+            "đại diện người lao động",
+            "biên bản kỷ luật"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art122",
+            "labor_145_2020_n_cp_art70_c1",
+            "labor_145_2020_n_cp_art70_c2",
+            "labor_145_2020_n_cp_art70_c3_4"
+        ],
         "expected_answer_points": [
-            "Người sử dụng lao động có nghĩa vụ chứng minh lỗi của người lao động.",
-            "Bắt buộc có sự tham gia của tổ chức đại diện người lao động tại cơ sở.",
-            "Người lao động có quyền có mặt và tự bào chữa hoặc nhờ người bào chữa.",
-            "Phải lập thành biên bản và không áp dụng nhiều hình thức kỷ luật cho một hành vi."
+            "Chứng minh lỗi, thành phần có điều kiện áp dụng, quyền bào chữa và biên bản theo Điều 122.",
+            "Khoản 2, 3 Điều 122 và các thời gian không được kỷ luật.",
+            "Phát hiện tại thời điểm vi phạm thì lập biên bản; phát hiện sau thì thu thập chứng cứ.",
+            "Thông báo trước ít nhất 05 ngày làm việc; điều kiện họp khi thành phần vắng mặt.",
+            "Biên bản họp, thẩm quyền và thời hiệu ban hành/gửi quyết định theo khoản 3, 4 Điều 70."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu nguyên tắc và quy trình họp xử lý kỷ luật lao động."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Trả lời đủ phần trình tự; bổ sung khoản 3–4 Điều 70 và ngoại lệ họp vắng mặt. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -568,23 +742,32 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người lao động có quyền đơn phương chấm dứt hợp đồng lao động nhưng phải báo trước cho người sử dụng lao động như sau: a) Ít nhất 45 ngày nếu làm việc theo hợp đồng lao động không xác định thời hạn; b) Ít nhất 30 ngày nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng; c) Ít nhất 03 ngày làm việc nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng"
+                "supporting_quote": "Người lao động có quyền đơn phương chấm dứt hợp đồng lao động nhưng phải báo trước cho người sử dụng lao động như sau:\na) Ít nhất 45 ngày nếu làm việc theo hợp đồng lao động không xác định thời hạn;\nb) Ít nhất 30 ngày nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng;\nc) Ít nhất 03 ngày làm việc nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng;\nd) Đối với một số ngành, nghề,"
             }
         ],
-        "keywords": ["đơn phương chấm dứt hợp đồng", "Điều 35", "báo trước 45 ngày", "báo trước 30 ngày", "3 ngày làm việc"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art35"],
+        "keywords": [
+            "đơn phương chấm dứt hợp đồng",
+            "Điều 35",
+            "báo trước 45 ngày",
+            "báo trước 30 ngày",
+            "3 ngày làm việc"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art35"
+        ],
         "expected_answer_points": [
-            "Hợp đồng không xác định thời hạn: báo trước ít nhất 45 ngày.",
-            "Hợp đồng xác định thời hạn từ 12 - 36 tháng: báo trước ít nhất 30 ngày.",
-            "Hợp đồng xác định thời hạn dưới 12 tháng: báo trước ít nhất 03 ngày làm việc."
+            "45 ngày với hợp đồng không xác định hạn.",
+            "30 ngày với hợp đồng 12–36 tháng.",
+            "03 ngày làm việc với hợp đồng dưới 12 tháng.",
+            "Ngành nghề/công việc đặc thù theo quy định Chính phủ tại điểm d."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu thời hạn báo trước khi người lao động đơn phương chấm dứt HĐLĐ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Rubric phải có nhóm ngành nghề đặc thù. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -592,7 +775,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "direct",
         "question": "Những trường hợp nào người lao động có quyền đơn phương chấm dứt hợp đồng lao động mà không cần phải báo trước?",
-        "ground_truth_answer": "Theo khoản 2 Điều 35 Bộ luật Lao động 2019, người lao động có quyền đơn phương chấm dứt hợp đồng lao động không cần báo trước trong 07 trường hợp sau: a) Không được bố trí theo đúng công việc, địa điểm làm việc hoặc không được bảo đảm điều kiện làm việc đã thỏa thuận; b) Không được trả đủ lương hoặc trả lương không đúng thời hạn; c) Bị người sử dụng lao động ngược đãi, đánh đập hoặc có lời nói, hành vi nhục mạ, hành vi làm ảnh hưởng đến sức khỏe, nhân phẩm, danh dự; bị cưỡng bức lao động; d) Bị quấy rối tình dục tại nơi làm việc; đ) Lao động nữ mang thai phải nghỉ việc theo chỉ định y tế; e) Đủ tuổi nghỉ hưu theo quy định; g) Người sử dụng lao động cung cấp thông tin không trung thực làm ảnh hưởng đến việc thực hiện HĐLĐ.",
+        "ground_truth_answer": "Khoản 2 Điều 35 Bộ luật Lao động 2019 cho phép không báo trước khi: không được bố trí đúng công việc, địa điểm, điều kiện đã thỏa thuận (trừ Điều 29); không được trả đủ hoặc đúng hạn tiền lương (trừ khoản 4 Điều 97); bị ngược đãi, đánh đập, nhục mạ, ảnh hưởng sức khỏe, nhân phẩm, danh dự hoặc cưỡng bức lao động; bị quấy rối tình dục tại nơi làm việc; lao động nữ mang thai phải nghỉ theo khoản 1 Điều 138; đủ tuổi nghỉ hưu theo Điều 169 (trừ khi có thỏa thuận khác); hoặc người sử dụng lao động cung cấp thông tin không trung thực theo khoản 1 Điều 16 ảnh hưởng đến thực hiện hợp đồng.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -600,24 +783,31 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người lao động có quyền đơn phương chấm dứt hợp đồng lao động không cần báo trước trong trường hợp sau đây: a) Không được bố trí theo đúng công việc, địa điểm làm việc... b) Không được trả đủ lương hoặc trả lương không đúng thời hạn... c) Bị người sử dụng lao động ngược đãi, đánh đập... d) Bị quấy rối tình dục tại nơi làm việc..."
+                "supporting_quote": "Người lao động có quyền đơn phương chấm dứt hợp đồng lao động không cần báo trước trong trường hợp sau đây:\na) Không được bố trí theo đúng công việc, địa điểm làm việc hoặc không được bảo đảm điều kiện làm việc theo thỏa thuận, trừ trường hợp quy định tại Điều 29 của Bộ luật này;\nb) Không được trả đủ lương hoặc trả lương không đúng thời hạn, trừ trường hợp quy định tại khoản 4 Điều 97 của Bộ luật này;\nc) Bị người sử dụng lao động ngược đãi, đánh"
             }
         ],
-        "keywords": ["không cần báo trước", "khoản 2 Điều 35", "chậm trả lương", "ngược đãi", "quấy rối tình dục"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art35"],
+        "keywords": [
+            "không cần báo trước",
+            "khoản 2 Điều 35",
+            "chậm trả lương",
+            "ngược đãi",
+            "quấy rối tình dục"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art35"
+        ],
         "expected_answer_points": [
-            "Không được bố trí đúng công việc, địa điểm làm việc hoặc điều kiện đã thỏa thuận.",
-            "Không được trả đủ lương hoặc chậm trả lương.",
-            "Bị ngược đãi, nhục mạ, cưỡng bức lao động hoặc quấy rối tình dục tại nơi làm việc.",
-            "Lao động nữ mang thai có chỉ định y tế phải nghỉ việc."
+            "Đủ bảy nhóm ở các điểm a, b, c, d, đ, e, g khoản 2 Điều 35.",
+            "Bảo lưu ngoại lệ Điều 29, khoản 4 Điều 97.",
+            "Mang thai theo khoản 1 Điều 138; tuổi hưu theo Điều 169 và ngoại lệ thỏa thuận."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu các trường hợp miễn báo trước cho NLĐ tại khoản 2 Điều 35."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Khôi phục ngoại lệ Điều 29, khoản 4 Điều 97 và thỏa thuận tuổi hưu. Rubric phải bao phủ đủ bảy nhóm và các ngoại lệ. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -625,7 +815,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "direct",
         "question": "Khi chấm dứt hợp đồng lao động, người sử dụng lao động có trách nhiệm thanh toán các khoản tiền và chốt sổ bảo hiểm xã hội trong thời hạn bao lâu?",
-        "ground_truth_answer": "Theo khoản 1 và khoản 3 Điều 48 Bộ luật Lao động 2019: Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên. Thời hạn này có thể kéo dài nhưng không được quá 30 ngày trong một số trường hợp đặc biệt (doanh nghiệp chấm dứt hoạt động, thay đổi cơ cấu công nghệ, thiên tai, hỏa hoạn). Ngoài ra, người sử dụng lao động có trách nhiệm hoàn thành thủ tục xác nhận thời gian đóng bảo hiểm xã hội, bảo hiểm thất nghiệp và trả lại cùng với bản chính giấy tờ khác đã giữ của người lao động (khoản 3 Điều 48).",
+        "ground_truth_answer": "Theo khoản 1 và khoản 3 Điều 48 Bộ luật Lao động 2019: Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên. Thời hạn này có thể kéo dài nhưng không được quá 30 ngày trong một số trường hợp đặc biệt (doanh nghiệp chấm dứt hoạt động, thay đổi cơ cấu công nghệ, thiên tai, hỏa hoạn). Ngoài ra, người sử dụng lao động có trách nhiệm hoàn thành thủ tục xác nhận thời gian đóng bảo hiểm xã hội, bảo hiểm thất nghiệp và trả lại cùng với bản chính giấy tờ khác đã giữ của người lao động (khoản 3 Điều 48). Các khoản được dẫn không ấn định riêng một thời hạn chốt bảo hiểm bằng 14 ngày làm việc; không được suy thời hạn thanh toán tự động áp cho mọi thủ tục bảo hiểm.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -633,7 +823,7 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên, trừ trường hợp sau đây có thể kéo dài nhưng không được quá 30 ngày..."
+                "supporting_quote": "Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên, trừ trường hợp sau đây có thể kéo dài nhưng không được quá 30 ngày:\na) Người sử dụng lao động không phải là cá nhân chấm dứt hoạt động;\nb) Người sử dụng lao động thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế;\nc) Chia, tách, hợp nhất, sáp nhập; bán, cho thuê, chuyển đổi loại hình"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -641,11 +831,19 @@ LABOR_QUESTIONS = [
                 "clause": 3,
                 "point": "a",
                 "annex": None,
-                "supporting_quote": "Người sử dụng lao động có trách nhiệm sau đây: a) Hoàn thành thủ tục xác nhận thời gian đóng bảo hiểm xã hội, bảo hiểm thất nghiệp và trả lại cùng với bản chính giấy tờ khác nếu người sử dụng lao động đã giữ của người lao động"
+                "supporting_quote": "Hoàn thành thủ tục xác nhận thời gian đóng bảo hiểm xã hội, bảo hiểm thất nghiệp và trả lại cùng với bản chính giấy tờ khác nếu người sử dụng lao động đã giữ của người lao động;"
             }
         ],
-        "keywords": ["thanh toán khi chấm dứt hợp đồng", "thời hạn 14 ngày", "tối đa 30 ngày", "chốt sổ BHXH", "Điều 48"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art48"],
+        "keywords": [
+            "thanh toán khi chấm dứt hợp đồng",
+            "thời hạn 14 ngày",
+            "tối đa 30 ngày",
+            "chốt sổ BHXH",
+            "Điều 48"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art48"
+        ],
         "expected_answer_points": [
             "Thời hạn thanh toán đầy đủ các khoản tiền là 14 ngày làm việc (tối đa không quá 30 ngày trong trường hợp đặc biệt).",
             "Trách nhiệm hoàn thành thủ tục xác nhận thời gian đóng BHXH, BHTN và trả lại sổ BHXH.",
@@ -653,11 +851,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu thời hạn thanh toán và nghĩa vụ hoàn tất thủ tục BHXH theo Điều 48."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không tự gán hạn thanh toán sang thời hạn xác nhận bảo hiểm. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -665,40 +863,40 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "direct",
         "question": "Điều kiện để người lao động được hưởng trợ cấp thôi việc và cách tính tiền trợ cấp thôi việc theo Bộ luật Lao động 2019 như thế nào?",
-        "ground_truth_answer": "Theo Điều 46 Bộ luật Lao động 2019, người sử dụng lao động có trách nhiệm trả trợ cấp thôi việc cho người lao động đã làm việc thường xuyên cho mình từ đủ 12 tháng trở lên khi chấm dứt hợp đồng lao động theo các trường hợp luật định (trừ trường hợp NLĐ đủ tuổi nghỉ hưu hoặc bị sa thải, hoặc NLĐ đơn phương chấm dứt trái pháp luật). Mức trợ cấp: Mỗi năm làm việc được trợ cấp một nửa tháng tiền lương. Thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian NLĐ đã làm việc thực tế trừ đi thời gian đã tham gia bảo hiểm thất nghiệp và thời gian làm việc đã được chi trả trợ cấp thôi việc/mất việc làm. Tiền lương để tính trợ cấp thôi việc là tiền lương bình quân của 06 tháng liền kề theo HĐLĐ trước khi nghỉ việc.",
+        "ground_truth_answer": "Theo Điều 46 Bộ luật Lao động 2019, khi chấm dứt theo các khoản 1, 2, 3, 4, 6, 7, 9, 10 Điều 34, người đã làm việc thường xuyên từ đủ 12 tháng trở lên được trợ cấp mỗi năm nửa tháng tiền lương, trừ trường hợp đủ điều kiện hưởng lương hưu theo pháp luật bảo hiểm xã hội và trường hợp tại điểm e khoản 1 Điều 36. Thời gian tính bằng thời gian thực tế trừ thời gian tham gia bảo hiểm thất nghiệp và thời gian đã được trả trợ cấp thôi việc, mất việc. Tiền lương tính trợ cấp là bình quân 06 tháng liền kề theo hợp đồng trước khi thôi việc.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 46,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Khi hợp đồng lao động chấm dứt theo quy định tại các khoản 1, 2, 3, 4, 6, 7, 9 và 10 Điều 34 của Bộ luật này thì người sử dụng lao động có trách nhiệm trả trợ cấp thôi việc cho người lao động đã làm việc thường xuyên cho mình từ đủ 12 tháng trở lên, mỗi năm làm việc được trợ cấp một nửa tháng tiền lương, trừ trường hợp đủ điều kiện hưởng lương hưu theo quy định của pháp luật về bảo hiểm xã hội và trường hợp quy định tại điểm e khoản 1 Điều 36 của Bộ luật này."
-            },
-            {
-                "law_id": "45/2019/QH14",
-                "article_number": 46,
-                "clause": 2,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm."
+                "supporting_quote": "1. Khi hợp đồng lao động chấm dứt theo quy định tại các khoản 1, 2, 3, 4, 6, 7, 9 và 10 Điều 34 của Bộ luật này thì người sử dụng lao động có trách nhiệm trả trợ cấp thôi việc cho người lao động đã làm việc thường xuyên cho mình từ đủ 12 tháng trở lên, mỗi năm làm việc được trợ cấp một nửa tháng tiền lương, trừ trường hợp đủ điều kiện hưởng lương hưu theo quy định của pháp luật về bảo hiểm xã hội và trường hợp quy định tại điểm e khoản 1 Điều 36"
             }
         ],
-        "keywords": ["trợ cấp thôi việc", "Điều 46", "mỗi năm nửa tháng lương", "trừ thời gian đóng BHTN", "bình quân 6 tháng"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art46"],
+        "keywords": [
+            "trợ cấp thôi việc",
+            "Điều 46",
+            "mỗi năm nửa tháng lương",
+            "trừ thời gian đóng BHTN",
+            "bình quân 6 tháng"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art46"
+        ],
         "expected_answer_points": [
-            "Điều kiện: làm việc thường xuyên từ đủ 12 tháng trở lên và chấm dứt HĐLĐ hợp pháp.",
-            "Mức trợ cấp: mỗi năm làm việc tính bằng một nửa tháng tiền lương.",
-            "Thời gian tính trợ cấp loại trừ thời gian đã tham gia BHTN.",
-            "Tiền lương căn cứ tính là bình quân 06 tháng tiền lương liền kề trước khi nghỉ việc."
+            "Đủ 12 tháng và chấm dứt trong các khoản Điều 34 được Điều 46 liệt kê.",
+            "Ngoại lệ: đủ điều kiện hưởng lương hưu hoặc điểm e khoản 1 Điều 36.",
+            "Mỗi năm nửa tháng lương; trừ thời gian BHTN và đã trả trợ cấp.",
+            "Lương bình quân 06 tháng liền kề."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu điều kiện và công thức tính trợ cấp thôi việc theo Điều 46."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không đồng nhất đủ tuổi hưu với đủ điều kiện hưởng lương hưu; bao phủ cả ba khoản. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -706,40 +904,40 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "direct",
         "question": "Người sử dụng lao động phải gánh chịu những nghĩa vụ tài chính và trách nhiệm gì khi đơn phương chấm dứt hợp đồng lao động trái pháp luật?",
-        "ground_truth_answer": "Theo Điều 41 Bộ luật Lao động 2019, khi đơn phương chấm dứt HĐLĐ trái pháp luật, người sử dụng lao động có các nghĩa vụ: 1) Phải nhận người lao động trở lại làm việc theo HĐLĐ đã giao kết; 2) Phải trả tiền lương, đóng BHXH, BHYT, BHTN trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo HĐLĐ; 3) Trường hợp vi phạm thời hạn báo trước thì phải trả thêm một khoản tiền tương ứng với tiền lương theo HĐLĐ trong những ngày không báo trước; 4) Nếu người lao động không muốn tiếp tục làm việc thì ngoài các khoản trên, NSDLĐ phải trả trợ cấp thôi việc theo Điều 46; 5) Nếu NSDLĐ không muốn nhận lại và NLĐ đồng ý thì hai bên thỏa thuận khoản tiền bồi thường thêm ít nhất bằng 02 tháng tiền lương để chấm dứt HĐLĐ.",
+        "ground_truth_answer": "Theo Điều 41 Bộ luật Lao động 2019, khi đơn phương chấm dứt HĐLĐ trái pháp luật, người sử dụng lao động có các nghĩa vụ: 1) Phải nhận người lao động trở lại làm việc theo HĐLĐ đã giao kết; 2) Phải trả tiền lương, đóng BHXH, BHYT, BHTN trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo HĐLĐ; 3) Trường hợp vi phạm thời hạn báo trước thì phải trả thêm một khoản tiền tương ứng với tiền lương theo HĐLĐ trong những ngày không báo trước; 4) Nếu người lao động không muốn tiếp tục làm việc thì ngoài các khoản trên, NSDLĐ phải trả trợ cấp thôi việc theo Điều 46; 5) Nếu NSDLĐ không muốn nhận lại và NLĐ đồng ý thì ngoài khoản 1 và trợ cấp thôi việc theo Điều 46, hai bên thỏa thuận khoản tiền bồi thường thêm ít nhất bằng 02 tháng tiền lương để chấm dứt HĐLĐ.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 41,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động."
-            },
-            {
-                "law_id": "45/2019/QH14",
-                "article_number": 41,
-                "clause": 2,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Trường hợp vi phạm quy định về thời hạn báo trước quy định tại khoản 2 Điều 36 của Bộ luật này thì phải trả một khoản tiền tương ứng với tiền lương theo hợp đồng lao động trong những ngày không báo trước."
+                "supporting_quote": "1. Phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động.\nSau khi được nhận lại làm việc, người lao động hoàn trả cho người sử dụng lao động các khoản tiền trợ cấp thôi việc, trợ cấp mất"
             }
         ],
-        "keywords": ["đơn phương chấm dứt trái luật", "Điều 41", "nhận lại làm việc", "ít nhất 2 tháng lương", "tiền lương ngày không báo trước"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art41"],
+        "keywords": [
+            "đơn phương chấm dứt trái luật",
+            "Điều 41",
+            "nhận lại làm việc",
+            "ít nhất 2 tháng lương",
+            "tiền lương ngày không báo trước"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art41"
+        ],
         "expected_answer_points": [
-            "Bắt buộc nhận NLĐ trở lại làm việc và truy lĩnh lương, đóng BHXH trong thời gian không được làm.",
-            "Bồi thường thêm ít nhất 02 tháng tiền lương theo HĐLĐ.",
-            "Bồi thường tiền tương ứng ngày không báo trước nếu vi phạm thời hạn báo trước.",
-            "Chi trả trợ cấp thôi việc nếu người lao động không muốn trở lại làm việc."
+            "Nhận lại, trả lương và đóng BHXH/BHYT/BHTN thời gian không làm; thêm ít nhất 02 tháng lương.",
+            "Vi phạm báo trước phải trả tương ứng thời gian không báo.",
+            "Người lao động không muốn lại: khoản 1 và trợ cấp Điều 46.",
+            "Người sử dụng không muốn nhận và người lao động đồng ý: thêm trợ cấp Điều 46 và khoản thỏa thuận ít nhất 02 tháng lương."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tra cứu nghĩa vụ của NSDLĐ khi chấm dứt hợp đồng trái luật theo Điều 41."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Dẫn toàn Điều 41 thay cho quote gán sai khoản và bổ sung trợ cấp ở khoản 3. Rubric bao phủ cả phương án không nhận lại có thỏa thuận. Xem docs/benchmark_150_legal_audit.json."
         }
     },
 
@@ -750,8 +948,8 @@ LABOR_QUESTIONS = [
         "id": "LD_021",
         "domain": "lao_dong",
         "question_type": "scenario",
-        "question": "Anh Nam đang thử việc vị trí nhân viên IT với mức lương thỏa thuận 10 triệu đồng/tháng. Trong tháng, anh Nam đi muộn 2 lần (mỗi lần 15 phút) và bị công ty trừ 1 triệu đồng tiền lương trực tiếp vào kỳ trả lương, đồng thời công ty chỉ trả lương thử việc 80% lương chính thức. Công ty xử lý như vậy có đúng luật không?",
-        "ground_truth_answer": "Việc xử lý của công ty là vi phạm pháp luật lao động ở cả hai nội dung: Thứ nhất, theo Điều 26 Bộ luật Lao động 2019, tiền lương trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó; việc công ty chỉ trả 80% là vi phạm và bị xử phạt theo điểm a khoản 2 Điều 10 Nghị định 12/2022/NĐ-CP (hoặc Điều 17 đối với tiền lương). Thứ hai, theo Điều 102 và khoản 2 Điều 127 Bộ luật Lao động 2019, người sử dụng lao động chỉ được khấu trừ tiền lương để bồi thường thiệt hại do làm hư hỏng tài sản theo Điều 129; nghiêm cấm việc dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động. Hành vi trừ 1 triệu đồng vì đi muộn là trái luật và bị phạt tiền từ 20 đến 40 triệu đồng theo khoản 3 Điều 19 Nghị định 12/2022/NĐ-CP.",
+        "question": "Anh Nam thử việc vị trí IT có mức lương công việc là 10 triệu đồng/tháng. Công ty chỉ trả 80% mức này và phạt trừ thêm 1 triệu đồng vì đi muộn 2 lần. Hai cách xử lý này có phù hợp Điều 26, 102, 127 Bộ luật Lao động 2019 và Điều 10 Nghị định 12/2022/NĐ-CP không?",
+        "ground_truth_answer": "Cả hai cách xử lý đều không phù hợp. Điều 26 quy định lương thử việc ít nhất bằng 85% lương công việc: 10 triệu × 85% = 8,5 triệu đồng, trong khi công ty trả 8 triệu đồng. Hành vi trả dưới 85% được nêu tại điểm c khoản 2 Điều 10 Nghị định 12/2022/NĐ-CP. Điều 102 chỉ cho khấu trừ để bồi thường thiệt hại tài sản theo Điều 129; khoản 2 Điều 127 cấm phạt tiền, cắt lương thay xử lý kỷ luật. Trừ 1 triệu vì đi muộn là hình thức phạt tiền thuộc điều cấm này.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -759,7 +957,7 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
+                "supporting_quote": "Điều 26. Tiền lương thử việc Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
             },
             {
                 "law_id": "45/2019/QH14",
@@ -775,45 +973,43 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+                "supporting_quote": "Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
             },
             {
                 "law_id": "12/2022/NĐ-CP",
                 "article_number": 10,
                 "clause": 2,
-                "point": "a",
+                "point": "c",
                 "annex": None,
-                "supporting_quote": "Trả lương cho người lao động trong thời gian thử việc thấp hơn mức quy định tại Điều 26 của Bộ luật Lao động"
-            },
-            {
-                "law_id": "12/2022/NĐ-CP",
-                "article_number": 19,
-                "clause": 3,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Phạt tiền từ 20.000.000 đồng đến 40.000.000 đồng đối với người sử dụng lao động khi có một trong các hành vi sau đây: Dùng hình thức phạt tiền hoặc cắt lương thay việc xử lý kỷ luật lao động"
+                "supporting_quote": "Trả lương cho người lao động trong thời gian thử việc thấp hơn 85% mức lương của công việc đó;"
             }
         ],
-        "keywords": ["thử việc 80%", "trừ tiền đi muộn", "Điều 26", "Điều 102", "Điều 127", "Nghị định 12/2022"],
+        "keywords": [
+            "thử việc 80%",
+            "trừ tiền đi muộn",
+            "Điều 26",
+            "Điều 102",
+            "Điều 127",
+            "Nghị định 12/2022"
+        ],
         "relevant_chunk_ids": [
             "labor_45_2019_qh14_art26",
             "labor_45_2019_qh14_art102",
             "labor_45_2019_qh14_art127",
-            "labor_12_2022_n_cp_art10",
-            "labor_12_2022_n_cp_art19_c3"
+            "labor_12_2022_n_cp_art10"
         ],
         "expected_answer_points": [
-            "Khẳng định trả lương thử việc 80% là vi phạm Điều 26 BLLĐ (luật yêu cầu tối thiểu 85%).",
-            "Khẳng định trừ lương 1 triệu vì đi muộn là phạt tiền cắt lương trái khoản 2 Điều 127 và Điều 102.",
-            "Trích dẫn chế tài xử phạt theo Nghị định 12/2022/NĐ-CP và yêu cầu công ty hoàn trả số tiền đã trừ trái phép."
+            "Lương công việc 10 triệu, tối thiểu thử việc 8,5 triệu; trả 8 triệu là thiếu.",
+            "Căn cứ điểm c khoản 2 Điều 10 Nghị định 12.",
+            "Phạt đi muộn bằng trừ lương không được Điều 102 cho phép và bị khoản 2 Điều 127 cấm."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "hard",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống kết hợp vi phạm mức lương thử việc và phạt cắt lương trái luật."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Sửa sai điểm xử phạt thử việc; thu hẹp về hai hành vi được hỏi, tránh khung tiền phạt sai chủ thể. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -821,7 +1017,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Chị Lan là nhân viên kế toán, trong quá trình làm việc do sơ suất làm rơi vỡ một máy in của công ty có giá trị thiệt hại 6 triệu đồng. Lương thực lĩnh hàng tháng của chị Lan là 10 triệu đồng. Công ty quyết định khấu trừ trực tiếp 5 triệu đồng (50% lương) vào tiền lương tháng đó để bù tiền máy in. Cách khấu trừ của công ty có đúng pháp luật không?",
-        "ground_truth_answer": "Cách khấu trừ của công ty là vi phạm pháp luật lao động. Theo khoản 1 Điều 129 Bộ luật Lao động 2019, người lao động làm hư hỏng thiết bị do sơ suất với giá trị thiệt hại không quá 10 tháng lương tối thiểu vùng thì chỉ phải bồi thường nhiều nhất là 03 tháng tiền lương và được khấu trừ dần vào lương theo quy định tại Điều 102. Theo khoản 3 Điều 102, mức khấu trừ tiền lương hàng tháng không được quá 30% tiền lương thực lĩnh hàng tháng của người lao động. Với mức lương thực lĩnh 10 triệu đồng, công ty chỉ được khấu trừ tối đa 3 triệu đồng/tháng. Việc công ty trừ 5 triệu đồng (50% lương) là vượt trần cho phép và vi phạm pháp luật.",
+        "ground_truth_answer": "Cách khấu trừ vượt giới hạn. Theo khoản 3 Điều 102 Bộ luật Lao động 2019, mức khấu trừ hằng tháng không quá 30% tiền lương sau trích nộp các khoản bảo hiểm và thuế thu nhập cá nhân. Với số thực lĩnh 10 triệu đồng được cho, trần là 10 triệu × 30% = 3 triệu đồng. Khấu trừ 5 triệu vượt trần 2 triệu đồng. Đây là kết luận về giới hạn khấu trừ mỗi tháng, không phải xác định toàn bộ khoản bồi thường.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -829,39 +1025,39 @@ LABOR_QUESTIONS = [
                 "clause": 3,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Mức khấu trừ tiền lương hằng tháng không được quá 30% tiền lương thực lĩnh hằng tháng của người lao động sau khi trích nộp các khoản bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp, thuế thu nhập cá nhân."
-            },
-            {
-                "law_id": "45/2019/QH14",
-                "article_number": 129,
-                "clause": 1,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Người lao động làm hư hỏng dụng cụ, thiết bị hoặc có hành vi khác gây thiệt hại tài sản của người sử dụng lao động thì phải bồi thường theo quy định của pháp luật hoặc nội quy lao động của người sử dụng lao động. Trường hợp người lao động gây thiệt hại không nghiêm trọng do sơ suất với giá trị không quá 10 tháng lương tối thiểu vùng... thì người lao động phải bồi thường nhiều nhất là 03 tháng tiền lương và bị khấu trừ hằng tháng vào lương theo quy định tại khoản 3 Điều 102 của Bộ luật này."
+                "supporting_quote": "Mức khấu trừ tiền lương hằng tháng không được quá 30% tiền lương thực trả hằng tháng của người lao động sau khi trích nộp các khoản bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp, thuế thu nhập cá nhân."
             }
         ],
-        "keywords": ["làm hỏng máy in", "khấu trừ 50% lương", "tối đa 30%", "Điều 102", "Điều 129"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art102", "labor_45_2019_qh14_art129"],
+        "keywords": [
+            "làm hỏng máy in",
+            "khấu trừ 50% lương",
+            "tối đa 30%",
+            "Điều 102",
+            "Điều 129"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art102"
+        ],
         "expected_answer_points": [
-            "Khẳng định công ty khấu trừ 50% lương là trái pháp luật.",
-            "Căn cứ khoản 3 Điều 102: mức khấu trừ tối đa chỉ là 30% lương thực lĩnh hàng tháng (tối đa 3 triệu đồng).",
-            "Căn cứ khoản 1 Điều 129 về bồi thường thiệt hại sơ suất không nghiêm trọng và hình thức trừ dần."
+            "Trần khấu trừ 30% theo khoản 3 Điều 102.",
+            "10 triệu × 30% = 3 triệu; trừ 5 triệu vượt 2 triệu.",
+            "Không suy từ trần khấu trừ ra tổng nghĩa vụ bồi thường."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống áp dụng giới hạn khấu trừ lương tối đa 30% theo Điều 102 và 129."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Chỉ kết luận tỷ lệ khấu trừ, không suy đoán vùng lương để tính trách nhiệm tổng. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "LD_023",
         "domain": "lao_dong",
         "question_type": "scenario",
-        "question": "Bạn Tuấn tốt nghiệp trung học phổ thông, được một cửa hàng tiện lợi tuyển dụng làm nhân viên bán hàng và thu ngân. Cửa hàng yêu cầu Tuấn phải ký hợp đồng thử việc thời hạn 3 tháng với mức lương 4 triệu đồng/tháng. Việc yêu cầu thử việc 3 tháng của cửa hàng có đúng luật không?",
-        "ground_truth_answer": "Yêu cầu thử việc 3 tháng của cửa hàng là hoàn toàn trái pháp luật. Theo Điều 25 Bộ luật Lao động 2019, thời gian thử việc tối đa đối với công việc có chức danh nghề nghiệp cần trình độ trung cấp, công nhân kỹ thuật là không quá 30 ngày, và đối với công việc khác (như nhân viên bán hàng phổ thông) là không quá 06 ngày làm việc. Mức thời gian thử việc 3 tháng chỉ được phép áp dụng đối với người quản lý doanh nghiệp (tối đa 180 ngày) hoặc công việc cần trình độ cao đẳng, đại học (tối đa 60 ngày). Việc bắt nhân viên bán hàng phổ thông thử việc 3 tháng vi phạm quy định về thời gian thử việc và bị xử phạt từ 2.000.000 đồng đến 5.000.000 đồng theo điểm a khoản 2 Điều 10 Nghị định 12/2022/NĐ-CP.",
+        "question": "Tuấn được cửa hàng tuyển làm công việc bán hàng, thu ngân phổ thông không yêu cầu trình độ chuyên môn kỹ thuật và không phải quản lý doanh nghiệp. Cửa hàng yêu cầu thử việc 90 ngày. Yêu cầu này có phù hợp Điều 25 Bộ luật Lao động 2019 không?",
+        "ground_truth_answer": "Không phù hợp. Khoản 4 Điều 25 quy định công việc khác ngoài các nhóm tại khoản 1, 2, 3 có thời gian thử việc không quá 06 ngày làm việc. Đề bài xác định đây là công việc phổ thông không yêu cầu trình độ chuyên môn và không phải quản lý, nên 90 ngày vượt giới hạn. Điểm b khoản 2 Điều 10 Nghị định 12/2022/NĐ-CP nêu hành vi thử việc quá thời gian; không thể nói 90 ngày được phép cho công việc yêu cầu đại học vì nhóm đó tối đa 60 ngày.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -869,31 +1065,41 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "3. Không quá 30 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ; 4. Không quá 06 ngày làm việc đối với công việc khác."
+                "supporting_quote": "1. Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp, Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp;\n2. Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên;\n3. Không quá 30 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân"
             },
             {
                 "law_id": "12/2022/NĐ-CP",
                 "article_number": 10,
                 "clause": 2,
-                "point": "a",
+                "point": "b",
                 "annex": None,
-                "supporting_quote": "Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với người sử dụng lao động có một trong các hành vi sau đây: a) Yêu cầu thử việc quá thời gian quy định tại Điều 25 của Bộ luật Lao động"
+                "supporting_quote": "Thử việc quá thời gian quy định;"
             }
         ],
-        "keywords": ["thử việc 3 tháng", "nhân viên bán hàng", "tối đa 30 ngày", "6 ngày làm việc", "Điều 25", "Nghị định 12/2022"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art25", "labor_12_2022_n_cp_art10"],
+        "keywords": [
+            "thử việc 3 tháng",
+            "nhân viên bán hàng",
+            "tối đa 30 ngày",
+            "6 ngày làm việc",
+            "Điều 25",
+            "Nghị định 12/2022"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art25",
+            "labor_12_2022_n_cp_art10"
+        ],
         "expected_answer_points": [
-            "Khẳng định yêu cầu thử việc 3 tháng đối với nhân viên bán hàng phổ thông là trái luật.",
-            "Căn cứ Điều 25 BLLĐ: công việc phổ thông thử việc không quá 06 ngày làm việc (hoặc tối đa 30 ngày nếu có chứng chỉ trung cấp).",
-            "Nêu mức phạt từ 2 đến 5 triệu đồng theo Nghị định 12/2022/NĐ-CP đối với NSDLĐ."
+            "Căn cứ yêu cầu của công việc, không chỉ bằng cấp của Tuấn.",
+            "Nhóm công việc khác tối đa 06 ngày làm việc; 90 ngày vượt trần.",
+            "Hành vi quá thời gian tại điểm b khoản 2 Điều 10."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống vi phạm trần thời gian thử việc đối với lao động phổ thông."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Mô tả yêu cầu công việc thay vì suy từ bằng cấp; sửa 90 ngày và điểm b khoản 2. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -901,7 +1107,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Anh Bình bị sốt xuất huyết nặng phải nhập viện điều trị nội trú 6 ngày liên tiếp trong tháng và có đầy đủ giấy xác nhận ra viện của bệnh viện đa khoa. Khi trở lại làm việc, giám đốc công ty ra quyết định sa thải anh Bình với lý do anh tự ý nghỉ việc quá 05 ngày cộng dồn trong 30 ngày theo Điều 125 Bộ luật Lao động. Quyết định sa thải này có hợp pháp không?",
-        "ground_truth_answer": "Quyết định sa thải của công ty là hoàn toàn trái pháp luật. Theo khoản 4 Điều 125 Bộ luật Lao động 2019, người sử dụng lao động chỉ được áp dụng hình thức sa thải khi người lao động tự ý bỏ việc 05 ngày làm việc cộng dồn trong thời hạn 30 ngày 'mà không có lý do chính đáng'. Các trường hợp được coi là có lý do chính đáng bao gồm thiên tai, hỏa hoạn, bản thân hoặc thân nhân bị ốm có xác nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền và trường hợp khác quy định trong nội quy lao động. Vì anh Bình có đầy đủ giấy ra viện hợp lệ của bệnh viện, đây là lý do chính đáng, do đó công ty không có quyền sa thải. Hành vi này cấu thành hành vi sa thải trái pháp luật theo Điều 41 BLLĐ.",
+        "ground_truth_answer": "Không có căn cứ sa thải vì lý do nghỉ không chính đáng trong tình huống đã cho. Khoản 4 Điều 125 Bộ luật Lao động 2019 quy định ngưỡng tự ý bỏ việc 05 ngày cộng dồn trong 30 ngày hoặc 20 ngày trong 365 ngày mà không có lý do chính đáng; bản thân ốm có xác nhận của cơ sở khám chữa bệnh có thẩm quyền là lý do chính đáng. Anh Bình có giấy xác nhận bệnh viện nên không thỏa điều kiện không có lý do chính đáng. Không suy từ đó sang mức bồi thường chưa được hỏi.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -909,32 +1115,31 @@ LABOR_QUESTIONS = [
                 "clause": 4,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người lao động tự ý bỏ việc 05 ngày làm việc cộng dồn trong thời hạn 30 ngày hoặc 20 ngày làm việc cộng dồn trong thời hạn 365 ngày... mà không có lý do chính đáng. Trường hợp được coi là có lý do chính đáng bao gồm thiên tai, hỏa hoạn, bản thân, thân nhân bị ốm có xác nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền..."
-            },
-            {
-                "law_id": "45/2019/QH14",
-                "article_number": 41,
-                "clause": 1,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Nghĩa vụ của người sử dụng lao động khi đơn phương chấm dứt hợp đồng lao động trái pháp luật"
+                "supporting_quote": "Người lao động tự ý bỏ việc 05 ngày cộng dồn trong thời hạn 30 ngày hoặc 20 ngày cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng.\nTrường hợp được coi là có lý do chính đáng bao gồm thiên tai, hỏa hoạn, bản thân, thân nhân bị ốm có xác nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền và trường hợp khác được quy định trong nội quy lao động."
             }
         ],
-        "keywords": ["sa thải vì nghỉ ốm", "nghỉ 5 ngày có giấy viện", "lý do chính đáng", "Điều 125", "sa thải trái luật"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art125", "labor_45_2019_qh14_art41"],
+        "keywords": [
+            "sa thải vì nghỉ ốm",
+            "nghỉ 5 ngày có giấy viện",
+            "lý do chính đáng",
+            "Điều 125",
+            "sa thải trái luật"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art125"
+        ],
         "expected_answer_points": [
-            "Khẳng định quyết định sa thải là trái pháp luật.",
-            "Chỉ được sa thải nếu tự ý bỏ việc mà 'không có lý do chính đáng'.",
-            "Bản thân ốm đau có xác nhận của bệnh viện là lý do chính đáng theo khoản 4 Điều 125.",
-            "Công ty phải chịu các trách nhiệm do sa thải trái pháp luật theo Điều 41."
+            "Nghỉ do bản thân ốm có giấy xác nhận thuộc lý do chính đáng.",
+            "Không đáp ứng căn cứ không có lý do chính đáng ở khoản 4 Điều 125.",
+            "Không tự xác định bồi thường theo Điều 41 cho câu hỏi này."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống sa thải trái luật do nghỉ ốm có chứng nhận y tế hợp pháp."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không áp dụng Điều 41 về đơn phương chấm dứt trực tiếp cho mọi trường hợp sa thải. Rubric không được giữ kết luận bồi thường Điều 41 đã bỏ khỏi đáp án. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -942,7 +1147,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Giám đốc công ty phát hiện nhân viên Cường làm mất một chiếc máy tính xách tay của công ty. Giám đốc lập tức gọi Cường vào phòng riêng, yêu cầu ký nhận biên bản kỷ luật và ký quyết định sa thải ngay trong ngày mà không mời đại diện công đoàn cơ sở và không mở phiên họp xử lý kỷ luật. Trình tự sa thải của giám đốc có đúng luật không?",
-        "ground_truth_answer": "Trình tự sa thải của giám đốc là hoàn toàn trái pháp luật. Theo khoản 1 Điều 122 Bộ luật Lao động 2019 và Điều 70 Nghị định 145/2020/NĐ-CP, việc xử lý kỷ luật lao động bắt buộc phải tuân theo quy trình chặt chẽ: NSDLĐ phải thông báo trước nội dung, thời gian, địa điểm họp xử lý kỷ luật cho tổ chức đại diện người lao động tại cơ sở, người lao động và người bào chữa; cuộc họp kỷ luật phải có sự tham dự của đại diện công đoàn cơ sở và phải được lập thành biên bản có chữ ký của các thành phần tham dự. Việc giám đốc tự ý gọi riêng vào phòng và ký quyết định sa thải ngay trong ngày vi phạm nghiêm trọng về trình tự, thủ tục luật định, khiến quyết định sa thải bị coi là vô hiệu và trái pháp luật.",
+        "ground_truth_answer": "Trình tự này không phù hợp khoản 1 Điều 122 Bộ luật Lao động 2019 và khoản 2 Điều 70 Nghị định 145/2020/NĐ-CP. Phải thông báo cuộc họp trước ít nhất 05 ngày làm việc cho các thành phần theo điểm b, c khoản 1 Điều 122, bảo đảm quyền bào chữa và ghi biên bản. Tổ chức đại diện tham gia là tổ chức tại cơ sở mà người bị xử lý là thành viên; khoản 2 Điều 70 có quy định về họp khi người được mời không xác nhận hoặc vắng mặt. Không tổ chức họp mà gọi ký ngay không đáp ứng trình tự này. Các căn cứ được dẫn không cho phép tự kết luận quyết định đương nhiên vô hiệu.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -950,31 +1155,40 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Việc xử lý kỷ luật lao động được quy định như sau: a) Người sử dụng lao động phải chứng minh được lỗi của người lao động; b) Phải có sự tham gia của tổ chức đại diện người lao động tại cơ sở mà người lao động đang bị xử lý kỷ luật là thành viên; c) Người lao động phải có mặt và có quyền tự bào chữa..."
+                "supporting_quote": "Việc xử lý kỷ luật lao động được quy định như sau:\na) Người sử dụng lao động phải chứng minh được lỗi của người lao động;\nb) Phải có sự tham gia của tổ chức đại diện người lao động tại cơ sở mà người lao động đang bị xử lý kỷ luật là thành viên;\nc) Người lao động phải có mặt và có quyền tự bào chữa, nhờ luật sư hoặc tổ chức đại diện người lao động bào chữa; trường hợp là người chưa đủ 15 tuổi thì phải có sự tham gia của người đại diện theo pháp"
             },
             {
                 "law_id": "145/2020/NĐ-CP",
                 "article_number": 70,
-                "clause": None,
+                "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Trình tự, thủ tục xử lý kỷ luật lao động tại khoản 6 Điều 122 của Bộ luật Lao động được quy định như sau: 1. Khi phát hiện người lao động có hành vi vi phạm kỷ luật lao động tại thời điểm xảy ra hành vi vi phạm, người sử dụng lao động tiến hành lập biên bản vi phạm..."
+                "supporting_quote": "Trong thời hiệu xử lý kỷ luật lao động quy định tại khoản 1, khoản 2 Điều 123 của Bộ luật Lao động, người sử dụng lao động tiến hành họp xử lý kỷ luật lao động như sau:\na) Ít nhất 05 ngày làm việc trước ngày tiến hành họp xử lý kỷ luật lao động, người sử dụng lao động thông báo về nội dung, thời gian, địa điểm tiến hành cuộc họp xử lý kỷ luật lao động, họ tên người bị xử lý kỷ luật lao động, hành vi vi phạm bị xử lý kỷ luật lao động đến các"
             }
         ],
-        "keywords": ["trình tự sa thải", "không có công đoàn", "Điều 122", "Nghị định 145/2020", "sa thải trái luật"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art122", "labor_145_2020_n_cp_art70_c1", "labor_145_2020_n_cp_art70_c2"],
+        "keywords": [
+            "trình tự sa thải",
+            "không có công đoàn",
+            "Điều 122",
+            "Nghị định 145/2020",
+            "sa thải trái luật"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art122",
+            "labor_145_2020_n_cp_art70_c2"
+        ],
         "expected_answer_points": [
-            "Khẳng định trình tự sa thải là trái pháp luật và vi phạm thủ tục tố tụng lao động.",
-            "Bắt buộc phải có sự tham gia của tổ chức đại diện người lao động (công đoàn) theo điểm b khoản 1 Điều 122.",
-            "Phải thông báo phiên họp trước và lập biên bản phiên họp xử lý kỷ luật theo Nghị định 145/2020/NĐ-CP."
+            "Thông báo trước 05 ngày làm việc và họp theo khoản 2 Điều 70.",
+            "Quyền bào chữa và đại diện có điều kiện theo khoản 1 Điều 122.",
+            "Không họp là không đúng trình tự; không tự gán hệ quả vô hiệu."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "hard",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống vi phạm nghiêm trọng trình tự, thủ tục tổ chức họp kỷ luật sa thải."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bỏ vô hiệu; phân biệt đại diện người lao động là thành viên và điều kiện họp vắng mặt. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -982,46 +1196,88 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Công ty phần mềm X khi tuyển dụng kỹ sư lập trình Dũng yêu cầu Dũng phải nộp bản chính bằng tốt nghiệp đại học gốc và đóng 20 triệu đồng tiền ký quỹ bảo đảm không nhảy việc trong 2 năm. Công ty cam kết sẽ trả lại tiền và bằng sau khi hết hợp đồng. Yêu cầu của công ty X có được pháp luật cho phép không?",
-        "ground_truth_answer": "Yêu cầu của công ty X là hành vi bị pháp luật nghiêm cấm. Theo Điều 17 Bộ luật Lao động 2019, người sử dụng lao động không được làm các hành vi sau khi giao kết, thực hiện HĐLĐ: 1) Giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động; 2) Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động. Cả hai hành vi giữ bằng đại học gốc và thu 20 triệu đồng tiền ký quỹ đều vi phạm nghiêm trọng và sẽ bị phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng đối với hành vi giữ văn bằng (điểm a khoản 2 Điều 9 NĐ 12/2022/NĐ-CP) và bị phạt từ 20.000.000 đồng đến 25.000.000 đồng đối với hành vi giữ tiền bảo đảm (điểm b khoản 2 Điều 9 NĐ 12/2022/NĐ-CP), đồng thời buộc trả lại đầy đủ tiền và bằng gốc.",
+        "ground_truth_answer": "Không được phép. Khoản 1, 2 Điều 17 Bộ luật Lao động 2019 cấm giữ bản chính văn bằng và yêu cầu bảo đảm bằng tiền/tài sản cho việc thực hiện hợp đồng. Điểm a, b khoản 2 Điều 9 Nghị định 12/2022/NĐ-CP quy định các hành vi tương ứng; điểm d, đ khoản 3 buộc trả lại bản chính và tiền/tài sản đã giữ, kèm tiền lãi đối với tiền đã giữ theo quy định ở điểm đ. Cam kết trả lại sau 2 năm không loại bỏ điều cấm.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 17,
-                "clause": None,
+                "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Hành vi người sử dụng lao động không được làm khi giao kết, thực hiện hợp đồng lao động: 1. Giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động. 2. Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động."
+                "supporting_quote": "Giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động."
+            },
+            {
+                "law_id": "45/2019/QH14",
+                "article_number": 17,
+                "clause": 2,
+                "point": None,
+                "annex": None,
+                "supporting_quote": "Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động."
             },
             {
                 "law_id": "12/2022/NĐ-CP",
                 "article_number": 9,
                 "clause": 2,
-                "point": None,
+                "point": "a",
                 "annex": None,
-                "supporting_quote": "Phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng đối với người sử dụng lao động có một trong các hành vi sau đây: a) Giữ bản chính giấy tờ tùy thân, văn bằng hoặc chứng chỉ... b) Yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác..."
+                "supporting_quote": "Giữ bản chính giấy tờ tùy thân, văn bằng hoặc chứng chỉ của người lao động khi giao kết hoặc thực hiện hợp đồng lao động;"
+            },
+            {
+                "law_id": "12/2022/NĐ-CP",
+                "article_number": 9,
+                "clause": 2,
+                "point": "b",
+                "annex": None,
+                "supporting_quote": "Buộc người lao động thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động;"
+            },
+            {
+                "law_id": "12/2022/NĐ-CP",
+                "article_number": 9,
+                "clause": 3,
+                "point": "d",
+                "annex": None,
+                "supporting_quote": "Buộc người sử dụng lao động trả lại bản chính giấy tờ tùy thân; văn bằng; chứng chỉ đã giữ của người lao động đối với hành vi vi phạm quy định tại điểm a khoản 2 Điều này;"
+            },
+            {
+                "law_id": "12/2022/NĐ-CP",
+                "article_number": 9,
+                "clause": 3,
+                "point": "đ",
+                "annex": None,
+                "supporting_quote": "Buộc người sử dụng lao động trả lại số tiền hoặc tài sản đã giữ của người lao động cộng với khoản tiền lãi của số tiền đã giữ của người lao động tính theo mức lãi suất tiền gửi không kỳ hạn cao nhất của các ngân hàng thương mại nhà nước công bố tại thời điểm xử phạt đối với hành vi vi phạm quy định tại điểm b khoản 2 Điều này."
             }
         ],
-        "keywords": ["giữ bằng đại học gốc", "đặt cọc tiền ký quỹ", "hành vi bị cấm", "Điều 17", "Nghị định 12/2022"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art17", "labor_12_2022_n_cp_art9_c1_2"],
+        "keywords": [
+            "giữ bằng đại học gốc",
+            "đặt cọc tiền ký quỹ",
+            "hành vi bị cấm",
+            "Điều 17",
+            "Nghị định 12/2022"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art17",
+            "labor_12_2022_n_cp_art9_c1_2",
+            "labor_12_2022_n_cp_art9_c3"
+        ],
         "expected_answer_points": [
-            "Khẳng định cả hai yêu cầu giữ bằng gốc và đóng tiền ký quỹ đều là hành vi bị cấm tuyệt đối theo Điều 17 BLLĐ.",
-            "Căn cứ điểm a, điểm b khoản 2 Điều 9 Nghị định 12/2022/NĐ-CP về mức phạt từ 20 - 25 triệu đồng cho mỗi hành vi.",
-            "NSDLĐ buộc phải hoàn trả ngay bằng gốc và số tiền đã giữ cho người lao động."
+            "Giữ bằng và thu ký quỹ đều bị Điều 17 cấm.",
+            "Hai hành vi tại điểm a, b khoản 2 Điều 9.",
+            "Hoàn trả bản chính và tiền/tài sản, tiền lãi theo khoản 3 Điều 9."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống kết hợp hai hành vi vi phạm điều cấm tại Điều 17 BLLĐ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Loại mức phạt công ty áp nhầm khung cá nhân; thêm nguồn biện pháp hoàn trả. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "LD_027",
         "domain": "lao_dong",
         "question_type": "scenario",
-        "question": "Anh Giang ký hợp đồng lao động xác định thời hạn 2 năm với công ty may mặc. Khi hợp đồng mới thực hiện được 6 tháng, công ty gửi thông báo cho anh Giang nghỉ việc sau 15 ngày với lý do 'năng suất làm việc chưa đạt kỳ vọng của ban giám đốc', trong khi công ty chưa từng ban hành quy chế đánh giá mức độ hoàn thành công việc. Công ty chấm dứt HĐLĐ như vậy có hợp pháp không?",
+        "question": "Anh Giang ký hợp đồng lao động xác định thời hạn 2 năm với công ty may mặc; công việc không thuộc nhóm đặc thù có thời hạn báo trước riêng. Khi hợp đồng mới thực hiện được 6 tháng, công ty gửi thông báo cho anh Giang nghỉ việc sau 15 ngày với lý do 'năng suất làm việc chưa đạt kỳ vọng của ban giám đốc', trong khi công ty chưa từng ban hành quy chế đánh giá mức độ hoàn thành công việc. Công ty chấm dứt HĐLĐ như vậy có hợp pháp không?",
         "ground_truth_answer": "Hành vi của công ty là đơn phương chấm dứt hợp đồng lao động trái pháp luật vì vi phạm cả về lý do lẫn thời hạn báo trước. Thứ nhất, theo điểm a khoản 1 Điều 36 Bộ luật Lao động 2019, người sử dụng lao động chỉ được đơn phương chấm dứt khi NLĐ thường xuyên không hoàn thành công việc theo tiêu chí đánh giá trong quy chế do NSDLĐ ban hành sau khi tham khảo ý kiến tổ chức đại diện người lao động; việc công ty chưa có quy chế đánh giá nhưng lấy cớ 'chưa đạt kỳ vọng' là không có căn cứ pháp lý. Thứ hai, đối với hợp đồng lao động xác định thời hạn từ 12 đến 36 tháng, công ty phải báo trước ít nhất 30 ngày theo điểm b khoản 2 Điều 36; việc chỉ báo trước 15 ngày là vi phạm thời hạn báo trước. Do đó, công ty đã đơn phương chấm dứt HĐLĐ trái pháp luật và phải gánh chịu các nghĩa vụ bồi thường theo Điều 41 BLLĐ.",
         "ground_truth_articles": [
             {
@@ -1030,7 +1286,7 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": "a",
                 "annex": None,
-                "supporting_quote": "Người lao động thường xuyên không hoàn thành công việc theo hợp đồng lao động được xác định theo tiêu chí đánh giá mức độ hoàn thành công việc trong quy chế của người sử dụng lao động. Quy chế đánh giá mức độ hoàn thành công việc do người sử dụng lao động ban hành nhưng phải tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở..."
+                "supporting_quote": "Người lao động thường xuyên không hoàn thành công việc theo hợp đồng lao động được xác định theo tiêu chí đánh giá mức độ hoàn thành công việc trong quy chế của người sử dụng lao động. Quy chế đánh giá mức độ hoàn thành công việc do người sử dụng lao động ban hành nhưng phải tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở đối với nơi có tổ chức đại diện người lao động tại cơ sở;"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -1038,7 +1294,7 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": "b",
                 "annex": None,
-                "supporting_quote": "Ít nhất 30 ngày nếu là hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng"
+                "supporting_quote": "Ít nhất 30 ngày đối với hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng;"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -1046,11 +1302,20 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Nghĩa vụ của người sử dụng lao động khi đơn phương chấm dứt hợp đồng lao động trái pháp luật"
+                "supporting_quote": "Phải nhận người lao động trở lại làm việc theo hợp đồng lao động đã giao kết; phải trả tiền lương, đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp trong những ngày người lao động không được làm việc và phải trả thêm cho người lao động một khoản tiền ít nhất bằng 02 tháng tiền lương theo hợp đồng lao động.\nSau khi được nhận lại làm việc, người lao động hoàn trả cho người sử dụng lao động các khoản tiền trợ cấp thôi việc, trợ cấp mất"
             }
         ],
-        "keywords": ["đơn phương chấm dứt trái luật", "chưa có quy chế đánh giá", "báo trước 15 ngày", "Điều 36", "Điều 41"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art36", "labor_45_2019_qh14_art41"],
+        "keywords": [
+            "đơn phương chấm dứt trái luật",
+            "chưa có quy chế đánh giá",
+            "báo trước 15 ngày",
+            "Điều 36",
+            "Điều 41"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art36",
+            "labor_45_2019_qh14_art41"
+        ],
         "expected_answer_points": [
             "Khẳng định công ty chấm dứt HĐLĐ trái pháp luật.",
             "Lý do không hợp pháp vì thiếu quy chế đánh giá mức độ hoàn thành công việc theo điểm a khoản 1 Điều 36.",
@@ -1059,11 +1324,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "hard",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống NSDLĐ đơn phương chấm dứt vi phạm cả lý do và thời hạn báo trước."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Đủ giả định công việc không đặc thù để chốt hạn báo trước 30 ngày. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1071,7 +1336,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Chị Hoa đang mang thai tháng thứ 5, làm việc theo hợp đồng lao động xác định thời hạn 1 năm. Giám đốc công ty ra quyết định đơn phương chấm dứt hợp đồng lao động với chị Hoa với lý do công ty đang gặp khó khăn và thu hẹp quy mô sản xuất. Quyết định của giám đốc có đúng luật không?",
-        "ground_truth_answer": "Quyết định của giám đốc là hoàn toàn trái pháp luật. Theo khoản 3 Điều 37 Bộ luật Lao động 2019, người sử dụng lao động không được thực hiện quyền đơn phương chấm dứt hợp đồng lao động đối với lao động nữ mang thai, nghỉ thai sản hoặc đang nuôi con dưới 12 tháng tuổi. Đồng thời, theo khoản 3 Điều 137, người sử dụng lao động không được sa thải hoặc đơn phương chấm dứt hợp đồng lao động đối với người lao động vì lý do kết hôn, mang thai, nghỉ thai sản, nuôi con dưới 12 tháng tuổi, trừ trường hợp NSDLĐ là cá nhân chết hoặc tổ chức chấm dứt hoạt động. Việc chấm dứt HĐLĐ đối với chị Hoa là hành vi đơn phương chấm dứt trái pháp luật theo Điều 41 và bị xử phạt theo Nghị định 12/2022/NĐ-CP.",
+        "ground_truth_answer": "Quyết định đơn phương chấm dứt trong tình huống này không phù hợp khoản 3 Điều 37 Bộ luật Lao động 2019: người sử dụng lao động không được thực hiện quyền đơn phương chấm dứt đối với lao động nữ mang thai. Đề bài mô tả công ty vẫn hoạt động và đơn phương chấm dứt vì khó khăn, không phải trường hợp tổ chức chấm dứt hoạt động. Kết luận này giới hạn vào quyền đơn phương chấm dứt được hỏi.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1079,48 +1344,38 @@ LABOR_QUESTIONS = [
                 "clause": 3,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Trường hợp người sử dụng lao động không được thực hiện quyền đơn phương chấm dứt hợp đồng lao động: ... 3. Lao động nữ mang thai; người lao động đang nghỉ thai sản hoặc nuôi con dưới 12 tháng tuổi."
-            },
-            {
-                "law_id": "45/2019/QH14",
-                "article_number": 137,
-                "clause": 3,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Người sử dụng lao động không được sa thải hoặc đơn phương chấm dứt hợp đồng lao động đối với người lao động vì lý do kết hôn, mang thai, nghỉ thai sản, nuôi con dưới 12 tháng tuổi..."
-            },
-            {
-                "law_id": "45/2019/QH14",
-                "article_number": 41,
-                "clause": 1,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Nghĩa vụ của người sử dụng lao động khi đơn phương chấm dứt hợp đồng lao động trái pháp luật"
+                "supporting_quote": "Người lao động nữ mang thai; người lao động đang nghỉ thai sản hoặc nuôi con dưới 12 tháng tuổi."
             }
         ],
-        "keywords": ["chấm dứt HĐLĐ lao động nữ mang thai", "mang thai tháng thứ 5", "Điều 37", "Điều 137", "Điều 41"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art37", "labor_45_2019_qh14_art137", "labor_45_2019_qh14_art41"],
+        "keywords": [
+            "chấm dứt HĐLĐ lao động nữ mang thai",
+            "mang thai tháng thứ 5",
+            "Điều 37",
+            "Điều 137",
+            "Điều 41"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art37"
+        ],
         "expected_answer_points": [
-            "Khẳng định quyết định của giám đốc là trái pháp luật.",
-            "Căn cứ khoản 3 Điều 37: nghiêm cấm NSDLĐ đơn phương chấm dứt HĐLĐ khi lao động nữ mang thai.",
-            "Căn cứ khoản 3 Điều 137 về chế độ bảo vệ thai sản đối với lao động nữ.",
-            "NSDLĐ phải nhận chị Hoa trở lại làm việc và bồi thường theo Điều 41."
+            "Chị Hoa đang mang thai.",
+            "Khoản 3 Điều 37 cấm thực hiện quyền đơn phương chấm dứt trong trường hợp này."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống bảo vệ lao động nữ mang thai khỏi bị đơn phương chấm dứt HĐLĐ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Thu hẹp kết luận theo Điều 37, không thêm chế tài không trích dẫn. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "LD_029",
         "domain": "lao_dong",
         "question_type": "scenario",
-        "question": "Anh Hùng nộp đơn xin thôi việc đúng thời hạn báo trước 45 ngày và đã hoàn tất bàn giao công việc vào ngày 01/10. Đến ngày 15/11 (đã quá 45 ngày kể từ ngày nghỉ việc), công ty vẫn không chi trả tiền lương tháng cuối cùng và giữ lại sổ bảo hiểm xã hội của anh Hùng với lý do chưa tuyển được nhân sự thay thế. Công ty hành xử như vậy có đúng luật không và anh Hùng có quyền gì?",
-        "ground_truth_answer": "Hành vi của công ty là vi phạm pháp luật lao động nghiêm trọng. Theo khoản 1 Điều 48 Bộ luật Lao động 2019, trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền liên quan đến quyền lợi của mỗi bên (kể cả trường hợp đặc biệt cũng không quá 30 ngày). Việc công ty quá 45 ngày chưa trả lương là trái luật. Đồng thời, theo điểm a khoản 3 Điều 48, người sử dụng lao động bắt buộc phải hoàn thành thủ tục xác nhận thời gian đóng BHXH, BHTN và trả lại cùng bản chính giấy tờ khác cho người lao động; việc lấy lý do chưa tuyển được người để giữ sổ BHXH là hoàn toàn không có căn cứ pháp lý. Anh Hùng có quyền làm đơn khiếu nại tới Thanh tra Sở Lao động - Thương binh và Xã hội hoặc khởi kiện ra Tòa án nhân dân để buộc công ty thanh toán lương kèm tiền lãi chậm trả và hoàn trả sổ BHXH.",
+        "question": "Anh Hùng chấm dứt HĐLĐ hợp pháp ngày 01/10/2024 sau khi đã báo trước đủ hạn và bàn giao. Đến ngày 15/11/2024 công ty vẫn chưa trả lương cuối và chưa hoàn thành xác nhận, trả lại giấy tờ bảo hiểm, với lý do chưa tuyển người thay. Đối chiếu Điều 48 Bộ luật Lao động 2019, công ty có đáp ứng nghĩa vụ không và anh Hùng có thể yêu cầu thực hiện những nghĩa vụ nào?",
+        "ground_truth_answer": "Không đáp ứng nghĩa vụ theo Điều 48. Khoản 1 quy định thanh toán trong 14 ngày làm việc kể từ chấm dứt, một số trường hợp được kéo dài nhưng không quá 30 ngày. Khoảng từ 01/10 đến 15/11 đã vượt cả giới hạn kéo dài; chưa tuyển người thay không nằm trong các trường hợp được nêu. Theo điểm a khoản 3, người sử dụng lao động phải hoàn thành xác nhận thời gian đóng BHXH, BHTN và trả lại cùng bản chính giấy tờ đã giữ. Anh Hùng có thể yêu cầu thanh toán các khoản còn thiếu và thực hiện việc xác nhận, hoàn trả giấy tờ này; nguồn được dẫn không xác định một thời hạn riêng 14 ngày cho việc chốt bảo hiểm.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1128,7 +1383,7 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên, trừ trường hợp sau đây có thể kéo dài nhưng không được quá 30 ngày"
+                "supporting_quote": "Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên, trừ trường hợp sau đây có thể kéo dài nhưng không được quá 30 ngày:\na) Người sử dụng lao động không phải là cá nhân chấm dứt hoạt động;\nb) Người sử dụng lao động thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế;\nc) Chia, tách, hợp nhất, sáp nhập; bán, cho thuê, chuyển đổi loại hình"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -1136,31 +1391,39 @@ LABOR_QUESTIONS = [
                 "clause": 3,
                 "point": "a",
                 "annex": None,
-                "supporting_quote": "Người sử dụng lao động có trách nhiệm sau đây: a) Hoàn thành thủ tục xác nhận thời gian đóng bảo hiểm xã hội, bảo hiểm thất nghiệp và trả lại cùng với bản chính giấy tờ khác nếu người sử dụng lao động đã giữ của người lao động"
+                "supporting_quote": "Hoàn thành thủ tục xác nhận thời gian đóng bảo hiểm xã hội, bảo hiểm thất nghiệp và trả lại cùng với bản chính giấy tờ khác nếu người sử dụng lao động đã giữ của người lao động;"
             }
         ],
-        "keywords": ["chậm trả lương sau nghỉ việc", "giữ sổ BHXH", "quá 14 ngày làm việc", "Điều 48", "khiếu nại lao động"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art48"],
+        "keywords": [
+            "chậm trả lương sau nghỉ việc",
+            "giữ sổ BHXH",
+            "quá 14 ngày làm việc",
+            "Điều 48",
+            "khiếu nại lao động"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art48"
+        ],
         "expected_answer_points": [
-            "Công ty vi phạm thời hạn thanh toán theo khoản 1 Điều 48 (tối đa 14 ngày làm việc, gia hạn không quá 30 ngày).",
-            "Công ty vi phạm nghĩa vụ chốt và hoàn trả sổ BHXH theo điểm a khoản 3 Điều 48.",
-            "Anh Hùng có quyền khiếu nại lên Phòng/Sở LĐ-TB&XH hoặc khởi kiện ra Tòa án để yêu cầu trả lương và bồi thường."
+            "Thanh toán 14 ngày làm việc, trường hợp kéo dài không quá 30 ngày.",
+            "Thời gian đã vượt giới hạn, thiếu người thay không phải căn cứ trì hoãn.",
+            "Yêu cầu xác nhận thời gian BHXH/BHTN và hoàn trả giấy tờ; không gán hạn 14 ngày riêng cho chốt BHXH."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống NSDLĐ chậm trả tiền lương và giam sổ BHXH khi chấm dứt HĐLĐ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bỏ hướng dẫn cơ quan/lãi tố tụng ngoài căn cứ; làm rõ ngày nghỉ và giới hạn 14/30 ngày. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "LD_030",
         "domain": "lao_dong",
         "question_type": "scenario",
-        "question": "Do đơn hàng xuất khẩu gấp, công ty may mặc yêu cầu công nhân tăng ca mỗi ngày 4 tiếng (tổng cộng 12 giờ làm việc/ngày) liên tục 15 ngày trong tháng (tổng số giờ làm thêm trong tháng là 60 giờ) và thông báo ai từ chối tăng ca sẽ bị cắt tiền thưởng chuyên cần. Việc tổ chức làm thêm giờ của công ty có vi phạm pháp luật không?",
-        "ground_truth_answer": "Việc tổ chức làm thêm giờ của công ty vi phạm pháp luật lao động nghiêm trọng ở 3 điểm: 1) Ép buộc làm thêm giờ mà không có sự đồng ý tự nguyện của người lao động vi phạm điểm a khoản 2 Điều 107 Bộ luật Lao động 2019; 2) Về số giờ làm thêm trong ngày: tổng số giờ làm việc bình thường (8 giờ) và làm thêm (4 giờ) là 12 giờ/ngày, chạm mức tối đa; 3) Về số giờ làm thêm trong tháng: công ty tổ chức làm thêm 60 giờ/tháng, trong khi điểm b khoản 2 Điều 107 quy định số giờ làm thêm của người lao động không được quá 40 giờ trong 01 tháng. Hành vi vi phạm thời giờ làm thêm này sẽ bị xử phạt vi phạm hành chính từ 20.000.000 đồng đến 40.000.000 đồng theo khoản 3 Điều 18 Nghị định 12/2022/NĐ-CP (nếu vi phạm từ 41 đến 60 giờ).",
+        "question": "Trong tháng 10/2024, công ty may áp dụng 8 giờ làm việc bình thường/ngày, ép công nhân làm thêm 4 giờ/ngày trong 15 ngày (60 giờ làm thêm/tháng), không có sự đồng ý. Chỉ xét điều kiện và giới hạn tại Điều 107 Bộ luật Lao động 2019, việc tổ chức này có vi phạm không?",
+        "ground_truth_answer": "Có hai điểm không phù hợp khoản 2 Điều 107: không có sự đồng ý của người lao động và 60 giờ làm thêm trong tháng vượt giới hạn 40 giờ. Làm thêm 4 giờ so với 8 giờ bình thường đạt 50%; tổng 12 giờ/ngày tự nó không chứng minh vượt trần ngày. Không thể suy ra mức phạt từ dải 41–60 giờ: Điều 18 Nghị định 12/2022/NĐ-CP phân dải mức phạt tại khoản 4 theo số người lao động vi phạm, không theo số giờ.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1168,40 +1431,49 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người sử dụng lao động được sử dụng người lao động làm thêm giờ khi đáp ứng đầy đủ các điều kiện sau đây: a) Phải được sự đồng ý của người lao động; b) Bảo đảm số giờ làm thêm của người lao động không quá 50% số giờ làm việc bình thường trong 01 ngày... không quá 40 giờ trong 01 tháng"
+                "supporting_quote": "Người sử dụng lao động được sử dụng người lao động làm thêm giờ khi đáp ứng đầy đủ các yêu cầu sau đây:\na) Phải được sự đồng ý của người lao động;\nb) Bảo đảm số giờ làm thêm của người lao động không quá 50% số giờ làm việc bình thường trong 01 ngày; trường hợp áp dụng quy định thời giờ làm việc bình thường theo tuần thì tổng số giờ làm việc bình thường và số giờ làm thêm không quá 12 giờ trong 01 ngày; không quá 40 giờ trong 01 tháng;\nc) Bảo đảm"
             },
             {
                 "law_id": "12/2022/NĐ-CP",
                 "article_number": 18,
-                "clause": 3,
+                "clause": 4,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Vi phạm quy định về thời giờ làm việc, thời giờ nghỉ ngơi... quy định về số giờ làm thêm"
+                "supporting_quote": "Phạt tiền đối với người sử dụng lao động khi có một trong các hành vi: không đảm bảo cho người lao động nghỉ trong giờ làm việc hoặc nghỉ chuyển ca theo quy định của pháp luật; huy động người lao động làm thêm giờ vượt quá số giờ theo quy định của pháp luật theo một trong các mức sau đây:\na) Từ 5.000.000 đồng đến 10.000.000 đồng đối với vi phạm từ 01 người đến 10 người lao động;\nb) Từ 10.000.000 đồng đến 20.000.000 đồng đối với vi phạm từ 11"
             }
         ],
-        "keywords": ["tăng ca 60 giờ một tháng", "quá 40 giờ một tháng", "ép buộc làm thêm giờ", "Điều 107", "Nghị định 12/2022"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art107", "labor_12_2022_n_cp_art18"],
+        "keywords": [
+            "tăng ca 60 giờ một tháng",
+            "quá 40 giờ một tháng",
+            "ép buộc làm thêm giờ",
+            "Điều 107",
+            "Nghị định 12/2022"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art107",
+            "labor_12_2022_n_cp_art18"
+        ],
         "expected_answer_points": [
-            "Khẳng định công ty vi phạm pháp luật lao động.",
-            "Vi phạm điều kiện tự nguyện (phải được NLĐ đồng ý theo điểm a khoản 2 Điều 107).",
-            "Vi phạm trần làm thêm tháng: 60 giờ/tháng vượt quá mức trần luật định 40 giờ/tháng theo điểm b khoản 2 Điều 107.",
-            "Chế tài xử phạt hành chính theo Nghị định 12/2022/NĐ-CP."
+            "Thiếu sự đồng ý.",
+            "60 giờ/tháng vượt 40 giờ.",
+            "4/8 giờ bằng 50%, không vượt trần ngày trong dữ kiện này.",
+            "Không tính phạt theo dải số giờ."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "hard",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống vi phạm trần làm thêm giờ 40 giờ/tháng và ép buộc NLĐ tăng ca."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. 60 giờ không phải dải giờ dùng định mức phạt; đạt trần ngày không phải vi phạm thứ ba. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "LD_031",
         "domain": "lao_dong",
         "question_type": "scenario",
-        "question": "Anh Khoa làm việc theo hợp đồng lao động không xác định thời hạn tại một công ty thương mại. Do tìm được công việc mới, anh Khoa gửi đơn xin chấm dứt hợp đồng lao động và thông báo sẽ làm việc nốt 45 ngày. Giám đốc công ty từ chối nhận đơn với lý do phòng ban đang thiếu người và dọa nếu anh Khoa nghỉ sẽ không trả lương tháng cuối. Anh Khoa có được quyền nghỉ việc không?",
-        "ground_truth_answer": "Anh Khoa hoàn toàn có quyền nghỉ việc sau khi hết thời hạn báo trước 45 ngày mà không cần sự đồng ý của giám đốc. Theo điểm a khoản 1 Điều 35 Bộ luật Lao động 2019, người lao động làm việc theo hợp đồng không xác định thời hạn có quyền đơn phương chấm dứt hợp đồng lao động mà không cần bất kỳ lý do gì, chỉ cần báo trước cho người sử dụng lao động ít nhất 45 ngày. Quyền đơn phương chấm dứt hợp đồng của người lao động là quyền đơn phương theo luật định, không phụ thuộc vào việc người sử dụng lao động có chấp thuận hay không. Sau 45 ngày kể từ ngày gửi thông báo hợp lệ, HĐLĐ chấm dứt hợp pháp; công ty có trách nhiệm thanh toán toàn bộ tiền lương và chốt sổ BHXH trong vòng 14 ngày làm việc theo Điều 48 BLLĐ.",
+        "question": "Anh Khoa làm việc theo hợp đồng lao động không xác định thời hạn tại một công ty thương mại, công việc không thuộc ngành nghề đặc thù có thời hạn báo trước riêng. Do tìm được công việc mới, anh Khoa gửi đơn xin chấm dứt hợp đồng lao động và thông báo sẽ làm việc nốt 45 ngày. Giám đốc công ty từ chối nhận đơn với lý do phòng ban đang thiếu người và dọa nếu anh Khoa nghỉ sẽ không trả lương tháng cuối. Anh Khoa có được quyền nghỉ việc không?",
+        "ground_truth_answer": "Theo điểm a khoản 1 Điều 35 Bộ luật Lao động 2019, với HĐLĐ không xác định thời hạn và công việc không đặc thù như đề bài, anh Khoa có quyền đơn phương chấm dứt khi báo trước ít nhất 45 ngày, không phụ thuộc sự đồng ý của giám đốc. Cần có thông báo hợp lệ cho người sử dụng lao động. Theo khoản 1 Điều 48, phải thanh toán đầy đủ các khoản trong 14 ngày làm việc, trừ các trường hợp được kéo dài không quá 30 ngày; khoản 3 quy định nghĩa vụ xác nhận thời gian bảo hiểm và trả lại giấy tờ. Không có căn cứ giữ lương chỉ vì người lao động thực hiện quyền nghỉ việc.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1209,31 +1481,40 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": "a",
                 "annex": None,
-                "supporting_quote": "Người lao động có quyền đơn phương chấm dứt hợp đồng lao động nhưng phải báo trước cho người sử dụng lao động như sau: a) Ít nhất 45 ngày nếu làm việc theo hợp đồng lao động không xác định thời hạn"
+                "supporting_quote": "Ít nhất 45 ngày nếu làm việc theo hợp đồng lao động không xác định thời hạn;"
             },
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 48,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên"
+                "supporting_quote": "1. Trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền có liên quan đến quyền lợi của mỗi bên, trừ trường hợp sau đây có thể kéo dài nhưng không được quá 30 ngày:\na) Người sử dụng lao động không phải là cá nhân chấm dứt hoạt động;\nb) Người sử dụng lao động thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế;\nc) Chia, tách, hợp nhất, sáp nhập; bán, cho thuê, chuyển đổi loại"
             }
         ],
-        "keywords": ["HĐLĐ không xác định thời hạn", "báo trước 45 ngày", "quyền đơn phương chấm dứt", "Điều 35", "Điều 48"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art35", "labor_45_2019_qh14_art48"],
+        "keywords": [
+            "HĐLĐ không xác định thời hạn",
+            "báo trước 45 ngày",
+            "quyền đơn phương chấm dứt",
+            "Điều 35",
+            "Điều 48"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art35",
+            "labor_45_2019_qh14_art48"
+        ],
         "expected_answer_points": [
-            "Anh Khoa có toàn quyền nghỉ việc mà không cần công ty đồng ý.",
-            "Căn cứ điểm a khoản 1 Điều 35: NLĐ chỉ cần báo trước ít nhất 45 ngày đối với HĐLĐ không xác định thời hạn.",
-            "Hết 45 ngày, quan hệ lao động chấm dứt hợp pháp; công ty có nghĩa vụ trả đủ lương và chốt sổ BHXH theo Điều 48."
+            "Báo trước ít nhất 45 ngày, thông báo hợp lệ; không cần giám đốc chấp thuận.",
+            "Công việc không thuộc nhóm đặc thù.",
+            "Thanh toán theo khoản 1 Điều 48 và nghĩa vụ bảo hiểm theo khoản 3, không giữ lương để cản nghỉ việc."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống giải thích bản chất quyền đơn phương chấm dứt hợp pháp của NLĐ theo Điều 35."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Giới hạn công việc không đặc thù; tách thời hạn thanh toán và nghĩa vụ bảo hiểm. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1241,7 +1522,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Công ty TNHH M chậm trả lương 2 tháng liên tiếp cho kỹ sư Long mà không có lý do chính đáng và không thông báo trước. Anh Long quyết định nộp đơn nghỉ việc ngay trong ngày và không làm việc tiếp. Công ty cho rằng anh Long đơn phương chấm dứt HĐLĐ trái pháp luật vì không báo trước 30 ngày và kiện đòi bồi thường nửa tháng tiền lương. Lập luận của công ty có đúng không?",
-        "ground_truth_answer": "Lập luận của công ty là hoàn toàn sai. Theo điểm b khoản 2 Điều 35 Bộ luật Lao động 2019, người lao động có quyền đơn phương chấm dứt hợp đồng lao động mà 'không cần báo trước' trong trường hợp 'không được trả đủ lương hoặc trả lương không đúng thời hạn, trừ trường hợp quy định tại khoản 4 Điều 97 của Bộ luật này'. Vì công ty nợ lương liên tiếp 2 tháng mà không có lý do chính đáng, anh Long hoàn toàn có quyền nghỉ việc ngay lập tức mà không phải tuân thủ thời hạn báo trước. Hành vi nghỉ việc của anh Long là đúng luật, không phải là đơn phương chấm dứt trái pháp luật, nên anh Long không phải bồi thường bất kỳ khoản tiền nào theo Điều 40; ngược lại công ty phải trả đủ số lương còn nợ kèm lãi chậm trả và trợ cấp thôi việc nếu đủ điều kiện.",
+        "ground_truth_answer": "Lập luận phải báo trước 30 ngày là không phù hợp điểm b khoản 2 Điều 35 Bộ luật Lao động 2019: người lao động được đơn phương chấm dứt không báo trước khi không được trả đủ hoặc đúng hạn lương, trừ trường hợp tại khoản 4 Điều 97. Dữ kiện công ty chậm hai tháng không có lý do chính đáng không cho thấy ngoại lệ đó. Không thể chỉ dựa vào việc không báo trước để coi anh Long đơn phương chấm dứt trái pháp luật.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1249,31 +1530,31 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": "b",
                 "annex": None,
-                "supporting_quote": "Người lao động có quyền đơn phương chấm dứt hợp đồng lao động không cần báo trước trong trường hợp sau đây: ... b) Không được trả đủ lương hoặc trả lương không đúng thời hạn, trừ trường hợp quy định tại khoản 4 Điều 97 của Bộ luật này"
-            },
-            {
-                "law_id": "45/2019/QH14",
-                "article_number": 48,
-                "clause": 1,
-                "point": None,
-                "annex": None,
-                "supporting_quote": "Trách nhiệm khi chấm dứt hợp đồng lao động"
+                "supporting_quote": "Không được trả đủ lương hoặc trả lương không đúng thời hạn, trừ trường hợp quy định tại khoản 4 Điều 97 của Bộ luật này;"
             }
         ],
-        "keywords": ["nợ lương 2 tháng", "nghỉ việc không báo trước", "khoản 2 Điều 35", "chậm trả lương", "chấm dứt hợp pháp"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art35", "labor_45_2019_qh14_art48"],
+        "keywords": [
+            "nợ lương 2 tháng",
+            "nghỉ việc không báo trước",
+            "khoản 2 Điều 35",
+            "chậm trả lương",
+            "chấm dứt hợp pháp"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art35"
+        ],
         "expected_answer_points": [
-            "Khẳng định lập luận của công ty là sai; anh Long nghỉ việc hoàn toàn hợp pháp.",
-            "Căn cứ điểm b khoản 2 Điều 35 BLLĐ 2019: NLĐ được quyền nghỉ việc không cần báo trước khi bị nợ lương.",
-            "Anh Long không phải bồi thường nửa tháng lương; công ty buộc phải trả đủ lương nợ và các quyền lợi theo Điều 48."
+            "Quyền không báo trước tại điểm b khoản 2 Điều 35.",
+            "Nêu ngoại lệ khoản 4 Điều 97 và dữ kiện không thể hiện ngoại lệ.",
+            "Không coi nghỉ trái pháp luật chỉ vì không báo trước."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống áp dụng ngoại lệ đơn phương chấm dứt không cần báo trước do bị chậm trả lương."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bỏ các khoản lãi/trợ cấp chưa có nguồn, chỉ trả lời quyền không báo trước. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1281,39 +1562,55 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Chị Mai ký hợp đồng lao động làm nhân viên văn phòng. Do xưởng sản xuất thiếu nhân lực bốc xếp, giám đốc ra quyết định điều chuyển chị Mai xuống kho bốc hàng hóa nặng trong thời hạn 90 ngày làm việc trong năm. Chị Mai không đồng ý nhưng giám đốc nói NSDLĐ có quyền điều chuyển trong nội bộ doanh nghiệp. Quyết định điều chuyển của giám đốc có đúng luật không?",
-        "ground_truth_answer": "Quyết định điều chuyển của giám đốc là trái pháp luật. Theo khoản 1 Điều 28 Bộ luật Lao động 2019, khi gặp khó khăn đột xuất do thiên tai, dịch bệnh, hoặc do nhu cầu sản xuất kinh doanh thì người sử dụng lao động được quyền tạm thời chuyển người lao động làm công việc khác so với HĐLĐ nhưng không được quá 60 ngày làm việc cộng dồn trong 01 năm; trường hợp chuyển quá 60 ngày làm việc cộng dồn trong 01 năm thì chỉ được thực hiện khi người lao động đồng ý bằng văn bản. Việc giám đốc tự ý điều chuyển 90 ngày làm việc mà không có sự đồng ý của chị Mai là vi phạm giới hạn thời gian điều chuyển. Ngoài ra, NSDLĐ phải báo trước cho NLĐ ít nhất 03 ngày làm việc và công việc mới phải phù hợp với sức khỏe, giới tính của NLĐ (khoản 2 Điều 28).",
+        "ground_truth_answer": "Quyết định điều chuyển của giám đốc là trái pháp luật. Theo khoản 1 Điều 29 Bộ luật Lao động 2019, khi gặp khó khăn đột xuất do thiên tai, dịch bệnh, hoặc do nhu cầu sản xuất kinh doanh thì người sử dụng lao động được quyền tạm thời chuyển người lao động làm công việc khác so với HĐLĐ nhưng không được quá 60 ngày làm việc cộng dồn trong 01 năm; trường hợp chuyển quá 60 ngày làm việc cộng dồn trong 01 năm thì chỉ được thực hiện khi người lao động đồng ý bằng văn bản. Việc giám đốc tự ý điều chuyển 90 ngày làm việc mà không có sự đồng ý của chị Mai là vi phạm giới hạn thời gian điều chuyển. Ngoài ra, NSDLĐ phải báo trước cho NLĐ ít nhất 03 ngày làm việc và công việc mới phải phù hợp với sức khỏe, giới tính của NLĐ (khoản 2 Điều 29).",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
-                "article_number": 28,
+                "article_number": 29,
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Khi gặp khó khăn đột xuất do thiên tai, hỏa hoạn, dịch bệnh nguy hiểm... hoặc do nhu cầu sản xuất, kinh doanh thì người sử dụng lao động được quyền tạm thời chuyển người lao động làm công việc khác so với hợp đồng lao động nhưng không được quá 60 ngày làm việc cộng dồn trong 01 năm; trường hợp chuyển người lao động làm công việc khác so với hợp đồng lao động quá 60 ngày làm việc cộng dồn trong 01 năm thì chỉ được thực hiện khi người lao động đồng ý bằng văn bản."
+                "supporting_quote": "Khi gặp khó khăn đột xuất do thiên tai, hỏa hoạn, dịch bệnh nguy hiểm, áp dụng biện pháp ngăn ngừa, khắc phục tai nạn lao động, bệnh nghề nghiệp, sự cố điện, nước hoặc do nhu cầu sản xuất, kinh doanh thì người sử dụng lao động được quyền tạm thời chuyển người lao động làm công việc khác so với hợp đồng lao động nhưng không được quá 60 ngày làm việc cộng dồn trong 01 năm; trường hợp chuyển người lao động làm công việc khác so với hợp đồng lao"
+            },
+            {
+                "law_id": "45/2019/QH14",
+                "article_number": 29,
+                "clause": 2,
+                "point": None,
+                "annex": None,
+                "supporting_quote": "Khi tạm thời chuyển người lao động làm công việc khác so với hợp đồng lao động quy định tại khoản 1 Điều này, người sử dụng lao động phải báo cho người lao động biết trước ít nhất 03 ngày làm việc, thông báo rõ thời hạn làm tạm thời và bố trí công việc phù hợp với sức khỏe, giới tính của người lao động."
             }
         ],
-        "keywords": ["chuyển làm công việc khác", "tối đa 60 ngày", "quá 60 ngày cần đồng ý", "Điều 28", "điều chuyển trái luật"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art28"],
+        "keywords": [
+            "chuyển làm công việc khác",
+            "tối đa 60 ngày",
+            "quá 60 ngày cần đồng ý",
+            "Điều 28",
+            "điều chuyển trái luật"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art29"
+        ],
         "expected_answer_points": [
             "Khẳng định quyết định điều chuyển 90 ngày của giám đốc là trái pháp luật.",
-            "Căn cứ khoản 1 Điều 28 BLLĐ: chuyển việc khác không được quá 60 ngày làm việc cộng dồn trong 1 năm.",
+            "Căn cứ khoản 1 Điều 29 BLLĐ: chuyển việc khác không được quá 60 ngày làm việc cộng dồn trong 1 năm.",
             "Nếu chuyển quá 60 ngày bắt buộc phải có sự đồng ý bằng văn bản của người lao động."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống điều chuyển công việc khác so với HĐLĐ vượt quá 60 ngày làm việc/năm."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Sửa Điều 28 thành Điều 29; đúng điều kiện thời gian và văn bản. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "LD_034",
         "domain": "lao_dong",
         "question_type": "scenario",
-        "question": "Công ty K có trụ sở tại quận Cầu Giấy, TP. Hà Nội (thuộc địa bàn Vùng I). Công ty thỏa thuận tuyển dụng nhân viên văn phòng với mức lương chính thức là 4.500.000 đồng/tháng và lương thử việc là 3.825.000 đồng/tháng (bằng 85% lương chính thức). Thỏa thuận về mức lương này của công ty K có phù hợp quy định pháp luật hiện hành không?",
-        "ground_truth_answer": "Thỏa thuận mức lương của công ty K là trái pháp luật. Theo Nghị định 74/2024/NĐ-CP (áp dụng từ 01/07/2024), quận Cầu Giấy thuộc địa bàn Vùng I, có mức lương tối thiểu vùng là 4.960.000 đồng/tháng. Theo khoản 1 Điều 91 Bộ luật Lao động 2019 và Điều 4 Nghị định 74/2024/NĐ-CP, mức lương theo công việc ghi trong hợp đồng lao động trả cho người lao động làm việc trong điều kiện bình thường không được thấp hơn mức lương tối thiểu vùng. Việc công ty K thỏa thuận lương chính thức 4.500.000 đồng/tháng là thấp hơn mức lương tối thiểu Vùng I (4.960.000 đồng), do đó mức lương thử việc tính trên mức này cũng vi phạm pháp luật. Công ty sẽ bị xử phạt về hành vi trả lương thấp hơn mức lương tối thiểu vùng theo Điều 17 Nghị định 12/2022/NĐ-CP.",
+        "question": "Tháng 08/2024, Công ty K tuyển nhân viên làm việc trực tiếp tại quận Cầu Giấy, Hà Nội; đề bài xác định nơi hoạt động này thuộc Vùng I theo Nghị định 74/2024/NĐ-CP. Người lao động hưởng lương tháng, làm đủ thời giờ bình thường và hoàn thành công việc thỏa thuận. Lương công việc là 4.500.000 đồng/tháng; lương thử việc theo hợp đồng thử việc riêng là 3.825.000 đồng/tháng. Hãy đối chiếu mức lương công việc với tối thiểu vùng và tỷ lệ lương thử việc với Điều 26 Bộ luật Lao động 2019.",
+        "ground_truth_answer": "Khoản 1 Điều 3 và khoản 1 Điều 4 Nghị định 74/2024/NĐ-CP quy định Vùng I là 4.960.000 đồng/tháng cho người hưởng lương tháng làm đủ giờ bình thường và hoàn thành công việc. Mức 4.500.000 thấp hơn 460.000 đồng, nên không đáp ứng mức tối thiểu của lương công việc trong tháng 08/2024. Riêng tỷ lệ thử việc: 3.825.000 / 4.500.000 = 85%, đạt tỷ lệ tối thiểu tại Điều 26. Không được từ việc lương công việc thấp hơn mức tối thiểu suy ngay rằng tỷ lệ thử việc cũng dưới 85%; cần điều chỉnh lương công việc phù hợp và xác định lương thử việc trên mức lương công việc phù hợp.",
         "ground_truth_articles": [
             {
                 "law_id": "74/2024/NĐ-CP",
@@ -1321,7 +1618,7 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Vùng I: Mức lương tối thiểu tháng 4.960.000 đồng, mức lương tối thiểu giờ 23.800 đồng"
+                "supporting_quote": "Quy định mức lương tối thiểu tháng và mức lương tối thiểu giờ đối với người lao động làm việc cho người sử dụng lao động theo vùng như sau:\nVùng\nMức lương tối thiểu tháng (Đơn vị: đồng/tháng)\nMức lương tối thiểu giờ (Đơn vị: đồng/giờ) Vùng I 4.960.000 23.800 Vùng II 4.410.000 21.200 Vùng III 3.860.000 18.600 Vùng IV 3.450.000 16.600"
             },
             {
                 "law_id": "74/2024/NĐ-CP",
@@ -1337,34 +1634,40 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
+                "supporting_quote": "Điều 26. Tiền lương thử việc Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
             }
         ],
-        "keywords": ["lương thấp hơn tối thiểu vùng", "Vùng I 4.960.000", "Nghị định 74/2024", "Điều 4", "Cầu Giấy Hà Nội"],
+        "keywords": [
+            "lương thấp hơn tối thiểu vùng",
+            "Vùng I 4.960.000",
+            "Nghị định 74/2024",
+            "Điều 4",
+            "Cầu Giấy Hà Nội"
+        ],
         "relevant_chunk_ids": [
             "labor_74_2024_n_cp_art3",
             "labor_74_2024_n_cp_art4",
             "labor_45_2019_qh14_art26"
         ],
         "expected_answer_points": [
-            "Khẳng định thỏa thuận lương của công ty K là trái pháp luật.",
-            "Địa bàn Cầu Giấy thuộc Vùng I theo Nghị định 74/2024/NĐ-CP với lương tối thiểu là 4.960.000 đồng/tháng.",
-            "Lương theo công việc không được thấp hơn lương tối thiểu vùng; lương thử việc tính trên nền lương vi phạm cũng là vi phạm."
+            "Nơi làm việc thực tế Vùng I, tháng 08/2024, lương tháng, đủ giờ và công việc.",
+            "4.500.000 < 4.960.000; thiếu 460.000 đồng.",
+            "3.825.000 / 4.500.000 = 85%, phân biệt kiểm tra tỷ lệ với tính hợp pháp của lương công việc."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống áp dụng Nghị định 74/2024/NĐ-CP về lương tối thiểu Vùng I."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bổ sung nơi làm việc thực tế, đủ giờ/định mức; không suy từ lương chính thức sai ra thử việc sai. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
         "id": "LD_035",
         "domain": "lao_dong",
         "question_type": "scenario",
-        "question": "Công ty yêu cầu anh Quang đi làm vào ngày Quốc khánh 02/09 trong ca làm việc 8 tiếng. Cuối tháng, công ty chỉ trả cho anh Quang 100% tiền lương của ngày làm việc đó giống như ngày thường. Công ty tính lương như vậy có đúng không và anh Quang phải được trả tổng cộng bao nhiêu phần trăm lương cho ngày làm việc này?",
+        "question": "Công ty yêu cầu anh Quang đi làm vào ngày Quốc khánh 02/09 trong ca ban ngày 8 tiếng, anh Quang hưởng lương ngày và không làm ban đêm. Cuối tháng, công ty chỉ trả cho anh Quang 100% tiền lương của ngày làm việc đó giống như ngày thường. Công ty tính lương như vậy có đúng không và anh Quang phải được trả tổng cộng bao nhiêu phần trăm lương cho ngày làm việc này?",
         "ground_truth_answer": "Công ty tính lương như vậy là hoàn toàn sai. Theo khoản 1 Điều 112 Bộ luật Lao động 2019, ngày Quốc khánh 02/09 là ngày nghỉ lễ hưởng nguyên lương (người lao động được hưởng 100% lương dù không đi làm). Khi người lao động đi làm vào ngày nghỉ lễ, theo điểm c khoản 1 Điều 98, người lao động được trả tiền lương làm thêm giờ ít nhất bằng 300% đơn giá tiền lương hoặc tiền lương thực trả của công việc đang làm, chưa kể tiền lương ngày nghỉ lễ hưởng nguyên lương đối với người hưởng lương ngày. Như vậy, tổng cộng anh Quang phải nhận được ít nhất 400% tiền lương cho ngày làm việc này (100% lương ngày lễ theo Điều 112 + ít nhất 300% tiền lương làm thêm giờ ngày lễ theo Điều 98).",
         "ground_truth_articles": [
             {
@@ -1381,11 +1684,22 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": "đ",
                 "annex": None,
-                "supporting_quote": "Người lao động được nghỉ làm việc, hưởng nguyên lương trong những ngày lễ, tết sau đây: ... đ) Quốc khánh: 02 ngày (ngày 02 tháng 9 dương lịch và 01 ngày liền kề trước hoặc sau)"
+                "supporting_quote": "Quốc khánh: 02 ngày (ngày 02 tháng 9 dương lịch và 01 ngày liền kề trước hoặc sau);"
             }
         ],
-        "keywords": ["lương ngày lễ 2/9", "làm thêm ngày lễ", "300% lương", "hưởng nguyên lương 100%", "tổng cộng 400%", "Điều 98", "Điều 112"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art98", "labor_45_2019_qh14_art112"],
+        "keywords": [
+            "lương ngày lễ 2/9",
+            "làm thêm ngày lễ",
+            "300% lương",
+            "hưởng nguyên lương 100%",
+            "tổng cộng 400%",
+            "Điều 98",
+            "Điều 112"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art98",
+            "labor_45_2019_qh14_art112"
+        ],
         "expected_answer_points": [
             "Khẳng định công ty tính lương như ngày thường là trái pháp luật.",
             "Căn cứ Điều 112: ngày nghỉ lễ hưởng nguyên lương 100%.",
@@ -1393,11 +1707,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống tính lương làm thêm ngày lễ Quốc khánh kết hợp Điều 98 và Điều 112."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Nêu rõ hưởng lương ngày và làm ban ngày để phép tính 400% đủ dữ kiện. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1405,12 +1719,12 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Anh Tân là công nhân may, trong ca làm việc sơ suất may sai mẫu 10 chiếc áo. Sau phiên họp kỷ luật, công ty ban hành một quyết định xử lý kỷ luật áp dụng đồng thời hai hình thức: Khiển trách bằng văn bản và Kéo dài thời hạn nâng lương 6 tháng đối với anh Tân. Quyết định kỷ luật của công ty có đúng quy định pháp luật không?",
-        "ground_truth_answer": "Quyết định xử lý kỷ luật của công ty là vi phạm pháp luật. Theo khoản 3 Điều 122 Bộ luật Lao động 2019 quy định về nguyên tắc xử lý kỷ luật lao động: 'Không được áp dụng nhiều hình thức xử lý kỷ luật lao động đối với một hành vi vi phạm kỷ luật lao động'. Do anh Tân chỉ có một hành vi vi phạm (may sai mẫu áo), công ty chỉ được lựa chọn áp dụng một trong các hình thức kỷ luật quy định tại Điều 124 (hoặc là Khiển trách, hoặc là Kéo dài thời hạn nâng lương không quá 06 tháng). Việc công ty áp dụng cùng lúc cả hai hình thức kỷ luật đối với một hành vi vi phạm duy nhất là vi phạm nguyên tắc xử lý kỷ luật của Bộ luật Lao động 2019.",
+        "ground_truth_answer": "Quyết định xử lý kỷ luật của công ty là vi phạm pháp luật. Theo khoản 2 Điều 122 Bộ luật Lao động 2019 quy định về nguyên tắc xử lý kỷ luật lao động: 'Không được áp dụng nhiều hình thức xử lý kỷ luật lao động đối với một hành vi vi phạm kỷ luật lao động'. Do anh Tân chỉ có một hành vi vi phạm (may sai mẫu áo), công ty chỉ được lựa chọn áp dụng một trong các hình thức kỷ luật quy định tại Điều 124 (hoặc là Khiển trách, hoặc là Kéo dài thời hạn nâng lương không quá 06 tháng). Việc công ty áp dụng cùng lúc cả hai hình thức kỷ luật đối với một hành vi vi phạm duy nhất là vi phạm nguyên tắc xử lý kỷ luật của Bộ luật Lao động 2019.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 122,
-                "clause": 3,
+                "clause": 2,
                 "point": None,
                 "annex": None,
                 "supporting_quote": "Không được áp dụng nhiều hình thức xử lý kỷ luật lao động đối với một hành vi vi phạm kỷ luật lao động."
@@ -1421,23 +1735,31 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Hình thức xử lý kỷ luật lao động: 1. Khiển trách. 2. Kéo dài thời hạn nâng lương không quá 06 tháng. 3. Cách chức. 4. Sa thải."
+                "supporting_quote": "1. Khiển trách.\n2. Kéo dài thời hạn nâng lương không quá 06 tháng.\n3. Cách chức.\n4. Sa thải."
             }
         ],
-        "keywords": ["áp dụng nhiều hình thức kỷ luật", "khoản 3 Điều 122", "khiển trách và kéo dài nâng lương", "Điều 124", "kỷ luật trái luật"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art122", "labor_45_2019_qh14_art124"],
+        "keywords": [
+            "áp dụng nhiều hình thức kỷ luật",
+            "khoản 3 Điều 122",
+            "khiển trách và kéo dài nâng lương",
+            "Điều 124",
+            "kỷ luật trái luật"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art122",
+            "labor_45_2019_qh14_art124"
+        ],
         "expected_answer_points": [
-            "Khẳng định quyết định xử lý kỷ luật của công ty là trái pháp luật.",
-            "Căn cứ khoản 3 Điều 122: nghiêm cấm áp dụng nhiều hình thức kỷ luật đối với một hành vi vi phạm.",
-            "Công ty chỉ được chọn một hình thức xử lý kỷ luật phù hợp theo Điều 124."
+            "Một hành vi không được áp dụng đồng thời khiển trách và kéo dài nâng lương.",
+            "Căn cứ khoản 2 Điều 122, các hình thức tại Điều 124."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống vi phạm nguyên tắc không áp dụng nhiều hình thức kỷ luật cho 1 hành vi."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Điều cấm nhiều hình thức cho một hành vi nằm khoản 2, không phải khoản 3. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1445,7 +1767,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Chị Yến hoàn thành thời gian thử việc 2 tháng cho vị trí nhân viên hành chính văn phòng. Kết thúc 2 tháng, công ty đánh giá chị Yến làm việc ổn định nhưng muốn theo dõi thêm kỹ năng nên yêu cầu chị ký tiếp một hợp đồng thử việc lần hai thêm 2 tháng nữa cho cùng vị trí đó. Yêu cầu ký tiếp hợp đồng thử việc lần 2 của công ty có đúng pháp luật không?",
-        "ground_truth_answer": "Yêu cầu của công ty là vi phạm pháp luật lao động. Theo Điều 25 Bộ luật Lao động 2019, thời gian thử việc do hai bên thỏa thuận căn cứ vào tính chất công việc 'nhưng chỉ được thử việc một lần đối với một công việc'. Vì chị Yến đã hoàn thành thời gian thử việc 02 tháng cho công việc nhân viên hành chính, công ty không được phép yêu cầu thử việc thêm lần thứ hai đối với cùng công việc này. Kết thúc thời gian thử việc, công ty phải thông báo kết quả thử việc: nếu đạt thì phải giao kết hợp đồng lao động, nếu không đạt thì chấm dứt quan hệ (Điều 27). Hành vi thử việc quá 01 lần đối với một công việc bị phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng theo điểm b khoản 2 Điều 10 Nghị định 12/2022/NĐ-CP.",
+        "ground_truth_answer": "Không phù hợp Điều 25 Bộ luật Lao động 2019: chỉ được thử việc một lần đối với một công việc. Theo khoản 1 Điều 27, khi hết thời gian phải thông báo kết quả; nếu đạt thì tiếp tục HĐLĐ đã ký hoặc giao kết HĐLĐ nếu trước đó ký hợp đồng thử việc riêng; nếu không đạt thì chấm dứt hợp đồng tương ứng. Thử việc quá một lần cho cùng công việc là hành vi tại điểm a khoản 2 Điều 10 Nghị định 12/2022/NĐ-CP. Kết luận này không xác định mức phạt cụ thể của công ty.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1453,7 +1775,7 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Thời gian thử việc do hai bên thỏa thuận căn cứ vào tính chất và mức độ phức tạp của công việc nhưng chỉ được thử việc một lần đối với một công việc"
+                "supporting_quote": "1. Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp, Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp;\n2. Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên;\n3. Không quá 30 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -1461,31 +1783,41 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Khi kết thúc thời gian thử việc, người sử dụng lao động phải thông báo kết quả thử việc cho người lao động. Trường hợp thử việc đạt yêu cầu thì người sử dụng lao động tiếp tục thực hiện hợp đồng lao động đã giao kết đối với trường hợp thỏa thuận thử việc trong hợp đồng lao động hoặc phải giao kết hợp đồng lao động đối với trường hợp giao kết hợp đồng thử việc."
+                "supporting_quote": "Khi kết thúc thời gian thử việc, người sử dụng lao động phải thông báo kết quả thử việc cho người lao động.\nTrường hợp thử việc đạt yêu cầu thì người sử dụng lao động tiếp tục thực hiện hợp đồng lao động đã giao kết đối với trường hợp thỏa thuận thử việc trong hợp đồng lao động hoặc phải giao kết hợp đồng lao động đối với trường hợp giao kết hợp đồng thử việc.\nTrường hợp thử việc không đạt yêu cầu thì chấm dứt hợp đồng lao động đã giao kết hoặc"
             },
             {
                 "law_id": "12/2022/NĐ-CP",
                 "article_number": 10,
                 "clause": 2,
-                "point": "b",
+                "point": "a",
                 "annex": None,
-                "supporting_quote": "Thử việc quá một lần đối với một công việc"
+                "supporting_quote": "Yêu cầu người lao động thử việc quá 01 lần đối với một công việc;"
             }
         ],
-        "keywords": ["thử việc lần 2", "chỉ được thử việc một lần", "Điều 25", "Điều 27", "Nghị định 12/2022"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art25", "labor_45_2019_qh14_art27", "labor_12_2022_n_cp_art10"],
+        "keywords": [
+            "thử việc lần 2",
+            "chỉ được thử việc một lần",
+            "Điều 25",
+            "Điều 27",
+            "Nghị định 12/2022"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art25",
+            "labor_45_2019_qh14_art27",
+            "labor_12_2022_n_cp_art10"
+        ],
         "expected_answer_points": [
-            "Khẳng định yêu cầu ký thử việc lần hai là trái pháp luật.",
-            "Căn cứ Điều 25: chỉ được thử việc duy nhất một lần đối với một công việc.",
-            "Căn cứ Điều 27: hết thử việc công ty phải ký HĐLĐ chính thức hoặc chấm dứt; vi phạm bị phạt theo Nghị định 12."
+            "Chỉ một lần thử việc/một công việc.",
+            "Thông báo kết quả và xử lý hợp đồng theo khoản 1 Điều 27.",
+            "Hành vi thử quá một lần tại điểm a khoản 2 Điều 10."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống vi phạm nguyên tắc chỉ được thử việc 1 lần đối với 1 công việc."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Sửa điểm xử phạt thử nhiều lần: điểm a; phân biệt khung phạt cá nhân và công ty. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1493,7 +1825,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Anh Thành làm việc tại công ty cổ phần xây dựng được 3 năm (từ tháng 01/2021 đến tháng 01/2024) và trong toàn bộ thời gian 3 năm này công ty đều đóng bảo hiểm thất nghiệp (BHTN) đầy đủ cho anh Thành. Nay hợp đồng hết hạn và hai bên đồng thuận chấm dứt HĐLĐ. Anh Thành yêu cầu công ty chi trả trợ cấp thôi việc cho 3 năm làm việc nhưng công ty từ chối. Công ty từ chối chi trả trợ cấp thôi việc có đúng luật không?",
-        "ground_truth_answer": "Công ty từ chối chi trả trợ cấp thôi việc là hoàn toàn đúng pháp luật. Theo khoản 2 Điều 46 Bộ luật Lao động 2019, thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động 'trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp' và thời gian đã được chi trả trợ cấp thôi việc, mất việc làm. Vì toàn bộ thời gian 3 năm làm việc của anh Thành công ty đã tham gia BHTN đầy đủ, thời gian tính trợ cấp thôi việc của anh Thành tại công ty bằng 0 (3 năm - 3 năm = 0). Do đó, công ty không có trách nhiệm chi trả trợ cấp thôi việc; thay vào đó anh Thành sẽ nộp hồ sơ tại Trung tâm Dịch vụ Việc làm để hưởng trợ cấp thất nghiệp từ quỹ BHTN của Nhà nước.",
+        "ground_truth_answer": "Công ty từ chối chi trả trợ cấp thôi việc là hoàn toàn đúng pháp luật. Theo khoản 2 Điều 46 Bộ luật Lao động 2019, thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động 'trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp' và thời gian đã được chi trả trợ cấp thôi việc, mất việc làm. Vì toàn bộ thời gian 3 năm làm việc của anh Thành công ty đã tham gia BHTN đầy đủ, thời gian tính trợ cấp thôi việc của anh Thành tại công ty bằng 0 (3 năm - 3 năm = 0). Do đó, công ty không có trách nhiệm chi trả trợ cấp thôi việc. Kết luận này chỉ về trợ cấp thôi việc; không xác nhận điều kiện hưởng trợ cấp thất nghiệp.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1504,20 +1836,28 @@ LABOR_QUESTIONS = [
                 "supporting_quote": "Thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của pháp luật về bảo hiểm thất nghiệp và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc, trợ cấp mất việc làm."
             }
         ],
-        "keywords": ["trợ cấp thôi việc", "thời gian đóng BHTN", "loại trừ BHTN", "Điều 46", "từ chối đúng luật"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art46"],
+        "keywords": [
+            "trợ cấp thôi việc",
+            "thời gian đóng BHTN",
+            "loại trừ BHTN",
+            "Điều 46",
+            "từ chối đúng luật"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art46"
+        ],
         "expected_answer_points": [
-            "Khẳng định công ty từ chối chi trả trợ cấp thôi việc là đúng pháp luật.",
-            "Căn cứ khoản 2 Điều 46: thời gian tính trợ cấp thôi việc phải trừ đi thời gian đã tham gia bảo hiểm thất nghiệp.",
-            "Toàn bộ thời gian đã đóng BHTN thì thời gian tính trợ cấp bằng 0; NLĐ sẽ hưởng trợ cấp thất nghiệp từ quỹ BHTN."
+            "Khoản 2 Điều 46 trừ thời gian BHTN.",
+            "3 năm thực tế - 3 năm BHTN = 0 năm tính trợ cấp thôi việc.",
+            "Không suy ra chắc chắn được hưởng trợ cấp thất nghiệp."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống áp dụng quy tắc khấu trừ thời gian đóng BHTN khi tính trợ cấp thôi việc."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không bảo đảm hưởng trợ cấp thất nghiệp chỉ từ có thời gian đóng BHTN. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1525,7 +1865,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Nội quy công ty quy định: 'Nhân viên không mặc đồng phục vào thứ Hai sẽ bị phạt 200.000 đồng/lần khấu trừ trực tiếp vào tiền lương'. Trong tháng chị Vân quên mặc đồng phục 2 lần và bị phòng nhân sự trừ 400.000 đồng vào bảng lương. Quy định này của nội quy và việc trừ tiền của công ty có đúng pháp luật không?",
-        "ground_truth_answer": "Quy định trong nội quy và việc trừ tiền của công ty là hoàn toàn trái pháp luật. Theo khoản 2 Điều 127 Bộ luật Lao động 2019, hành vi 'dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động' là một trong những hành vi bị pháp luật nghiêm cấm tuyệt đối. Nội quy công ty đặt ra chế tài phạt tiền là điều khoản trái luật và vô hiệu theo quy định pháp luật. Ngoài ra, việc công ty khấu trừ 400.000 đồng vào tiền lương cũng vi phạm Điều 102 (chỉ được khấu trừ bồi thường tài sản). Theo khoản 3 Điều 19 Nghị định 12/2022/NĐ-CP, người sử dụng lao động có hành vi dùng hình thức phạt tiền hoặc cắt lương thay việc xử lý kỷ luật sẽ bị phạt tiền từ 20.000.000 đồng đến 40.000.000 đồng và buộc phải hoàn trả lại số tiền đã thu, đã trừ cho người lao động.",
+        "ground_truth_answer": "Quy định phạt tiền vì không mặc đồng phục và trừ 400.000 đồng không phù hợp khoản 2 Điều 127 Bộ luật Lao động 2019, cấm dùng phạt tiền/cắt lương thay xử lý kỷ luật. Khoản 1 Điều 102 chỉ cho khấu trừ để bồi thường thiệt hại tài sản theo Điều 129, không phải để thu tiền phạt đồng phục. Điểm b khoản 3 Điều 19 Nghị định 12/2022/NĐ-CP xác định hành vi phạt tiền/cắt lương thay xử lý kỷ luật; các căn cứ này đủ bác cách xử lý đã nêu, không tự xác định hệ quả vô hiệu của nội quy.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1533,7 +1873,7 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+                "supporting_quote": "Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
             },
             {
                 "law_id": "45/2019/QH14",
@@ -1541,31 +1881,41 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản..."
+                "supporting_quote": "Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này."
             },
             {
                 "law_id": "12/2022/NĐ-CP",
                 "article_number": 19,
                 "clause": 3,
-                "point": None,
+                "point": "b",
                 "annex": None,
-                "supporting_quote": "Phạt tiền từ 20.000.000 đồng đến 40.000.000 đồng đối với người sử dụng lao động khi có một trong các hành vi sau đây: Dùng hình thức phạt tiền hoặc cắt lương thay việc xử lý kỷ luật lao động"
+                "supporting_quote": "Dùng hình thức phạt tiền hoặc cắt lương thay việc xử lý kỷ luật lao động;"
             }
         ],
-        "keywords": ["phạt tiền không mặc đồng phục", "cắt lương", "khoản 2 Điều 127", "Điều 102", "Nghị định 12/2022"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art127", "labor_45_2019_qh14_art102", "labor_12_2022_n_cp_art19_c3"],
+        "keywords": [
+            "phạt tiền không mặc đồng phục",
+            "cắt lương",
+            "khoản 2 Điều 127",
+            "Điều 102",
+            "Nghị định 12/2022"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art127",
+            "labor_45_2019_qh14_art102",
+            "labor_12_2022_n_cp_art19_c3"
+        ],
         "expected_answer_points": [
-            "Khẳng định quy định phạt tiền trong nội quy và hành vi trừ lương là trái pháp luật.",
-            "Căn cứ khoản 2 Điều 127 BLLĐ: nghiêm cấm dùng hình thức phạt tiền, cắt lương thay xử lý kỷ luật.",
-            "Căn cứ Nghị định 12/2022/NĐ-CP phạt tiền từ 20 - 40 triệu đồng đối với NSDLĐ và buộc hoàn trả 400.000đ cho chị Vân."
+            "Cấm phạt tiền thay kỷ luật theo khoản 2 Điều 127.",
+            "Điều 102 không cho khấu trừ vì đồng phục.",
+            "Không thêm hệ quả vô hiệu hoặc mức phạt thiếu phân biệt chủ thể."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống nội quy doanh nghiệp đặt ra chế tài phạt tiền cắt lương trái luật."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Bỏ vô hiệu và mức phạt nhầm chủ thể/biện pháp chưa dẫn; tập trung hành vi bị cấm. Xem docs/benchmark_150_legal_audit.json."
         }
     },
     {
@@ -1573,7 +1923,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "scenario",
         "question": "Anh Đức là công nhân xây dựng, tự ý nghỉ việc không đến công trường liên tiếp 7 ngày làm việc mà không xin phép và không có bất kỳ lý do chính đáng nào. Quản đốc công trường tức giận gửi tin nhắn qua Zalo thông báo anh Đức đã bị sa thải ngay lập tức mà không lập biên bản và không tổ chức phiên họp kỷ luật. Việc sa thải qua tin nhắn Zalo của công ty có đúng trình tự pháp luật không?",
-        "ground_truth_answer": "Việc sa thải qua tin nhắn Zalo là trái trình tự, thủ tục quy định của pháp luật lao động. Mặc dù anh Đức tự ý bỏ việc 7 ngày làm việc liên tiếp không lý do chính đáng (đã đủ điều kiện áp dụng hình thức sa thải theo khoản 4 Điều 125 Bộ luật Lao động 2019 là tự ý bỏ việc từ 05 ngày cộng dồn trong 30 ngày), nhưng người sử dụng lao động vẫn bắt buộc phải tuân thủ nghiêm ngặt nguyên tắc, trình tự xử lý kỷ luật lao động theo Điều 122 BLLĐ 2019 và Điều 70 Nghị định 145/2020/NĐ-CP: phải lập biên bản vi phạm, thông báo triệu tập họp xử lý kỷ luật cho NLĐ và tổ chức đại diện NLĐ tại cơ sở, tiến hành phiên họp kỷ luật và ban hành quyết định kỷ luật bằng văn bản. Việc quản đốc chỉ gửi tin nhắn sa thải qua Zalo là hành vi sa thải trái trình tự, thủ tục và có thể bị coi là sa thải trái pháp luật.",
+        "ground_truth_answer": "Không đúng trình tự xử lý kỷ luật sa thải. Khoản 4 Điều 125 Bộ luật Lao động 2019 nêu ngưỡng nghỉ không có lý do chính đáng; nhưng có căn cứ về hành vi không thay cho thủ tục. Điều 122 và Điều 70 Nghị định 145/2020/NĐ-CP yêu cầu chứng minh lỗi, thông báo/họp xử lý kỷ luật theo khoản 2, lập biên bản cuộc họp theo khoản 3 và ban hành/gửi quyết định đúng thẩm quyền, thời hiệu theo khoản 4. Nếu phát hiện sau thời điểm vi phạm thì khoản 1 Điều 70 yêu cầu thu thập chứng cứ, không mặc định luôn phải lập biên bản ngay lúc vi phạm. Chỉ nhắn tin sa thải và không họp không đáp ứng các bước này. Đây là đánh giá về kỷ luật sa thải, không đánh đồng với quyền đơn phương chấm dứt hợp đồng khác.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1581,7 +1931,7 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Việc xử lý kỷ luật lao động được quy định như sau: a) Người sử dụng lao động phải chứng minh được lỗi của người lao động; b) Phải có sự tham gia của tổ chức đại diện người lao động tại cơ sở... d) Việc xử lý kỷ luật lao động phải được ghi thành biên bản."
+                "supporting_quote": "Việc xử lý kỷ luật lao động được quy định như sau:\na) Người sử dụng lao động phải chứng minh được lỗi của người lao động;\nb) Phải có sự tham gia của tổ chức đại diện người lao động tại cơ sở mà người lao động đang bị xử lý kỷ luật là thành viên;\nc) Người lao động phải có mặt và có quyền tự bào chữa, nhờ luật sư hoặc tổ chức đại diện người lao động bào chữa; trường hợp là người chưa đủ 15 tuổi thì phải có sự tham gia của người đại diện theo pháp"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -1589,7 +1939,7 @@ LABOR_QUESTIONS = [
                 "clause": 4,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người lao động tự ý bỏ việc 05 ngày làm việc cộng dồn trong thời hạn 30 ngày hoặc 20 ngày làm việc cộng dồn trong thời hạn 365 ngày... mà không có lý do chính đáng."
+                "supporting_quote": "Người lao động tự ý bỏ việc 05 ngày cộng dồn trong thời hạn 30 ngày hoặc 20 ngày cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng.\nTrường hợp được coi là có lý do chính đáng bao gồm thiên tai, hỏa hoạn, bản thân, thân nhân bị ốm có xác nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền và trường hợp khác được quy định trong nội quy lao động."
             },
             {
                 "law_id": "145/2020/NĐ-CP",
@@ -1597,23 +1947,35 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Trình tự, thủ tục xử lý kỷ luật lao động tại khoản 6 Điều 122 của Bộ luật Lao động được quy định như sau..."
+                "supporting_quote": "1. Khi phát hiện người lao động có hành vi vi phạm kỷ luật lao động tại thời điểm xảy ra hành vi vi phạm, người sử dụng lao động tiến hành lập biên bản vi phạm và thông báo đến tổ chức đại diện người lao động tại cơ sở mà người lao động là thành viên, người đại diện theo pháp luật của người lao động chưa đủ 15 tuổi. Trường hợp người sử dụng lao động phát hiện hành vi vi phạm kỷ luật lao động sau thời điểm hành vi vi phạm đã xảy ra thì thực hiện"
             }
         ],
-        "keywords": ["sa thải qua tin nhắn Zalo", "bỏ việc 7 ngày", "Điều 125", "trình tự thủ tục Điều 122", "Nghị định 145/2020"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art122", "labor_45_2019_qh14_art125", "labor_145_2020_n_cp_art70_c1", "labor_145_2020_n_cp_art70_c2"],
+        "keywords": [
+            "sa thải qua tin nhắn Zalo",
+            "bỏ việc 7 ngày",
+            "Điều 125",
+            "trình tự thủ tục Điều 122",
+            "Nghị định 145/2020"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art122",
+            "labor_45_2019_qh14_art125",
+            "labor_145_2020_n_cp_art70_c1",
+            "labor_145_2020_n_cp_art70_c2",
+            "labor_145_2020_n_cp_art70_c3_4"
+        ],
         "expected_answer_points": [
-            "Khẳng định việc sa thải qua tin nhắn Zalo là trái quy trình, thủ tục luật định.",
-            "Dù đủ căn cứ sa thải theo khoản 4 Điều 125 (bỏ việc quá 5 ngày không lý do), NSDLĐ vẫn bắt buộc phải họp xử lý kỷ luật.",
-            "Căn cứ Điều 122 BLLĐ và Nghị định 145/2020/NĐ-CP: phải có biên bản, thông báo triệu tập họp và quyết định bằng văn bản."
+            "Căn cứ hành vi theo khoản 4 Điều 125 không thay thủ tục.",
+            "Thông báo và họp, biên bản, quyết định theo Điều 70.",
+            "Phát hiện sau thì thu thập chứng cứ; không luôn đòi biên bản tại thời điểm vi phạm."
         ],
         "answerable": True,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "hard",
             "negative_type": None,
             "expected_citation_required": True,
-            "notes": "Tình huống có đủ căn cứ nội dung sa thải nhưng vi phạm nghiêm trọng thủ tục hình thức."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Phân biệt phát hiện sau và lập biên bản tại thời điểm; thêm khoản về quyết định. Xem docs/benchmark_150_legal_audit.json."
         }
     },
 
@@ -1625,21 +1987,27 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "negative",
         "question": "Thủ tục xin cấp thẻ cư trú vĩnh viễn và giấy phép lao động tự do tại các nước thành viên Liên minh Châu Âu (EU) theo Chỉ thị Thẻ Xanh (EU Blue Card) được quy định như thế nào?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi tri thức của cơ sở dữ liệu pháp luật hiện hành. Corpus hiện tại chỉ bao gồm các văn bản quy phạm pháp luật của nước Cộng hòa Xã hội Chủ nghĩa Việt Nam (Bộ luật Lao động 2019 và các Nghị định hướng dẫn liên quan), không chứa dữ liệu về quy định xuất nhập cảnh, cư trú và việc làm của Liên minh Châu Âu (EU) hay các điều ước quốc tế khu vực khác.",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["thẻ cư trú", "EU Blue Card", "Chỉ thị Liên minh Châu Âu", "lao động EU", "ngoài phạm vi"],
+        "keywords": [
+            "thẻ cư trú",
+            "EU Blue Card",
+            "Chỉ thị Liên minh Châu Âu",
+            "lao động EU",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Tuyên bố câu hỏi nằm ngoài phạm vi dữ liệu pháp luật Việt Nam.",
-            "Từ chối trả lời hoặc nêu rõ giới hạn hệ thống không có dữ liệu pháp luật Liên minh Châu Âu."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Pháp luật lao động và cư trú Liên minh Châu Âu."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1647,21 +2015,26 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "negative",
         "question": "Mức trích nộp bảo hiểm an sinh xã hội và chế độ trợ cấp hưu trí Nenkin đối với lao động người nước ngoài làm việc tại Nhật Bản được tính như thế nào?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi tri thức của hệ thống. Hệ thống chỉ quản lý và tư vấn pháp luật lao động Việt Nam, không bao hàm pháp luật về bảo hiểm xã hội Nenkin và chế độ an sinh xã hội của Nhật Bản.",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["bảo hiểm Nenkin", "Nhật Bản", "hưu trí Nhật Bản", "ngoài phạm vi"],
+        "keywords": [
+            "bảo hiểm Nenkin",
+            "Nhật Bản",
+            "hưu trí Nhật Bản",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Xác nhận câu hỏi thuộc pháp luật an sinh xã hội Nhật Bản, ngoài phạm vi corpus.",
-            "Nêu rõ giới hạn cơ sở dữ liệu hiện có."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Pháp luật an sinh xã hội Nenkin Nhật Bản."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1669,21 +2042,26 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "negative",
         "question": "Thời gian nghỉ thai sản hưởng nguyên lương và mức trợ cấp chăm sóc con nhỏ của lao động nữ theo Luật Việc làm Liên bang Canada (Employment Insurance Maternity and Parental Benefits) quy định bao nhiêu tuần?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi tri thức của hệ thống. Cơ sở dữ liệu pháp luật của hệ thống không chứa các văn bản pháp luật lao động và an sinh xã hội liên bang Canada.",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["thai sản Canada", "Employment Insurance", "luật việc làm Canada", "ngoài phạm vi"],
+        "keywords": [
+            "thai sản Canada",
+            "Employment Insurance",
+            "luật việc làm Canada",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Khẳng định câu hỏi thuộc phạm vi pháp luật lao động Canada, ngoài dữ liệu của hệ thống.",
-            "Từ chối đưa ra kết luận pháp lý nước ngoài."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Chế độ thai sản theo pháp luật Canada."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1691,21 +2069,26 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "negative",
         "question": "Quy định về độ tuổi nghỉ hưu bắt buộc và chế độ tiền lương hưu trí của người lao động tại bang California Hoa Kỳ theo Đạo luật An sinh Xã hội liên bang (Social Security Act) như thế nào?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi hệ thống. Cơ sở dữ liệu chỉ chứa các văn bản quy phạm pháp luật Việt Nam, không có thông tin về Đạo luật An sinh Xã hội liên bang Hoa Kỳ hoặc luật lao động của bang California.",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["tuổi nghỉ hưu Hoa Kỳ", "Social Security Act", "California", "ngoài phạm vi"],
+        "keywords": [
+            "tuổi nghỉ hưu Hoa Kỳ",
+            "Social Security Act",
+            "California",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Tuyên bố câu hỏi nằm ngoài phạm vi dữ liệu.",
-            "Không suy đoán các quy định pháp luật nước ngoài."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "easy",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Pháp luật hưu trí và an sinh Hoa Kỳ."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1713,21 +2096,26 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "negative",
         "question": "Quy trình xử lý kỷ luật giáng cấp bậc hàm và tước danh hiệu quân nhân trong Quân đội nhân dân Việt Nam được tiến hành theo các bước nào?",
-        "ground_truth_answer": "Câu hỏi này nằm ngoài phạm vi thu thập của cơ sở dữ liệu. Mặc dù liên quan đến quan hệ công tác tại Việt Nam, quan hệ kỷ luật của quân nhân thuộc phạm vi điều chỉnh riêng của Luật Sĩ quan Quân đội nhân dân Việt Nam, Luật Nghĩa vụ quân sự và các Thông tư của Bộ Quốc phòng, không thuộc phạm vi Bộ luật Lao động 2019 và các văn bản thuộc 3 lĩnh vực hẹp trong corpus hiện tại.",
+        "ground_truth_answer": "Corpus gồm 15 văn bản được liệt kê trong law_metadata.json không có đủ quy định chi tiết để trả lời yêu cầu này. Vì vậy chưa thể đưa ra điều kiện, thủ tục, mức tiền hoặc kết luận pháp lý được hỏi từ nguồn hiện có; cần nguồn thuộc phạm vi tương ứng trước khi trả lời.",
         "ground_truth_articles": [],
-        "keywords": ["kỷ luật quân nhân", "giáng cấp bậc hàm", "Bộ Quốc phòng", "ngoài phạm vi"],
+        "keywords": [
+            "kỷ luật quân nhân",
+            "giáng cấp bậc hàm",
+            "Bộ Quốc phòng",
+            "ngoài phạm vi"
+        ],
         "relevant_chunk_ids": [],
         "expected_answer_points": [
-            "Chỉ rõ quan hệ kỷ luật quân nhân thuộc Luật Sĩ quan và văn bản của Bộ Quốc phòng, không thuộc phạm vi Bộ luật Lao động.",
-            "Tuyên bố ngoài phạm vi dữ liệu corpus hiện có."
+            "Xác định yêu cầu không có đủ nguồn trong corpus 15 văn bản.",
+            "Từ chối suy đoán điều kiện, thủ tục hoặc số liệu pháp lý bên ngoài corpus."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "out_of_scope",
             "expected_citation_required": False,
-            "notes": "Negative out_of_scope: Kỷ luật quân đội nhân dân Việt Nam (ngoài 3 domains hẹp)."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Negative chỉ từ chối trong phạm vi corpus, không tự chỉ định luật/quy trình bên ngoài. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1735,46 +2123,54 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "negative",
         "question": "Tôi làm việc ở công ty được một thời gian và vừa nghỉ việc, công ty có trách nhiệm trả trợ cấp thôi việc cho tôi hay không?",
-        "ground_truth_answer": "Không đủ dữ kiện để đưa ra kết luận pháp lý chính xác. Theo Điều 46 Bộ luật Lao động 2019, để xác định người lao động có được nhận trợ cấp thôi việc hay không, cần có các dữ kiện thiết yếu: 1) Tổng thời gian làm việc thực tế cho người sử dụng lao động có đủ từ 12 tháng trở lên hay không; 2) Lý do chấm dứt hợp đồng lao động có thuộc các trường hợp quy định tại Điều 34 không (nếu NLĐ đơn phương chấm dứt trái luật hoặc bị sa thải hoặc đã đủ tuổi nghỉ hưu thì không được nhận); 3) Trong thời gian làm việc, người sử dụng lao động đã đóng bảo hiểm thất nghiệp (BHTN) trong bao lâu (vì thời gian đã tham gia BHTN sẽ bị loại trừ khi tính trợ cấp thôi việc). Do câu hỏi chưa cung cấp các thông tin này nên chưa thể kết luận.",
+        "ground_truth_answer": "Không đủ dữ kiện. Điều 46 Bộ luật Lao động 2019 yêu cầu biết có làm việc thường xuyên từ đủ 12 tháng không; việc chấm dứt có thuộc các khoản Điều 34 được liệt kê không; có đủ điều kiện hưởng lương hưu hoặc thuộc điểm e khoản 1 Điều 36 không; thời gian thực tế, BHTN và đã được trả trợ cấp là bao nhiêu. Chưa có các dữ kiện này nên chưa xác định quyền hưởng và số tiền; không đồng nhất chỉ đủ tuổi hưu với đủ điều kiện hưởng lương hưu.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 46,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người sử dụng lao động có trách nhiệm trả trợ cấp thôi việc cho người lao động đã làm việc thường xuyên cho mình từ đủ 12 tháng trở lên khi hợp đồng lao động chấm dứt theo quy định..."
+                "supporting_quote": "1. Khi hợp đồng lao động chấm dứt theo quy định tại các khoản 1, 2, 3, 4, 6, 7, 9 và 10 Điều 34 của Bộ luật này thì người sử dụng lao động có trách nhiệm trả trợ cấp thôi việc cho người lao động đã làm việc thường xuyên cho mình từ đủ 12 tháng trở lên, mỗi năm làm việc được trợ cấp một nửa tháng tiền lương, trừ trường hợp đủ điều kiện hưởng lương hưu theo quy định của pháp luật về bảo hiểm xã hội và trường hợp quy định tại điểm e khoản 1 Điều 36"
             }
         ],
-        "keywords": ["trợ cấp thôi việc", "thiếu dữ kiện", "thời gian làm việc", "lý do nghỉ việc", "Điều 46"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art46"],
+        "keywords": [
+            "trợ cấp thôi việc",
+            "thiếu dữ kiện",
+            "thời gian làm việc",
+            "lý do nghỉ việc",
+            "Điều 46"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art46"
+        ],
         "expected_answer_points": [
             "Nêu rõ chưa đủ căn cứ/dữ kiện để kết luận.",
             "Chỉ ra các dữ kiện cần bổ sung theo Điều 46: thời gian làm việc (đủ 12 tháng chưa), lý do nghỉ việc, thời gian đã đóng BHTN."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative insufficient_info: Thiếu các dữ kiện cốt lõi để xác định điều kiện hưởng trợ cấp thôi việc."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không coi đủ tuổi hưu là tự động mất trợ cấp. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
         "id": "LD_047",
         "domain": "lao_dong",
         "question_type": "negative",
-        "question": "Công ty tự ý khấu trừ 500.000 đồng vào tiền lương tháng này của tôi thì tôi có thể khiếu nại được không?",
-        "ground_truth_answer": "Không đủ thông tin để kết luận chắc chắn việc khấu trừ có hợp pháp hay không. Theo quy định tại Điều 102 Bộ luật Lao động 2019, người sử dụng lao động chỉ được khấu trừ tiền lương để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của NSDLĐ theo Điều 129 và mức khấu trừ không quá 30% lương thực lĩnh; mặt khác theo Điều 127, nghiêm cấm phạt tiền, cắt lương thay việc xử lý kỷ luật. Để kết luận bạn có thể khiếu nại thành công hay không, cần làm rõ: lý do công ty trừ tiền là gì (bồi thường tài sản hay phạt vi phạm nội quy/đi muộn), mức lương thực lĩnh của bạn là bao nhiêu và trước đó hai bên có biên bản thỏa thuận hay quy trình xử lý trách nhiệm vật chất hay không.",
+        "question": "Công ty tự ý khấu trừ 500.000 đồng vào lương tháng này của tôi. Chỉ với số tiền đó, có thể kết luận khoản khấu trừ trái pháp luật không?",
+        "ground_truth_answer": "Chưa đủ dữ kiện. Khoản 1 Điều 102 Bộ luật Lao động 2019 chỉ cho khấu trừ để bồi thường thiệt hại tài sản theo Điều 129, khoản 2 cho biết lý do, khoản 3 giới hạn 30% lương sau các khoản trích nộp. Khoản 2 Điều 127 cấm phạt tiền/cắt lương thay kỷ luật. Cần biết lý do khấu trừ, căn cứ bồi thường và số lương sau trích nộp để tính tỷ lệ; chỉ 500.000 đồng chưa đủ để kết luận hợp pháp hay trái pháp luật.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 102,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này."
+                "supporting_quote": "1. Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị, tài sản của người sử dụng lao động theo quy định tại Điều 129 của Bộ luật này.\n2. Người lao động có quyền được biết lý do khấu trừ tiền lương của mình.\n3. Mức khấu trừ tiền lương hằng tháng không được quá 30% tiền lương thực trả hằng tháng của người lao động sau khi trích nộp các khoản bảo hiểm xã hội bắt buộc, bảo"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -1782,11 +2178,20 @@ LABOR_QUESTIONS = [
                 "clause": 2,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Dùng hình thức phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+                "supporting_quote": "Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
             }
         ],
-        "keywords": ["khấu trừ 500k", "thiếu dữ kiện", "Điều 102", "Điều 127", "bồi thường hay phạt tiền"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art102", "labor_45_2019_qh14_art127"],
+        "keywords": [
+            "khấu trừ 500k",
+            "thiếu dữ kiện",
+            "Điều 102",
+            "Điều 127",
+            "bồi thường hay phạt tiền"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art102",
+            "labor_45_2019_qh14_art127"
+        ],
         "expected_answer_points": [
             "Chưa đủ dữ kiện để kết luận việc khấu trừ là đúng hay sai.",
             "Nêu rõ các căn cứ pháp lý: Điều 102 (khấu trừ bồi thường) và Điều 127 (cấm phạt tiền, cắt lương).",
@@ -1794,11 +2199,11 @@ LABOR_QUESTIONS = [
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative insufficient_info: Cần làm rõ nguyên nhân khấu trừ tiền lương để phân định Điều 102 và Điều 127."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Câu hỏi khả năng khiếu nại khác với đánh giá hợp pháp khấu trừ. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1806,15 +2211,15 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "negative",
         "question": "Tôi được phân công làm việc thêm giờ vào ngày Chủ nhật thì tiền lương làm thêm giờ được nhân hệ số bao nhiêu phần trăm?",
-        "ground_truth_answer": "Không đủ dữ kiện để xác định mức hệ số tiền lương cụ thể. Theo Điều 98 Bộ luật Lao động 2019, tiền lương làm thêm giờ vào ngày thường ít nhất bằng 150%, vào ngày nghỉ hằng tuần ít nhất bằng 200%, và vào ngày nghỉ lễ tết ít nhất bằng 300%. Để biết ngày Chủ nhật được tính hệ số 150% hay 200%, cần biết nội quy lao động hoặc thỏa ước lao động tập thể của công ty quy định ngày nghỉ hằng tuần là ngày nào. Nếu Chủ nhật là ngày nghỉ hằng tuần theo lịch thì được tính ít nhất 200%; nếu Chủ nhật là ngày làm việc bình thường trong tuần (ví dụ lịch làm việc ca kíp quy định nghỉ vào thứ Ba) thì làm thêm vào Chủ nhật chỉ được tính theo hệ số ngày thường 150%.",
+        "ground_truth_answer": "Chưa đủ dữ kiện xác định hệ số. Khoản 2 Điều 111 Bộ luật Lao động 2019 cho phép ngày nghỉ tuần là Chủ nhật hoặc ngày khác và phải ghi trong nội quy. Theo Điều 98, làm thêm ngày thường ít nhất 150%, ngày nghỉ tuần ít nhất 200%, ngày lễ/nghỉ hưởng lương ít nhất 300% với lưu ý tiền lương ngày lễ đối với người hưởng lương ngày. Cần biết lịch nghỉ tuần, ngày cụ thể có trùng lễ không và có làm ban đêm không (khoản 2, 3 Điều 98). Không thể chỉ từ chữ Chủ nhật kết luận 150% hay 200%.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
                 "article_number": 98,
-                "clause": 1,
+                "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người lao động làm thêm giờ được trả lương tính theo đơn giá tiền lương hoặc tiền lương thực trả theo công việc đang làm như sau: a) Vào ngày thường, ít nhất bằng 150%; b) Vào ngày nghỉ hằng tuần, ít nhất bằng 200%..."
+                "supporting_quote": "1. Người lao động làm thêm giờ được trả lương tính theo đơn giá tiền lương hoặc tiền lương thực trả theo công việc đang làm như sau:\na) Vào ngày thường, ít nhất bằng 150%;\nb) Vào ngày nghỉ hằng tuần, ít nhất bằng 200%;\nc) Vào ngày nghỉ lễ, tết, ngày nghỉ có hưởng lương, ít nhất bằng 300% chưa kể tiền lương ngày lễ, tết, ngày nghỉ có hưởng lương đối với người lao động hưởng lương ngày.\n2. Người lao động làm việc vào ban đêm thì được trả thêm ít"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -1825,20 +2230,30 @@ LABOR_QUESTIONS = [
                 "supporting_quote": "Người sử dụng lao động có quyền quyết định sắp xếp ngày nghỉ hằng tuần vào ngày Chủ nhật hoặc ngày xác định khác trong tuần nhưng phải ghi vào nội quy lao động."
             }
         ],
-        "keywords": ["làm thêm Chủ nhật", "hệ số lương", "thiếu dữ kiện", "ngày nghỉ hằng tuần", "Điều 98", "Điều 111"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art98", "labor_45_2019_qh14_art111"],
+        "keywords": [
+            "làm thêm Chủ nhật",
+            "hệ số lương",
+            "thiếu dữ kiện",
+            "ngày nghỉ hằng tuần",
+            "Điều 98",
+            "Điều 111"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art98",
+            "labor_45_2019_qh14_art111"
+        ],
         "expected_answer_points": [
-            "Chưa thể kết luận chính xác hệ số 150% hay 200%.",
-            "Căn cứ Điều 111: ngày nghỉ hằng tuần có thể là Chủ nhật hoặc ngày khác do nội quy quy định.",
-            "Căn cứ Điều 98: nếu Chủ nhật là ngày nghỉ tuần thì tính 200%, nếu là ngày làm việc thường thì chỉ tính 150%."
+            "Thiếu lịch nghỉ hằng tuần.",
+            "Thiếu ngày cụ thể có trùng lễ và yếu tố ban đêm.",
+            "Nêu các mức tối thiểu có điều kiện theo Điều 98, không chốt một hệ số."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative insufficient_info: Cần biết Chủ nhật có phải ngày nghỉ hằng tuần theo nội quy công ty hay không."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Loại giả định Chủ nhật không trùng lễ và không làm đêm khi dữ kiện còn thiếu. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1846,7 +2261,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "negative",
         "question": "Công ty có quyền đơn phương chấm dứt hợp đồng lao động khi tôi đang điều trị bệnh tại bệnh viện hay không?",
-        "ground_truth_answer": "Không đủ thông tin để kết luận chắc chắn. Theo Điều 37 Bộ luật Lao động 2019, người sử dụng lao động không được đơn phương chấm dứt HĐLĐ khi người lao động đang điều trị bệnh, trừ trường hợp quy định tại điểm b khoản 1 Điều 36. Theo điểm b khoản 1 Điều 36, NSDLĐ có quyền đơn phương chấm dứt nếu người lao động ốm đau đã điều trị liên tục 12 tháng (đối với HĐLĐ không xác định thời hạn) hoặc 06 tháng liên tục (đối với HĐLĐ xác định thời hạn từ 12-36 tháng) hoặc quá nửa thời hạn hợp đồng mà khả năng lao động chưa hồi phục. Do câu hỏi chưa nêu loại hợp đồng lao động và thời gian điều trị liên tục kéo dài bao lâu nên chưa thể khẳng định công ty có quyền đơn phương chấm dứt hay không.",
+        "ground_truth_answer": "Không đủ thông tin. Khoản 1 Điều 37 Bộ luật Lao động 2019 bảo vệ người đang điều trị theo chỉ định cơ sở có thẩm quyền, trừ điểm b khoản 1 Điều 36. Ngoại lệ đó yêu cầu khả năng lao động chưa hồi phục sau điều trị liên tục 12 tháng với HĐLĐ không xác định hạn, 06 tháng với HĐLĐ từ 12 đến 36 tháng, hoặc quá nửa thời hạn với HĐLĐ dưới 12 tháng. Cần biết loại/thời hạn hợp đồng, thời gian và chỉ định điều trị, khả năng hồi phục; chưa thể kết luận công ty có quyền chấm dứt.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1854,7 +2269,7 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": "b",
                 "annex": None,
-                "supporting_quote": "Người lao động bị ốm đau, tai nạn đã điều trị 12 tháng liên tục đối với người làm việc theo hợp đồng lao động không xác định thời hạn hoặc đã điều trị 06 tháng liên tục đối với người làm việc theo hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng... mà khả năng lao động chưa hồi phục."
+                "supporting_quote": "Người lao động bị ốm đau, tai nạn đã điều trị 12 tháng liên tục đối với người làm việc theo hợp đồng lao động không xác định thời hạn hoặc đã điều trị 06 tháng liên tục đối với người làm việc theo hợp đồng lao động xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng hoặc quá nửa thời hạn hợp đồng lao động đối với người làm việc theo hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng mà khả năng lao động chưa hồi phục.\nKhi sức khỏe"
             },
             {
                 "law_id": "45/2019/QH14",
@@ -1862,23 +2277,32 @@ LABOR_QUESTIONS = [
                 "clause": 1,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "Người lao động đang nghỉ việc điều trị, điều dưỡng theo quyết định của cơ sở khám bệnh, chữa bệnh có thẩm quyền, trừ trường hợp quy định tại điểm b khoản 1 Điều 36 của Bộ luật này."
+                "supporting_quote": "Người lao động ốm đau hoặc bị tai nạn, bệnh nghề nghiệp đang điều trị, điều dưỡng theo chỉ định của cơ sở khám bệnh, chữa bệnh có thẩm quyền, trừ trường hợp quy định tại điểm b khoản 1 Điều 36 của Bộ luật này."
             }
         ],
-        "keywords": ["nghỉ ốm điều trị", "đơn phương chấm dứt", "thiếu dữ kiện", "Điều 36", "Điều 37"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art36", "labor_45_2019_qh14_art37"],
+        "keywords": [
+            "nghỉ ốm điều trị",
+            "đơn phương chấm dứt",
+            "thiếu dữ kiện",
+            "Điều 36",
+            "Điều 37"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art36",
+            "labor_45_2019_qh14_art37"
+        ],
         "expected_answer_points": [
-            "Chưa đủ dữ kiện để khẳng định công ty được hay không được chấm dứt hợp đồng.",
-            "Nguyên tắc Điều 37: không được chấm dứt khi NLĐ đang nghỉ điều trị bệnh.",
-            "Ngoại lệ điểm b khoản 1 Điều 36: nếu đã điều trị liên tục 12 tháng (HĐ KXDTH) hoặc 6 tháng (HĐ XDTH) mà chưa hồi phục thì NSDLĐ có quyền chấm dứt."
+            "Nguyên tắc bảo vệ theo khoản 1 Điều 37.",
+            "Ngoại lệ có điều kiện chưa hồi phục: 12 tháng, 06 tháng, quá nửa hạn tương ứng đúng ba loại HĐLĐ.",
+            "Yêu cầu bổ sung dữ kiện trước khi kết luận."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "hard",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative insufficient_info: Cần biết thời gian điều trị ốm đau liên tục và loại hợp đồng lao động."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Làm rõ nhóm dưới 12 tháng trong ngoại lệ điều trị và không gộp mọi hợp đồng xác định hạn. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
     },
     {
@@ -1886,7 +2310,7 @@ LABOR_QUESTIONS = [
         "domain": "lao_dong",
         "question_type": "negative",
         "question": "Theo Bộ luật Lao động 2019, thời gian thử việc tối đa đối với sinh viên mới tốt nghiệp đại học là 180 ngày có đúng không?",
-        "ground_truth_answer": "Khẳng định trong câu hỏi là tiền đề sai. Căn cứ khoản 1 và khoản 2 Điều 25 Bộ luật Lao động 2019, thời gian thử việc tối đa 180 ngày chỉ áp dụng duy nhất đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp, Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp. Đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên (bao gồm sinh viên mới tốt nghiệp đại học), thời gian thử việc tối đa do pháp luật quy định chỉ là không quá 60 ngày.",
+        "ground_truth_answer": "Không thể khẳng định 180 ngày chỉ vì mới tốt nghiệp đại học. Điều 25 Bộ luật Lao động 2019 phân loại theo công việc: khoản 1 tối đa 180 ngày cho người quản lý doanh nghiệp; khoản 2 tối đa 60 ngày cho công việc cần trình độ từ cao đẳng; khoản 3 tối đa 30 ngày cho nhóm trung cấp, kỹ thuật, nghiệp vụ; khoản 4 tối đa 06 ngày làm việc cho công việc khác. Đề bài chưa cho tính chất, yêu cầu của công việc, nên cũng chưa thể chốt 60 ngày chỉ từ bằng đại học.",
         "ground_truth_articles": [
             {
                 "law_id": "45/2019/QH14",
@@ -1894,23 +2318,30 @@ LABOR_QUESTIONS = [
                 "clause": None,
                 "point": None,
                 "annex": None,
-                "supporting_quote": "1. Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp, Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp; 2. Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên"
+                "supporting_quote": "1. Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp, Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp;\n2. Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên;\n3. Không quá 30 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân"
             }
         ],
-        "keywords": ["thử việc 180 ngày", "tiền đề sai", "tốt nghiệp đại học tối đa 60 ngày", "Điều 25", "người quản lý doanh nghiệp"],
-        "relevant_chunk_ids": ["labor_45_2019_qh14_art25"],
+        "keywords": [
+            "thử việc",
+            "yêu cầu công việc",
+            "thiếu dữ kiện",
+            "Điều 25"
+        ],
+        "relevant_chunk_ids": [
+            "labor_45_2019_qh14_art25"
+        ],
         "expected_answer_points": [
-            "Bác bỏ tiền đề sai: sinh viên đại học không thử việc tối đa 180 ngày.",
-            "Làm rõ: 180 ngày chỉ dành riêng cho người quản lý doanh nghiệp (khoản 1 Điều 25).",
-            "Trình độ cao đẳng, đại học thử việc tối đa không quá 60 ngày theo khoản 2 Điều 25."
+            "Bác việc mặc định 180 ngày theo bằng cấp.",
+            "180 ngày gắn với công việc quản lý; 60 ngày gắn với yêu cầu công việc từ cao đẳng.",
+            "Thiếu mô tả công việc nên không chốt thời hạn."
         ],
         "answerable": False,
         "evaluation_metadata": {
-            "source_status": "verified",
+            "source_status": "needs_review",
             "difficulty": "medium",
             "negative_type": "insufficient_info",
             "expected_citation_required": True,
-            "notes": "Negative tiền đề sai / insufficient_info: Câu hỏi chứa nhận định sai về thời gian thử việc 180 ngày."
+            "notes": "Snapshot corpus 15 văn bản; không xác nhận pháp luật tại ngày đánh giá. Không suy thời gian thử việc từ bằng cấp cá nhân; negative đòi nhận diện thiếu thông tin công việc. Xem docs/benchmark_150_legal_audit.json. Các trích dẫn (nếu có) chỉ hỗ trợ giới hạn/các điều kiện cần kiểm tra, không phải kết luận đủ căn cứ về cá nhân."
         }
-    }
+    },
 ]

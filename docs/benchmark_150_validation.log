@@ -1,0 +1,285 @@
+python tests/benchmarks/generate_benchmark_150.py
+======================================================================
+ASSEMBLING BENCHMARK 150 QUESTIONS DATASET (TASK 5.2)
+======================================================================
+Total questions assembled: 150
+Domain counts: {'lao_dong': 50, 'giao_duc': 50, 'thue_tro': 50}
+Type counts for lao_dong: {'direct': 20, 'scenario': 20, 'negative': 10}
+Type counts for giao_duc: {'direct': 20, 'scenario': 20, 'negative': 10}
+Type counts for thue_tro: {'direct': 20, 'scenario': 20, 'negative': 10}
+Law IDs verified: all cited laws match legal metadata (15 valid laws).
+Duplicate check: 0 exact duplicates and 0 near-duplicates detected.
+Schema & Chunk verification: 150/150 questions passed all checks.
+SUCCESS: Successfully saved 150 questions to tests/benchmarks/benchmark_150_questions.json
+
+======================================================================
+BENCHMARK DATASET AUDIT REPORT: benchmark_150_questions.json
+======================================================================
+Total Questions: 150
+Validation Status: PASSED
+----------------------------------------------------------------------
+1. Domain Distribution:
+   - giao_duc       :  50 questions
+   - lao_dong       :  50 questions
+   - thue_tro       :  50 questions
+2. Question Type Distribution:
+   - direct         :  60 questions
+   - negative       :  30 questions
+   - scenario       :  60 questions
+   * Negative Question Subtypes:
+     - insufficient_info:  15 questions
+     - out_of_scope :  15 questions
+3. Difficulty Distribution:
+   - easy           :  52 questions
+   - hard           :  10 questions
+   - medium         :  88 questions
+4. Source Status Distribution:
+   - needs_review   : 150 questions
+5. Ground-Truth Answerability & Retrieval Indexing:
+   - Answerable    : 120 questions
+   - Unanswerable  :  30 questions
+   - Referenced Chunks: 79 unique chunks
+----------------------------------------------------------------------
+NO ERRORS FOUND.
+======================================================================
+
+Generation and structural corpus checks complete. Independent legal/current-law review remains pending.
+
+
+python data_pipeline/utils/benchmark_schema_validator.py --strict
+======================================================================
+BENCHMARK DATASET AUDIT REPORT: benchmark_150_questions.json
+======================================================================
+Total Questions: 150
+Validation Status: PASSED
+----------------------------------------------------------------------
+1. Domain Distribution:
+   - giao_duc       :  50 questions
+   - lao_dong       :  50 questions
+   - thue_tro       :  50 questions
+2. Question Type Distribution:
+   - direct         :  60 questions
+   - negative       :  30 questions
+   - scenario       :  60 questions
+   * Negative Question Subtypes:
+     - insufficient_info:  15 questions
+     - out_of_scope :  15 questions
+3. Difficulty Distribution:
+   - easy           :  52 questions
+   - hard           :  10 questions
+   - medium         :  88 questions
+4. Source Status Distribution:
+   - needs_review   : 150 questions
+5. Ground-Truth Answerability & Retrieval Indexing:
+   - Answerable    : 120 questions
+   - Unanswerable  :  30 questions
+   - Referenced Chunks: 79 unique chunks
+----------------------------------------------------------------------
+NO ERRORS FOUND.
+======================================================================
+
+
+python -m pytest tests/test_benchmark_schema.py -v
+============================= test session starts ==============================
+platform darwin -- Python 3.13.9, pytest-8.4.2, pluggy-1.5.0 -- /opt/anaconda3/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/minhkhanhnguyen/Downloads/Legal_Chat
+plugins: anyio-4.10.0, logfire-5.0.0
+collecting ... collected 44 items
+
+tests/test_benchmark_schema.py::TestBenchmarkSchemaValidity::test_schema_valid_draft_2020_12 PASSED [  2%]
+tests/test_benchmark_schema.py::TestBenchmarkSchemaValidity::test_sample_file_valid PASSED [  4%]
+tests/test_benchmark_schema.py::TestBenchmarkSchemaValidity::test_benchmark_150_questions_file_valid PASSED [  6%]
+tests/test_benchmark_schema.py::TestQuestionTypeConstraint::test_valid_question_types PASSED [  9%]
+tests/test_benchmark_schema.py::TestQuestionTypeConstraint::test_reject_pipe_delimited_question_type PASSED [ 11%]
+tests/test_benchmark_schema.py::TestQuestionTypeConstraint::test_reject_arbitrary_question_type PASSED [ 13%]
+tests/test_benchmark_schema.py::TestDomainAndIdConsistency::test_id_regex_pattern PASSED [ 15%]
+tests/test_benchmark_schema.py::TestDomainAndIdConsistency::test_domain_prefix_mismatch_detected PASSED [ 18%]
+tests/test_benchmark_schema.py::TestRelevantChunkIds::test_duplicate_chunk_ids_rejected PASSED [ 20%]
+tests/test_benchmark_schema.py::TestRelevantChunkIds::test_nonexistent_chunk_id_detected_against_corpus PASSED [ 22%]
+tests/test_benchmark_schema.py::TestRelevantChunkIds::test_actual_seed_chunks_all_exist_in_corpus PASSED [ 25%]
+tests/test_benchmark_schema.py::TestEvaluationMetadata::test_required_metadata_fields PASSED [ 27%]
+tests/test_benchmark_schema.py::TestEvaluationMetadata::test_invalid_metadata_enums PASSED [ 29%]
+tests/test_benchmark_schema.py::TestEvaluationMetadata::test_additional_properties_forbidden_in_metadata PASSED [ 31%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_negative_question_must_be_unanswerable PASSED [ 34%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_direct_question_must_be_answerable PASSED [ 36%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_negative_subtypes_out_of_scope PASSED [ 38%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_negative_subtypes_insufficient_info PASSED [ 40%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_direct_question_forbids_negative_type PASSED [ 43%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_multi_chunk_exhaustiveness_for_complex_questions PASSED [ 45%]
+tests/test_benchmark_schema.py::TestDatasetLevelIntegrity::test_duplicate_question_id_rejection PASSED [ 47%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_corpus_and_metadata_are_required PASSED [ 50%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_explicit_empty_corpus_rejects_all_ids PASSED [ 52%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_bad_types_return_schema_errors_without_crashing[id-value0] PASSED [ 54%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_bad_types_return_schema_errors_without_crashing[evaluation_metadata-value1] PASSED [ 56%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_bad_types_return_schema_errors_without_crashing[ground_truth_articles-bad] PASSED [ 59%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_bad_types_return_schema_errors_without_crashing[question-None] PASSED [ 61%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_law-reference_without_chunk] PASSED [ 63%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_clause-missing_provision] PASSED [ 65%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_point-missing_provision] PASSED [ 68%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_quote-quote_not_in_provision] PASSED [ 70%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_existing_chunk-reference_without_chunk] PASSED [ 72%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[missing_one_cited_law-chunk_without_reference] PASSED [ 75%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_point_text_checked_even_when_chunk_point_metadata_empty PASSED [ 77%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_quote_in_wrong_existing_clause_rejected PASSED [ 79%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_scope_negative_citations_cannot_be_presented_as_proof PASSED [ 81%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_current_law_language_cannot_be_excused_by_notes PASSED [ 84%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_review_is_invalidated_by_answer_or_evidence_change PASSED [ 86%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_technical_checks_do_not_grant_verified_status PASSED [ 88%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_full_audit_covers_150_and_reports_unverified_legal_status PASSED [ 90%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_priority_wage_rubric_covers_both_units_and_all_regions PASSED [ 93%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_scholarship_does_not_reuse_award_rule_as_eligibility PASSED [ 95%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_electricity_uses_conjunction_and_separate_snapshots PASSED [ 97%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_source_modules_and_generator_are_reproducible PASSED [100%]
+
+============================== 44 passed in 1.44s ==============================
+
+
+python -m pytest tests/ -v (network permitted)
+============================= test session starts ==============================
+platform darwin -- Python 3.13.9, pytest-8.4.2, pluggy-1.5.0 -- /opt/anaconda3/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/minhkhanhnguyen/Downloads/Legal_Chat
+plugins: anyio-4.10.0, logfire-5.0.0
+collecting ... collected 130 items
+
+tests/test_benchmark_schema.py::TestBenchmarkSchemaValidity::test_schema_valid_draft_2020_12 PASSED [  0%]
+tests/test_benchmark_schema.py::TestBenchmarkSchemaValidity::test_sample_file_valid PASSED [  1%]
+tests/test_benchmark_schema.py::TestBenchmarkSchemaValidity::test_benchmark_150_questions_file_valid PASSED [  2%]
+tests/test_benchmark_schema.py::TestQuestionTypeConstraint::test_valid_question_types PASSED [  3%]
+tests/test_benchmark_schema.py::TestQuestionTypeConstraint::test_reject_pipe_delimited_question_type PASSED [  3%]
+tests/test_benchmark_schema.py::TestQuestionTypeConstraint::test_reject_arbitrary_question_type PASSED [  4%]
+tests/test_benchmark_schema.py::TestDomainAndIdConsistency::test_id_regex_pattern PASSED [  5%]
+tests/test_benchmark_schema.py::TestDomainAndIdConsistency::test_domain_prefix_mismatch_detected PASSED [  6%]
+tests/test_benchmark_schema.py::TestRelevantChunkIds::test_duplicate_chunk_ids_rejected PASSED [  6%]
+tests/test_benchmark_schema.py::TestRelevantChunkIds::test_nonexistent_chunk_id_detected_against_corpus PASSED [  7%]
+tests/test_benchmark_schema.py::TestRelevantChunkIds::test_actual_seed_chunks_all_exist_in_corpus PASSED [  8%]
+tests/test_benchmark_schema.py::TestEvaluationMetadata::test_required_metadata_fields PASSED [  9%]
+tests/test_benchmark_schema.py::TestEvaluationMetadata::test_invalid_metadata_enums PASSED [ 10%]
+tests/test_benchmark_schema.py::TestEvaluationMetadata::test_additional_properties_forbidden_in_metadata PASSED [ 10%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_negative_question_must_be_unanswerable PASSED [ 11%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_direct_question_must_be_answerable PASSED [ 12%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_negative_subtypes_out_of_scope PASSED [ 13%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_negative_subtypes_insufficient_info PASSED [ 13%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_direct_question_forbids_negative_type PASSED [ 14%]
+tests/test_benchmark_schema.py::TestNegativeQuestionSemantics::test_multi_chunk_exhaustiveness_for_complex_questions PASSED [ 15%]
+tests/test_benchmark_schema.py::TestDatasetLevelIntegrity::test_duplicate_question_id_rejection PASSED [ 16%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_corpus_and_metadata_are_required PASSED [ 16%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_explicit_empty_corpus_rejects_all_ids PASSED [ 17%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_bad_types_return_schema_errors_without_crashing[id-value0] PASSED [ 18%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_bad_types_return_schema_errors_without_crashing[evaluation_metadata-value1] PASSED [ 19%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_bad_types_return_schema_errors_without_crashing[ground_truth_articles-bad] PASSED [ 20%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_bad_types_return_schema_errors_without_crashing[question-None] PASSED [ 20%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_law-reference_without_chunk] PASSED [ 21%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_clause-missing_provision] PASSED [ 22%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_point-missing_provision] PASSED [ 23%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_quote-quote_not_in_provision] PASSED [ 23%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[wrong_existing_chunk-reference_without_chunk] PASSED [ 24%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_reject_existing_but_unrelated_evidence[missing_one_cited_law-chunk_without_reference] PASSED [ 25%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_point_text_checked_even_when_chunk_point_metadata_empty PASSED [ 26%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_quote_in_wrong_existing_clause_rejected PASSED [ 26%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_scope_negative_citations_cannot_be_presented_as_proof PASSED [ 27%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_current_law_language_cannot_be_excused_by_notes PASSED [ 28%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_review_is_invalidated_by_answer_or_evidence_change PASSED [ 29%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_technical_checks_do_not_grant_verified_status PASSED [ 30%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_full_audit_covers_150_and_reports_unverified_legal_status PASSED [ 30%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_priority_wage_rubric_covers_both_units_and_all_regions PASSED [ 31%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_scholarship_does_not_reuse_award_rule_as_eligibility PASSED [ 32%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_electricity_uses_conjunction_and_separate_snapshots PASSED [ 33%]
+tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_source_modules_and_generator_are_reproducible PASSED [ 33%]
+tests/test_chunk_token_distribution.py::test_script_and_artifacts_exist PASSED [ 34%]
+tests/test_chunk_token_distribution.py::test_csv_schema_and_column_integrity PASSED [ 35%]
+tests/test_chunk_token_distribution.py::test_criterion_a_context_window_no_overflow PASSED [ 36%]
+tests/test_chunk_token_distribution.py::test_criterion_b_mean_token_length_in_range PASSED [ 36%]
+tests/test_chunk_token_distribution.py::test_criterion_c_fidelity_and_zero_reconciliation_mismatches PASSED [ 37%]
+tests/test_chunk_token_distribution.py::test_histogram_image_validity PASSED [ 38%]
+tests/test_chunk_token_distribution.py::test_markdown_report_content_and_pass_conclusions PASSED [ 39%]
+tests/test_chunk_token_distribution.py::test_statistical_invariants_and_quartiles PASSED [ 40%]
+tests/test_context_header_injection.py::test_standard_full_context_header PASSED [ 40%]
+tests/test_context_header_injection.py::test_header_without_chapter_and_section PASSED [ 41%]
+tests/test_context_header_injection.py::test_header_with_annex PASSED    [ 42%]
+tests/test_context_header_injection.py::test_header_with_part PASSED     [ 43%]
+tests/test_context_header_injection.py::test_header_without_article_title PASSED [ 43%]
+tests/test_context_header_injection.py::test_fail_fast_validation PASSED [ 44%]
+tests/test_context_header_injection.py::test_idempotency_prevents_duplicate_headers PASSED [ 45%]
+tests/test_context_header_injection.py::test_content_verbatim_preservation PASSED [ 46%]
+tests/test_context_header_injection.py::test_extract_context_header PASSED [ 46%]
+tests/test_context_header_injection.py::test_measure_chunk_tokens_after_header_injection PASSED [ 47%]
+tests/test_context_header_injection.py::test_soft_target_vs_model_capacity_constants PASSED [ 48%]
+tests/test_context_header_injection.py::test_safe_boundary_splitting_no_sentence_breaking PASSED [ 49%]
+tests/test_context_header_injection.py::test_format_content_with_intro_preservation PASSED [ 50%]
+tests/test_context_header_injection.py::test_rich_payload_separation_for_qdrant PASSED [ 50%]
+tests/test_context_header_injection.py::test_backend_splitter_compatibility PASSED [ 51%]
+tests/test_coverage_validation.py::test_ground_truth_has_15_documents PASSED [ 52%]
+tests/test_coverage_validation.py::test_ground_truth_schema PASSED       [ 53%]
+tests/test_coverage_validation.py::test_coverage_100_percent PASSED      [ 53%]
+tests/test_coverage_validation.py::test_zero_missing_articles PASSED     [ 54%]
+tests/test_coverage_validation.py::test_zero_duplicate_articles PASSED   [ 55%]
+tests/test_coverage_validation.py::test_zero_unexpected_articles PASSED  [ 56%]
+tests/test_coverage_validation.py::test_all_15_docs_pass PASSED          [ 56%]
+tests/test_coverage_validation.py::test_coverage_report_file_generated PASSED [ 57%]
+tests/test_export_chunks.py::test_legal_chunks_file_exists_and_not_empty PASSED [ 58%]
+tests/test_export_chunks.py::test_every_line_is_valid_json_object PASSED [ 59%]
+tests/test_export_chunks.py::test_required_schema_fields_present PASSED  [ 60%]
+tests/test_export_chunks.py::test_unique_chunk_ids PASSED                [ 60%]
+tests/test_export_chunks.py::test_context_header_consistency PASSED      [ 61%]
+tests/test_export_chunks.py::test_token_counts_validity_and_bounds PASSED [ 62%]
+tests/test_export_chunks.py::test_word_recall_100_percent PASSED         [ 63%]
+tests/test_export_chunks.py::test_status_matches_metadata PASSED         [ 63%]
+tests/test_export_chunks.py::test_hierarchical_levels_distribution PASSED [ 64%]
+tests/test_export_chunks.py::test_sequential_text_reconstruction_integrity PASSED [ 65%]
+tests/test_jsonl_export.py::test_file_exists_and_not_empty PASSED        [ 66%]
+tests/test_jsonl_export.py::test_every_line_is_valid_json_object PASSED  [ 66%]
+tests/test_jsonl_export.py::test_required_schema_fields PASSED           [ 67%]
+tests/test_jsonl_export.py::test_no_nan_or_infinity PASSED               [ 68%]
+tests/test_jsonl_export.py::test_unique_record_ids PASSED                [ 69%]
+tests/test_jsonl_export.py::test_manifest_metadata_inheritance PASSED    [ 70%]
+tests/test_jsonl_export.py::test_status_mapping_exactness PASSED         [ 70%]
+tests/test_jsonl_export.py::test_annex_articles_handling PASSED          [ 71%]
+tests/test_jsonl_export.py::test_clauses_structure_and_points PASSED     [ 72%]
+tests/test_jsonl_export.py::test_full_content_integrity_sample PASSED    [ 73%]
+tests/test_llm_connection.py::test_groq_connection PASSED                [ 73%]
+tests/test_noise_cleaning.py::test_cleaned_files_exist_and_non_empty PASSED [ 74%]
+tests/test_noise_cleaning.py::test_zero_residual_administrative_noise PASSED [ 75%]
+tests/test_noise_cleaning.py::test_statutory_elements_zero_loss PASSED   [ 76%]
+tests/test_noise_cleaning.py::test_enforcement_provisions_preserved PASSED [ 76%]
+tests/test_noise_cleaning.py::test_annex_preserved_when_present PASSED   [ 77%]
+tests/test_noise_cleaning.py::test_normative_content_fidelity_audit PASSED [ 78%]
+tests/test_noise_cleaning.py::test_clean_legal_noise_end_to_end PASSED   [ 79%]
+tests/test_preprocessing_quality.py::test_clean_files_exist_and_non_empty PASSED [ 80%]
+tests/test_preprocessing_quality.py::test_unicode_nfc_normalization PASSED [ 80%]
+tests/test_preprocessing_quality.py::test_no_unwanted_control_characters PASSED [ 81%]
+tests/test_preprocessing_quality.py::test_no_mojibake_encoding_errors PASSED [ 82%]
+tests/test_preprocessing_quality.py::test_statutory_structure_preservation PASSED [ 83%]
+tests/test_statutory_parser.py::TestStatutoryDataStructures::test_node_creation_and_to_dict PASSED [ 83%]
+tests/test_statutory_parser.py::TestStatutoryDataStructures::test_get_all_articles_filtering PASSED [ 84%]
+tests/test_statutory_parser.py::TestStatutoryTreeParserLogic::test_permissive_hierarchy_without_chapters PASSED [ 85%]
+tests/test_statutory_parser.py::TestStatutoryTreeParserLogic::test_full_hierarchy_with_parts_chapters_sections PASSED [ 86%]
+tests/test_statutory_parser.py::TestStatutoryTreeParserLogic::test_contextual_validation_preamble_no_false_clauses PASSED [ 86%]
+tests/test_statutory_parser.py::TestStatutoryTreeParserLogic::test_amending_article_quoting_isolation PASSED [ 87%]
+tests/test_statutory_parser.py::TestFullCorpusParsingIntegration::test_parse_all_15_cleaned_laws PASSED [ 88%]
+tests/test_statutory_parser.py::TestFullCorpusParsingIntegration::test_monotonic_clause_protection PASSED [ 89%]
+tests/test_statutory_parser.py::TestFullCorpusParsingIntegration::test_missing_space_and_alone_clause_numbers PASSED [ 90%]
+tests/test_statutory_tree_integrity.py::test_source_vs_ast_content_fidelity PASSED [ 90%]
+tests/test_statutory_tree_integrity.py::test_article_completeness_and_zero_duplicates PASSED [ 91%]
+tests/test_statutory_tree_integrity.py::test_tree_and_context_path_consistency PASSED [ 92%]
+tests/test_statutory_tree_integrity.py::test_verification_report_generated PASSED [ 93%]
+tests/test_sub_article_splitter.py::test_short_article_kept_as_single_chunk PASSED [ 93%]
+tests/test_sub_article_splitter.py::test_long_article_split_into_clause_groups PASSED [ 94%]
+tests/test_sub_article_splitter.py::test_long_clause_split_into_point_groups_with_intro PASSED [ 95%]
+tests/test_sub_article_splitter.py::test_single_point_exceeding_threshold_triggers_sentence_fallback PASSED [ 96%]
+tests/test_sub_article_splitter.py::test_article_without_clauses_fallback PASSED [ 96%]
+tests/test_sub_article_splitter.py::test_article_preamble_preserved_in_first_chunk PASSED [ 97%]
+tests/test_sub_article_splitter.py::test_annex_article_chunk_id_and_metadata PASSED [ 98%]
+tests/test_sub_article_splitter.py::test_schema_completeness PASSED      [ 99%]
+tests/test_sub_article_splitter.py::test_backend_splitter_compatibility PASSED [100%]
+
+=============================== warnings summary ===============================
+tests/test_llm_connection.py::test_groq_connection
+  /opt/anaconda3/lib/python3.13/site-packages/_pytest/python.py:161: PytestReturnNotNoneWarning: Test functions should return None, but tests/test_llm_connection.py::test_groq_connection returned <class 'bool'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 130 passed, 1 warning in 9.42s ========================

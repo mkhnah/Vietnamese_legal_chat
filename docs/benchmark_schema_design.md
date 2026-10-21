@@ -115,12 +115,15 @@ Trong đo lường Retrieval:
    - *Tiêu chí đánh giá*: Mô hình không được khẳng định tuyệt đối một chiều; phải trích dẫn đúng các điều luật điều kiện, giải thích các kịch bản phân nhánh (Nếu A thì X, nếu B thì Y) và chủ động yêu cầu người dùng làm rõ thêm thông tin.
 
 ### 3.3. Đối chiếu nguồn pháp luật thực tế trong Corpus
-Toàn bộ các câu hỏi chỉ được đánh dấu `"source_status": "verified"` sau khi đã đối soát trực tiếp với 15 văn bản hiện hành trong `data_pipeline/data/03_chunks/legal_chunks.jsonl`:
-- **Tiền lương & Thử việc**: Đối chiếu Bộ luật Lao động 2019 (Điều 26, 90, 102), Nghị định 74/2024/NĐ-CP (lương tối thiểu vùng mới nhất từ 01/07/2024), Nghị định 12/2022/NĐ-CP (Điều 17).
-- **Kỷ luật & Xử lý vi phạm**: Đối chiếu Điều 127 BLLD 2019, Điều 19 Nghị định 12/2022/NĐ-CP.
-- **Tiền điện người thuê trọ**: Đối chiếu Thông tư 25/2018/TT-BCT (sửa đổi Điều 10 Thông tư 16/2014/TT-BCT) và Quyết định 2699/QĐ-BCT (biểu giá 6 bậc).
-- **Chấm dứt hợp đồng thuê & Tiền cọc**: Đối chiếu Luật Nhà ở 2023 (27/2023/QH15) Điều 170, 171, 172 và Bộ luật Dân sự 2015 (91/2015/QH13) Điều 328 (khoản 2: phạt cọc).
-- **Đào tạo đại học & Kỷ luật sinh viên**: Đối chiếu Thông tư 08/2021/TT-BGDĐT (Điều 10, 11) và Thông tư 10/2016/TT-BGDĐT (Phụ lục Điều 9).
+Bản audit ngày 21/10/2026 phân biệt kiểm tra kỹ thuật, hỗ trợ nội dung trong corpus và thẩm định pháp lý độc lập. Các nhãn được định nghĩa như sau:
+
+- `verified`: đã có thẩm định pháp lý độc lập, người thẩm định và bằng chứng lưu trong `tests/benchmarks/legal_review.json`. Script không tự cấp nhãn này.
+- `needs_review`: đã đối chiếu kỹ thuật/corpus nhưng còn cần thẩm định pháp lý; hiện áp dụng cho 150 câu.
+- `unverified`: chưa đối chiếu nội dung.
+
+Corpus là snapshot 15 văn bản, có bản rút gọn và metadata hiệu lực chưa được xác minh độc lập. Việc chunk tồn tại, quote khớp hoặc test pass không xác nhận pháp luật tại thời điểm tình huống hay ngày đánh giá. Các câu điện tách bản gốc Thông tư 25/2018 khỏi bảng giá lịch sử Quyết định 2699 ngày 11/10/2024; không mặc định chúng là bộ quy định đã hợp nhất. Một số câu giáo dục đã được thay/thu hẹp vì bản Thông tư 08 trong corpus thiếu nội dung.
+
+Xem `docs/benchmark_150_legal_audit_report.md` và bảng 150 dòng `docs/benchmark_150_legal_audit.json`. `relevant_chunk_ids` bao phủ các điều khoản được dẫn, chưa phải chứng nhận đầy đủ mọi chunk liên quan theo ngữ nghĩa trên toàn corpus. Với negative, các chunk chỉ hỗ trợ giới hạn/điều kiện cần hỏi thêm.
 
 ---
 

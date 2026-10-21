@@ -18,6 +18,8 @@ import re
 import sys
 from collections import Counter
 from pathlib import Path
+import os
+import tempfile
 
 WORKSPACE_ROOT = Path(__file__).resolve().parent.parent.parent
 if str(WORKSPACE_ROOT) not in sys.path:
@@ -35,6 +37,10 @@ from data_pipeline.utils.benchmark_schema_validator import (
     DEFAULT_SCHEMA_PATH,
     DEFAULT_BENCHMARK_PATH,
     DEFAULT_CHUNKS_PATH,
+)
+from data_pipeline.utils.benchmark_legal_audit import (
+    check_distribution, check_question_sources, check_temporal_language,
+    check_review, load_corpus, corpus_fingerprints,
 )
 
 LAW_METADATA_PATH = WORKSPACE_ROOT / "data_pipeline/data/law_metadata.json"
@@ -81,6 +87,8 @@ def verify_law_ids(questions: list, valid_law_ids: set) -> list:
 
 
 def main():
+    # Make CLI execution independent of the caller's working directory.
+    os.chdir(WORKSPACE_ROOT)
     print("=" * 70)
     print("ASSEMBLING BENCHMARK 150 QUESTIONS DATASET (TASK 5.2)")
     print("=" * 70)
@@ -90,6 +98,22 @@ def main():
     all_questions.extend(LABOR_QUESTIONS)
     all_questions.extend(EDUCATION_QUESTIONS)
     all_questions.extend(HOUSING_QUESTIONS)
+
+    review = json.loads((WORKSPACE_ROOT / "tests/benchmarks/legal_review.json").read_text())
+    corpus_chunks, corpus_articles, corpus_metadata = load_corpus()
+    integrity_errors = check_distribution(all_questions)
+    if review.get("corpus_sha256") != corpus_fingerprints():
+        integrity_errors.append("Corpus or metadata changed; a new content review is required")
+    if set(review["questions"]) != {q["id"] for q in all_questions}:
+        integrity_errors.append("Review must cover exactly the 150 question IDs")
+    for question in all_questions:
+        integrity_errors.extend(f"{question['id']}: {error}" for error in (
+            check_question_sources(question, corpus_chunks, corpus_articles, corpus_metadata)
+            + check_temporal_language(question)
+            + check_review(question, review["questions"].get(question["id"], {}), corpus_chunks)))
+    if integrity_errors:
+        print("Corpus/review checks failed:\n" + "\n".join(integrity_errors), file=sys.stderr)
+        sys.exit(1)
 
     total_q = len(all_questions)
     print(f"Total questions assembled: {total_q}")
@@ -167,10 +191,20 @@ def main():
         sys.exit(1)
     print("Schema & Chunk verification: 150/150 questions passed all checks.")
 
-    # 7. Write to official JSON file
+    # 7. Validate a temporary candidate before atomically replacing the artifact.
     output_path = DEFAULT_BENCHMARK_PATH
-    with open(output_path, "w", encoding="utf-8") as f:
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", suffix=".json",
+                                     dir=output_path.parent, delete=False) as f:
+        candidate = Path(f.name)
         json.dump(all_questions, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    try:
+        candidate_audit = validate_benchmark_dataset(candidate, DEFAULT_SCHEMA_PATH, DEFAULT_CHUNKS_PATH)
+        if not candidate_audit["success"]:
+            raise ValueError(candidate_audit["errors"])
+        candidate.replace(output_path)
+    finally:
+        candidate.unlink(missing_ok=True)
     print(f"SUCCESS: Successfully saved {len(all_questions)} questions to {output_path}")
 
     # 8. Re-validate the written JSON file with dataset auditor
@@ -182,7 +216,7 @@ def main():
         print("Post-write audit failed!", file=sys.stderr)
         sys.exit(1)
 
-    print("\nTASK 5.2 BENCHMARK DATASET GENERATION COMPLETE & FULLY VERIFIED!")
+    print("\nGeneration and structural corpus checks complete. Independent legal/current-law review remains pending.")
 
 
 if __name__ == "__main__":
