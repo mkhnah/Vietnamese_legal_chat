@@ -551,16 +551,56 @@ legal_chatbot_nckh/
   - `tests/benchmarks/data_housing.py` (Module 50 câu Thuê trọ).
 * **Tiêu chí hoàn thành**: Đã sửa và tái sinh 150 câu, giữ phân bố/ID; kiểm tra kỹ thuật và corpus đã thực hiện. Thẩm định pháp lý độc lập và xác minh hiệu lực còn chờ; không kết luận đúng pháp luật 100% từ test. Xem `docs/benchmark_150_legal_audit_report.md`.
 
-### Task 5.3: Viết script sinh tập dữ liệu huấn luyện SFT (`create_sft_dataset.py`)
-* **Nhiệm vụ**: Tự động sinh tập dữ liệu SFT chất lượng cao phục vụ Fine-tuning SLM theo phong cách tư vấn chuẩn luật sư.
-* **Chi tiết kỹ thuật**:
-  - Sinh ~2.500 mẫu Q&A dựa trên các điều luật từ `parsed_legal_articles.jsonl`.
-  - Ép khuôn cấu trúc câu trả lời luôn tuân theo **3 phần**:
-    1. **Kết luận ngắn gọn**: Khẳng định đúng/sai/được phép/không được phép.
-    2. **Căn cứ pháp lý cụ thể**: Trích dẫn chính xác Điều, Khoản, Tên luật.
-    3. **Lời khuyên thực tiễn**: Các bước người dùng cần làm (thu thập bằng chứng, gửi đơn kiến nghị...).
-* **Output**: Script `llm_finetuning_serving/data_processing/create_sft_dataset.py`.
-* **Tiêu chí hoàn thành**: Sinh ra tập dữ liệu đạt chuẩn Instruction - Input - Output.
+### Task 5.3: Viết script sinh tập dữ liệu huấn luyện SFT (`create_sft_dataset.py`) [x] (ĐÃ HOÀN THÀNH)
+* **Nhiệm vụ**: Tự động sinh tập dữ liệu SFT chất lượng cao (2.500 mẫu) phục vụ Fine-tuning SLM theo phong cách tư vấn pháp lý chuẩn luật sư, trích xuất hoàn toàn xác định từ corpus luật đã làm sạch, bảo toàn ngữ cảnh điều luật và không gây ảo giác (zero hallucination).
+* **Chi tiết kỹ thuật & Kiến trúc Pipeline SFT**:
+  - **Cơ chế sinh trích xuất xác định (Extractive Deterministic Templating Engine)**:
+    + Sinh 2.500 mẫu Q&A từ `data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl` kết hợp đối soát mã số văn bản với `data_pipeline/data/law_metadata.json`.
+    + Hoàn toàn chạy bằng Python standard library (zero external API, zero LLM hallucination), có tính tái lập tuyệt đối 100% nhờ cố định `--seed 42`.
+    + Hỗ trợ giao diện CLI đầy đủ: `--strict`, `--dry-run`, `--target-count 2500`, `--seed 42`, `--domain`, `--report`.
+  - **Chuẩn hóa Schema 4 trường cốt lõi**:
+    + `instruction`: Câu hỏi tư vấn pháp lý rõ ràng theo từng mục tiêu học tập.
+    + `input`: Toàn văn nội dung Điều luật gốc (`full_content`) để mô hình rèn luyện khả năng đọc hiểu ngữ cảnh và trích xuất căn cứ.
+    + `output`: Câu trả lời được ép khuôn cấu trúc nghiêm ngặt theo **3 phần chuẩn tư vấn luật sư**:
+      1. `**Kết luận:**` Khẳng định trực diện, ngắn gọn (được phép / không được phép / điều kiện bắt buộc / quyền và nghĩa vụ tương ứng).
+      2. `**Căn cứ pháp lý:**` Trích dẫn chính xác cấp độ Khoản, Điểm, Điều, kèm số hiệu và tên chính thức của văn bản luật.
+      3. `**Lời khuyên thực tiễn:**` Hướng dẫn các bước hành động cụ thể cho người dân/sinh viên/người lao động (thu thập hợp đồng, giữ biên lai, gửi đơn khiếu nại, hoặc tham vấn luật sư chuyên môn).
+    + `metadata`: Lưu trữ đầy đủ `sample_id` (SHA-256), `source_record_id`, `law_id`, `law_number`, `article_number`, `clause_number`, `point_number`, `domain`, `instruction_type`, và `source_status` minh bạch (`corpus_presence: "present"`, `citation_match: "matches_corpus"`, `legal_validity: "not_independently_verified"`).
+  - **Phân loại 6 nhóm Instruction Types chuyên sâu**:
+    + `direct` (738 mẫu): Hỏi đáp trực tiếp nội dung quy định cụ thể của điều luật.
+    + `conditions` (550 mẫu): Các điều kiện tiên quyết, tiêu chuẩn bắt buộc phải đáp ứng.
+    + `rights` (414 mẫu): Quyền hạn hợp pháp của các chủ thể tham gia quan hệ pháp luật.
+    + `responsibilities` (407 mẫu): Trách nhiệm và nghĩa vụ pháp lý phải thực hiện.
+    + `exceptions` (307 mẫu): Các trường hợp loại trừ, miễn trừ hoặc ngoại lệ áp dụng.
+    + `practical_checklist` (84 mẫu): Danh mục các bước kiểm tra thực tế khi thực thi quy định.
+  - **Bộ lọc kiểm soát chất lượng & Khử trùng lặp đa tầng (Multi-tier Quality Audit)**:
+    + Loại bỏ các bản ghi nguồn lỗi cấu trúc cú pháp (`no_separate_article_body`, `amendment_requires_review`, `invalid_clause`, thiếu nội dung, chứa placeholder).
+    + Khử trùng lặp triệt để: Exact token deduplication (loại 10 mẫu) và 5-word shingle Jaccard near-duplicate filter với ngưỡng $\ge 0.85$ (loại 4 mẫu).
+    + Giữ nguyên tiền đề (parent context/preamble) khi bóc tách Khoản có Điểm để bảo toàn ngữ nghĩa và điều kiện loại trừ.
+  - **Thẩm định độc lập (Independent Dataset Validator)**:
+    + Xây dựng script `validate_sft_dataset.py` kiểm định độc lập file `sft_dataset.jsonl`.
+    + Đọc lại toàn bộ JSONL, đối chiếu trích dẫn ngược về corpus nguồn gốc, kiểm tra cấu trúc 3 tiêu đề bắt buộc và độ dài câu trả lời.
+* **Thống kê thực thi & Phân bố Corpus SFT (2.500 mẫu)**:
+  - 1.502 dòng nguồn đọc ➔ 1.213 bản ghi hợp lệ duy nhất ➔ 5.176 đơn vị quy định ➔ 4.786 mẫu hợp lệ ➔ Chọn lọc cân bằng đúng **2.500 mẫu chuẩn**.
+  - **Phân bố theo Lĩnh vực**: `housing` (1.254 mẫu - 50.2%), `labor` (860 mẫu - 34.4%), `education` (386 mẫu - 15.4%).
+  - **Phân bố theo Văn bản** (bao quát 13/15 văn bản cốt lõi):
+    + `91/2015/QH13`: 776 mẫu | `27/2023/QH15`: 477 mẫu | `45/2019/QH14`: 372 mẫu | `145/2020/NĐ-CP`: 271 mẫu | `43/2019/QH14`: 221 mẫu | `12/2022/NĐ-CP`: 215 mẫu | `81/2021/NĐ-CP`: 86 mẫu | `10/2016/TT-BGDĐT`: 72 mẫu | `34/2018/QH14`: 3 mẫu | `97/2023/NĐ-CP`: 3 mẫu | `74/2024/NĐ-CP`: 2 mẫu | `08/2021/TT-BGDĐT`: 1 mẫu | `2699/QĐ-BCT`: 1 mẫu.
+  - Tỷ lệ căn cứ pháp lý xác định đạt: **2.500/2.500 (100%)**.
+  - Đối soát thực nghiệm 21 mẫu đại diện (đủ 18 tổ hợp domain x instruction_type và các ca đặc thù) đạt 100% khớp nguồn gốc.
+* **Output**:
+  - `llm_finetuning_serving/data_processing/create_sft_dataset.py` (Script sinh dữ liệu SFT trích xuất xác định).
+  - `llm_finetuning_serving/data_processing/validate_sft_dataset.py` (Script thẩm định độc lập dataset JSONL).
+  - `llm_finetuning_serving/data_processing/sft_dataset.jsonl` (Tập dữ liệu 2.500 mẫu chuẩn, SHA-256: `a48c07f8b5fc28640323f55d620ef69977bc8eb99950e3edfae17e09a27c5869`).
+  - `llm_finetuning_serving/data_processing/sft_dataset_report.md` (Báo cáo tự sinh chi tiết số liệu, cấu hình & các mã băm SHA-256).
+  - `llm_finetuning_serving/data_processing/sft_dataset_review.md` (Biên bản kiểm tra mẫu thực nghiệm đối chiếu nguồn).
+  - `llm_finetuning_serving/data_processing/README.md` (Tài liệu hướng dẫn kỹ thuật, CLI parameters & schema).
+  - `tests/test_sft_dataset.py` (Bộ test suite 61 unit/integration tests kiểm thử toàn diện pipeline Task 5.3).
+* **Tiêu chí hoàn thành**:
+  - [x] Tiêu chí A: Sinh chính xác 2.500 mẫu Q&A đạt chuẩn cấu trúc `instruction` - `input` - `output` - `metadata`.
+  - [x] Tiêu chí B: 100% (2.500/2.500) mẫu tuân thủ nghiêm ngặt định dạng câu trả lời 3 phần (`**Kết luận:**`, `**Căn cứ pháp lý:**`, `**Lời khuyên thực tiễn:**`).
+  - [x] Tiêu chí C: Khử trùng lặp triệt để (0 trùng exact, 0 near-duplicate $\ge 0.85$); 100% mẫu có căn cứ pháp lý xác định từ corpus.
+  - [x] Tiêu chí D: Module validator độc lập kiểm tra 2.500/2.500 mẫu đạt PASS không lỗi (`success: true`).
+  - [x] Tiêu chí E: 61/61 tests trong `tests/test_sft_dataset.py` đạt PASS (kèm 124/124 tests hồi quy toàn hệ thống).
 
 ### Task 5.4: Kiểm duyệt chất lượng dữ liệu SFT (Data Quality Audit)
 * **Nhiệm vụ**: Lọc bỏ các mẫu dữ liệu kém chất lượng trước khi nạp vào huấn luyện mô hình.
@@ -816,10 +856,10 @@ legal_chatbot_nckh/
 | **Giai đoạn 2** | Thu thập & Thẩm định 15 văn bản pháp luật nguyên bản (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ✅ Đã hoàn thành (4/4) |
 | **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ✅ Đã hoàn thành (5/5) |
 | **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | ✅ Đã hoàn thành (4/4) |
-| **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | 🔄 Đang thực hiện (1/5) |
+| **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | 🔄 Đang thực hiện (3/5) |
 | **Giai đoạn 6** | Xây dựng Hybrid RAG Retrieval Engine (BGE-M3 + BM25 + RRF + BGE-Reranker) | 5 (6.1 - 6.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 7** | Fine-tuning SLM 3B với Unsloth QLoRA 4-bit, Merge weights & Serving API | 5 (7.1 - 7.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 8** | Tích hợp ReAct Agent điều phối, Backend API FastAPI & UI Streamlit | 5 (8.1 - 8.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 9** | Thực nghiệm khoa học, đo Retrieval metrics, đánh giá RAGAS & Ablation Study | 4 (9.1 - 9.4) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 10**| Soạn thảo bản thảo Báo cáo NCKH 6 chương & Đóng gói toàn diện | 3 (10.1 - 10.3)| ⏳ Chờ bắt đầu |
-| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **19/45 (42.2%)** |
+| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **21/45 (46.7%)** |
