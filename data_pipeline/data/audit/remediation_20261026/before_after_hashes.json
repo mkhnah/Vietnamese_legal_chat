@@ -1,0 +1,950 @@
+[
+  {
+    "file": "data_pipeline/requirements.txt",
+    "before_sha256": "497e7bc08aaa858fb1686d0aea0fa82447e832b56c6f8a7e35d990a92413a7f3",
+    "after_sha256": "529541eba3d23c6e8da7ba6724881742614466cf48d9380928662e7392a0332d",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/benchmark_legal_audit.py",
+    "before_sha256": "b28846f3188e8c66bc6dc9c4c2d58eb471c8d11cbaf4e405e34c81836f888198",
+    "after_sha256": "01ffc1f118ba3e44f04fdbca3a4e0843f08777cdfd158ea0d1a690b39a5976a9",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/export_jsonl.py",
+    "before_sha256": "29ecf5f790b8456973109df88f8aa3bcb0272fea9a927e8a524cb8fc0de99ea9",
+    "after_sha256": "95913804153dc32c05909e5fe2847207fabe91abd7a7a5f61da67ce66e260ae0",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/audit_extract_pdfs.py",
+    "before_sha256": "08aab1127f3e358f5793038fe8f6340c5b741945dcb29f1416360a38014bdaf0",
+    "after_sha256": "08aab1127f3e358f5793038fe8f6340c5b741945dcb29f1416360a38014bdaf0",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/utils/clean_and_preprocess.py",
+    "before_sha256": "cf839190b2705f2bf8b1f3fffc17cd3310308480afa2c0f3e04b0f5337619508",
+    "after_sha256": "76eaee3bdb7f4acacdfdc35aab6d526cc4c1e02b98ca56db200bd1fdf114b908",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/upgrade_fulltext_corpus.py",
+    "before_sha256": "9e84dfc03c1996a3e256238e08527c255167f30d168984a78de04b0601052ef9",
+    "after_sha256": "6e973f5fba3403777f8bb59e4c69ed85138d6b06d2f86986e9633a446365b919",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/audit_statutory_trees.py",
+    "before_sha256": "15ca747bcab6e132e7c4f622e017fefd1c47e37b2ea7118dc9bf4d66420792bd",
+    "after_sha256": "0c7e6ae40f1ab77d0cb23d133e1a2dc4477dc029ba53bdc3ac6362d4c162fe05",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/clean_legal_noise.py",
+    "before_sha256": "21a1a61ca392847a78ee777dc4edc31810706d80ee9d3c6b1799842d1d06dfa3",
+    "after_sha256": "c50645b8b23de9f2a22549a5bd3dc2adde540359981b8ec7effd5534469c6471",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/__init__.py",
+    "before_sha256": "25e526fffd60deb01473653f8437bc856e8d72f404929d72db004ef30e65b32d",
+    "after_sha256": "25e526fffd60deb01473653f8437bc856e8d72f404929d72db004ef30e65b32d",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/utils/clean_and_parse_laws.py",
+    "before_sha256": "e15405b16e6e9bc10ff1eb33bf36f63be69fa12d714b9da30d3cf7002c07b8f4",
+    "after_sha256": "a259b3e470ba3186acd68b8f0146831b8417cf05c35c7d536b9782bb87461a02",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/structure_aware_chunker.py",
+    "before_sha256": "67a51878e6e7bd3d87ea270cfa9b534341b0a6065427f6cab5883b16891e2ca2",
+    "after_sha256": "cfe032640f47c8c76a2deca9c4d53c65d461033520f883b4987451fce55878aa",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/audit_official_articles.py",
+    "before_sha256": "908a9649ee9346d02728ad4afa7420425f2c46218ab2e7c6888c03c692264cec",
+    "after_sha256": "908a9649ee9346d02728ad4afa7420425f2c46218ab2e7c6888c03c692264cec",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/utils/export_chunks.py",
+    "before_sha256": "b017261e1a98e83b2927fc946983c6fa2fbedd6ea7446127daba286a94395c08",
+    "after_sha256": "50560f7523320c7696a0a39e0e143fe1d815fe1f877d44dcbe1974da4435b906",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/audit_source_downloads.py",
+    "before_sha256": "0d426ed3f485be6ff6ad90eaa276875db6c3f45893d4fd911c8478f0ec8ad5d2",
+    "after_sha256": "0d426ed3f485be6ff6ad90eaa276875db6c3f45893d4fd911c8478f0ec8ad5d2",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/utils/write_legal_source_audit.py",
+    "before_sha256": "ac8c1ec9d30a2223ec795420e94d8c562a0485c775d0efb12a70ffff3eceaf9d",
+    "after_sha256": "ac8c1ec9d30a2223ec795420e94d8c562a0485c775d0efb12a70ffff3eceaf9d",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/utils/collect_scoped_laws.py",
+    "before_sha256": "bd927125e3ccf467c137f058f63379b2e5706ba927201ce0c5e19b261df3f6ac",
+    "after_sha256": "30962fe778b3fe38db0304db371117d0a3d0482d00b1beec1cece433a0ec8a3d",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/audit_pdf_ocr.swift",
+    "before_sha256": "c8c35274bc2f12adbee2d87b9720e1d37b785257fee24765381a046aba0e535c",
+    "after_sha256": "c8c35274bc2f12adbee2d87b9720e1d37b785257fee24765381a046aba0e535c",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/utils/generate_corpus_manifest.py",
+    "before_sha256": "e51ad1163d83d8c6367c7ea0f6f817c6a45257587b03bca1749fcd2c46c934c4",
+    "after_sha256": "813a14e2117d0d75316c15f997eb1b803f1ea617e7e5eceb5a1b31de11eb6f18",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/utils/validate_coverage.py",
+    "before_sha256": "aebeeb928a0c9f640fed3aec92c512dc8e55a4bb282d985727933c508cea1622",
+    "after_sha256": "aebeeb928a0c9f640fed3aec92c512dc8e55a4bb282d985727933c508cea1622",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/utils/audit_dataset_lineage.py",
+    "before_sha256": "1a6bd26936cb0d663ca14299776fdd8710ffd2bc7509aae782cfe61f29730b80",
+    "after_sha256": "1a6bd26936cb0d663ca14299776fdd8710ffd2bc7509aae782cfe61f29730b80",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/utils/benchmark_schema_validator.py",
+    "before_sha256": "8b1fb148bd6e40c3eb55e26c246f24a1e3cd8a4cc08250ef42df001e6c9bcf61",
+    "after_sha256": "8b1fb148bd6e40c3eb55e26c246f24a1e3cd8a4cc08250ef42df001e6c9bcf61",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/data/law_metadata.json",
+    "before_sha256": "fb455aeb2594beacc9e30facafe9879e2dd3944abc69b999b4ce93d9d8a40481",
+    "after_sha256": "16aa11301977e6a0403e51cd11d3dace04d515c19cac6a4a2dd9de7bc442e875",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/src/__init__.py",
+    "before_sha256": "a1b0078f996b4b30fe306a0b0f4ad9624ace71c80381708c97a77100a43ac240",
+    "after_sha256": "a1b0078f996b4b30fe306a0b0f4ad9624ace71c80381708c97a77100a43ac240",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/src/analyze_chunk_token_distribution.py",
+    "before_sha256": "4c35c240a04077fcafcbfeb76c7fc0a4d70ceba20e0d974ab31aed5f4c75af26",
+    "after_sha256": "be9a3d596fe717605c103899ecaed856ff607e458cb254fd232edee91b1e52b4",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/manifest.csv",
+    "before_sha256": "50163f5e894fd85d6477e67648447f80671aa19ff3dea863e5d1a28429f1dd86",
+    "after_sha256": "7afcfbd6485eda6a7fb93a74b516ca310f17578953d530f4b1c0cc2c866ac87a",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/03_chunks/legal_chunks.jsonl",
+    "before_sha256": "2de25d2d6434460ca9c498b4bc58e2e27588c4e7b8fa2076447abaf21adeed8b",
+    "after_sha256": "20fc818b1515e7eec5c421304dca1180864371a159a134e5f620f3c2bad4a811",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/03_chunks/.gitkeep",
+    "before_sha256": "255179e25aa016c6c1e524e700fb0aae72814474ad770fd5a481b70112d49a3c",
+    "after_sha256": "255179e25aa016c6c1e524e700fb0aae72814474ad770fd5a481b70112d49a3c",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/.gitkeep",
+    "before_sha256": "195ddaf7cfe235a06368521564fe9166f6b8bd07746391fa699b9fee5271080c",
+    "after_sha256": "195ddaf7cfe235a06368521564fe9166f6b8bd07746391fa699b9fee5271080c",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+    "before_sha256": "aa295500c0e33266e33abd2df35635c0c5ceb13a7da0b112d08cc00fa9fe2379",
+    "after_sha256": "702aecf73b384192ae006e0cd7e0038b4b5a8509a984b010b85fd59b2f574c52",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/validation/expected_articles.json",
+    "before_sha256": "cf41aa3401303c50a4af74ebf26a3401ac1fb7f0851278b08c907f189fe054fe",
+    "after_sha256": "a75653a89abe8685b4613c3c489a00ef40b9a5f34ac18303647bfe3473c750c7",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt",
+    "before_sha256": "4a67b827f9ad045bb1c97ea225cf05922f7030852a836fcc0cfc6e3a7e0f9729",
+    "after_sha256": "9f02f872492c3aefbdf4f90ea5ab5a46809fccda0838ce45a28f67d10eefcbde",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt",
+    "before_sha256": "50f9c50518d4afdfa80ec7011060e26eb363a6e89955aeda6c8a651fd2997f71",
+    "after_sha256": "3b3a846304523a4f52b4a755f02651ff4c32492eaf3da47c5902b5b286c4b5e5",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/education/43_2019_QH14_Luat_Giao_Duc.txt",
+    "before_sha256": "ed3fa5a2a9275aa80c177975ef861dac93ffec1cab0be8e6cb906ee30436ecbb",
+    "after_sha256": "875d1288b3cf5c7a785ce5ed77a2c12770d26564b68869f1c0888bed9beae7a3",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt",
+    "before_sha256": "6dee537eeacc535efeab0778702e60d79a669d5f62486e81fb9d7b2612542989",
+    "after_sha256": "40565f36e10b11b2123b256f1da05e84182217789d14202f64d3c0807e0db88f",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/education/81_2021_ND_CP_Hoc_Phi.txt",
+    "before_sha256": "ea796f430920e9730f5b1667034aecbabd3291cde7de0c517e478aa3e32bc134",
+    "after_sha256": "cdd1dfbe2762c876fb67dc2f49f9863d7aeea797cb7b448ea9126fb3ad4fdd8a",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+    "before_sha256": "e643086060f81c4e319e1840ca8787cb3e0204b151a7e58585f6b0b532ff4e45",
+    "after_sha256": "481dc1ac4ef96f571a91917027c88322a7df69ae325b50bec36fdc03ba48310b",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt",
+    "before_sha256": "987ddb9b24d5858b0a84112b7d1f82a283ca38e750f999001f6ee43255d1dd79",
+    "after_sha256": "15f0103f83234ed6180ae9deb408dd830f4c4844addb7793770882f8260cacb8",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt",
+    "before_sha256": "50552e4ee69cde0d21126dca23590e25c9cd6eef4659533e8d3b1ddc3bef9629",
+    "after_sha256": "2c3842e966fdbbd5734ad278093c46d8391f7354fd8952e738fd0e8ae1c8ec51",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+    "before_sha256": "fe2de8a83cba21d9036caa558aab84833829267d8c46e21245a203ae66cd3590",
+    "after_sha256": "fb2153c82a3782372ac2bd5ffbd07d16ac23849b5fd7916f89f5737b97491ab6",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/housing/27_2023_QH15_Luat_Nha_O.txt",
+    "before_sha256": "24c4aa287ee4662bbff4c55f1c6f84937d1b0d4ef272c678fcb92c6fd6968eaa",
+    "after_sha256": "53037da3e1eeddbbe4b27af3542335c1caac0c552d3e6104e5920ad0f0670516",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+    "before_sha256": "793f118a28ab006193d52fb71d5ed01b626a1b098272eb488cd8cb535db6701b",
+    "after_sha256": "3573ad9001e97da3021516c661302b1585990f4e181cf5c4f0335b695a636748",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt",
+    "before_sha256": "b7899fd79afbfdb700fdee2513c7ad2bad6b1240430cbb1a3e733e4c1227beed",
+    "after_sha256": "ec15c9bae2bc889844f9a5c232775bccec809f6ac1fd3119ae58bbc55f1f9148",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt",
+    "before_sha256": "3b07d676972bf46296275bdd4a0d87a4798d867a00f3d9a071899abbab428c1c",
+    "after_sha256": "a17f481cfcba641468be30273145f593f37f1adb9ebcbffc5fde74401eb9baee",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt",
+    "before_sha256": "42e9d904bdc23c3b9e5023216239c221bc4d0509aca84e608cec81da97563519",
+    "after_sha256": "c521e2a1ef0131eac93f300146254bd7fa793e90676fd1ee27d0880c349a9510",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_clean/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt",
+    "before_sha256": "dccfe23b6f16b20771c2699bb0fb021520e07e8cbf1563df0e9133ecad01c47b",
+    "after_sha256": "86de649a4f79b81469c37461863ba965fb3109dc659a7583633c4c2d3bf2b69b",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt",
+    "before_sha256": "68b6181d220f2001439b996c07a2ee4007eeeea3aadac8573b64dae873006a5c",
+    "after_sha256": "361856c99a474909eceff0ebe348d68d2cba88eb17402608b50b831456a0a7d8",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt",
+    "before_sha256": "f617ceb72f6d696cca07f4d122ace457ba10edbbcb66ea9d3ca5d317f5bcaf30",
+    "after_sha256": "cb45d379928930ae80c09d480095ee6de8acba6a6100dacc9a835e515cb7a095",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/education/43_2019_QH14_Luat_Giao_Duc.txt",
+    "before_sha256": "8a160ad44a08097f426d717093c012121a463069dd11b45d35079ccdfa7195c1",
+    "after_sha256": "70ff4242dbe6c5bc4acacaa8b447e4d844760ff704f5304d815bf0b328eec7da",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt",
+    "before_sha256": "638b70026809b1c11480b2ed1ccce8dafb382cfe1746337a33b982382bbc6698",
+    "after_sha256": "54f81b13ffb7bbe5583b1610b8dbdc96608ceb38e6fc5425fd72984ff3f457d8",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/education/81_2021_ND_CP_Hoc_Phi.txt",
+    "before_sha256": "94e8936fc2b6169e741f5f7e3d7d768d28565565c057b7cb8dcfc36d3731985d",
+    "after_sha256": "e06dbce1c8a4e9f35fe606e0544b2648463443ec27dc52fb0efbe25d9f529c45",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+    "before_sha256": "9c63f56088661e9d04aa374cef30c9075a9c024546814f83a4451ed62b4106d1",
+    "after_sha256": "5a59ff9f7c40c6b45dfb051c4bc8cafeb8e77744c8a96b88fa8fbc64910cd1ee",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt",
+    "before_sha256": "a35703c1b016f8f7a3b45b81d3343d2016a4bafa44a54a32797fb339065eddf2",
+    "after_sha256": "6751390faa99404f3e4c6234443183c9d5010c5df4b22046930ad3377d3bc5b0",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt",
+    "before_sha256": "39a7e7eda3481494bb0fa28582abb229be36befcb4d458faa16c1e6d91b2da33",
+    "after_sha256": "a9d89421eb5f5cf90845211af6838836ff97c1e187f890727ca7ffc8df7ca574",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+    "before_sha256": "0e9c8ea26c21644ecef5669a0aa93338d94e0017ab5a0ea63cdad6c3f206af0d",
+    "after_sha256": "ed5906bbeedcf3713967945d7a02996d5ddd32adaeee18b056447e244a8c760c",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/housing/27_2023_QH15_Luat_Nha_O.txt",
+    "before_sha256": "02268b19b3578d8415e5f2cf0b99c3b05ba9f5f39ec05a8652b813820eb5a942",
+    "after_sha256": "ac37ff85e0fa58a9dc8dbf9c66cde31895cd249418bbe79fec123417abc4f618",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+    "before_sha256": "de6e62a0e510d0c4090776ab1bf8ab0e1fc1deecc0112452c6db4e888d501ae7",
+    "after_sha256": "5328859962d8cf2809d618c265b946d1fd664aaaf6eaf13f8546d90c2b458aba",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt",
+    "before_sha256": "abac8389f1e17256402c843149d64d7e7119dacc4949cdd2f5d9771330c68567",
+    "after_sha256": "2907f88d61691c4496404879449b39212e97adb384c02dff52f0b26fa5ea7c42",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt",
+    "before_sha256": "8334e7fe28174909be5471d12e2ebe7e6e96632edf9b0e44079796a94e5d580a",
+    "after_sha256": "c9225b79dce3eab3ab1a4f103b1702f1af2b08b716544f51afca777228cb8b79",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt",
+    "before_sha256": "94603680a6940251bf20f71c2ad07737b00975172220a297f37543ee5ea5e1fb",
+    "after_sha256": "49b9b239710d260e0781b37b64ff8bdb3b74c1a13db2584f6ceb4a8be646c857",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt",
+    "before_sha256": "f909700cb4593797a9eb6c303da9c70574369d0e0be556a00cd153336643b4c2",
+    "after_sha256": "8314968edb11fe3a4c479c032401fbf32f4ce44750ba7c9d9c13c7f75b2586ea",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.json",
+    "before_sha256": "af454ab3c239f3c1f416906a872b7e1d2d2c4a1bb51b9ae139643a2692393b47",
+    "after_sha256": "760984a031d44b7ba1f42a8f7118582fc4b455e43ef97c95b017e1c2bebeec3f",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/education/43_2019_QH14_Luat_Giao_Duc.json",
+    "before_sha256": "bf807ce11a1061ca6b61cae33ccea9f6d32da28bbcd7f81c6e33bf602da4c782",
+    "after_sha256": "78e2bb88873525e3e2058e46517eda65b69727ae9eb30234c6504229cd2d900a",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.json",
+    "before_sha256": "84b8df416c8e38e354ec5b381315f65ae9c1d23b6dbc605613a7773bf0f93ebb",
+    "after_sha256": "f6f2d6645f61aca4786d6c1427abec9ce6412e618ad8b49a21fba4bc6c73b4f8",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.json",
+    "before_sha256": "3ae0abfe487690243d07a8c7d46ea265c9043854c64d54819b00af292e46428d",
+    "after_sha256": "9b82acf4a72f1daf1d9f91d57cf9f2fccec66308bdb9233f4646f0f6b7501591",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/education/81_2021_ND_CP_Hoc_Phi.json",
+    "before_sha256": "1ebc4f1fe40786c74f6a4bea900b7936c6750d5934d62309eba53efda947a45e",
+    "after_sha256": "fb229ebb6013236413111fcffdfdca94dd05eb6e5221bc9edfd6308adf6c2f16",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/education/10_2016_TT_BGDDT_Quy_Che_HSSV.json",
+    "before_sha256": "cf5b0226bade8a72fa53eeb37176aa33f29304bae325b02379904128e865a3fc",
+    "after_sha256": "78d91fe88f3cec79e16be11776f22c001606c21daed5436ed923301fdd77c118",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.json",
+    "before_sha256": "dd12c6b80cdf07307788e96c9930886538f4b644a0e3e1cc693c07e99228e38c",
+    "after_sha256": "8a2b631106ead287269b09b93c04f7c4f1364f024e56facd5b95b36abb7fbff2",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/housing/27_2023_QH15_Luat_Nha_O.json",
+    "before_sha256": "e8afbfa0e58708aed88b51ab47f17797c9ba840be080ea0cbb143cd1e0bf3caa",
+    "after_sha256": "7ecb7169aeca915db2f6be873ef3a02753fa975cdabc610e290d7aa00da75a1f",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.json",
+    "before_sha256": "d52b933935ed75bc3a617d232dc2750b89d8e00734da80cb41134b6b4724934a",
+    "after_sha256": "c67c66f5da055950b74214a38521cf7886da97427aa160b9c916f987add959a0",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.json",
+    "before_sha256": "044c0287f6f91458c764e9476dbe6f8e33a3c89dac99a02e336d936fb4b7fd30",
+    "after_sha256": "86612dd471031878d83e7619e2347a4aae6ac8e6be229e062f37b20707d19456",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.json",
+    "before_sha256": "93bee265e12ed14f3154724f5e749deaa2941b95163827a460474a12cdee3856",
+    "after_sha256": "4377af45be32448fe8a8fbdb1544b6d74e154849d58f0b7c8f4c583636a4cd46",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.json",
+    "before_sha256": "d9a804005ac58e502b1ec46063cf334bdaca4e153595db1e4f9a577a80d66ce9",
+    "after_sha256": "b8ac78dd3028dfe0a1497aa79e1eb45eefa4c1ef322acf5fb4fd6a7738081a4a",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/labor/45_2019_QH14_Bo_Luat_Lao_Dong.json",
+    "before_sha256": "1311681260560c9806e28e1269af01e773d9a6192c7132bd437f3d4a9b0c1689",
+    "after_sha256": "506d4d65c0499f2c5350a5f199d1f2b22f5a3905a983b57c57d1bd74f2a318ef",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/labor/74_2024_ND_CP_Luong_Toi_Thieu.json",
+    "before_sha256": "9493cb1aa135352de9aeb5bac3e21e796c6b712b7a11816e51935b598aaf3183",
+    "after_sha256": "b6d2cf7fb7cf12739197e413ee0e599c26d70c08955548a549161c4dc796915e",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/02_cleaned/parsed_trees/labor/145_2020_ND_CP_Huong_Dan_BLLD.json",
+    "before_sha256": "8313152cf2673909ee20e187de92781afa6db9d04c9d405be47463f53957fcdc",
+    "after_sha256": "98a19220d2c8e3ca1b48ada555869b58b26d59fc5dc1d4ee4bb9e8653f97c94c",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt",
+    "before_sha256": "a04df5eeafba193c700e0e87eb0b9c2bead57a6804a5deb239a3be1ec81df619",
+    "after_sha256": "fa561b4552b5b23b9000ad3be8ba6d49594e58904f0a8941be40f1bde84a55cf",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt",
+    "before_sha256": "b8e6e97f0fa69a01aa453dc67aa253d2faf59c0577d566fc068ada3ab9388eb1",
+    "after_sha256": "21096726cf85a70e36d68eef77b4e16f6f3a0e7497a73b16eeec84ab8d5f9bbf",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/education/43_2019_QH14_Luat_Giao_Duc.txt",
+    "before_sha256": "ed21997ec90f04c4274aa2af9b02a669a39b5b3c36f6c0dd4df74eb342472be1",
+    "after_sha256": "e7710f26d80610a228393b1acef5b9f338e0d91aebf452db7afd06af7448b142",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt",
+    "before_sha256": "e19d472bfe4e203bb61a36248833279cbf0992883dbe2ed15b1b6a5ef0f9ad56",
+    "after_sha256": "f516d7d0760139d2c439d37b247b3cd81b72353208e4126beefdb4ff1a24edb6",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/education/81_2021_ND_CP_Hoc_Phi.txt",
+    "before_sha256": "7ea786b1acaae1539a6899fd4193670a92b51954aff082866e6285f11de8342a",
+    "after_sha256": "3615778e391ea6197e43cb96ab6c44b06ac29f160b8562de416ec6b362f35596",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+    "before_sha256": "1626388698642c2602b4d5dfa5a9b752b07fc56742722dae32554d8dbc1c9b5a",
+    "after_sha256": "35d198bfe6c73d200e027086de970f5f35b12becac68cd7e6620c4e5cbc0e70e",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt",
+    "before_sha256": "bd8bb46b9a1ad3038e391636d96b0b0c67478c0f4c153fdd08a6259d53ad54ee",
+    "after_sha256": "a5d12f0539d3b129f6e998baccf0fa61850d209cf54591c4a0ef6434d4fa0745",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt",
+    "before_sha256": "138a849de23fd588ea2081de676620dd365a51c40c8e213184bbcd9d7e861188",
+    "after_sha256": "4e57b9e327239195858786d1897d4cf9e9a0e633ee8583074cea014712837312",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+    "before_sha256": "c22116e1936aee5d43f1a784bcb01fdb08fad0a762db87c83ac107e912ec8065",
+    "after_sha256": "122555a3ef6f90421e773e483ed5a4b09884ed25a28b2001599ae331004b078f",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/housing/27_2023_QH15_Luat_Nha_O.txt",
+    "before_sha256": "bd5d985b89bd18a4dd11cd3bc0be43a2ccc51ce0c0f23f802b37aeedc6e10d4e",
+    "after_sha256": "b5ed38b76d0a4db7c779b1507738349f281fe5d56ae8c30026a8a2116754120f",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/giao_duc/.gitkeep",
+    "before_sha256": "256019e97a0abf2e3d2426b993eda701bae78ba6aa5176c032faf18e220d932c",
+    "after_sha256": "256019e97a0abf2e3d2426b993eda701bae78ba6aa5176c032faf18e220d932c",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/data/01_raw/lao_dong/.gitkeep",
+    "before_sha256": "c5ef378b76ec38c20722a7ecc0d3fe9a5e7019931b841177dcb27cf02dc72c23",
+    "after_sha256": "c5ef378b76ec38c20722a7ecc0d3fe9a5e7019931b841177dcb27cf02dc72c23",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/data/01_raw/thue_tro/.gitkeep",
+    "before_sha256": "add720eaccc0a73fc8335dd3dde919110cbd99ded83a417578d6b86c0845c512",
+    "after_sha256": "add720eaccc0a73fc8335dd3dde919110cbd99ded83a417578d6b86c0845c512",
+    "changed": false
+  },
+  {
+    "file": "data_pipeline/data/01_raw/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+    "before_sha256": "2cbb0704cf9616f843dd62cf67a119e9933b7fad17a86ae42c3805293d4d533b",
+    "after_sha256": "e409e802aefde05cb64177b322ccc8aff058c23fb3837c3c1d90f519183f261b",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt",
+    "before_sha256": "f20a7e9d0887a615e3ea10c3bb3c2d6d002ad3c084075bb8625cd263220a8b3f",
+    "after_sha256": "739ab87b323363a39eecca95c79fbcdddaa1637dfafb8ac9ff716b25d5eee259",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt",
+    "before_sha256": "dc073695dff2a82768a5c61b87abff49106b97b5d3d9a6f366b19bc076cd0faa",
+    "after_sha256": "e8a1bddee4853e482d40d55c5e5226d97468f3d934f7c82813aad95257cd9a95",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt",
+    "before_sha256": "aed5a51c870c4b243b043fc48657ced066ed403ed8c0b1074f7a1cf92219bc35",
+    "after_sha256": "c521e2a1ef0131eac93f300146254bd7fa793e90676fd1ee27d0880c349a9510",
+    "changed": true
+  },
+  {
+    "file": "data_pipeline/data/01_raw/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt",
+    "before_sha256": "ccac300e81d0fb0ef30ea52768c6f6068f839bfd7be1ac282dd8c23f15d3d004",
+    "after_sha256": "7ae3a2acd48d314e6869bd084aff626d202d5be37db1ccebeeeb1fa586d2a063",
+    "changed": true
+  },
+  {
+    "file": "docs/chunk_token_statistics.csv",
+    "before_sha256": "d87414371e847f2c9fed021438b218b13f7a297c27b693dd643f6e5e88778587",
+    "after_sha256": "04958f00a41e1158c8c3f350592b08a3be96b3a33b48907b08342a2de80a5bb0",
+    "changed": true
+  },
+  {
+    "file": "docs/chunk_export_report.md",
+    "before_sha256": "18dfe0020e32f7bf42b2f574803e9904486b690ee28e81188a90613d604e2a0a",
+    "after_sha256": "b144c1ca10cb749e6c4c7e9e311a1efd3d0470ab5edaddeb20dd8c33d19a52c5",
+    "changed": true
+  },
+  {
+    "file": "docs/corpus_manifest_report.md",
+    "before_sha256": "225e83061fd9ada6936b9f92ee33ca0311c4051f18dcf657a097468df6a956f9",
+    "after_sha256": "63bdd829f634f1b1bb946aeaec937e3cb6d70da42fd8293ef3cbdb8e78964e16",
+    "changed": true
+  },
+  {
+    "file": "docs/legal_dataset_source_audit.md",
+    "before_sha256": "3a7cd31f9aac5a245edee6c353a5b9335e6348c7d6da77ab7d7014c25072015e",
+    "after_sha256": "3a7cd31f9aac5a245edee6c353a5b9335e6348c7d6da77ab7d7014c25072015e",
+    "changed": false
+  },
+  {
+    "file": "docs/coverage_report.md",
+    "before_sha256": "d58588dee95578a86d37fa49abbad0bdd89a680c9418544ab63f736e33bc2968",
+    "after_sha256": "71e5a23f9c4c6e8acdafe3c90b3a809c85f426b4683e0b3be74663233b16740d",
+    "changed": true
+  },
+  {
+    "file": "docs/chunking_validation_report.md",
+    "before_sha256": "df0bce3eb9791309d6a8182a3d4bf65a404c97648dae9de4d4ba11245c004289",
+    "after_sha256": "b67a5724d33b53ceb1745caf1f8126594777b73921b309e14ad319e0412bbe45",
+    "changed": true
+  },
+  {
+    "file": "docs/test_run_task4_4.log",
+    "before_sha256": "029729657a5701f90fcb06c2d8abf9818e093c11edba8b13351f0c04f42e7482",
+    "after_sha256": "0f3929e29b08c2a7b7f142a2f93d3ebc31d2ac4978d88e4b5bcba7edd0f0a353",
+    "changed": true
+  },
+  {
+    "file": "docs/jsonl_export_audit_report.md",
+    "before_sha256": "7e859f200eb0948650922824709b87475b83972cdac3950c474048e217ff45fa",
+    "after_sha256": "117a3de20ab112e7a488047660e21077f638a59ace2f2524bdf8196a574ef26c",
+    "changed": true
+  },
+  {
+    "file": "docs/preprocessing_quality_report.md",
+    "before_sha256": "735756e5d1240f148d966fcc5c2ef2e32fe44fae24c7f9c67ceffb7d7bee26a5",
+    "after_sha256": "c6dd1628591748c01e8ba972e818bcc49e5320a18d13e46876798528faf34c8a",
+    "changed": true
+  },
+  {
+    "file": "docs/benchmark_schema_design.md",
+    "before_sha256": "75f79188430a57b1ea53745069092767f0a8d23858580648bca0336c03ea209a",
+    "after_sha256": "47383218127586a7b4b4a8fd335138998d8c2783e9219cda8804aa0b0b584e7a",
+    "changed": true
+  },
+  {
+    "file": "docs/chunk_token_distribution_report.md",
+    "before_sha256": "555b5450f243ecfa70f866f725b7579fbdefa651b3f400f46150993bd0da7ae1",
+    "after_sha256": "4517c28ac05f1fce28cd22234ee1c12cef7bc71b64774320d370eedc49dab24f",
+    "changed": true
+  },
+  {
+    "file": "docs/statutory_tree_verification_report.md",
+    "before_sha256": "1065b64bfa646a29ec4622083aa0ad7a9e34162560d42efcaa65b9d8e9502d0e",
+    "after_sha256": "47f012bcc81c9589f276bcfcadf841fa41b636269cc3c758031616d9d7d416f9",
+    "changed": true
+  },
+  {
+    "file": "docs/benchmark_150_legal_audit_report.md",
+    "before_sha256": "ae86831f778a73c3118c9ea5857c599290485483cf04f1faf791099c31a61196",
+    "after_sha256": "49cc96d87ab05289643815214ee09c60a426a3e9e8c474a45acac6847d451c86",
+    "changed": true
+  },
+  {
+    "file": "docs/statutory_parsing_audit_report.md",
+    "before_sha256": "4c8bf078234d1def83a2b15ef139208032450be777edb24b3bff1d64f809bc36",
+    "after_sha256": "20d2affd74d42f6bc2dc18e861e2549a15d953c727c445a50da199cffc48eb8d",
+    "changed": true
+  },
+  {
+    "file": "docs/benchmark_150_validation.log",
+    "before_sha256": "2ab49934c147d1f582427ab0f08a3238c8f515ad22b1486c40304227db200c4b",
+    "after_sha256": "cbc6a23a64282e8bf4252f0d2ff04d9a53086fe14b2cec15898d8ec263ea26ac",
+    "changed": true
+  },
+  {
+    "file": "docs/law_metadata_catalog.md",
+    "before_sha256": "618adadd954c26df55e6240b391e1a4403aa6c852ef3b7f1b09ae72d7e0c154a",
+    "after_sha256": "767493b46598a1621ff534e0af100c2e8ca77db892e88778ead685b96cd9d97c",
+    "changed": true
+  },
+  {
+    "file": "docs/benchmark_150_legal_audit.json",
+    "before_sha256": "4d5967d523dd29b4a2aec7df1807836b9be53846bb5e9e79b19ec7f45a2ba46c",
+    "after_sha256": "a91e21c2f785002276d86ce1a7567987c32ec5c0a5be2ec5a659fa8e262a5b32",
+    "changed": true
+  },
+  {
+    "file": "docs/noise_cleaning_audit_report.md",
+    "before_sha256": "99032f184cf6d8b8fe05b9a7a5440729b9688bd3b3fe71a84c901ed9fe8d9fe4",
+    "after_sha256": "98b5c68fd9f21044a83b88ce83f31b7db2a66b63b3e2965b86b8b4d2b6fa814b",
+    "changed": true
+  },
+  {
+    "file": "docs/images/chunk_token_histogram.png",
+    "before_sha256": "17156c2ea4e04514bf89c09a5e9500a2b2f90e7531eca7b48acccbd82da3f101",
+    "after_sha256": "e499189bf2868e6ba31da1f05bd9062ee524545af09c379fdf169bda55433192",
+    "changed": true
+  },
+  {
+    "file": "docs/figures/.gitkeep",
+    "before_sha256": "aa24f0ccb6065d9a638430ab6ac213058a650aa1647f4be04b243005f42c4c7d",
+    "after_sha256": "aa24f0ccb6065d9a638430ab6ac213058a650aa1647f4be04b243005f42c4c7d",
+    "changed": false
+  },
+  {
+    "file": "tests/test_coverage_validation.py",
+    "before_sha256": "74435877e909f76aac6ce3e360ef0c57fadd2eeddf0a8f22106157b102bc2e7e",
+    "after_sha256": "9f5468b2b2b637fecfcdbd7046f1d3347372b77b688f1495f26ec3fc94010694",
+    "changed": true
+  },
+  {
+    "file": "tests/.DS_Store",
+    "before_sha256": "9b6e817fd1ed8d847e6c7d58519852b95b4ab17dc07fb25f62fa880a0b29b24a",
+    "after_sha256": "9b6e817fd1ed8d847e6c7d58519852b95b4ab17dc07fb25f62fa880a0b29b24a",
+    "changed": false
+  },
+  {
+    "file": "tests/test_llm_connection.py",
+    "before_sha256": "385482cd9c8ff4fdd3d912029c747b9ba05745dbe074e2358483bde84830aa73",
+    "after_sha256": "385482cd9c8ff4fdd3d912029c747b9ba05745dbe074e2358483bde84830aa73",
+    "changed": false
+  },
+  {
+    "file": "tests/requirements.txt",
+    "before_sha256": "ef5f0c507b9c2ecc58dd2c5ab474bd6de4f1a6a8ed54e527eeced8d3399bc055",
+    "after_sha256": "ef5f0c507b9c2ecc58dd2c5ab474bd6de4f1a6a8ed54e527eeced8d3399bc055",
+    "changed": false
+  },
+  {
+    "file": "tests/test_sub_article_splitter.py",
+    "before_sha256": "fe3634d817cef69490dbbaa1807b36d7d0f883870e12f926220683c6600dac17",
+    "after_sha256": "fe3634d817cef69490dbbaa1807b36d7d0f883870e12f926220683c6600dac17",
+    "changed": false
+  },
+  {
+    "file": "tests/test_context_header_injection.py",
+    "before_sha256": "a79c7d64c20928a174fceb5879685bffb7b8b6d524ee2d6225035bdb5e000d9d",
+    "after_sha256": "a79c7d64c20928a174fceb5879685bffb7b8b6d524ee2d6225035bdb5e000d9d",
+    "changed": false
+  },
+  {
+    "file": "tests/test_law_metadata.py",
+    "before_sha256": "12efba37e47040d3b7b28c48edef26b44d771a5559a8509e0051fc264ce89b8c",
+    "after_sha256": "c12c73978d474bbb9ad4db80689af079ca898e65fc8ae2b783851aac36c072d6",
+    "changed": true
+  },
+  {
+    "file": "tests/test_jsonl_export.py",
+    "before_sha256": "211f7c25fc8e25602376200faa4cc34eeb878d35c478e1613bdffbc1993fe7ff",
+    "after_sha256": "9c8cd18441207dc5cbdd1e93d0afdfa00ad8a2263466bb574e690c82c5df29cc",
+    "changed": true
+  },
+  {
+    "file": "tests/test_sft_dataset.py",
+    "before_sha256": "b28d46f7d2b60bd2d3ae6c4bc389e0b7184faa0d6fd1da07482a44c6eb76a385",
+    "after_sha256": "b28d46f7d2b60bd2d3ae6c4bc389e0b7184faa0d6fd1da07482a44c6eb76a385",
+    "changed": false
+  },
+  {
+    "file": "tests/test_statutory_tree_integrity.py",
+    "before_sha256": "fa59ddf54cb569b0680d9261801cb429dfef6b5caaea999426f3598292a70ac7",
+    "after_sha256": "fa59ddf54cb569b0680d9261801cb429dfef6b5caaea999426f3598292a70ac7",
+    "changed": false
+  },
+  {
+    "file": "tests/__init__.py",
+    "before_sha256": "5a4ef7228eb6275e41b652d5233c660120d669a26440b7af4b804b2b92c30108",
+    "after_sha256": "5a4ef7228eb6275e41b652d5233c660120d669a26440b7af4b804b2b92c30108",
+    "changed": false
+  },
+  {
+    "file": "tests/test_statutory_anatomy.py",
+    "before_sha256": "244dc300ac72ed166bb4ba31bec4dbc3b43561cc6ce6c0e61d44f911c3485d50",
+    "after_sha256": "244dc300ac72ed166bb4ba31bec4dbc3b43561cc6ce6c0e61d44f911c3485d50",
+    "changed": false
+  },
+  {
+    "file": "tests/test_preprocessing_quality.py",
+    "before_sha256": "61d3ad4ba413466aa9f2002dd9ec6366c1a87f6bd3133b02bd47cc74284e85e6",
+    "after_sha256": "61d3ad4ba413466aa9f2002dd9ec6366c1a87f6bd3133b02bd47cc74284e85e6",
+    "changed": false
+  },
+  {
+    "file": "tests/test_chunk_token_distribution.py",
+    "before_sha256": "554f6666abf2ee7ebb8761783a6285be85bc78969d15f12604a3973edc5ec31e",
+    "after_sha256": "554f6666abf2ee7ebb8761783a6285be85bc78969d15f12604a3973edc5ec31e",
+    "changed": false
+  },
+  {
+    "file": "tests/test_export_chunks.py",
+    "before_sha256": "cd68ebc301a00337514b3744767ee33ca29b8f5bde3a21d4d9f0cdb72038b96a",
+    "after_sha256": "9170a26a5a1fc0db528c95417be21caa29b2c2cb192b9fa06b8d7bb10a7777f4",
+    "changed": true
+  },
+  {
+    "file": "tests/test_statutory_parser.py",
+    "before_sha256": "5b63e3f4e4b03dafa099d445d109a0870540c45125d519c570402d06a87dd4dd",
+    "after_sha256": "b6ffd85e9e494e57bac6d239559523c8291e7d3ef4a3951aaa42011d3414c1c2",
+    "changed": true
+  },
+  {
+    "file": "tests/test_noise_cleaning.py",
+    "before_sha256": "1b6fea7275e7d4ee87dc1b4c4439200ac9fa67fad1b858d55edebb28be597b86",
+    "after_sha256": "d5faa0cf26f8851c7c77d05dc561e8cd00538707ead68a987f9873dcca99041c",
+    "changed": true
+  },
+  {
+    "file": "tests/test_benchmark_schema.py",
+    "before_sha256": "4f2097db97d32c64c53907cefde24d6a5b0e6f9974e474cd2ad6e496e7a6e5e7",
+    "after_sha256": "f2127a358743eeffbfb8000a771e56b45c00e9c448fb702f4d2e83eb937475f2",
+    "changed": true
+  },
+  {
+    "file": "tests/test_raw_data_integrity.py",
+    "before_sha256": "4ff01e1705421fc9026793e9afc7579bb1f45fb362f71477c4490c88327ab2da",
+    "after_sha256": "4ff01e1705421fc9026793e9afc7579bb1f45fb362f71477c4490c88327ab2da",
+    "changed": false
+  },
+  {
+    "file": "tests/test_database_health.py",
+    "before_sha256": "1a4c327efb279ffa684a9b975ea98ddbec4765e42ce18cbfc642e85dd7f2d2a1",
+    "after_sha256": "1a4c327efb279ffa684a9b975ea98ddbec4765e42ce18cbfc642e85dd7f2d2a1",
+    "changed": false
+  },
+  {
+    "file": "tests/benchmarks/data_housing.py",
+    "before_sha256": "1cf986606147d3bcbca74139fd8d7a06b26034cdd79590b43d2f129543e8df17",
+    "after_sha256": "8f6e46069c37a603c7361dbd7468f4902e46f755d00395da5d8979fcedfbed80",
+    "changed": true
+  },
+  {
+    "file": "tests/benchmarks/data_education.py",
+    "before_sha256": "cd6f2412e4fd5dfa1a9cb291a065df5de64235664768ed3a1a023ce4bf97acba",
+    "after_sha256": "296c0735fd7500b39c935fcbf152e3e4fb762d7b1bacd5584253cd8521ba90b9",
+    "changed": true
+  },
+  {
+    "file": "tests/benchmarks/audit_benchmark_150.py",
+    "before_sha256": "23fe38555121410c3bf312907631ebfd286d1dedeff64d80f01fca5c164980cf",
+    "after_sha256": "7aee4d05f664fbcdddf7510769edc3aca2e5738cb2d50fffc27717360c1fdefe",
+    "changed": true
+  },
+  {
+    "file": "tests/benchmarks/.gitkeep",
+    "before_sha256": "2074275cd004c4e035730dee2846657e7063686a04675051e997806f92a00869",
+    "after_sha256": "2074275cd004c4e035730dee2846657e7063686a04675051e997806f92a00869",
+    "changed": false
+  },
+  {
+    "file": "tests/benchmarks/benchmark_150_questions.sample.json",
+    "before_sha256": "e1501ed2f182f1e60137e39e03b85458f6e922afedb127b7f8b99e7719de055b",
+    "after_sha256": "e1501ed2f182f1e60137e39e03b85458f6e922afedb127b7f8b99e7719de055b",
+    "changed": false
+  },
+  {
+    "file": "tests/benchmarks/__init__.py",
+    "before_sha256": "ad5ae0a154c2a302a675de5476e2d1f289043f570ab4f3edac8b18b9ab26da09",
+    "after_sha256": "ad5ae0a154c2a302a675de5476e2d1f289043f570ab4f3edac8b18b9ab26da09",
+    "changed": false
+  },
+  {
+    "file": "tests/benchmarks/generate_benchmark_150.py",
+    "before_sha256": "ef139fc9a33e81f4f2e484f89bfa85a513c5fe0dabefae688f3d7d732201fa5a",
+    "after_sha256": "ef139fc9a33e81f4f2e484f89bfa85a513c5fe0dabefae688f3d7d732201fa5a",
+    "changed": false
+  },
+  {
+    "file": "tests/benchmarks/benchmark_question.schema.json",
+    "before_sha256": "c882be7bb20e8d0fef09dfcfed008e2886cb96134da0ece874fcdd20f3dc606a",
+    "after_sha256": "fe66aed77f69d2118e9d0e14555292b94099c23d9da0a88b873f013f7451b4f3",
+    "changed": true
+  },
+  {
+    "file": "tests/benchmarks/legal_review.json",
+    "before_sha256": "821ebfa7cd56fa53fb299177d6413578565ef5751fb75c74856baaa4c7e95ff9",
+    "after_sha256": "07ea49907be8dc49343275238f236236731f39124703c7df80f323d9bb5f4019",
+    "changed": true
+  },
+  {
+    "file": "tests/benchmarks/benchmark_150_questions.json",
+    "before_sha256": "3aecfff28887578b32753794fa85a04668b1de4cd5da8d822d247aa1d1ea49ce",
+    "after_sha256": "f4a1aab2b96419eb8bca2a6a3b7f02eb61ff003c45aee61dd3958c7f8ea2444e",
+    "changed": true
+  },
+  {
+    "file": "tests/benchmarks/data_labor.py",
+    "before_sha256": "ffbf4f316c33f611efe00db4b429a183f4a13c5fbce8fcff3a8e3337b55ec133",
+    "after_sha256": "c738d205fb4a90891fbbed2fd6687f6539e0172708eec26c290c58e3eb13b081",
+    "changed": true
+  },
+  {
+    "file": "llm_finetuning_serving/data_processing/sft_dataset_report.md",
+    "before_sha256": "d41fd4c7aaf3acaffe224d89049c9a06e6ab6a45f1c5b471054c5b61d73605ae",
+    "after_sha256": "43b7664c4ac291e42a097c1dd3f8caba9a117325f925b801677de83efcba3680",
+    "changed": true
+  },
+  {
+    "file": "llm_finetuning_serving/data_processing/validate_sft_dataset.py",
+    "before_sha256": "94285c3bf8938f15569d22ddf82926cfd31ba33341471149177fe9da95b57752",
+    "after_sha256": "94285c3bf8938f15569d22ddf82926cfd31ba33341471149177fe9da95b57752",
+    "changed": false
+  },
+  {
+    "file": "llm_finetuning_serving/data_processing/__init__.py",
+    "before_sha256": "baeee16453bc420093c20dddd66567b7c63d1b86b0b954736b1e6128ca28b94f",
+    "after_sha256": "baeee16453bc420093c20dddd66567b7c63d1b86b0b954736b1e6128ca28b94f",
+    "changed": false
+  },
+  {
+    "file": "llm_finetuning_serving/data_processing/create_sft_dataset.py",
+    "before_sha256": "6e2c49049fc91f29882a8c453c3ca0ceca38e65904979f3ba17b22446f1d591b",
+    "after_sha256": "572d9dc80ebd6b2d4cfb1c3e68500107f511af19ad90d5810bf7dcb6d830347e",
+    "changed": true
+  },
+  {
+    "file": "llm_finetuning_serving/data_processing/README.md",
+    "before_sha256": "ee503b7350060b2e3ee9bb67a9480e71db7d5487ee4b79531bd0f9b9a2fc619c",
+    "after_sha256": "d8d3642d6dd9d213077caa08a0a4877e79c0c261d41ab5b16a819debf82d2095",
+    "changed": true
+  },
+  {
+    "file": "llm_finetuning_serving/data_processing/sft_dataset_review.md",
+    "before_sha256": "3a3b83a184e92d80191aaaeefb729e6827166e5463cd7661af4f8189e267ae07",
+    "after_sha256": "613e54d22b91132af6526fc2c2e8140a780e9f292887a0a01bccae67c6ad0856",
+    "changed": true
+  },
+  {
+    "file": "llm_finetuning_serving/data_processing/sft_dataset.jsonl",
+    "before_sha256": "a48c07f8b5fc28640323f55d620ef69977bc8eb99950e3edfae17e09a27c5869",
+    "after_sha256": "7cb21b7738873a95b0235c2e10d980f29f24a2bc704057ddbf384b92cec2e68b",
+    "changed": true
+  },
+  {
+    "file": "TODO.md",
+    "before_sha256": "f973562f25019f50b065338c45f9d32456d957a78a2a78b026390c530d9e7c65",
+    "after_sha256": "c1b063eacb18f4f07c75907b6dd8bc89ef62c00e687505642e56921a27773cbb",
+    "changed": true
+  },
+  {
+    "file": "README.md",
+    "before_sha256": "40d38b3b0e2bc0491546691f58ce773f3c9340067745d9cc432fae8843c5f1cb",
+    "after_sha256": "4cb3dee6ac741e45d0b223e7d6fdf65365264450286f8aa4b03b224602748200",
+    "changed": true
+  },
+  {
+    "file": "implementation_plan.md",
+    "before_sha256": "37f2837f04d144ce6294a0286a5510cef63af05d314a1b3d0ae25c70d97bbd89",
+    "after_sha256": "70771eb6a4a56185d96626ac56103b19a8db64dfae724dc4d99deac507c653e3",
+    "changed": true
+  },
+  {
+    "file": "backend/requirements.txt",
+    "before_sha256": "c956d0b31ad3d70e89d0be314947e80c8474f874b6c7f77bdc28d89f4e752c11",
+    "after_sha256": "c956d0b31ad3d70e89d0be314947e80c8474f874b6c7f77bdc28d89f4e752c11",
+    "changed": false
+  },
+  {
+    "file": "backend/src/config.py",
+    "before_sha256": "0fe0468641b5d2e60e2b39bab84ab35c822cd37499eae379e1e385195bcbd9a6",
+    "after_sha256": "0fe0468641b5d2e60e2b39bab84ab35c822cd37499eae379e1e385195bcbd9a6",
+    "changed": false
+  },
+  {
+    "file": "backend/src/splitter.py",
+    "before_sha256": "9033b953cc8b410f4839bd18e7303e34c1e92a3c9a19e254360eb4a2419d85e1",
+    "after_sha256": "9033b953cc8b410f4839bd18e7303e34c1e92a3c9a19e254360eb4a2419d85e1",
+    "changed": false
+  },
+  {
+    "file": "backend/src/__init__.py",
+    "before_sha256": "151cba9c8c98baefae1cfd0464b47126f54f01ed6a944b1148463b407b4959e3",
+    "after_sha256": "151cba9c8c98baefae1cfd0464b47126f54f01ed6a944b1148463b407b4959e3",
+    "changed": false
+  }
+]

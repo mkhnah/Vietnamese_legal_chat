@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="147704"/>
+                    <FRBRuri value="147704"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2021-03-18T00:00"/>
+                    <FRBRnumber value="08/2021/TT-BGDĐT"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="147704/vie@2021"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="147704.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2021-03-18T00:00" name="Thông tư số 08/2021/TT-BGDĐT Ban hành Quy chế đào tạo trình độ đại học" showAs="08/2021/TT-BGDĐT"/>
+            <classification>
+                <keyword value="178c63a9-73ff-4fd4-9d91-18d690520090"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2021-03-18T00:00" eId="e0bd4474a" type="generation"/>
+                <eventRef date="2021-05-03T00:00" eId="e5ba70c4f" type="entryIntoForce"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Thông tư số 08/2021/TT-BGDĐT Ban hành Quy chế đào tạo trình độ đại học</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học ngày 19 tháng 11 năm 2018;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số 69/2017/NĐ-CP ngày 25 tháng 5 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số 99/2019/NĐ-CP ngày 30 tháng 12 năm 2019 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học;</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của Vụ trưởng Vụ Giáo dục Đại học;</p>
+            </recital>
+            <recital>
+                <p>Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư ban hành Quy chế đào tạo trình độ đại học.</p>
+            </recital>
+            <recital>
+                <p>Điều 2. Thông tư này có hiệu lực thi hành từ ngày 03 tháng 5 năm 2021, áp dụng đối với các khóa tuyển sinh sau ngày thông tư có hiệu lực thi hành và thay thế Quyết định số 25/2006/QĐ-BGDĐT ngày 26 tháng 6 năm 2006 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế đào tạo đại học và cao đẳng hệ chính quy; Quyết định số 43/2007/QĐ-BGDĐT ngày 15 tháng 8 năm 2007 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế đào tạo đại học và cao đẳng hệ chính quy theo hệ thống tín chỉ; Thông tư số 57/2012/TT-BGDĐT ngày 27 tháng 12 năm 2012 sửa đổi, bổ sung một số điều của quy chế đào tạo đại học và cao đẳng hệ chính quy ban hành kèm theo Quyết định số 43/2007/QĐ-BGDĐT ngày 15 tháng 8 năm 2007 của Bộ trưởng Bộ Giáo dục và Đào tạo; Thông tư số 06/2017/TT-BGDĐT ngày 15 tháng 3 năm 2017 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế đào tạo vừa làm vừa học trình độ đại học; Quyết định số 22/QĐ-BGDĐT ngày 26 tháng 6 năm 2001 của Bộ trưởng Bộ Giáo dục và Đào tạo quy định về đào tạo để cấp bằng tốt nghiệp đại học thứ hai; Thông tư số 10/2018/TT-BGDĐT ngày 30 tháng 3 năm 2018 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy định về đào tạo bằng tốt nghiệp thứ 2 trình độ đại học, trình độ cao đẳng nhóm ngành đào tạo giáo viên; Thông tư số 07/2017/TT-BGDĐT ngày 15 tháng 3 năm 2017 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy định về liên kết đào tạo trình độ đại học.</p>
+            </recital>
+        </preamble>
+        <body>
+            <article eId="ea3a5e9d2">
+                <num>Điều 1.</num>
+                <heading>Ban hành kèm theo Thông tư này Quy chế đào tạo trình độ đại học.</heading>
+            </article>
+            <article eId="e35ccc1f0">
+                <num>Điều 2.</num>
+                <heading>Thông tư này có hiệu lực thi hành từ ngày 03 tháng 5 năm 2021, áp dụng đối với các khóa tuyển sinh sau ngày thông tư có hiệu lực thi hành và thay thế Quyết định số 25/2006/QĐ-BGDĐT ngày 26 tháng 6 năm 2006 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế đào tạo đại học và cao đẳng hệ chính quy; Quyết định số 43/2007/QĐ-BGDĐT ngày 15 tháng 8 năm 2007 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế đào tạo đại học và cao đẳng hệ chính quy theo hệ thống tín chỉ; Thông tư số 57/2012/TT-BGDĐT ngày 27 tháng 12 năm 2012 sửa đổi, bổ sung một số điều của quy chế đào tạo đại học và cao đẳng hệ chính quy ban hành kèm theo Quyết định số 43/2007/QĐ-BGDĐT ngày 15 tháng 8 năm 2007 của Bộ trưởng Bộ Giáo dục và Đào tạo; Thông tư số 06/2017/TT-BGDĐT ngày 15 tháng 3 năm 2017 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế đào tạo vừa làm vừa học trình độ đại học; Quyết định số 22/QĐ-BGDĐT ngày 26 tháng 6 năm 2001 của Bộ trưởng Bộ Giáo dục và Đào tạo quy định về đào tạo để cấp bằng tốt nghiệp đại học thứ hai; Thông tư số 10/2018/TT-BGDĐT ngày 30 tháng 3 năm 2018 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy định về đào tạo bằng tốt nghiệp thứ 2 trình độ đại học, trình độ cao đẳng nhóm ngành đào tạo giáo viên; Thông tư số 07/2017/TT-BGDĐT ngày 15 tháng 3 năm 2017 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy định về liên kết đào tạo trình độ đại học.</heading>
+            </article>
+            <article eId="e79b92f13">
+                <num>Điều 3.</num>
+                <heading>Chánh Văn phòng, Vụ trưởng Vụ Giáo dục Đại học, Thủ trưởng các đơn vị có liên quan thuộc Bộ Giáo dục và Đào tạo; giám đốc đại học, học viện, hiệu trưởng trường đại học; trường của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Thông tư này./.</heading>
+            </article>
+        </body>
+        <conclusions>
+            <block name="signature">
+                <role>Thứ trưởng</role>
+                <person>Hoàng Minh Sơn</person>
+                <organization>Bộ Giáo dục và Đào tạo</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>08-2021-TT-BGDĐT..doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Thông tư số 08/2021/TT-BGDĐT Ban hành Quy chế đào tạo trình độ đại học</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>147704_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_08-2021-TT-BGDĐT full.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

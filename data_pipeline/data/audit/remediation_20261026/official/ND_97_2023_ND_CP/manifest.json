@@ -1,0 +1,48 @@
+{
+  "document_number": "97/2023/NĐ-CP",
+  "portal_document_id": "167499",
+  "portal_url": "https://vbpl.vn/van-ban/chi-tiet/167499",
+  "detail_file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/detail.json",
+  "artifacts": [
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/167499/167499.xml",
+      "portal_file_name": "167499.xml",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/00_meta.xml",
+      "sha256": "214608f6c55195e08178fc61f206bb88a46c47ac4ab064c92627b29e394e2e3f",
+      "bytes": 9546,
+      "retrieved_at": "2026-10-26T21:15:52.026900+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/167499/167499_body_content.html",
+      "portal_file_name": "167499_body_content.html",
+      "related_type": 3,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/01_3.html",
+      "sha256": "b8b7756c275eb9d1a1e2a63d3279d9bc3dd04e83c20f37758ac17a8b94d171a1",
+      "bytes": 29431,
+      "retrieved_at": "2026-10-26T21:15:52.341165+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/167499/167499_content.html",
+      "portal_file_name": "167499_content.html",
+      "related_type": 5,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/02_5.html",
+      "sha256": "29765c51e2d72dd8e0e909e57fcefd1352587ad49443b8f5f23b58aa9103022b",
+      "bytes": 32207,
+      "retrieved_at": "2026-10-26T21:15:52.615896+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/167499/167499_content_origin.html",
+      "portal_file_name": "167499_content_origin.html",
+      "related_type": 6,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/03_6.html",
+      "sha256": "e1f0a0d8577082cb21e1bf657f27437a828da85bf32d2a9c2101a76e374a8cb3",
+      "bytes": 33557,
+      "retrieved_at": "2026-10-26T21:15:52.865642+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    }
+  ]
+}

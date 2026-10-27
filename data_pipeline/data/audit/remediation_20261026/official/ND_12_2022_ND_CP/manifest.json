@@ -1,0 +1,68 @@
+{
+  "document_number": "12/2022/NĐ-CP",
+  "portal_document_id": "153913",
+  "portal_url": "https://vbpl.vn/van-ban/chi-tiet/153913",
+  "detail_file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/detail.json",
+  "artifacts": [
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/153913/153913.xml",
+      "portal_file_name": "153913.xml",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/00_meta.xml",
+      "sha256": "c351c1c977690801c13767f4690f62ce36692cc0a5db0a8673f8e8c3ef7aef31",
+      "bytes": 8616,
+      "retrieved_at": "2026-10-26T21:15:09.994774+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/153913/153913_body_content.html",
+      "portal_file_name": "153913_body_content.html",
+      "related_type": 3,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/01_3.html",
+      "sha256": "e9c51d1cb88d5a24d87e7d763eff9fbddad664d0cbf5b6efdafdfed2e7283dff",
+      "bytes": 362790,
+      "retrieved_at": "2026-10-26T21:15:10.504530+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/153913/153913_content.html",
+      "portal_file_name": "153913_content.html",
+      "related_type": 5,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/02_5.html",
+      "sha256": "fdfae423310b757b8b496d30ccf641ae43382869f87442e0ed0cdd780894f033",
+      "bytes": 380970,
+      "retrieved_at": "2026-10-26T21:15:11.980630+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/153913/153913_content_origin.html",
+      "portal_file_name": "153913_content_origin.html",
+      "related_type": 6,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/03_6.html",
+      "sha256": "87542d958b3d193653ad2789cab454135d438a113d4a7f7b72aed8a2e547c7e6",
+      "bytes": 340432,
+      "retrieved_at": "2026-10-26T21:15:12.827292+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/153913/VanBanGoc_nghi-dinh-12-2022-nd-cp-chinh-phu.pdf",
+      "portal_file_name": "VanBanGoc_nghi-dinh-12-2022-nd-cp-chinh-phu.pdf",
+      "related_type": 1,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/04_1.pdf",
+      "sha256": "c3589ac97a73ee79f76907fc713165ee8b083d089cc1bed80867839fb608f5c4",
+      "bytes": 10448630,
+      "retrieved_at": "2026-10-26T21:15:50.590386+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/153913/nghi-dinh-12-2022-nd-cp-chinh-phu.doc",
+      "portal_file_name": "nghi-dinh-12-2022-nd-cp-chinh-phu.doc",
+      "related_type": 2,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/05_2.doc",
+      "sha256": "01f6d7d840418673886e04c8752a7876102a806c25fe5b544023bed3b0c11a10",
+      "bytes": 694272,
+      "retrieved_at": "2026-10-26T21:15:52.314362+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    }
+  ]
+}

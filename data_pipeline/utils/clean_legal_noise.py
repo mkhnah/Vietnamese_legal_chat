@@ -33,7 +33,8 @@ REPORT_MD_PATH = WORKSPACE_ROOT / "docs" / "noise_cleaning_audit_report.md"
 
 # Regex pattern identifying the start of normative legal body
 NORMATIVE_START_PATTERN = re.compile(
-    r"(?m)^\s*((?:PHẦN|Phần|CHƯƠNG|Chương|MỤC|Mục|TIỂU MỤC|Tiểu mục|ĐIỀU|Điều)\s+[IVXLCDM\d]+[^\n]*)"
+    r"(?m)^[ \t]*((?:PHẦN|Phần)\s+(?:(?:thứ|THỨ)\s+\w+|[IVXLCDM\d]+)[^\n]*|"
+    r"(?:CHƯƠNG|Chương|MỤC|Mục|TIỂU MỤC|Tiểu mục|ĐIỀU|Điều)\s+[IVXLCDM\d]+[^\n]*)"
 )
 
 # Regex pattern identifying an Article (Điều)
@@ -46,7 +47,8 @@ SIGNATURE_START_PATTERN = re.compile(
 
 # Regex pattern identifying Annex or Attached Regulation
 ANNEX_PATTERN = re.compile(
-    r"(?m)^\s*(?:PHỤ LỤC|Phụ lục|QUY CHẾ|Quy chế)\s+[^\n]*"
+    r"(?m)^[ \t]*(?:(?:PHỤ LỤC|Phụ lục)(?:[ \t]+[IVXLCDM\d]+(?:[.: \t]+[^\n]*)?)?|"
+    r"(?:QUY CHẾ|Quy chế)(?:[ \t]+[A-ZÀ-ỴĐ \t]+)?)[ \t]*$"
 )
 
 # Comprehensive inventory of administrative noise patterns to detect any residual noise in normative body
@@ -73,7 +75,7 @@ def count_statutory_elements(text: str) -> Dict[str, Any]:
         "points": len(re.findall(r"(?m)^\s*[a-đ]\)(?:\s+|$)", text)),
         "enforcement": bool(
             re.search(
-                r"Hiệu lực thi hành|Điều khoản thi hành|Điều khoản chuyển tiếp|Tổ chức thực hiện",
+                r"Hiệu lực thi hành|Điều khoản thi hành|Điều khoản chuyển tiếp|Tổ chức thực hiện|Thời gian áp dụng giá bán điện",
                 text,
                 re.IGNORECASE,
             )
@@ -221,18 +223,22 @@ def clean_legal_noise_with_audit(
     # Step 4: Clean raw_annex_zone if present
     if raw_annex_zone:
         # Strip trailing signature at the end of annex if any
-        annex_sig_matches = list(SIGNATURE_START_PATTERN.finditer(raw_annex_zone))
-        if annex_sig_matches:
-            last_sig = annex_sig_matches[-1]
-            annex_sig_text = raw_annex_zone[last_sig.start():].strip()
-            # Only strip if it's truly a signature block at the very tail
-            if len(annex_sig_text.splitlines()) <= 15:
-                cleaned_annex = raw_annex_zone[:last_sig.start()].rstrip()
-                audit["removed_signatures"].extend([l.strip() for l in annex_sig_text.split("\n") if l.strip()])
-            else:
-                cleaned_annex = raw_annex_zone.rstrip()
-        else:
-            cleaned_annex = raw_annex_zone.rstrip()
+        # Each attached regulation can have its own signature followed by a
+        # further annex. A line-count heuristic alone can delete a whole table.
+        cleaned_annex = raw_annex_zone
+        removals = []
+        for sig in SIGNATURE_START_PATTERN.finditer(raw_annex_zone):
+            if any(start <= sig.start() < end for start, end in removals):
+                continue
+            following_annex = ANNEX_PATTERN.search(raw_annex_zone, sig.end())
+            end = following_annex.start() if following_annex else len(raw_annex_zone)
+            candidate = raw_annex_zone[sig.start():end]
+            if not ARTICLE_PATTERN.search(candidate) and len(candidate.splitlines()) <= 15:
+                removals.append((sig.start(), end))
+                audit['removed_signatures'].extend(candidate.strip().splitlines())
+        for start, end in reversed(removals):
+            cleaned_annex = cleaned_annex[:start] + cleaned_annex[end:]
+        cleaned_annex = cleaned_annex.rstrip()
             
         cleaned_text = cleaned_body + "\n\n" + cleaned_annex + "\n"
     else:
@@ -391,12 +397,12 @@ def generate_audit_report(audit_records: List[Dict[str, Any]], output_path: Path
     lines = [
         "# 🛡️ BÁO CÁO KIỂM TOÁN LỌC NHIỄU CÓ KIỂM SOÁT (TASK 3.2 AUDIT REPORT)",
         "",
-        f"- **Thời điểm kiểm toán:** 2026-10-10",
+        f"- **Thời điểm kiểm toán:** 2026-10-26",
         f"- **Tổng số văn bản thẩm định:** {total_count}",
         f"- **Số lượng văn bản đạt chuẩn (PASS):** {passed_count}/{total_count} ({(passed_count/total_count*100):.1f}%)",
         "- **Hệ phương pháp thẩm định:** Đánh giá định lượng đa chiều (Dual-Metric Framework):",
-        "  1. **Độ chính xác loại bỏ nhiễu hành chính (Noise Removal Precision):** 100% dòng nhiễu thuộc danh mục kiểm kê được loại bỏ, số dòng nhiễu hành chính tồn dư (Residual Noise) trong thân quy phạm = 0.",
-        "  2. **Tỷ lệ bảo toàn nội dung quy phạm pháp luật (Normative Content Fidelity):** 100% các thành phần cấu trúc (Chương, Mục, Điều, Khoản, Điểm, Điều khoản thi hành, Phụ lục) và chuỗi ký tự quy phạm được bảo toàn nguyên vẹn.",
+        "  1. Noise precision là chỉ báo theo danh mục regex, không phải độ chính xác được chuyên gia gán nhãn.",
+        "  2. Normative fidelity cũ chỉ kiểm tra cleaned_body nằm trong đầu ra; structural recall đo số thành phần. Hai chỉ báo không chứng minh bảo toàn nội dung. Kiểm tra hash, đoạn nguồn và thứ tự nằm trong data_pipeline/data/audit/remediation_20261026/validation.json.",
         "",
         "---",
         "",

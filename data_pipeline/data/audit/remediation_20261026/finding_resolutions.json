@@ -1,0 +1,298 @@
+[
+  {
+    "finding_id": "LSA-001",
+    "severity": "CRITICAL",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-002",
+    "severity": "HIGH",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-003",
+    "severity": "CRITICAL",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-004",
+    "severity": "CRITICAL",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-005",
+    "severity": "CRITICAL",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-006",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-007",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-008",
+    "severity": "HIGH",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-009",
+    "severity": "HIGH",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-010",
+    "severity": "HIGH",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-011",
+    "severity": "HIGH",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-012",
+    "severity": "HIGH",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-013",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-014",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-015",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-016",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-017",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-018",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-019",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-020",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-021",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-022",
+    "severity": "HIGH",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-023",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-024",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-025",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-026",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-027",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-028",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-029",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-030",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-031",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-032",
+    "severity": "MEDIUM",
+    "status": "MITIGATED_SNAPSHOT_ONLY",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "Complete historical transitions/consolidation and independent expert review remain outside this original-snapshot dataset."
+  },
+  {
+    "finding_id": "LSA-033",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-034",
+    "severity": "MEDIUM",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-035",
+    "severity": "HIGH",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-036",
+    "severity": "LOW",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  },
+  {
+    "finding_id": "LSA-037",
+    "severity": "LOW",
+    "status": "FIXED_TECHNICAL_SCOPE",
+    "original_finding_preserved": true,
+    "evidence": "validation.json; source_extraction_manifest.json; current corpus and regression tests",
+    "remaining": "No independent legal expert certification asserted."
+  }
+]

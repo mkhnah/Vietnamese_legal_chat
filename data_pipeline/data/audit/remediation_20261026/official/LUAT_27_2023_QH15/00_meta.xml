@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="169032"/>
+                    <FRBRuri value="169032"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2023-11-27T00:00"/>
+                    <FRBRnumber value="27/2023/QH15"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="169032/vie@2023"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="169032.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2023-11-27T00:00" name="Luật Nhà ở số 27/2023/QH15" showAs="27/2023/QH15"/>
+            <classification>
+                <keyword value="11025e19-2dd6-4165-85ad-ab6241186a1a"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2023-11-27T00:00" eId="e7fcd8192" type="generation"/>
+                <eventRef date="2024-08-01T00:00" eId="e83d5a343" type="entryIntoForce"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Luật Nhà ở số 27/2023/QH15</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;</p>
+            </recital>
+            <recital>
+                <p>Quốc hội ban hành Luật Nhà ở.</p>
+            </recital>
+            <recital>
+                <p>3. Nhà nước ban hành cơ chế, chính sách về quy hoạch, đất đai, tài chính, tín dụng, về nghiên cứu, ứng dụng khoa học và công nghệ, vật liệu xây dựng mới để khuyến khích các thành phần kinh tế tham gia đầu tư phát triển nhà ở và khuyến khích các tổ chức, cá nhân tham gia phát triển nhà ở để bán, cho thuê mua, cho thuê theo cơ chế thị trường.</p>
+            </recital>
+            <recital>
+                <p>4. Nhà nước ban hành cơ chế, chính sách ưu đãi về tài chính về đất đai, tín dụng dài hạn với lãi suất ưu đãi, cơ chế ưu đãi tài chính khác và hỗ trợ từ nguồn vốn của Nhà nước để thực hiện chính sách về nhà ở xã hội, cải tạo, xây dựng lại nhà chung cư.</p>
+            </recital>
+            <recital>
+                <p>5. Nhà nước có chính sách khuyến khích việc nghiên cứu và ban hành thiết kế mẫu, thiết kế điển hình đối với từng loại nhà ở phù hợp với từng khu vực, từng vùng, miền; có chính sách khuyến khích phát triển nhà ở tiết kiệm năng lượng.</p>
+            </recital>
+            <recital>
+                <p>5. Việc quản lý vận hành nhà ở quy định tại khoản 1 và khoản 3 Điều này được thực hiện theo Quy chế quản lý, sử dụng nhà chung cư do Bộ trưởng Bộ Xây dựng ban hành (sau đây gọi chung là Quy chế quản lý, sử dụng nhà chung cư).</p>
+            </recital>
+            <recital>
+                <p>3. Sau khi nhận được báo cáo kết quả kiểm định, cơ quan quản lý nhà ở cấp tỉnh phải xem xét, ban hành kết luận kiểm định chất lượng nhà chung cư. Kết luận kiểm định phải nêu rõ các nội dung kiểm định theo quy định của pháp luật về xây dựng và phải xác định nhà chung cư kiểm định chưa thuộc trường hợp phải phá dỡ hoặc thuộc trường hợp phải phá dỡ theo quy định tại khoản 2 Điều 59 của Luật này; trường hợp nhà chung cư chưa thuộc trường hợp phải phá dỡ thì trong kết luận kiểm định phải nêu rõ thời gian được tiếp tục sử dụng đến khi nhà chung cư thuộc trường hợp phải phá dỡ.</p>
+            </recital>
+            <recital>
+                <p>QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN ·CHỦ TRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO, ·XÂY DỰNG LẠI NHÀ CHUNG CƯ</p>
+            </recital>
+            <recital>
+                <p>1. Đối với nhà chung cư thuộc trường hợp phải phá dỡ quy định tại điểm a và điểm b khoản 2 Điều 59 của Luật này thì Ủy ban nhân dân cấp tỉnh phải ban hành quyết định di dời khẩn cấp và tổ chức di dời chủ sở hữu, người sử dụng nhà chung cư thuộc trường hợp di dời đến chỗ ở tạm thời.</p>
+            </recital>
+            <recital>
+                <p>2. Đối với nhà chung cư thuộc trường hợp phải phá dỡ quy định tại các điểm c, d và đ khoản 2 Điều 59 của Luật này thì Ủy ban nhân dân cấp tỉnh ban hành quyết định di dời theo phương án bồi thường, tái định cư đã được phê duyệt.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ điều kiện của địa phương, Ủy ban nhân dân cấp tỉnh quyết định hỗ trợ kinh phí di dời từ nguồn ngân sách địa phương theo trình tự, thủ tục của pháp luật về ngân sách nhà nước.</p>
+            </recital>
+            <recital>
+                <p>1. Quá thời hạn di dời theo quyết định di dời của Ủy ban nhân dân cấp tỉnh mà chủ sở hữu, người sử dụng nhà chung cư không thực hiện việc di dời thì Ủy ban nhân dân cấp tỉnh ban hành quyết định cưỡng chế di dời.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ điều kiện của địa phương, Ủy ban nhân dân cấp tỉnh quyết định hỗ trợ kinh phí cưỡng chế di dời từ nguồn ngân sách địa phương theo trình tự, thủ tục của pháp luật về ngân sách nhà nước.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ điều kiện của địa phương, Ủy ban nhân dân cấp tỉnh có thể quy định việc hỗ trợ giải quyết bán, cho thuê mua, cho thuê nhà ở xã hội cho đối tượng quy định tại khoản 2 và khoản 3 Điều 76 của Luật này.</p>
+            </recital>
+            <recital>
+                <p>9. Bộ trưởng Bộ Xây dựng ban hành mẫu giấy tờ chứng minh đối tượng quy định tại các khoản 1, 2, 3, 4, 5, 6, 8, 9, 10 và 11 Điều 76 của Luật này; ban hành mẫu giấy tờ chứng minh điều kiện để được hưởng chính sách hỗ trợ về nhà ở xã hội. Bộ trưởng Bộ Quốc phòng,</p>
+            </recital>
+            <recital>
+                <p>Bộ trưởng Bộ Công an ban hành mẫu giấy tờ chứng minh đối tượng quy định tại khoản 7 Điều 76 của Luật này được hưởng chính sách hỗ trợ về nhà ở xã hội thuộc phạm vi quản lý.</p>
+            </recital>
+            <recital>
+                <p>g) Hội đồng nhân dân cấp tỉnh căn cứ điều kiện của địa phương ban hành cơ chế hỗ trợ thực hiện dự án đầu tư xây dựng nhà ở xã hội trên phạm vi địa bàn phù hợp với thẩm quyền và quy định khác của pháp luật có liên quan;</p>
+            </recital>
+            <recital>
+                <p>2. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an ban hành mẫu giấy tờ chứng minh đối tượng được hưởng chính sách hỗ trợ về nhà ở cho lực lượng vũ trang nhân dân thuộc phạm vi quản lý.</p>
+            </recital>
+            <recital>
+                <p>2. Người đang thuê, thuê mua, mua nhà ở hoặc người đang sử dụng nhà ở thuộc trường hợp bị thu hồi theo quy định tại khoản 1 Điều này phải bàn giao lại nhà ở cho đơn vị được giao quản lý nhà ở; trường hợp không bàn giao lại nhà ở thì đại diện chủ sở hữu nhà ở thuộc tài sản công quyết định cưỡng chế thu hồi. Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức cưỡng chế thu hồi nhà ở hoặc giao cho Ủy ban nhân dân cấp huyện nơi có nhà ở thực hiện cưỡng chế thu hồi nhà ở trong thời hạn 30 ngày, kể từ ngày quyết định cưỡng chế thu hồi được ban hành.</p>
+            </recital>
+            <recital>
+                <p>1. Trường hợp nhà ở phải phá dỡ theo quy định tại Điều 136 của Luật này mà chủ sở hữu nhà ở, người đang quản lý, sử dụng nhà ở, chủ đầu tư dự án đầu tư xây dựng nhà ở, công trình không tự nguyện thực hiện việc phá dỡ nhà ở thì cơ quan nhà nước có thẩm quyền quy định tại khoản 2 Điều này ban hành quyết định cưỡng chế phá dỡ nhà ở.</p>
+            </recital>
+            <recital>
+                <p>2. Thẩm quyền ban hành quyết định cưỡng chế phá dỡ nhà ở được quy định như sau:</p>
+            </recital>
+            <recital>
+                <p>a) Chủ tịch Ủy ban nhân dân cấp huyện ban hành quyết định cưỡng chế đối với trường hợp phá dỡ nhà ở để thu hồi đất quy định tại điểm c khoản 1 Điều 136 của Luật này, phá dỡ nhà ở riêng lẻ quy định tại các điểm a, d và đ khoản 1 Điều 136 của Luật này;</p>
+            </recital>
+            <recital>
+                <p>b) Chủ tịch Ủy ban nhân dân cấp tỉnh ban hành quyết định cưỡng chế đối với trường hợp phá dỡ nhà chung cư quy định tại các điểm a, b, d và đ khoản 1 Điều 136 của Luật này.</p>
+            </recital>
+            <recital>
+                <p>b) Trường hợp chủ sở hữu nhà ở, người đang quản lý, sử dụng nhà ở, chủ đầu tư dự án đầu tư xây dựng nhà ở, công trình không chi trả kinh phí cưỡng chế phá dỡ nhà ở và chi phí có liên quan đến việc phá dỡ nhà ở thì cơ quan nhà nước có thẩm quyền ban hành quyết định cưỡng chế áp dụng biện pháp cưỡng chế tài sản để bảo đảm kinh phí cho việc phá dỡ nhà ở.</p>
+            </recital>
+            <recital>
+                <p>7. Ủy ban nhân dân cấp tỉnh có trách nhiệm ban hành khung giá dịch vụ quản lý vận hành nhà chung cư để áp dụng cho các trường hợp sau đây:</p>
+            </recital>
+            <recital>
+                <p>b) Làm cơ sở để các bên tham khảo khi thỏa thuận giá dịch vụ quản lý vận hành đối với nhà ở không thuộc tài sản công hoặc trong trường hợp có tranh chấp về giá dịch vụ giữa đơn vị quản lý vận hành nhà chung cư với chủ sở hữu, người sử dụng nhà chung cư; trường hợp không thỏa thuận được giá dịch vụ quản lý vận hành nhà chung cư thì áp dụng mức giá trong khung giá dịch vụ do Ủy ban nhân dân cấp tỉnh ban hành.</p>
+            </recital>
+            <recital>
+                <p>3. Trong thời hạn 10 ngày, kể từ ngày có văn bản của Ủy ban nhân dân cấp huyện mà chủ đầu tư dự án đầu tư xây dựng nhà ở không bàn giao kinh phí bảo trì thì Ủy ban nhân dân cấp huyện có trách nhiệm ban hành quyết định cưỡng chế và tổ chức thu hồi kinh phí bảo trì để bàn giao cho Ban quản trị nhà chung cư theo quyết định cưỡng chế.</p>
+            </recital>
+            <recital>
+                <p>Khi các bên đã ký kết hợp đồng mua bán nhà ở nhưng Nhà nước có nhu cầu mua nhà ở đó để sử dụng vào mục đích quốc phòng, an ninh hoặc vì lợi ích quốc gia, tình trạng khẩn cấp, phòng, chống thiên tai thì Chủ tịch Ủy ban nhân dân cấp tỉnh ban hành quyết định mua trước nhà ở đó. Giá mua bán, điều kiện và phương thức thanh toán tiền mua nhà ở được thực hiện theo thỏa thuận trong hợp đồng mua bán nhà ở mà các bên đã ký kết. Nhà nước bồi thường thiệt hại cho các bên (nếu có). Hợp đồng mua bán nhà ở do các bên đã ký kết không còn giá trị pháp lý.</p>
+            </recital>
+            <recital>
+                <p>3. Xây dựng và ban hành tiêu chuẩn, quy chuẩn kỹ thuật, phân cấp nhà ở và quản lý chất lượng nhà ở; phân hạng nhà chung cư.</p>
+            </recital>
+            <recital>
+                <p>9. Quản lý hoạt động dịch vụ công về nhà ở; ban hành khung giá cho thuê nhà ở xã hội, nhà ở cho lực lượng vũ trang nhân dân, nhà lưu trú công nhân trong khu công nghiệp, nhà ở thuộc tài sản công.</p>
+            </recital>
+            <recital>
+                <p>2. Xây dựng, trình cấp có thẩm quyền ban hành hoặc ban hành theo thẩm quyền cơ chế, chính sách huy động nguồn lực cho đầu tư phát triển nhà ở; chương trình, đề án, dự án phát triển nhà ở trọng điểm theo nhiệm vụ Chính phủ,</p>
+            </recital>
+            <recital>
+                <p>4. Ban hành và tổ chức thực hiện văn bản pháp luật về nhà ở theo thẩm quyền; quy định tiêu chuẩn, quy chuẩn kỹ thuật về nhà ở, nhà lưu trú công nhân trong khu công nghiệp; ban hành mẫu hợp đồng mua bán, cho thuê mua, cho thuê nhà ở xã hội, nhà ở phục vụ tái định cư, nhà ở thuộc tài sản công.</p>
+            </recital>
+            <recital>
+                <p>2. Bộ trưởng Bộ Xây dựng ban hành chương trình, nội dung đào tạo, bồi dưỡng chuyên môn, nghiệp vụ về phát triển, quản lý nhà ở cho công chức, viên chức làm việc trong lĩnh vực nhà ở trên phạm vi cả nước.</p>
+            </recital>
+            <recital>
+                <p>3. Nhà ở thuộc sở hữu nhà nước được quy định tại văn bản quy phạm pháp luật về nhà ở ban hành trước ngày Luật này có hiệu lực thi hành là nhà ở thuộc tài sản công.</p>
+            </recital>
+            <recital>
+                <p>b) Đối với dự án đầu tư xây dựng nhà ở, khu đô thị đang trong giai đoạn lựa chọn chủ đầu tư mà đến ngày Luật này có hiệu lực thi hành, cơ quan có thẩm quyền chưa ban hành văn bản lựa chọn chủ đầu tư thì thực hiện lựa chọn chủ đầu tư theo quy định của Luật này, trừ trường hợp quy định tại điểm a khoản 3 và điểm d khoản 5 Điều này;</p>
+            </recital>
+            <recital>
+                <p>c) Trường hợp dự án đầu tư xây dựng nhà ở xã hội, dự án đầu tư cải tạo, xây dựng lại nhà chung cư đã được cơ quan có thẩm quyền quyết định hoặc chấp thuận chủ trương đầu tư; chấp thuận đầu tư dự án; quyết định phê duyệt dự án trước ngày Luật này có hiệu lực thi hành thì chủ đầu tư dự án tiếp tục được hưởng cơ chế ưu đãi theo nội dung văn bản đã được quyết định, chấp thuận, phê duyệt, trừ trường hợp Luật này, văn bản pháp luật mới được ban hành quy định ưu đãi đầu tư mới, ưu đãi đầu tư cao hơn thì chủ đầu tư được hưởng ưu đãi đầu tư theo quy định mới cho thời gian hưởng ưu đãi còn lại của dự án đầu tư;</p>
+            </recital>
+            <recital>
+                <p>d) Trường hợp có nhiều nhà đầu tư được chấp thuận chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư mà đang làm thủ tục công nhận chủ đầu tư nhưng cơ quan có thẩm quyền chưa ban hành văn bản công nhận chủ đầu tư theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành thì thực hiện theo quy định của Luật này;</p>
+            </recital>
+            <recital>
+                <p>a) Đối với dự án đầu tư cải tạo, xây dựng lại nhà chung cư đang trong giai đoạn lựa chọn chủ đầu tư mà đến ngày Luật này có hiệu lực thi hành, cơ quan có thẩm quyền chưa ban hành văn bản lựa chọn chủ đầu tư thì tiếp tục lựa chọn chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành. Việc triển khai thực hiện dự án được thực hiện theo quy định của Luật này và quy định khác của pháp luật có liên quan;</p>
+            </recital>
+            <recital>
+                <p>d) Đối với nhà chung cư cũ mà Ủy ban nhân dân cấp tỉnh đã ban hành hệ số K bồi thường diện tích sử dụng căn hộ áp dụng cho dự án đầu tư cải tạo, xây dựng lại nhà chung cư theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành thì tiếp tục sử dụng hệ số K này để xác định việc bồi thường, hỗ trợ, tái định cư cho các chủ sở hữu nhà chung cư.</p>
+            </recital>
+            <recital>
+                <p>d) Trường hợp dự án đầu tư xây dựng nhà ở xã hội đang trong giai đoạn lựa chọn chủ đầu tư dự án đầu tư xây dựng nhà ở xã hội mà chưa ban hành văn bản lựa chọn chủ đầu tư theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành thì tiếp tục áp dụng theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành;</p>
+            </recital>
+        </preamble>
+        <body>
+            <chapter eId="e43c034f7">
+                <num>Chương VIII</num>
+                <heading>QUẢN LÝ, SỬ DỤNG NHÀ Ở</heading>
+            </chapter>
+            <chapter eId="e33066468">
+                <num>Chương IX</num>
+                <heading>QUẢN LÝ, SỬ DỤNG NHÀ CHUNG CƯ</heading>
+            </chapter>
+            <chapter eId="eea9995ba">
+                <num>Chương X</num>
+                <heading>GIAO DỊCH VỀ NHÀ Ở</heading>
+            </chapter>
+            <chapter eId="e8555c9c6">
+                <num>Chương XI</num>
+                <heading>QUẢN LÝ NHÀ NƯỚC VỀ NHÀ Ở</heading>
+            </chapter>
+            <chapter eId="ef8e4266f">
+                <num>Chương XII</num>
+                <heading>GIẢI QUYẾT TRANH CHẤP
+VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở</heading>
+            </chapter>
+            <chapter eId="ea658480c">
+                <num>Chương XIII</num>
+                <heading>ĐIỀU KHOẢN THI HÀNH</heading>
+            </chapter>
+        </body>
+        <conclusions>
+            <block name="signature">
+                <role>Chủ tịch Quốc hội</role>
+                <person>Vương Đình Huệ</person>
+                <organization>Quốc hội</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>VanBanGoc_2024_37 + 38_27-2023-QH15..pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>2024_37 + 38_27-2023-QH15. (1).doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_2024_39 + 40_27-2023-QH15..pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>2024_39 + 40_27-2023-QH15. (1).doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>2024_37   38_27-2023-QH15. (1).doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>2024_39   40_27-2023-QH15. (1).doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_2024_37   38_27-2023-QH15..pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_2024_39   40_27-2023-QH15..pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Luật số 27/2023/QH15 Luật Nhà ở</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>169032_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

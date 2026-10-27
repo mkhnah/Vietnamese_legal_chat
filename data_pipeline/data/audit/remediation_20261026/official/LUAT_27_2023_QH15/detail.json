@@ -1,0 +1,99 @@
+{
+  "id": "169032",
+  "docType": {
+    "id": "11025e19-2dd6-4165-85ad-ab6241186a1a",
+    "name": "Luật",
+    "code": "Lu",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "27/2023/QH15",
+  "title": "Luật Nhà ở số 27/2023/QH15",
+  "applicationNote": null,
+  "issueDate": "2023-11-27T00:00:00",
+  "effFrom": "2024-08-01T00:00:00",
+  "effTo": null,
+  "publicDate": "2026-06-01T00:00:00",
+  "effStatus": {
+    "id": "9c20e89d-e048-4f3a-b6c2-df87fe0b1ada",
+    "name": "Hết hiệu lực một phần",
+    "code": "HHL1P",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "System Account",
+  "updatedDate": "2026-05-08T18:37:38",
+  "agencyName": "Quốc hội",
+  "organization": {
+    "id": "beb35b7c-f99d-41bb-914f-66d7cc81477e",
+    "code": "BXD",
+    "name": "Bộ Xây dựng",
+    "nameEn": "Bộ Xây dựng",
+    "shortName": "BXD",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "169032",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_2024_37 + 38_27-2023-QH15..pdf",
+  "documentContentFileDocName": "2024_37 + 38_27-2023-QH15. (1).doc",
+  "documentIssues": [
+    {
+      "id": "3599405c-6374-4d6a-a733-561ca75eceb8",
+      "agencyId": "55",
+      "agencyName": "Quốc hội",
+      "agencyNameEn": "National Assembly of Vietnam",
+      "agencyCode": "QH",
+      "personId": "258",
+      "personName": "Vương Đình Huệ",
+      "jobTitleId": "28da0087-8afd-420c-875c-b2369e212c3e",
+      "jobTitleCode": "CTQH",
+      "jobTitleName": "Chủ tịch Quốc hội",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [],
+  "documentFields": [
+    {
+      "id": "76e2c0d5-e93e-4ee9-8c72-59dae1167432",
+      "name": "Chưa phân loại",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [
+    {
+      "id": "750cb0b5-744a-4739-9045-ba5f73f0ef05",
+      "fileName": "169032_body_content.html",
+      "relatedType": "MARKDOWN",
+      "fileTitle": "169032_body_content.html",
+      "fileOrder": null
+    }
+  ],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "FPT_RV_DONE",
+  "reviewed": true,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 305,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

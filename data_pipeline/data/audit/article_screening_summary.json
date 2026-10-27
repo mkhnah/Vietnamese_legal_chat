@@ -1,0 +1,138 @@
+{
+  "total_dataset_article_records": 1502,
+  "number_aligned_records": 1497,
+  "normalized_equal_records": 284,
+  "fully_legally_verified_records": 0,
+  "reason": "Automated OCR/PDF text screening is not full legal validation of clauses, points, annexes or tables.",
+  "per_document": [
+    {
+      "document_number": "08/2021/TT-BGDĐT",
+      "dataset_records": 4,
+      "official_heading_candidates": 25,
+      "number_aligned_records": 3,
+      "normalized_equal_records": 0,
+      "unmatched_numbers": [
+        23
+      ]
+    },
+    {
+      "document_number": "10/2016/TT-BGDĐT",
+      "dataset_records": 26,
+      "official_heading_candidates": 26,
+      "number_aligned_records": 26,
+      "normalized_equal_records": 2,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "34/2018/QH14",
+      "dataset_records": 3,
+      "official_heading_candidates": 3,
+      "number_aligned_records": 3,
+      "normalized_equal_records": 0,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "43/2019/QH14",
+      "dataset_records": 115,
+      "official_heading_candidates": 115,
+      "number_aligned_records": 115,
+      "normalized_equal_records": 24,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "81/2021/NĐ-CP",
+      "dataset_records": 33,
+      "official_heading_candidates": 33,
+      "number_aligned_records": 33,
+      "normalized_equal_records": 4,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "97/2023/NĐ-CP",
+      "dataset_records": 3,
+      "official_heading_candidates": 3,
+      "number_aligned_records": 3,
+      "normalized_equal_records": 1,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "25/2018/TT-BCT",
+      "dataset_records": 2,
+      "official_heading_candidates": 2,
+      "number_aligned_records": 2,
+      "normalized_equal_records": 0,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "2699/QĐ-BCT",
+      "dataset_records": 2,
+      "official_heading_candidates": 4,
+      "number_aligned_records": 2,
+      "normalized_equal_records": 0,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "27/2023/QH15",
+      "dataset_records": 198,
+      "official_heading_candidates": 198,
+      "number_aligned_records": 198,
+      "normalized_equal_records": 2,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "91/2015/QH13",
+      "dataset_records": 689,
+      "official_heading_candidates": 688,
+      "number_aligned_records": 688,
+      "normalized_equal_records": 196,
+      "unmatched_numbers": [
+        56
+      ]
+    },
+    {
+      "document_number": "12/2022/NĐ-CP",
+      "dataset_records": 64,
+      "official_heading_candidates": 63,
+      "number_aligned_records": 63,
+      "normalized_equal_records": 4,
+      "unmatched_numbers": [
+        14
+      ]
+    },
+    {
+      "document_number": "145/2020/NĐ-CP",
+      "dataset_records": 133,
+      "official_heading_candidates": 131,
+      "number_aligned_records": 133,
+      "normalized_equal_records": 13,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "38/2022/NĐ-CP",
+      "dataset_records": 5,
+      "official_heading_candidates": 5,
+      "number_aligned_records": 5,
+      "normalized_equal_records": 1,
+      "unmatched_numbers": []
+    },
+    {
+      "document_number": "45/2019/QH14",
+      "dataset_records": 220,
+      "official_heading_candidates": 218,
+      "number_aligned_records": 218,
+      "normalized_equal_records": 37,
+      "unmatched_numbers": [
+        43,
+        219
+      ]
+    },
+    {
+      "document_number": "74/2024/NĐ-CP",
+      "dataset_records": 5,
+      "official_heading_candidates": 5,
+      "number_aligned_records": 5,
+      "normalized_equal_records": 0,
+      "unmatched_numbers": []
+    }
+  ]
+}

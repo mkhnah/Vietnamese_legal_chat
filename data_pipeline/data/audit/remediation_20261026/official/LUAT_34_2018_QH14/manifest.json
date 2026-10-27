@@ -1,0 +1,48 @@
+{
+  "document_number": "34/2018/QH14",
+  "portal_document_id": "137459",
+  "portal_url": "https://vbpl.vn/van-ban/chi-tiet/137459",
+  "detail_file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/detail.json",
+  "artifacts": [
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/137459/137459.xml",
+      "portal_file_name": "137459.xml",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/00_meta.xml",
+      "sha256": "662fd15397ed7a2a4f71be9d28996ee98c467051b51667a2effdafa0acbf3610",
+      "bytes": 10932,
+      "retrieved_at": "2026-10-26T21:15:44.738618+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/137459/137459_body_content.html",
+      "portal_file_name": "137459_body_content.html",
+      "related_type": 3,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/01_3.html",
+      "sha256": "14f1f8813386d78313a3b6106f1cdf99094a6c3df14c9f7d9c9693912e4f8d2d",
+      "bytes": 109388,
+      "retrieved_at": "2026-10-26T21:15:46.087921+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/137459/137459_content.html",
+      "portal_file_name": "137459_content.html",
+      "related_type": 5,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/02_5.html",
+      "sha256": "1b7e47ab39731be5dc02b04ec979002948cff55c7b6d99d523ddfc6336a2e5fc",
+      "bytes": 142341,
+      "retrieved_at": "2026-10-26T21:15:46.472022+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/137459/137459_content_origin.html",
+      "portal_file_name": "137459_content_origin.html",
+      "related_type": 6,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/03_6.html",
+      "sha256": "d9b755777896bee31f180d77353eb0a330e8ff8728a401772923c7465cb63aed",
+      "bytes": 110598,
+      "retrieved_at": "2026-10-26T21:15:46.813535+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    }
+  ]
+}

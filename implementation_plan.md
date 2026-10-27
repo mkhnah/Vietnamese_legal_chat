@@ -1,3 +1,5 @@
+> Cập nhật khắc phục nguồn 26/10/2026: 15 bản gốc, 1.525 Điều + 20 khối phụ lục, 1815 chunk; 150 benchmark và 2.500 SFT đã tái sinh. Đối chiếu nguồn kỹ thuật đã thực hiện; chuyên gia/hiệu lực hiện hành còn chờ. Số liệu trước đây được thay thế bởi [báo cáo khắc phục](docs/legal_dataset_remediation_report.md).
+
 # 📋 KẾ HOẠCH CHI TIẾT TỪNG TIỂU TÁC VỤ (45 MICRO-TASKS / 10 GIAI ĐOẠN) - ĐỀ TÀI NCKH
 *(Dành để chuyển đổi trực tiếp thành Checklist TODO làm việc)*
 
@@ -118,7 +120,7 @@ legal_chatbot_nckh/
   * *Hành động*: Xác định chính xác mã số, cơ quan ban hành, ngày ban hành, ngày hiệu lực thực tế (đã thẩm định nguồn), tình trạng hiệu lực và phân loại theo 3 domain:
     * *Lao động (5 văn bản)*: Bộ luật Lao động 45/2019/QH14; NĐ 145/2020/NĐ-CP; NĐ 12/2022/NĐ-CP; NĐ 74/2024/NĐ-CP (mới); NĐ 38/2022/NĐ-CP (cũ).
     * *Giáo dục (6 văn bản)*: Luật Giáo dục 43/2019/QH14; Luật Giáo dục ĐH 34/2018/QH14; TT 08/2021/TT-BGDĐT; TT 10/2016/TT-BGDĐT; NĐ 81/2021/NĐ-CP & NĐ 97/2023/NĐ-CP.
-    * *Thuê trọ (4 văn bản)*: Luật Nhà ở 27/2023/QH15 (hiệu lực sớm từ 01/08/2024); Bộ luật Dân sự 91/2015/QH13; TT 25/2018/TT-BCT & QĐ 2699/QĐ-BCT (biểu giá điện hiện hành).
+    * *Thuê trọ (4 văn bản)*: Luật Nhà ở 27/2023/QH15 (hiệu lực sớm từ 01/08/2024); Bộ luật Dân sự 91/2015/QH13; TT 25/2018/TT-BCT & QĐ 2699/QĐ-BCT (biểu giá điện lịch sử 11/10/2024).
   * *Tiêu chí hoàn thành*: Bảng metadata lưu trữ dưới dạng JSON và Markdown, kiểm thử hợp lệ 100%.
 * [x] **Task 2.2: Tải toàn văn văn bản gốc từ nguồn chính thống (`vbpl.vn`, `chinhphu.vn`)**
   * *Hành động*: Thu thập đầy đủ 15 file văn bản pháp quy gốc theo cấu trúc chuẩn.
@@ -176,7 +178,7 @@ legal_chatbot_nckh/
   * *Kết quả hoàn thành (100% PASS)*:
     * Hoàn thành module [`clean_and_parse_laws.py`](file:///Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/clean_and_parse_laws.py) và suite kiểm thử [`test_statutory_parser.py`](file:///Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_statutory_parser.py) (7/7 tests pass).
     * Phân tích và xuất 15 cây AST phân cấp chuẩn JSON tại `data_pipeline/data/02_cleaned/parsed_trees/<domain>/<stem>.json`.
-    * Thống kê đối soát: 15/15 văn bản, 8 Phần, 98 Chương, 137 Mục, 27 Tiểu mục, 1.461 Điều thân chính thức, 41 Điều Phụ lục/Quy chế (Tổng cộng: 1.502 Điều), 4.309 Khoản, 2.693 Điểm.
+    * Thống kê đối soát: 15/15 văn bản, 8 Phần, 101 Chương, 137 Mục, 27 Tiểu mục, 1.462 Điều thân chính thức, 63 Điều Phụ lục/Quy chế (Tổng cộng: 1.525 Điều), 4.309 Khoản, 2.693 Điểm.
     * Giải quyết triệt để vấn đề Điều trích dẫn sửa đổi (Amending Article Quoting) trong Điều 219 BLLD 2019 và phân lập Phụ lục/Quy chế (ND 145/2020, TT 10/2016).
     * Báo cáo kiểm toán lưu tại [`docs/statutory_parsing_audit_report.md`](file:///Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/statutory_parsing_audit_report.md).
   * *Chi tiết kỹ thuật*:
@@ -222,7 +224,7 @@ legal_chatbot_nckh/
   * *Hành động*: Xây dựng module `data_pipeline/utils/export_jsonl.py` chuyển đổi 15 cây AST Statutory Tree và metadata thành file JSON Lines chuẩn hóa. Mỗi dòng là 1 Điều luật hoàn chỉnh bảo toàn 100% ngữ cảnh và nội dung:
     `{"record_id": "...", "law_id": "...", "law_name": "...", "domain": "...", "source_file": "...", "source_hash": "...", "part": "...", "chapter": "...", "section": "...", "is_annex": false, "annex_title": null, "article_number": 13, "article_title": "...", "full_content": "...", "clauses": [...], "context_path": [...], "status": "..."}`.
     Thực hiện kiểm định JSONL toàn diện và kiểm toán đối chiếu bảo toàn từ vựng (Word Recall = 100%).
-  * *Tiêu chí hoàn thành*: File `parsed_legal_articles.jsonl` hợp lệ, chứa đầy đủ 1.502 Điều luật (1.461 Điều thân + 41 Điều Phụ lục), 100% tests kiểm định đạt.
+  * *Tiêu chí hoàn thành*: File `parsed_legal_articles.jsonl` hợp lệ, chứa đầy đủ 1.525 Điều luật (1.462 Điều thân + 63 Điều Phụ lục), 100% tests kiểm định đạt.
 * [x] **Task 3.5: Validation & Coverage Check — Đối soát độ bao phủ Điều luật**
   * *Hành động*: Xây dựng tệp Ground-Truth chuẩn `data_pipeline/data/validation/expected_articles.json` và module `data_pipeline/utils/validate_coverage.py`. Thực hiện đối soát định danh chi tiết (Set-level Coverage) giữa Nguồn gốc, AST và JSONL. Đo lường tỷ lệ Coverage thực tế, phát hiện `missing_articles`, `duplicate_articles`, `unexpected_articles`. Xuất báo cáo khoa học `docs/coverage_report.md` và kiểm thử tự động `tests/test_coverage_validation.py`.
   * *Tiêu chí hoàn thành*: 100% văn bản có nguồn đối soát xác minh; Coverage thực tế đạt 100.0%, 0 thiếu, 0 thừa, 0 trùng. Hoàn tất toàn bộ Giai đoạn 3.
@@ -236,10 +238,10 @@ legal_chatbot_nckh/
   * *Tiêu chí hoàn thành*: Module `data_pipeline/utils/structure_aware_chunker.py` và `backend/src/splitter.py` hoạt động chính xác, 15/15 unit test cases đạt 100% PASS. (Đã hoàn thành)
 * [x] **Task 4.2: Cài đặt logic Sub-article Splitter (Structure-Aware Chunking 4 cấp)** [x] (ĐÃ HOÀN THÀNH)
   * *Hành động*: Xây dựng thuật toán phân đoạn theo 4 cấp phân cấp: `article` (toàn điều $\le 800$ tokens), `clause_group` (gom nhóm khoản $\le 600 - 800$ tokens), `point_group` (gom nhóm điểm khi khoản $> 800$ tokens kèm câu dẫn nhập), `sentence_fallback` (ngắt an toàn tại ranh giới câu/đoạn). Tính token trên toàn bộ `chunk_text` đã tiêm Header bằng tokenizer `BAAI/bge-m3`. Tích hợp `segment_full_content_into_clauses` bảo toàn 100.0% Word Recall.
-  * *Tiêu chí hoàn thành*: Module tích hợp tại `data_pipeline/utils/structure_aware_chunker.py` và `backend/src/splitter.py`, bộ test `tests/test_sub_article_splitter.py` đạt 100% PASS (9/9), kiểm định trên 1.502 Điều luật sinh 1.802 chunks với 100.0% Word Recall và xuất báo cáo `docs/chunking_validation_report.md`. (Đã hoàn thành)
+  * *Tiêu chí hoàn thành*: Module tích hợp tại `data_pipeline/utils/structure_aware_chunker.py` và `backend/src/splitter.py`, bộ test `tests/test_sub_article_splitter.py` đạt 100% PASS (9/9), kiểm định trên 1.525 Điều luật sinh 1815 chunks với 100.0% Word Recall và xuất báo cáo `docs/chunking_validation_report.md`. (Đã hoàn thành)
 * [x] **Task 4.3: Xây dựng script xuất dữ liệu `legal_chunks.jsonl` (Single Source of Truth cho Qdrant & BM25)** [x] (ĐÃ HOÀN THÀNH)
-  * *Hành động*: Xây dựng module `data_pipeline/utils/export_chunks.py` đọc 1.502 records từ `02_cleaned/parsed_legal_articles.jsonl`, tái sử dụng trực tiếp logic phân đoạn `split_article_to_chunks` từ Task 4.2 và metadata từ `data_pipeline/data/law_metadata.json`. Đo/xác nhận lại `token_count` qua `BAAI/bge-m3`, kiểm tra tính đầy đủ schema, định danh `chunk_id` ổn định, áp dụng cơ chế Atomic Write qua file `.tmp` trước khi thay thế vào `data_pipeline/data/03_chunks/legal_chunks.jsonl`.
-  * *Tiêu chí hoàn thành*: File `legal_chunks.jsonl` được tạo thành công (1.802 chunks), 100% cú pháp JSONL hợp lệ, bảo toàn 100.0% Word Recall, đầy đủ metadata, sẵn sàng cho Qdrant Vector DB và BM25 index. Suite test `tests/test_export_chunks.py` đạt 100% PASS (9/9). (Đã hoàn thành)
+  * *Hành động*: Xây dựng module `data_pipeline/utils/export_chunks.py` đọc 1.525 records từ `02_cleaned/parsed_legal_articles.jsonl`, tái sử dụng trực tiếp logic phân đoạn `split_article_to_chunks` từ Task 4.2 và metadata từ `data_pipeline/data/law_metadata.json`. Đo/xác nhận lại `token_count` qua `BAAI/bge-m3`, kiểm tra tính đầy đủ schema, định danh `chunk_id` ổn định, áp dụng cơ chế Atomic Write qua file `.tmp` trước khi thay thế vào `data_pipeline/data/03_chunks/legal_chunks.jsonl`.
+  * *Tiêu chí hoàn thành*: File `legal_chunks.jsonl` được tạo thành công (1815 chunks), 100% cú pháp JSONL hợp lệ, bảo toàn 100.0% Word Recall, đầy đủ metadata, sẵn sàng cho Qdrant Vector DB và BM25 index. Suite test `tests/test_export_chunks.py` đạt 100% PASS (9/9). (Đã hoàn thành)
 * [ ] **Task 4.4: Thống kê và trực quan hóa phân bố độ dài Token của các Chunks**
   * *Hành động*: Viết script in ra min_tokens, max_tokens, avg_tokens của tập chunks (đảm bảo phù hợp hoàn hảo với context window của BGE-M3).
   * *Tiêu chí hoàn thành*: Có bảng phân tích độ dài token.
@@ -258,7 +260,7 @@ legal_chatbot_nckh/
     * 40% câu hỏi tình huống thực tế phức tạp (Scenario-based Multi-hop).
     * 20% câu hỏi bẫy / kiểm tra ảo giác (Negative / Out-of-scope Questions).
   * *Tiêu chí hoàn thành*: 150 câu hỏi có đáp án chuẩn và danh sách điều luật trích dẫn chuẩn xác 100%.
-* [ ] **Task 5.3: Viết script `create_sft_dataset.py` sinh tập dữ liệu huấn luyện SFT**
+* [x] **Task 5.3: Viết script `create_sft_dataset.py` sinh tập dữ liệu huấn luyện SFT**
   * *Hành động*: Tạo 2.500 - 3.000 mẫu `Instruction - Input - Output` dựa trên các chunks đã làm sạch.
   * *Tiêu chí hoàn thành*: Mỗi mẫu có cấu trúc trả lời 3 phần (Kết luận -> Căn cứ pháp lý -> Lời khuyên).
 * [ ] **Task 5.4: Kiểm duyệt chất lượng dữ liệu SFT (Data Quality Audit)**

@@ -33,7 +33,7 @@ def validate_law_metadata():
         "status", "domain", "description", "source_url", "last_verified_at"
     ]
     valid_domains = {"labor", "education", "housing"}
-    valid_statuses = {"Còn hiệu lực", "Hết hiệu lực", "Được sửa đổi, bổ sung", "Hết hiệu lực một phần"}
+    valid_statuses = {"Còn hiệu lực", "Hết hiệu lực", "Được sửa đổi, bổ sung", "Hết hiệu lực một phần", "Biểu giá đã được thay thế"}
 
     domain_counts = {"labor": 0, "education": 0, "housing": 0}
 

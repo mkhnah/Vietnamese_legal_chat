@@ -1,0 +1,18 @@
+[
+  {
+    "label": "wage74_fulltext",
+    "document_number": "74/2024/NĐ-CP",
+    "requested_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-74-2024-nd-cp-quy-dinh-muc-luong-toi-thieu-vung-119240701122135822.htm",
+    "checked_at": "2026-10-26T20:46:55.959760+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-74-2024-nd-cp-quy-dinh-muc-luong-toi-thieu-vung-119240701122135822.htm",
+    "sha256": "8952f677e22080415b106d46f6dc8c03046342c7c24476b013fcd66e89adc19b",
+    "bytes": 539078,
+    "response_file": "data_pipeline/data/audit/sources/wage74_fulltext.html",
+    "title": "Nghị định 74/2024/NĐ-CP quy định mức lương tối thiểu vùng",
+    "links": [],
+    "contains_document_number": true
+  }
+]

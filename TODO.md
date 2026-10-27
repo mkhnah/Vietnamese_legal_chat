@@ -1,3 +1,5 @@
+> Cập nhật khắc phục nguồn 26/10/2026: 15 bản gốc, 1.525 Điều + 20 khối phụ lục, 1815 chunk; 150 benchmark và 2.500 SFT đã tái sinh. Đối chiếu nguồn kỹ thuật đã thực hiện; chuyên gia/hiệu lực hiện hành còn chờ. Số liệu trước đây được thay thế bởi [báo cáo khắc phục](docs/legal_dataset_remediation_report.md).
+
 # 📋 BẢNG CHECKLIST CHI TIẾT & CHUYÊN SÂU TỪNG THÀNH PHẦN (TODO DEEP-DIVE)
 ## ĐỀ TÀI NCKH: TRỢ LÝ ẢO TƯ VẤN PHÁP LUẬT VIỆT NAM (LEGAL CHATBOT)
 > **Kiến trúc**: *Structure-Aware Hybrid RAG (Dense BGE-M3 + Lexical BM25 + RRF + Cross-Encoder Reranker) kết hợp Small Language Model Fine-tuned (Unsloth QLoRA 3B)*.
@@ -146,11 +148,11 @@ legal_chatbot_nckh/
     + `38/2022/NĐ-CP` (Lương tối thiểu cũ, hết hiệu lực) ➔ `74/2024/NĐ-CP` (Lương tối thiểu mới từ 01/07/2024, kèm Phụ lục phân vùng địa bàn).
     + `81/2021/NĐ-CP` (Học phí gốc) ➔ `97/2023/NĐ-CP` (Sửa đổi, bổ sung quy định học phí từ 31/12/2023).
     + `27/2023/QH15` (Luật Nhà ở 2023 - có hiệu lực sớm từ 01/08/2024 theo Luật số 43/2024/QH15).
-    + `2699/QĐ-BCT` (Biểu giá bán lẻ điện sinh hoạt 6 bậc hiện hành từ 11/10/2024) thay thế `2941/QĐ-BCT`.
+    + `2699/QĐ-BCT` (Biểu giá điện lịch sử từ 11/10/2024) thay thế `2941/QĐ-BCT`.
   - Phân bổ 15 văn bản theo 3 Domain Slugs chuẩn hóa:
     + **Lao động & Việc làm (`labor` - 5 văn bản)**: `45/2019/QH14` (BLLĐ 2019), `145/2020/NĐ-CP` (HD thi hành BLLĐ), `12/2022/NĐ-CP` (Xử phạt vi phạm HC), `74/2024/NĐ-CP` (Lương tối thiểu vùng hiện hành), `38/2022/NĐ-CP` (Lương tối thiểu vùng cũ - lưu trữ đối soát).
     + **Giáo dục & Sinh viên (`education` - 6 văn bản)**: `43/2019/QH14` (Luật Giáo dục 2019), `34/2018/QH14` (Luật GD Đại học sửa đổi), `08/2021/TT-BGDĐT` (Quy chế đào tạo ĐH), `10/2016/TT-BGDĐT` (Quy chế công tác HSSV & kỷ luật), `81/2021/NĐ-CP` (Quy định cơ chế học phí gốc), `97/2023/NĐ-CP` (Nghị định sửa đổi Nghị định 81 về học phí).
-    + **Quyền lợi Người thuê trọ (`housing` - 4 văn bản)**: `91/2015/QH13` (BLDS 2015 - Hợp đồng thuê tài sản & Đặt cọc Đ328), `27/2023/QH15` (Luật Nhà ở 2023 - hiệu lực từ 01/08/2024), `25/2018/TT-BCT` (Thông tư quy định giá bán điện thuê trọ), `2699/QĐ-BCT` (Quyết định biểu giá bán lẻ điện sinh hoạt 6 bậc hiện hành).
+    + **Quyền lợi Người thuê trọ (`housing` - 4 văn bản)**: `91/2015/QH13` (BLDS 2015 - Hợp đồng thuê tài sản & Đặt cọc Đ328), `27/2023/QH15` (Luật Nhà ở 2023 - hiệu lực từ 01/08/2024), `25/2018/TT-BCT` (Thông tư quy định giá bán điện thuê trọ), `2699/QĐ-BCT` (Quyết định biểu giá điện lịch sử 11/10/2024).
 * **Output**:
   - File metadata chuẩn: `data_pipeline/data/law_metadata.json`.
   - Tài liệu danh mục tra cứu: `docs/law_metadata_catalog.md`.
@@ -178,14 +180,10 @@ legal_chatbot_nckh/
 * **Output**: 15 file văn bản nguyên bản chứa toàn văn từ Điều 1 đến Điều khoản thi hành và Phụ lục.
 * **Tiêu chí hoàn thành**: Đầy đủ 15/15 văn bản gốc không bị cắt xén nội dung, đạt chuẩn giải phẫu pháp quy. (Đã hoàn thành)
 
-### Task 2.3: Viết script `data_pipeline/utils/collect_scoped_laws.py` [x] (ĐÃ HOÀN THÀNH)
-* **Nhiệm vụ**: Chuẩn hóa toàn bộ văn bản thô sang định dạng `.txt` chuẩn UTF-8 sạch, loại bỏ lỗi font và ký tự điều khiển ẩn.
-* **Chi tiết kỹ thuật**:
-  - Chuẩn hóa Unicode dựng sẵn (NFC), loại bỏ các ký tự ẩn: `\r`, `\x0c`, `\xa0` (non-breaking space).
-  - Quy ước đặt tên file chuẩn hóa: `<so_hieu_chuan>_<ten_ngan>.txt` (ví dụ: `45_2019_QH14_Bo_Luat_Lao_Dong.txt`).
-  - Áp dụng quy trình kiểm soát 7 bước (Download ➔ HTTP/File check ➔ Extract text ➔ Metadata check ➔ Kiểm tra Điều ➔ Kiểm tra Chương ➔ Kiểm tra Độ dài ➔ PASS).
-* **Output**: 15 file `.txt` được mã hóa UTF-8 trong `data_pipeline/data/01_raw/` theo 3 domain.
-* **Tiêu chí hoàn thành**: Script `collect_scoped_laws.py` chạy tự động, tạo 15 file text sạch chuẩn hóa. (Đã hoàn thành)
+### Task 2.3: Thu thập lại từ nguồn chính thức [x]
+* Thay collect_scoped_laws.py và upgrade_fulltext_corpus.py bằng fetch_official_corpus.py + rebuild_verified_corpus.py. Hai đường nhập literal/cache cũ bị chặn.
+* Giữ file tải bất biến, SHA-256, URL, timestamp, phương pháp trích xuất, raw và bản sao trước sửa. TXT từ OCR không được tự nhận là nguồn đã xác minh.
+* Bản gốc là snapshot; thông tin đính chính/sửa đổi/thay thế được lưu riêng trong metadata.
 
 ### Task 2.4: Kiểm toán độ toàn vẹn, tính mã băm SHA-256 và tạo Bảng kiểm kê Corpus (`manifest.csv`) [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Kiểm toán chất lượng toàn diện, bóc tách chỉ số thống kê (Chương/Mục/Điều/Khoản/Điểm), tính mã băm mã hóa SHA-256 phục vụ truy xuất nguồn gốc và đối soát khoa học khi bảo vệ đề tài NCKH.
@@ -298,7 +296,7 @@ legal_chatbot_nckh/
     + Không có `NaN`, `Infinity` hoặc `-Infinity` không hợp lệ theo chuẩn JSON.
     + Không có `law_id` hoặc `article_number` bị tự ý suy đoán.
     + Không có hai record trùng định danh Điều (`record_id`) trong cùng văn bản.
-    + Số record được xuất phải khớp chính xác với số node ARTICLE đủ điều kiện trong AST (1.502 Điều trên toàn bộ 15 văn bản); mọi chênh lệch phải được giải thích.
+    + Số record được xuất phải khớp chính xác với số node ARTICLE đủ điều kiện trong AST (1.525 Điều trên toàn bộ 15 văn bản); mọi chênh lệch phải được giải thích.
 * **5. Kiểm tra bảo toàn dữ liệu**:
   - Đối chiếu số lượng Điều theo từng văn bản giữa AST và JSONL.
   - Kiểm tra các Điều đầu tiên, cuối cùng, Điều có nhiều Khoản/Điểm và các trường hợp ngoại lệ đã phát hiện ở Task 3.3.
@@ -310,7 +308,7 @@ legal_chatbot_nckh/
   - File JSONL chính thức: `data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`.
   - Script & Test kiểm thử tự động: `tests/test_jsonl_export.py`.
   - Báo cáo kiểm định: `docs/jsonl_export_audit_report.md`.
-* **Tiêu chí hoàn thành**: 100% records hợp lệ, không lỗi schema, bảo toàn 1.502 Điều luật (1.461 Điều thân + 41 Điều Phụ lục/Quy chế), Word Recall = 100.0%.
+* **Tiêu chí hoàn thành**: 100% records hợp lệ, không lỗi schema, bảo toàn 1.525 Điều luật (1.462 Điều thân + 63 Điều Phụ lục/Quy chế), Word Recall = 100.0%.
 
 ### Task 3.5: Validation & Coverage Check — Đối soát độ bao phủ Điều luật [x] (ĐÃ HOÀN THÀNH)
 * **1. Mục tiêu**:
@@ -422,7 +420,7 @@ legal_chatbot_nckh/
   - [x] Điều $\le 800$ tokens giữ nguyên 1 chunk, Điều $> 800$ tokens phân tách đúng 4 cấp.
   - [x] Không có chunk nào bị cắt ngang giữa câu hoặc giữa từ.
   - [x] 100% tests trong `test_sub_article_splitter.py` đạt PASS.
-  - [x] Chạy kiểm định toàn bộ 1.502 Điều luật, xuất báo cáo phân bố token và Word Recall đạt 100.0%.
+  - [x] Chạy kiểm định toàn bộ 1.525 Điều luật, xuất báo cáo phân bố token và Word Recall đạt 100.0%.
 
 ### Task 4.3: Xây dựng script xuất dữ liệu `legal_chunks.jsonl` [x] (ĐÃ HOÀN THÀNH)
 * **1. Nhiệm vụ**:
@@ -472,7 +470,7 @@ legal_chatbot_nckh/
   3. Mốc 1.500 – 2.500 chunks là mốc tham khảo định lượng, không phải con số áp đặt bằng mọi giá. Sau cùng mới đánh giá số lượng chunk và hiệu quả truy xuất.
 * **Output**:
   - Module xuất dữ liệu: `data_pipeline/utils/export_chunks.py`.
-  - File JSONL chính thức: `data_pipeline/data/03_chunks/legal_chunks.jsonl` (1.825 chunks).
+  - File JSONL chính thức: `data_pipeline/data/03_chunks/legal_chunks.jsonl` (1.815 chunks).
   - Suite kiểm thử tự động: `tests/test_export_chunks.py` (10/10 tests PASSED).
   - Báo cáo kiểm định: `docs/chunk_export_report.md`.
 * **Tiêu chí hoàn thành**:
@@ -486,10 +484,10 @@ legal_chatbot_nckh/
 * **Chi tiết kỹ thuật**:
   - Dùng tokenizer chính thức của `BAAI/bge-m3` (`XLMRobertaTokenizerFast`) đo độc lập trên 100% chunks hoàn chỉnh.
   - Tính toán các chỉ số: Min (98), Max (800), Mean (356.7), Median (313.0), P95 (663.4), Std (160.9), P25 (225.0), P75 (474.0).
-  - Đối soát chéo 1.825/1.825 chunks khớp chính xác 100% với `token_count` lưu sẵn (0 sai lệch).
+  - Đối soát chéo 1.815/1.815 chunks khớp chính xác 100% với `token_count` lưu sẵn (0 sai lệch).
 * **Output**:
   - Script kiểm toán: `data_pipeline/src/analyze_chunk_token_distribution.py`.
-  - Bảng thống kê CSV: `docs/chunk_token_statistics.csv` (1.825 dòng).
+  - Bảng thống kê CSV: `docs/chunk_token_statistics.csv` (1.815 dòng).
   - Biểu đồ phân bố: `docs/images/chunk_token_histogram.png` (Histogram & Boxplot 300 DPI).
   - Báo cáo kiểm định: `docs/chunk_token_distribution_report.md`.
   - Test suite tự động: `tests/test_chunk_token_distribution.py` (8/8 tests PASSED).
@@ -551,56 +549,13 @@ legal_chatbot_nckh/
   - `tests/benchmarks/data_housing.py` (Module 50 câu Thuê trọ).
 * **Tiêu chí hoàn thành**: Đã sửa và tái sinh 150 câu, giữ phân bố/ID; kiểm tra kỹ thuật và corpus đã thực hiện. Thẩm định pháp lý độc lập và xác minh hiệu lực còn chờ; không kết luận đúng pháp luật 100% từ test. Xem `docs/benchmark_150_legal_audit_report.md`.
 
-### Task 5.3: Viết script sinh tập dữ liệu huấn luyện SFT (`create_sft_dataset.py`) [x] (ĐÃ HOÀN THÀNH)
-* **Nhiệm vụ**: Tự động sinh tập dữ liệu SFT chất lượng cao (2.500 mẫu) phục vụ Fine-tuning SLM theo phong cách tư vấn pháp lý chuẩn luật sư, trích xuất hoàn toàn xác định từ corpus luật đã làm sạch, bảo toàn ngữ cảnh điều luật và không gây ảo giác (zero hallucination).
-* **Chi tiết kỹ thuật & Kiến trúc Pipeline SFT**:
-  - **Cơ chế sinh trích xuất xác định (Extractive Deterministic Templating Engine)**:
-    + Sinh 2.500 mẫu Q&A từ `data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl` kết hợp đối soát mã số văn bản với `data_pipeline/data/law_metadata.json`.
-    + Hoàn toàn chạy bằng Python standard library (zero external API, zero LLM hallucination), có tính tái lập tuyệt đối 100% nhờ cố định `--seed 42`.
-    + Hỗ trợ giao diện CLI đầy đủ: `--strict`, `--dry-run`, `--target-count 2500`, `--seed 42`, `--domain`, `--report`.
-  - **Chuẩn hóa Schema 4 trường cốt lõi**:
-    + `instruction`: Câu hỏi tư vấn pháp lý rõ ràng theo từng mục tiêu học tập.
-    + `input`: Toàn văn nội dung Điều luật gốc (`full_content`) để mô hình rèn luyện khả năng đọc hiểu ngữ cảnh và trích xuất căn cứ.
-    + `output`: Câu trả lời được ép khuôn cấu trúc nghiêm ngặt theo **3 phần chuẩn tư vấn luật sư**:
-      1. `**Kết luận:**` Khẳng định trực diện, ngắn gọn (được phép / không được phép / điều kiện bắt buộc / quyền và nghĩa vụ tương ứng).
-      2. `**Căn cứ pháp lý:**` Trích dẫn chính xác cấp độ Khoản, Điểm, Điều, kèm số hiệu và tên chính thức của văn bản luật.
-      3. `**Lời khuyên thực tiễn:**` Hướng dẫn các bước hành động cụ thể cho người dân/sinh viên/người lao động (thu thập hợp đồng, giữ biên lai, gửi đơn khiếu nại, hoặc tham vấn luật sư chuyên môn).
-    + `metadata`: Lưu trữ đầy đủ `sample_id` (SHA-256), `source_record_id`, `law_id`, `law_number`, `article_number`, `clause_number`, `point_number`, `domain`, `instruction_type`, và `source_status` minh bạch (`corpus_presence: "present"`, `citation_match: "matches_corpus"`, `legal_validity: "not_independently_verified"`).
-  - **Phân loại 6 nhóm Instruction Types chuyên sâu**:
-    + `direct` (738 mẫu): Hỏi đáp trực tiếp nội dung quy định cụ thể của điều luật.
-    + `conditions` (550 mẫu): Các điều kiện tiên quyết, tiêu chuẩn bắt buộc phải đáp ứng.
-    + `rights` (414 mẫu): Quyền hạn hợp pháp của các chủ thể tham gia quan hệ pháp luật.
-    + `responsibilities` (407 mẫu): Trách nhiệm và nghĩa vụ pháp lý phải thực hiện.
-    + `exceptions` (307 mẫu): Các trường hợp loại trừ, miễn trừ hoặc ngoại lệ áp dụng.
-    + `practical_checklist` (84 mẫu): Danh mục các bước kiểm tra thực tế khi thực thi quy định.
-  - **Bộ lọc kiểm soát chất lượng & Khử trùng lặp đa tầng (Multi-tier Quality Audit)**:
-    + Loại bỏ các bản ghi nguồn lỗi cấu trúc cú pháp (`no_separate_article_body`, `amendment_requires_review`, `invalid_clause`, thiếu nội dung, chứa placeholder).
-    + Khử trùng lặp triệt để: Exact token deduplication (loại 10 mẫu) và 5-word shingle Jaccard near-duplicate filter với ngưỡng $\ge 0.85$ (loại 4 mẫu).
-    + Giữ nguyên tiền đề (parent context/preamble) khi bóc tách Khoản có Điểm để bảo toàn ngữ nghĩa và điều kiện loại trừ.
-  - **Thẩm định độc lập (Independent Dataset Validator)**:
-    + Xây dựng script `validate_sft_dataset.py` kiểm định độc lập file `sft_dataset.jsonl`.
-    + Đọc lại toàn bộ JSONL, đối chiếu trích dẫn ngược về corpus nguồn gốc, kiểm tra cấu trúc 3 tiêu đề bắt buộc và độ dài câu trả lời.
-* **Thống kê thực thi & Phân bố Corpus SFT (2.500 mẫu)**:
-  - 1.502 dòng nguồn đọc ➔ 1.213 bản ghi hợp lệ duy nhất ➔ 5.176 đơn vị quy định ➔ 4.786 mẫu hợp lệ ➔ Chọn lọc cân bằng đúng **2.500 mẫu chuẩn**.
-  - **Phân bố theo Lĩnh vực**: `housing` (1.254 mẫu - 50.2%), `labor` (860 mẫu - 34.4%), `education` (386 mẫu - 15.4%).
-  - **Phân bố theo Văn bản** (bao quát 13/15 văn bản cốt lõi):
-    + `91/2015/QH13`: 776 mẫu | `27/2023/QH15`: 477 mẫu | `45/2019/QH14`: 372 mẫu | `145/2020/NĐ-CP`: 271 mẫu | `43/2019/QH14`: 221 mẫu | `12/2022/NĐ-CP`: 215 mẫu | `81/2021/NĐ-CP`: 86 mẫu | `10/2016/TT-BGDĐT`: 72 mẫu | `34/2018/QH14`: 3 mẫu | `97/2023/NĐ-CP`: 3 mẫu | `74/2024/NĐ-CP`: 2 mẫu | `08/2021/TT-BGDĐT`: 1 mẫu | `2699/QĐ-BCT`: 1 mẫu.
-  - Tỷ lệ căn cứ pháp lý xác định đạt: **2.500/2.500 (100%)**.
-  - Đối soát thực nghiệm 21 mẫu đại diện (đủ 18 tổ hợp domain x instruction_type và các ca đặc thù) đạt 100% khớp nguồn gốc.
-* **Output**:
-  - `llm_finetuning_serving/data_processing/create_sft_dataset.py` (Script sinh dữ liệu SFT trích xuất xác định).
-  - `llm_finetuning_serving/data_processing/validate_sft_dataset.py` (Script thẩm định độc lập dataset JSONL).
-  - `llm_finetuning_serving/data_processing/sft_dataset.jsonl` (Tập dữ liệu 2.500 mẫu chuẩn, SHA-256: `a48c07f8b5fc28640323f55d620ef69977bc8eb99950e3edfae17e09a27c5869`).
-  - `llm_finetuning_serving/data_processing/sft_dataset_report.md` (Báo cáo tự sinh chi tiết số liệu, cấu hình & các mã băm SHA-256).
-  - `llm_finetuning_serving/data_processing/sft_dataset_review.md` (Biên bản kiểm tra mẫu thực nghiệm đối chiếu nguồn).
-  - `llm_finetuning_serving/data_processing/README.md` (Tài liệu hướng dẫn kỹ thuật, CLI parameters & schema).
-  - `tests/test_sft_dataset.py` (Bộ test suite 61 unit/integration tests kiểm thử toàn diện pipeline Task 5.3).
-* **Tiêu chí hoàn thành**:
-  - [x] Tiêu chí A: Sinh chính xác 2.500 mẫu Q&A đạt chuẩn cấu trúc `instruction` - `input` - `output` - `metadata`.
-  - [x] Tiêu chí B: 100% (2.500/2.500) mẫu tuân thủ nghiêm ngặt định dạng câu trả lời 3 phần (`**Kết luận:**`, `**Căn cứ pháp lý:**`, `**Lời khuyên thực tiễn:**`).
-  - [x] Tiêu chí C: Khử trùng lặp triệt để (0 trùng exact, 0 near-duplicate $\ge 0.85$); 100% mẫu có căn cứ pháp lý xác định từ corpus.
-  - [x] Tiêu chí D: Module validator độc lập kiểm tra 2.500/2.500 mẫu đạt PASS không lỗi (`success: true`).
-  - [x] Tiêu chí E: 61/61 tests trong `tests/test_sft_dataset.py` đạt PASS (kèm 124/124 tests hồi quy toàn hệ thống).
+### Task 5.3: Sinh và kiểm định SFT [x] (đã tái sinh 26/10/2026)
+* Script create_sft_dataset.py sinh xác định, không gọi LLM/API, seed 42, đủ 2.500 mẫu instruction/input/output/metadata. Output giữ ba phần Kết luận/Căn cứ pháp lý/Lời khuyên thực tiễn.
+* Đầu vào chính thức phải vượt kiểm tra artifact/raw/source_span. Không nhận nguồn khớp tập từ nhưng sai thứ tự, mất ngoại lệ hoặc sai hash. Biểu mẫu và Điều sửa đổi lồng nhau bị loại.
+* Phân bố hiện tại: {'housing': 1210, 'labor': 850, 'education': 440}; loại instruction: {'rights': 411, 'direct': 709, 'conditions': 575, 'exceptions': 309, 'responsibilities': 411, 'practical_checklist': 85}. Số mẫu đủ điều kiện, lý do loại và hash cập nhật trong sft_dataset_report.md; không nhân bản để bù thiếu.
+* Validator đọc lại: 2.500/2.500 đạt. Corpus đầy đủ nguồn gồm 1.525 Điều + 20 khối phụ lục; benchmark giữ 150 câu needs_review. Bộ test offline có 207 test.
+* source_status.legal_validity=not_independently_verified; bản gốc chưa hợp nhất, chưa thực hiện kiểm duyệt ngữ nghĩa 5.4, chia tập 5.5 hay fine-tuning.
+* Đầu ra: llm_finetuning_serving/data_processing/sft_dataset.jsonl, sft_dataset_report.md, sft_dataset_review.md. Báo cáo toàn bộ thay đổi: docs/legal_dataset_remediation_report.md.
 
 ### Task 5.4: Kiểm duyệt chất lượng dữ liệu SFT (Data Quality Audit)
 * **Nhiệm vụ**: Lọc bỏ các mẫu dữ liệu kém chất lượng trước khi nạp vào huấn luyện mô hình.

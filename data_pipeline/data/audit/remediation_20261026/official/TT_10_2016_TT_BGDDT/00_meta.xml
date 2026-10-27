@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="106917"/>
+                    <FRBRuri value="106917"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2016-04-05T00:00"/>
+                    <FRBRnumber value="10/2016/TT-BGDĐT"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="106917/vie@2016"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="106917.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2016-04-05T00:00" name="Thông tư số 10/2016/TT-BGDĐT ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy." showAs="10/2016/TT-BGDĐT"/>
+            <classification>
+                <keyword value="178c63a9-73ff-4fd4-9d91-18d690520090"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2016-04-05T00:00" eId="e564d6f82" type="generation"/>
+                <eventRef date="2016-05-23T00:00" eId="e1d80bea8" type="entryIntoForce"/>
+                <eventRef date="2026-06-30T00:00" eId="e8fa9b031" type="repeal"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Thông tư số 10/2016/TT-BGDĐT ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy.</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số 32/2008/NĐ-CP ngày 19 tháng 3 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của Chính phủ quy định chi Tiết và hướng dẫn thi hành một số Điều của Luật Giáo dục; Nghị định số 31/2011/NĐ-CP ngày 11 tháng 5 năm 2011 của Chính phủ sửa đổi, bổ sung một số Điều của Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giáo dục; Nghị định số 07/2013/NĐ-CP ngày 09 tháng 01 năm 2013 của Chính phủ sửa đổi điểm b khoản 13 Điều 1 của Nghị định số 31/2011/NĐ-CP ngày 11 tháng 5 năm 2011 sửa đổi, bổ sung một số điều của Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giáo dục;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số 141/2013/NĐ-CP ngày 24/10/2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giáo dục đại học;</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của Vụ trưởng Vụ Công tác học sinh, sinh viên;</p>
+            </recital>
+            <recital>
+                <p>Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy.</p>
+            </recital>
+            <recital>
+                <p>Điều 2. Thông tư này có hiệu lực thi hành kể từ ngày 23 tháng 5 năm 2016 và thay thế những quy định về sinh viên và công tác sinh viên của các đại học, học viện, trường đại học tại Quyết định số 42/2007/QĐ-BGDĐT ngày 13 tháng 8 năm 2007 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Quy chế học sinh, sinh viên các trường đại học, cao đẳng và trung cấp chuyên nghiệp hệ chính quy.</p>
+            </recital>
+            <recital>
+                <p>4. Cấp có thẩm quyền quyết định kỷ luật phải có điều khoản ghi rõ thời gian sinh viên bị thi hành kỷ luật, tính từ khi ban hành quyết định kỷ luật đến thời điểm hết thời hạn bị kỷ luật theo quy định.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Điều lệ trường đại học, Thủ trưởng cơ sở giáo dục đại học quy định hệ thống tổ chức, quản lý công tác sinh viên phù hợp, bảo đảm thực hiện tốt các nội dung công tác sinh viên.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Điều kiện cụ thể, Thủ trưởng cơ sở giáo dục đại học hoặc Trưởng khoa phân công giảng viên, viên chức của nhà trường làm công tác chủ nhiệm lớp sinh viên để hỗ trợ quản lý, hướng dẫn các hoạt động học tập và rèn luyện của lớp sinh viên.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Điều kiện cụ thể, Thủ trưởng cơ sở giáo dục đại học hoặc Trưởng khoa phân công giảng viên kiêm nhiệm công tác cố vấn học tập cho sinh viên để tư vấn, hướng dẫn sinh viên thực hiện tốt quy chế, quy định về đào tạo. Cơ sở giáo dục đại học có thể phân công một giảng viên kiêm nhiệm công tác cố vấn học tập và chủ nhiệm lớp sinh viên.</p>
+            </recital>
+        </preamble>
+        <body/>
+        <conclusions>
+            <block name="signature">
+                <role>Thứ trưởng</role>
+                <person>Nguyễn Thị Nghĩa</person>
+                <organization>Bộ Giáo dục và Đào tạo</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>VanBanGoc_10_2016_TT-BGDDT_16230919.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Thông tư số 10/2016/TT-BGDĐT Thông tư ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy.</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>106917_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

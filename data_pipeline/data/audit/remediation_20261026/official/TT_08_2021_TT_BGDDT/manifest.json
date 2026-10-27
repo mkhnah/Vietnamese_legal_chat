@@ -1,0 +1,48 @@
+{
+  "document_number": "08/2021/TT-BGDĐT",
+  "portal_document_id": "147704",
+  "portal_url": "https://vbpl.vn/van-ban/chi-tiet/147704",
+  "detail_file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/detail.json",
+  "artifacts": [
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/147704/147704.xml",
+      "portal_file_name": "147704.xml",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/00_meta.xml",
+      "sha256": "5eec308885dd058e7dffec32f2ddbc210048588ecfd3b2d3e378c9acdfd64dd6",
+      "bytes": 8963,
+      "retrieved_at": "2026-10-26T21:15:46.632515+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/147704/147704_body_content.html",
+      "portal_file_name": "147704_body_content.html",
+      "related_type": 3,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/01_3.html",
+      "sha256": "ad1bcebf483ed6c944dd2d44ae8196b53a872ca16a6933b9e066dbef432918c3",
+      "bytes": 4479,
+      "retrieved_at": "2026-10-26T21:15:46.888341+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/147704/147704_content.html",
+      "portal_file_name": "147704_content.html",
+      "related_type": 5,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/02_5.html",
+      "sha256": "fcf15583ec6d51b3a16e184b741c9d98457b9117ab33ee07f2c262f847663302",
+      "bytes": 6583,
+      "retrieved_at": "2026-10-26T21:15:47.138582+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/147704/VanBanGoc_08-2021-TT-BGD%C4%90T%20full.pdf",
+      "portal_file_name": "VanBanGoc_08-2021-TT-BGDĐT full.pdf",
+      "related_type": 1,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/03_1.pdf",
+      "sha256": "897169d108a247657f0f978d3251577ab5c15a66c5ea6b18a66ec171e8ed9695",
+      "bytes": 470074,
+      "retrieved_at": "2026-10-26T21:15:47.665215+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    }
+  ]
+}

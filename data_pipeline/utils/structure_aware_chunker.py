@@ -22,6 +22,7 @@ Purpose:
 """
 
 import re
+from pathlib import Path
 from typing import Dict, Any, Optional, List, Tuple
 
 # Regex phát hiện Header đã tồn tại ở đầu văn bản (chống trùng lặp Header)
@@ -43,7 +44,8 @@ def get_bge_m3_tokenizer():
     if _TOKENIZER_INSTANCE is None:
         try:
             from transformers import AutoTokenizer
-            _TOKENIZER_INSTANCE = AutoTokenizer.from_pretrained("BAAI/bge-m3")
+            local = Path(__file__).resolve().parents[1]/'data/tokenizer/BAAI_bge-m3'
+            _TOKENIZER_INSTANCE = AutoTokenizer.from_pretrained(str(local) if local.exists() else "BAAI/bge-m3")
         except Exception:
             _TOKENIZER_INSTANCE = None
     return _TOKENIZER_INSTANCE
@@ -91,7 +93,7 @@ def generate_chunk_id(
     """
     domain = str(record.get("domain", "legal")).lower().strip()
     law_slug = make_law_slug(record.get("law_id", "doc"))
-    art_num = str(record.get("article_number", "0")).lower().strip()
+    art_num = re.sub(r'[^a-z0-9_-]+','_',str(record.get("article_number", "0")).lower().strip())
     is_annex = record.get("is_annex", False)
 
     prefix = f"{domain}_{law_slug}"
@@ -199,7 +201,9 @@ def inject_context_header(article_metadata: Dict[str, Any], content: str) -> str
     # Phân đoạn 7: Điều luật
     article_title = article_metadata.get("article_title")
     art_num_str = str(article_number).strip()
-    if article_title and str(article_title).strip():
+    if article_metadata.get('record_type') in ('annex','table_row'):
+        segments.append(f"MỤC PHỤ LỤC: {art_num_str}")
+    elif article_title and str(article_title).strip():
         segments.append(f"ĐIỀU {art_num_str}: {str(article_title).strip()}")
     else:
         segments.append(f"ĐIỀU {art_num_str}")
@@ -523,6 +527,9 @@ def split_article_to_chunks(
     Returns:
         Danh sách các dictionary chunk hoàn chỉnh chuẩn hóa.
     """
+    if article_record.get('source_verification',{}).get('status')=='source_compared':
+        from data_pipeline.utils.verified_chunking import split_verified_record
+        return split_verified_record(article_record,tokenizer or get_bge_m3_tokenizer(),max_chunk_tokens,target_group_tokens)
     full_content = article_record.get("full_content", "").strip()
     full_chunk_text = inject_context_header(article_record, full_content)
     full_tokens = count_tokens(full_chunk_text, tokenizer=tokenizer)

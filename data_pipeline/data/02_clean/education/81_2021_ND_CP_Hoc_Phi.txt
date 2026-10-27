@@ -1,4 +1,8 @@
-Document Content NGHỊ ĐỊNH Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo
+CHÍNH PHỦ
+Số: 81/2021/NĐ-CP
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Hà Nội, ngày 27 tháng 8 năm 2021 NGHỊ ĐỊNH Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo
 Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng11 năm 2019;
 Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2015;
 Căn cứ Luật Giá ngày 20 tháng 6 năm 2012;
@@ -11,8 +15,10 @@ Theo đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo, Bộ tr
 Chính phủ ban hành Nghị định quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo.
 Chương I
 QUY ĐỊNH CHUNG
-Điều 1. Phạm vi điều chỉnh Nghị định này quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo.
-Điều 2. Đối tượng áp dụng Nghị định này áp dụng đối với trẻ em mầm non, học sinh, sinh viên, học viên, nghiên cứu sinh (sau đây gọi chung là người học) đang học tại các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân theo quy định của Luật Giáo dục, Luật Giáo dục đại học, Luật Giáo dục nghề nghiệp; các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân theo quy định của Luật Giáo dục, Luật Giáo dục đại học, Luật Giáo dục nghề nghiệp và các tổ chức, cá nhân có liên quan.
+Điều 1. Phạm vi điều chỉnh
+Nghị định này quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo.
+Điều 2. Đối tượng áp dụng
+Nghị định này áp dụng đối với trẻ em mầm non, học sinh, sinh viên, học viên, nghiên cứu sinh (sau đây gọi chung là người học) đang học tại các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân theo quy định của Luật Giáo dục, Luật Giáo dục đại học, Luật Giáo dục nghề nghiệp; các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân theo quy định của Luật Giáo dục, Luật Giáo dục đại học, Luật Giáo dục nghề nghiệp và các tổ chức, cá nhân có liên quan.
 Điều 3. Giải thích từ ngữ
 1. Giá dịch vụ trong lĩnh vực giáo dục, đào tạo là số tiền người sử dụng dịch vụ phải trả cho từng dịch vụ trong lĩnh vực giáo dục, đào tạo và giáo dục nghề nghiệp, bao gồm: học phí (theo các cấp học và trình độ đào tạo) và giá các dịch vụ khác trong lĩnh vực giáo dục, đào tạo (giá dịch vụ tuyển sinh; giá dịch vụ kiểm định chất lượng giáo dục; giá cấp phát các loại phôi văn bằng, chứng chỉ; giá dịch vụ hỗ trợ đào tạo, cung ứng nguồn nhân lực thông qua việc nghiên cứu xây dựng chiến lược, chính sách, quy hoạch, kế hoạch về đào tạo nhân lực theo nhu cầu xã hội; giá dịch vụ điều tra, phân tích và dự báo nhu cầu nhân lực thông qua việc kết nối cơ sở đào tạo với đơn vị sử dụng lao động nhằm khai thác các nguồn lực cho hoạt động đào tạo phát triển nguồn nhân lực; giá dịch vụ bồi dưỡng nhà giáo và cán bộ quản lý giáo dục; giá dịch vụ tư vấn cho các tổ chức, cá nhân xây dựng kế hoạch, quy hoạch phát triển nguồn nhân lực, tham gia bồi dưỡng phát triển các kỹ năng cần thiết cho người học; giá các dịch vụ hỗ trợ hoạt động giáo dục, đào tạo).
 2. Học phí là khoản tiền mà người học phải nộp để chi trả một phần hoặc toàn bộ chi phí của dịch vụ giáo dục, đào tạo. Mức học phí được xác định theo lộ trình bảo đảm chi phí dịch vụ giáo dục, đào tạo quy định tại Nghị định này.
@@ -27,7 +33,8 @@ b) Quyết định phương thức giao nhiệm vụ, đặt hàng, đấu thầ
 Điều 5. Nguyên tắc xác định giá dịch vụ trong lĩnh vực giáo dục, đào tạo
 1. Giá dịch vụ trong lĩnh vực giáo dục, đào tạo được xác định theo các quy định của pháp luật về giá và quy định của Chính phủ về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập.
 2. Giá dịch vụ trong lĩnh vực giáo dục, đào tạo được điều chỉnh theo lộ trình phù hợp tương xứng với chất lượng dịch vụ giáo dục, đào tạo nhưng tỷ lệ tăng mức giá dịch vụ không quá 15%/năm.
-Điều 6. Phương pháp định giá và thẩm quyền định giá dịch vụ trong lĩnh vực giáo dục, đào tạo Phương pháp định giá và cơ quan có thẩm quyền định giá dịch vụ trong lĩnh vực giáo dục, đào tạo được xác định theo quy định tại Luật Giá, Luật Giáo dục, Luật Giáo dục đại học, Luật Giáo dục nghề nghiệp, các văn bản hướng dẫn thi hành và quy định của Chính phủ về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập.
+Điều 6. Phương pháp định giá và thẩm quyền định giá dịch vụ trong lĩnh vực giáo dục, đào tạo
+Phương pháp định giá và cơ quan có thẩm quyền định giá dịch vụ trong lĩnh vực giáo dục, đào tạo được xác định theo quy định tại Luật Giá, Luật Giáo dục, Luật Giáo dục đại học, Luật Giáo dục nghề nghiệp, các văn bản hướng dẫn thi hành và quy định của Chính phủ về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập.
 Điều 7. Lộ trình tính giá dịch vụ trong lĩnh vực giáo dục, đào tạo
 1. Lộ trình tính giá dịch vụ trong lĩnh vực giáo dục, đào tạo được thực hiện theo quy định của Chính phủ về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập.
 2. Học phí thực hiện theo lộ trình tính đủ chi phí quy định tại Điều 9, Điều 10, Điều 11 Nghị định này.
@@ -44,7 +51,7 @@ c) Cơ sở giáo dục nghề nghiệp công lập tự bảo đảm chi thư�
 3. Học phí đối với cơ sở giáo dục đại học công lập.
 a) Cơ sở giáo dục đại học công lập tự bảo đảm một phần chi thường xuyên và cơ sở giáo dục đại học công lập do nhà nước bảo đảm chi thường xuyên (sau đây gọi là cơ sở giáo dục đại học công lập chưa tự bảo đảm chi thường xuyên) xác định mức học phí không vượt mức trần học phí tại điểm a khoản 1 và điểm a khoản 2 Điều 11 Nghị định này;
 b) Cơ sở giáo dục đại học công lập tự bảo đảm chi thường xuyên và chi đầu tư, cơ sở giáo dục đại học công lập tự bảo đảm chi thường xuyên xác định mức thu học phí từng ngành theo hệ số điều chỉnh so với mức trần học phí quy định đối với cơ sở giáo dục đại học công lập chưa tự bảo đảm chi thường xuyên theo quy định tại khoản 2 Điều 11 Nghị định này;
-c) Đối với chương trình đào tạo của cơ sở giáo dục đại học công lập đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định hoặc đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn nước ngoài hoặc tương đương, cơ sở giáo dục đại học được tự xác định mức thu học phí của chương trình đó trên cơ sở định mức kinh tế - kỹ thuật do cơ sở giáo dục ban hành, thực hiện công khai giải trình với người học, xã hội .
+c) Đối với chương trình đào tạo của cơ sở giáo dục đại học công lập đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định hoặc đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn nước ngoài hoặc tương đương, cơ sở giáo dục đại học được tự xác định mức thu học phí của chương trình đó trên cơ sở định mức kinh tế - kỹ thuật do cơ sở giáo dục ban hành, thực hiện công khai giải trình với người học, xã hội.
 4. Đối với cơ sở giáo dục dân lập, tư thục
 a) Cơ sở giáo dục dân lập, tư thục được quyền chủ động xây dựng mức thu học phí và giá các dịch vụ khác trong lĩnh vực giáo dục, đào tạo (trừ dịch vụ do Nhà nước định giá) bảo đảm bù đắp chi phí và có tích lũy hợp lý, có trách nhiệm công khai, giải trình với người học và xã hội về mức thu học phí, giá các dịch vụ do mình quyết định;
 b) Cơ sở giáo dục dân lập, tư thục có trách nhiệm thuyết minh chi phí giáo dục, đào tạo bình quân một học sinh, mức thu học phí hàng năm, mức thu học phí toàn cấp học đối với giáo dục mầm non, giáo dục phổ thông và toàn khóa học đối với cơ sở giáo dục đại học; thuyết minh lộ trình và tỷ lệ tăng học phí các năm tiếp theo (tỷ lệ tăng hằng năm không quá 15% đối với đào tạo đại học; tỷ lệ tăng không quá 10% đối với giáo dục mầm non, giáo dục phổ thông) và thực hiện công khai theo quy định của pháp luật và giải trình với người học, xã hội;
@@ -59,7 +66,7 @@ a) Khung học phí (mức sàn - mức trần) đối với cơ sở giáo dụ
 Khung học phí đối với giáo dục tiểu học công lập quy định tại điểm này dùng làm căn cứ để Hội đồng nhân dân cấp tỉnh quyết định mức hỗ trợ tiền đóng học phí cho học sinh tiểu học tư thục ở các địa bàn chưa đủ trường tiểu học công lập và các đối tượng học sinh tiểu học tư thục thuộc đối tượng được hưởng chính sách miễn giảm học phí theo quy định.
 b) Mức trần của khung học phí đối với cơ sở giáo dục mầm non, giáo dục phổ thông công lập tự bảo đảm chi thường xuyên: Tối đa bằng 2 lần mức trần học phí tại điểm a khoản này;
 c) Mức trần của khung học phí đối với cơ sở giáo dục mầm non, giáo dục phổ thông công lập tự bảo đảm chi thường xuyên và chi đầu tư: Tối đa bằng 2,5 lần mức trần học phí tại điểm a khoản này;
-d) Cơ sở giáo dục mầm non, giáo dục phổ thông công lập tự bảo đảm chi thường xuyên hoặc tự bảo đảm chi thường xuyên và chi đầu tư đạt mức kiểm định chất lượng cơ sở giáo dục theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định thì được tự xác định mức thu học phí trên cơ sở định mức kinh tế - kỹ thuật, định mức chi phí do cơ sở giáo dục ban hành; trình Ủy ban nhân dân cấp tỉnh để đề nghị Hội đồng nhân dân cấp tỉnh xem xét phê duyệt mức thu học phí .
+d) Cơ sở giáo dục mầm non, giáo dục phổ thông công lập tự bảo đảm chi thường xuyên hoặc tự bảo đảm chi thường xuyên và chi đầu tư đạt mức kiểm định chất lượng cơ sở giáo dục theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định thì được tự xác định mức thu học phí trên cơ sở định mức kinh tế - kỹ thuật, định mức chi phí do cơ sở giáo dục ban hành; trình Ủy ban nhân dân cấp tỉnh để đề nghị Hội đồng nhân dân cấp tỉnh xem xét phê duyệt mức thu học phí.
 3. Khung học phí từ năm học 2023 - 2024 trở đi
 a) Từ năm học 2023 - 2024 trở đi, khung học phí được điều chỉnh theo tỷ lệ phù hợp với điều kiện kinh tế xã hội của địa phương, tốc độ tăng chỉ số giá tiêu dùng, tốc độ tăng trưởng kinh tế hàng năm và khả năng chi trả của người dân nhưng không quá 7,5%/năm;
 b) Căn cứ khung học phí quy định tại điểm a khoản này, Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh quyết định mức thu học phí cụ thể nhưng không vượt mức trần quy định.
@@ -103,10 +110,10 @@ b) Mức trần học phí đối với các khối ngành đào tạo trình đ
 Đơn vị: nghìn đồng/sinh viên/tháng Khối ngành Năm học 2021 - 2022 Khối ngành I: Khoa học giáo dục và đào tạo giáo viên 2.050 Khối ngành II: Nghệ thuật 2.400 Khối ngành III: Kinh doanh và quản lý, pháp luật 2.050 Khối ngành IV: Khoa học sự sống, khoa học tự nhiên 2.400 Khối ngành V: Toán, thống kê máy tính, công nghệ thông tin, công nghệ kỹ thuật, kỹ thuật, sản xuất và chế biến, kiến trúc và xây dựng, nông lâm nghiệp và thủy sản, thú y 2.400 Khối ngành VI.1: Các khối ngành sức khỏe khác 5.050 Khối ngành VI.2: Y dược 5.050 Khối ngành VII: Nhân văn, khoa học xã hội và hành vi, báo chí và thông tin, dịch vụ xã hội, du lịch, khách sạn, thể dục thể thao, dịch vụ vận tải, môi trường và bảo vệ môi trường 2.050
 2. Học phí từ năm học 2022 - 2023 đến năm học 2025 - 2026 như sau:
 a) Mức trần học phí đối với cơ sở giáo dục đại học công lập chưa tự bảo đảm chi thường xuyên như sau:
-Đơn vị: nghìn đồng/sinh viên/tháng Khối ng ành Năm học 2022 - 2023 Năm học 2023 - 2024 Năm học 2024 - 2025 Năm học 2025 - 2026 Khối ngành I: Khoa học giáo dục và đào tạo giáo viên 1.250 1.410 1.590 1.790 Khối ngành II: Nghệ thuật 1.200 1.350 1.520 1.710 Khối ngành III: Kinh doanh và quản lý, pháp luật 1.250 1.410 1.590 1.790 Khối ngành IV: Khoa học sự sống, khoa học tự nhiên 1.350 1.520 1.710 1.930 Khối ngành V: Toán và thống kê, máy tính và công nghệ thông tin, công nghệ kỹ thuật, kỹ thuật, sản xuất và chế biến, kiến trúc và xây dựng, nông lâm nghiệp và thủy sản, thú y 1.450 1.640 1.850 2.090 Khối ngành VI.1: Các khối ngành sức khỏe khác 1.850 2.090 2.360 2.660 Khối ngành VI.2: Y dược 2.450 2.760 3.110 3.500 Khối ngành VII: Nhân văn, khoa học xã hội và hành vi, báo chí và thông tin, dịch vụ xã hội, du lịch, khách sạn, thể dục thể thao, dịch vụ vận tải, môi trường và bảo vệ môi trường 1.200 1.500 1.690 1.910
+Đơn vị: nghìn đồng/sinh viên/tháng Khối ngành Năm học 2022 - 2023 Năm học 2023 - 2024 Năm học 2024 - 2025 Năm học 2025 - 2026 Khối ngành I: Khoa học giáo dục và đào tạo giáo viên 1.250 1.410 1.590 1.790 Khối ngành II: Nghệ thuật 1.200 1.350 1.520 1.710 Khối ngành III: Kinh doanh và quản lý, pháp luật 1.250 1.410 1.590 1.790 Khối ngành IV: Khoa học sự sống, khoa học tự nhiên 1.350 1.520 1.710 1.930 Khối ngành V: Toán và thống kê, máy tính và công nghệ thông tin, công nghệ kỹ thuật, kỹ thuật, sản xuất và chế biến, kiến trúc và xây dựng, nông lâm nghiệp và thủy sản, thú y 1.450 1.640 1.850 2.090 Khối ngành VI.1: Các khối ngành sức khỏe khác 1.850 2.090 2.360 2.660 Khối ngành VI.2: Y dược 2.450 2.760 3.110 3.500 Khối ngành VII: Nhân văn, khoa học xã hội và hành vi, báo chí và thông tin, dịch vụ xã hội, du lịch, khách sạn, thể dục thể thao, dịch vụ vận tải, môi trường và bảo vệ môi trường 1.200 1.500 1.690 1.910
 b) Cơ sở giáo dục đại học công lập tự bảo đảm chi thường xuyên: Mức học phí được xác định tối đa bằng 2 lần mức trần học phí tại điểm a khoản này tương ứng với từng khối ngành và từng năm học;
 c) Cơ sở giáo dục đại học công lập tự bảo đảm chi thường xuyên và chi đầu tư: Mức học phí được xác định tối đa bằng 2,5 lần mức trần học phí tại điểm a khoản này tương ứng với từng khối ngành và từng năm học;
-d) Đối với chương trình đào tạo của cơ sở giáo dục đại học công lập đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định hoặc đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn nước ngoài hoặc tương đương, cơ sở giáo dục đại học được tự xác định mức thu học phí của chương trình đó trên cơ sở định mức kinh tế - kỹ thuật do cơ sở giáo dục ban hành, thực hiện công khai giải trình với người học, xã hội .
+d) Đối với chương trình đào tạo của cơ sở giáo dục đại học công lập đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định hoặc đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn nước ngoài hoặc tương đương, cơ sở giáo dục đại học được tự xác định mức thu học phí của chương trình đó trên cơ sở định mức kinh tế - kỹ thuật do cơ sở giáo dục ban hành, thực hiện công khai giải trình với người học, xã hội.
 3. Mức trần học phí đối với đào tạo thạc sĩ, tiến sĩ của các cơ sở giáo dục đại học công lập được xác định bằng mức trần học phí đào tạo đại học quy định tại khoản 1, khoản 2 Điều này nhân hệ số 1,5 đối với đào tạo thạc sĩ, nhân hệ số 2,5 đối với đào tạo tiến sĩ tương ứng với từng khối ngành đào tạo của từng năm học theo các mức độ tự chủ.
 4. Mức học phí đào tạo hình thức vừa làm vừa học; đào tạo từ xa được xác định trên cơ sở chi phí hợp lý thực tế với mức thu không vượt quá 150% mức thu học phí so với hệ đào tạo chính quy tương ứng.
 5. Trường hợp học trực tuyến (học online), cơ sở giáo dục đại học xác định mức thu học phí trên cơ sở chi phí phát sinh thực tế hợp lý, tối đa bằng mức học phí của cơ sở giáo dục đại học tương ứng từng khối ngành theo mức độ tự chủ.
@@ -174,7 +181,8 @@ c) Trẻ em học mẫu giáo và học sinh, sinh viên là người dân tộc
 a) Trẻ em học mẫu giáo và học sinh, sinh viên là con cán bộ, công chức, viên chức, công nhân mà cha hoặc mẹ bị tai nạn lao động hoặc mắc bệnh nghề nghiệp được hưởng trợ cấp thường xuyên;
 b) Trẻ em học mẫu giáo và học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên theo chương trình giáo dục phổ thông có cha hoặc mẹ hoặc cả cha và mẹ hoặc ông bà (trong trường hợp ở với ông bà) thuộc diện hộ cận nghèo theo quy định của Thủ tướng Chính phủ.
 3. Đối tượng được hỗ trợ tiền đóng học phí: Học sinh tiểu học trong cơ sở giáo dục tư thục ở địa bàn không đủ trường công lập được Nhà nước hỗ trợ tiền đóng học phí.
-Điều 17. Không thu học phí có thời hạn Khi xảy ra thiên tai, dịch bệnh, các sự kiện bất khả kháng do cơ quan có thẩm quyền công bố; tùy theo mức độ và phạm vi thiệt hại, Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh xem xét, quyết định không thu học phí trong thời hạn nhất định đối với trẻ em học mẫu giáo và học sinh phổ thông công lập, học viên học tại cơ sở giáo dục thường xuyên theo chương trình giáo dục phổ thông thuộc vùng bị thiên tai, dịch bệnh, vùng xảy ra các sự kiện bất khả kháng.
+Điều 17. Không thu học phí có thời hạn
+Khi xảy ra thiên tai, dịch bệnh, các sự kiện bất khả kháng do cơ quan có thẩm quyền công bố; tùy theo mức độ và phạm vi thiệt hại, Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh xem xét, quyết định không thu học phí trong thời hạn nhất định đối với trẻ em học mẫu giáo và học sinh phổ thông công lập, học viên học tại cơ sở giáo dục thường xuyên theo chương trình giáo dục phổ thông thuộc vùng bị thiên tai, dịch bệnh, vùng xảy ra các sự kiện bất khả kháng.
 Điều 18. Đối tượng được hỗ trợ chi phí học tập
 1. Trẻ em học mẫu giáo và học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên theo chương trình giáo dục phổ thông mồ côi cả cha lẫn mẹ.
 2. Trẻ em học mẫu giáo và học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên theo chương trình giáo dục phổ thông bị khuyết tật.
@@ -183,7 +191,7 @@ b) Trẻ em học mẫu giáo và học sinh phổ thông, học viên học t�
 Mục 2
 QUY TRÌNH THỦ TỤC THỰC HIỆN CHÍNH SÁCH MIỄN, GIẢM
 HỌC PHÍ VÀ PHƯƠNG THỨC CHI TRẢ
-Điều 19. Hồ sơ thủ tục thực hiện miễn giảm học phí, hỗ trợ chi phí học tập , hỗ trợ tiền đóng học phí đối với người học tại các cơ sở giáo dục mầm non, giáo dục phổ thông, giáo dục thường xuyên, giáo dục nghề nghiệp và giáo dục đại học
+Điều 19. Hồ sơ thủ tục thực hiện miễn giảm học phí, hỗ trợ chi phí học tập, hỗ trợ tiền đóng học phí đối với người học tại các cơ sở giáo dục mầm non, giáo dục phổ thông, giáo dục thường xuyên, giáo dục nghề nghiệp và giáo dục đại học
 1. Hồ sơ:
 a) Đơn đề nghị miễn, giảm học phí và hỗ trợ chi phí học tập, hỗ trợ tiền đóng học phí:
 - Đối với các đối tượng thuộc diện được miễn, giảm học phí học mầm non, giáo dục phổ thông, giáo dục thường xuyên: Mẫu đơn theo Phụ lục II; các đối tượng học sinh tiểu học tư thục được hỗ trợ tiền đóng học phí: Mẫu đơn theo Phụ lục VI;
@@ -226,7 +234,7 @@ Phần còn lại người học phải đóng bằng chênh lệch giữa mức
 9. Kinh phí cấp bù miễn, giảm học phí; hỗ trợ đóng học phí được cấp theo thời gian học thực tế nhưng không quá 9 tháng/năm học đối với trẻ em mầm non, học sinh phổ thông, học viên tại cơ sở giáo dục thường xuyên và 10 tháng/năm học đối với học sinh, sinh viên học tại các cơ sở giáo dục nghề nghiệp, giáo dục đại học và thực hiện chi trả cho người học 2 lần trong năm vào đầu các học kỳ của năm học.
 10. Nhà nước thực hiện hỗ trợ chi phí học tập trực tiếp cho các đối tượng quy định tại Điều 18 Nghị định này với mức 150.000 đồng/học sinh/tháng để mua sách, vở và các đồ dùng học tập khác. Thời gian được hưởng theo thời gian học thực tế và không quá 9 tháng/1 năm học và thực hiện chi trả 2 lần trong năm vào đầu các học kỳ của năm học.
 11. Trường hợp cha mẹ (hoặc người giám hộ), học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên, học sinh, sinh viên học tại các cơ sở giáo dục nghề nghiệp, giáo dục đại học chưa nhận được tiền cấp bù học phí và hỗ trợ chi phí học tập theo thời hạn quy định thì được truy lĩnh trong lần chi trả tiếp theo.
-Điều 21 . Phương thức cấp bù tiền miễn, giảm học phí, hỗ trợ chi phí học tập đối với các cơ sở giáo dục công lập
+Điều 21. Phương thức cấp bù tiền miễn, giảm học phí, hỗ trợ chi phí học tập đối với các cơ sở giáo dục công lập
 1. Phương thức cấp bù tiền miễn, giảm học phí đối với các cơ sở giáo dục công lập
 a) Kinh phí thực hiện cấp bù tiền miễn, giảm học phí cho cơ sở giáo dục công lập được ngân sách nhà nước cấp hàng năm theo hình thức giao dự toán. Việc phân bổ dự toán kinh phí thực hiện chính sách cấp bù học phí cho cơ sở giáo dục công lập được thực hiện đồng thời với thời điểm phân bổ dự toán ngân sách nhà nước hàng năm. Khi giao dự toán cho các cơ sở giáo dục, cơ quan chủ quản phải ghi rõ dự toán kinh phí thực hiện chính sách cấp bù học phí cho người học thuộc đối tượng được miễn, giảm học phí đang theo học tại cơ sở giáo dục công lập;
 b) Cơ sở giáo dục công lập gửi Kho bạc Nhà nước nơi giao dịch hồ sơ rút dự toán bao gồm: (i) Quyết định giao dự toán của cơ quan có thẩm quyền giao đối với kinh phí cấp bù tiền miễn, giảm học phí; (ii) Quyết định phê duyệt danh sách được hưởng chế độ miễn, giảm học phí của cơ sở giáo dục công lập kèm danh sách, tổng hợp đề nghị cấp bù tiền học phí miễn, giảm (gồm các nội dung: Họ tên, đối tượng, tổng số học sinh thuộc diện được miễn, giảm học phí hiện đang theo học tại trường, mức thu học phí của nhà trường, mức học phí miễn, giảm và kinh phí đề nghị cấp bù) và toàn bộ hồ sơ xét duyệt các đối tượng được miễn, giảm học phí, hỗ trợ chi phí học tập; (iii) Giấy rút dự toán theo quy định để rút dự toán kinh phí cấp bù tiền miễn, giảm học phí.
@@ -239,8 +247,7 @@ c) Kinh phí hỗ trợ chi phí học tập được cấp không quá 9 tháng
 d) Trường hợp cha mẹ (hoặc người giám hộ) trẻ em học mẫu giáo và học sinh chưa nhận tiền hỗ trợ chi phí học tập theo thời hạn quy định thì được truy lĩnh trong kỳ chi trả tiếp theo;
 đ) Kho bạc Nhà nước căn cứ (i) Quyết định giao dự toán của cấp có thẩm quyền (trong đó ghi rõ dự toán kinh phí hỗ trợ chi phí học tập); (ii) chứng từ chuyển tiền; thực hiện tạm ứng cho Phòng Giáo dục và Đào tạo hoặc Sở Giáo dục và Đào tạo hoặc cơ sở giáo dục (trường hợp được ủy quyền).
 Phòng Giáo dục và Đào tạo hoặc Sở Giáo dục và Đào tạo hoặc cơ sở giáo dục (trường hợp được ủy quyền) chịu trách nhiệm chi trả cho đúng đối tượng được hỗ trợ chi phí học tập; sau khi chi trả thực hiện thanh toán tạm ứng với Kho bạc Nhà nước. Kho bạc Nhà nước căn cứ Giấy đề nghị thanh toán tạm ứng và Bảng kê chứng từ tạm ứng/thanh toán để thanh toán tạm ứng cho đơn vị.
-Điều 22.
-Phương thức chi trả tiền miễn, giảm học phí, hỗ trợ chi phí học tập đối với người học ở các cơ sở giáo dục dân lập, tư thục ; cơ sở giáo dục nghề nghiệp và giáo dục đại học thuộc doanh nghiệp nhà nước, tổ chức kinh tế; chi trả tiền hỗ trợ đóng học phí cho học sinh tiểu học (ở địa bàn không đủ trường công lập) trong cơ sở giáo dục tư thục
+Điều 22. Phương thức chi trả tiền miễn, giảm học phí, hỗ trợ chi phí học tập đối với người học ở các cơ sở giáo dục dân lập, tư thục; cơ sở giáo dục nghề nghiệp và giáo dục đại học thuộc doanh nghiệp nhà nước, tổ chức kinh tế; chi trả tiền hỗ trợ đóng học phí cho học sinh tiểu học (ở địa bàn không đủ trường công lập) trong cơ sở giáo dục tư thục
 1. Phương thức chi trả tiền miễn, giảm học phí và hỗ trợ chi phí học tập
 a) Phòng Giáo dục và Đào tạo chịu trách nhiệm chi trả, quyết toán kinh phí miễn, giảm học phí và hỗ trợ chi phí học tập trực tiếp (hoặc ủy quyền cho cơ sở giáo dục chi trả) cho cha mẹ (hoặc người giám hộ) trẻ em học mẫu giáo, học sinh tiểu học và học sinh trung học cơ sở;
 b) Sở Giáo dục và Đào tạo chịu trách nhiệm chi trả, quyết toán kinh phí miễn, giảm học phí và hỗ trợ chi phí học tập trực tiếp cho cha mẹ học sinh trung học phổ thông hoặc ủy quyền cho cơ sở giáo dục chi trả;
@@ -256,7 +263,8 @@ Căn cứ hồ sơ, chứng từ thanh quyết toán cơ sở giáo dục tiểu
 Mục 3
 LẬP, PHÂN BỔ DỰ TOÁN, QUYẾT TOÁN KINH PHÍ MIỄN,
 GIẢM HỌC PHÍ, HỖ TRỢ CHI PHÍ HỌC TẬP, HỖ TRỢ ĐÓNG HỌC PHÍ
-Điều 23. Lập dự toán Hằng năm, căn cứ Chỉ thị của Thủ tướng Chính phủ về việc xây dựng kế hoạch phát triển kinh tế xã hội và dự toán ngân sách nhà nước năm kế hoạch, Thông tư hướng dẫn của Bộ Tài chính về việc xây dựng dự toán ngân sách nhà nước năm kế hoạch; trên cơ sở dự kiến số lượng các đối tượng thuộc diện được miễn, giảm học phí, hỗ trợ chi phí học tập và hỗ trợ tiền đóng học phí cho học sinh tiểu học tư thục ở địa bàn thiếu trường công lập; các Bộ ngành, cơ quan Trung ương, Ủy ban nhân dân cấp tỉnh xây dựng dự toán nhu cầu kinh phí thực hiện chế độ miễn giảm học phí, hỗ trợ chi phí học tập và hỗ trợ tiền đóng học phí cho học sinh tiểu học tư thục ở địa bàn chưa đủ trường công lập để tổng hợp chung trong dự toán chi ngân sách nhà nước của Bộ, ngành, địa phương gửi Bộ Tài chính cùng thời gian báo cáo dự toán ngân sách nhà nước năm kế hoạch.
+Điều 23. Lập dự toán
+Hằng năm, căn cứ Chỉ thị của Thủ tướng Chính phủ về việc xây dựng kế hoạch phát triển kinh tế xã hội và dự toán ngân sách nhà nước năm kế hoạch, Thông tư hướng dẫn của Bộ Tài chính về việc xây dựng dự toán ngân sách nhà nước năm kế hoạch; trên cơ sở dự kiến số lượng các đối tượng thuộc diện được miễn, giảm học phí, hỗ trợ chi phí học tập và hỗ trợ tiền đóng học phí cho học sinh tiểu học tư thục ở địa bàn thiếu trường công lập; các Bộ ngành, cơ quan Trung ương, Ủy ban nhân dân cấp tỉnh xây dựng dự toán nhu cầu kinh phí thực hiện chế độ miễn giảm học phí, hỗ trợ chi phí học tập và hỗ trợ tiền đóng học phí cho học sinh tiểu học tư thục ở địa bàn chưa đủ trường công lập để tổng hợp chung trong dự toán chi ngân sách nhà nước của Bộ, ngành, địa phương gửi Bộ Tài chính cùng thời gian báo cáo dự toán ngân sách nhà nước năm kế hoạch.
 1. Kinh phí thực hiện chế độ miễn, giảm học phí cho các cơ sở giáo dục công lập
 a) Cơ sở giáo dục mầm non, phổ thông và cơ sở giáo dục thường xuyên căn cứ mức thu học phí do Hội đồng nhân dân cấp tỉnh quy định đối với cơ sở giáo dục công lập chưa tự đảm bảo chi thường xuyên và số lượng đối tượng được miễn, giảm học phí để lập danh sách, xây dựng dự toán kinh phí đề nghị cấp bù tiền học phí miễn, giảm (kèm theo các hồ sơ xác nhận đối tượng theo quy định tại Nghị định này) như sau: Đối với trường mầm non, tiểu học và trung học cơ sở: Gửi về Phòng Giáo dục và Đào tạo thẩm định, tổng hợp gửi cơ quan tài chính cùng cấp để tổng hợp trình cấp có thẩm quyền bố trí dự toán kinh phí thực hiện; Đối với trường trung học phổ thông và các cơ sở giáo dục trực thuộc Sở Giáo dục và Đào tạo: Gửi về Sở Giáo dục và Đào tạo thẩm định, tổng hợp gửi cơ quan tài chính cùng cấp để tổng hợp trình cấp có thẩm quyền bố trí dự toán kinh phí thực hiện;
 b) Cơ sở giáo dục nghề nghiệp và giáo dục đại học căn cứ mức thu học phí tương ứng với từng ngành, nghề đào tạo của trường (không vượt quá mức trần học phí quy định tại Nghị định này đối với cơ sở giáo dục nghề nghiệp và cơ sở giáo dục đại học chưa tự đảm bảo chi thường xuyên) và số lượng đối tượng miễn, giảm học phí lập danh sách, xây dựng dự toán kinh phí gửi cơ quan dự toán cấp trên thẩm định, tổng hợp gửi cơ quan tài chính cùng cấp để tổng hợp trình cấp có thẩm quyền bố trí dự toán kinh phí thực hiện.
@@ -273,7 +281,8 @@ Căn cứ quyết định giao dự toán ngân sách nhà nước của Thủ t
 Điều 25. Quản lý và quyết toán kinh phí
 1. Các cơ quan, đơn vị được giao kinh phí thực hiện chi trả cấp bù miễn, giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí cho học sinh tiểu học (ở địa bàn không đủ trường công lập) trong cơ sở giáo dục tư thục có trách nhiệm quản lý và sử dụng kinh phí đúng mục đích, theo đúng quy định của Luật Ngân sách nhà nước và gửi báo cáo quyết toán kinh phí thực hiện các chính sách này về cơ quan quản lý cấp trên để tổng hợp, gửi cơ quan tài chính cùng cấp trước ngày 20/7 hàng năm làm căn cứ xác định, bố trí dự toán kinh phí của năm kế hoạch.
 2. Số liệu quyết toán kinh phí chi trả cấp bù miễn, giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí cho học sinh tiểu học (ở địa bàn không đủ trường công lập) trong cơ sở giáo dục tư thục được tổng hợp chung trong báo cáo quyết toán chi ngân sách nhà nước hàng năm của đơn vị và được thực hiện theo đúng quy định hiện hành của Luật Ngân sách nhà nước, các văn bản hướng dẫn Luật và Mục lục ngân sách nhà nước hiện hành.
-Điều 26. Nguồn kinh phí Nguồn kinh phí thực hiện chế độ miễn, giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí cho học sinh tiểu học (ở địa bàn không đủ trường công lập) trong cơ sở giáo dục tư thục theo quy định tại Nghị định này được giao trong dự toán chi sự nghiệp giáo dục, đào tạo và dạy nghề hàng năm theo phân cấp ngân sách nhà nước hiện hành. Ngân sách trung ương hỗ trợ các địa phương khó khăn thực hiện chính sách an sinh xã hội theo quy định của Luật Ngân sách nhà nước, các văn bản hướng dẫn và cơ chế hỗ trợ từ ngân sách trung ương cho ngân sách địa phương.
+Điều 26. Nguồn kinh phí
+Nguồn kinh phí thực hiện chế độ miễn, giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí cho học sinh tiểu học (ở địa bàn không đủ trường công lập) trong cơ sở giáo dục tư thục theo quy định tại Nghị định này được giao trong dự toán chi sự nghiệp giáo dục, đào tạo và dạy nghề hàng năm theo phân cấp ngân sách nhà nước hiện hành. Ngân sách trung ương hỗ trợ các địa phương khó khăn thực hiện chính sách an sinh xã hội theo quy định của Luật Ngân sách nhà nước, các văn bản hướng dẫn và cơ chế hỗ trợ từ ngân sách trung ương cho ngân sách địa phương.
 Chương V
 GIÁ DỊCH VỤ TRONG LĨNH VỰC GIÁO DỤC, ĐÀO TẠO
 KHI THỰC HIỆN GIAO NHIỆM VỤ, ĐẶT HÀNG, ĐẤU THẦU
@@ -324,3 +333,130 @@ Trường hợp không đạt kiểm định chất lượng chương trình the
 Điều 33. Hiệu lực thi hành
 1. Nghị định này có hiệu lực từ ngày 15 tháng 10 năm 2021 và thay thế Nghị định số 86/2015/NĐ-CP ngày 02 tháng 10 năm 2015 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập từ năm học 2015 - 2016 đến năm học 2020 - 2021 và Nghị định số 145/2018/NĐ-CP ngày 16 tháng 10 năm 2018 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 86/2015/NĐ-CP ngày 02 tháng 10 năm 2015 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập từ năm học 2015 - 2016 đến năm học 2020 - 2021.
 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.
+TM. CHÍNH PHỦ
+KT. THỦ TƯỚNG
+PHÓ THỦ TƯỚNG
+Vũ Đức Đam
+Phụ lục I
+DANH MỤC VÙNG CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI
+KHÓ KHĂN VÀ ĐẶC BIỆT KHÓ KHĂN
+(Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ) CÁC VĂN BẢN CỦA CƠ QUAN CÓ THẨM QUYỀN BAN HÀNH DANH MỤC VÙNG, ĐỊA BÀN CÓ ĐIỀU KIỆN KINH TẾ - XÃ HỘI KHÓ KHĂN VÀ ĐẶC BIỆT KHÓ KHĂN
+- Quyết định 131/QĐ-TTg ngày 25 tháng 01 năm 2017 của Thủ tướng Chính phủ về việc phê duyệt danh sách xã đặc biệt khó khăn vùng bãi ngang ven biển và hải đảo giai đoạn 2016 - 2020.
+- Quyết định số 861/QĐ-TTg ngày 04 tháng 6 năm 2021 của Thủ tướng Chính phủ về phê duyệt danh sách các xã khu vực III, khu vực II, khu vực I thuộc vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021 - 2025.
+- Các quyết định khác của cơ quan có thẩm quyền sửa đổi, bổ sung hoặc quy định mới về phê duyệt danh sách các xã đặc biệt khó khăn vùng bãi ngang ven biển và hải đảo, thôn đặc biệt khó khăn, xã khu vực III vùng dân tộc thiểu số và miền núi (nếu có).
+Phụ lục II
+ĐƠN ĐỀ NGHỊ MIỄN, GIẢM HỌC PHÍ (Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ MIỄN, GIẢM HỌC PHÍ (Dùng cho cha mẹ (hoặc người giám hộ) trẻ em học mẫu giáo và học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên công lập) Kính gửi: Tên cơ sở giáo dục mầm non và phổ thông công lập.
+Họ và tên (1):
+Là cha/mẹ (hoặc người giám hộ) của em (2):
+Hiện đang học tại lớp:
+Trường:
+Thuộc đối tượng: (ghi rõ đối tượng được quy định tại Nghị định số...)
+Căn cứ vào Nghị định số /2021/NĐ-CP của Chính phủ, tôi làm đơn này đề nghị được xem xét để được miễn, giảm học phí theo quy định hiện hành.
+..., ngày... tháng... năm... Người làm đơn (3) (Ký tên và ghi rõ họ tên) (1) Đối với đối tượng là trẻ em mẫu giáo ghi tên cha mẹ (hoặc người giám hộ), đối với học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên ghi tên của học sinh.
+(2) Nếu là học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên trực tiếp viết đơn thì không phải điền dòng này.
+(3) Cha mẹ (hoặc người giám hộ)/học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên.
+Phụ lục III
+ĐƠN ĐỀ NGHỊ HỖ TRỢ CHI PHÍ HỌC TẬP (Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ HỖ TRỢ CHI PHÍ HỌC TẬP (Dùng cho các đối tượng được hỗ trợ chi phí học tập theo quy định tại Nghị định số /2021/NĐ-CP) Kính gửi: Tên cơ sở giáo dục mầm non và phổ thông.
+Họ và tên (1):
+Là cha/mẹ (hoặc người giám hộ) của em (2):
+Hiện đang học tại lớp:
+Trường:
+Thuộc đối tượng: (ghi rõ đối tượng được quy định tại Nghị định số /2021/NĐ-CP)
+Căn cứ vào Nghị định số /2021/NĐ-CP của Chính phủ, tôi làm đơn này đề nghị được xem xét để được cấp tiền hỗ trợ chi phí học tập theo quy định hiện hành.
+..., ngày... tháng... năm... Người làm đơn (3) (Ký tên và ghi rõ họ tên) (1) Đối với đối tượng là trẻ em mẫu giáo ghi tên cha mẹ (hoặc người giám hộ), đối với học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên ghi tên của học sinh.
+(2) Nếu là học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên trực tiếp viết đơn thì không phải điền dòng này.
+(3) Cha mẹ (hoặc người giám hộ)/học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên.
+Phụ lục IV
+ĐƠN ĐỀ NGHỊ MIỄN GIẢM HỌC PHÍ VÀ HỖ TRỢ CHI PHÍ HỌC TẬP (Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ MIỄN GIẢM HỌC PHÍ VÀ HỖ TRỢ CHI PHÍ HỌC TẬP (Dùng cho các đối tượng được hưởng đồng thời chính sách miễn, giảm học phí và hỗ trợ chi phí học tập theo quy định tại Nghị định số /2021/NĐ-CP) Kính gửi: Tên cơ sở giáo dục mầm non và phổ thông.
+Họ và tên (1):
+Là cha/mẹ (hoặc người giám hộ) của em (2):
+Hiện đang học tại lớp:
+Trường:
+Thuộc đối tượng: (ghi rõ đối tượng được quy định tại Nghị định số /2021/NĐ-CP)
+Căn cứ vào Nghị định số /2021/NĐ-CP của Chính phủ, tôi làm đơn này đề nghị được xem xét để được miễn giảm học phí và cấp tiền hỗ trợ chi phí học tập theo quy định hiện hành.
+..., ngày... tháng... năm... Người làm đơn (3) (Ký tên và ghi rõ họ tên) (1) Đối với đối tượng là trẻ em mẫu giáo ghi tên cha mẹ (hoặc người giám hộ), đối với học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên ghi tên của học sinh.
+(2) Nếu là học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên trực tiếp viết đơn thì không phải điền dòng này.
+(3) Cha mẹ (hoặc người giám hộ)/học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên.
+Phụ lục V
+ĐƠN ĐỀ NGHỊ MIỄN, GIẢM HỌC PHÍ (Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ MIỄN, GIẢM HỌC PHÍ (Dùng cho học sinh, sinh viên đang học tại các cơ sở giáo dục nghề nghiệp và giáo dục đại học công lập) Kính gửi: Tên cơ sở giáo dục nghề nghiệp và giáo dục đại học công lập.
+Họ và tên:
+Ngày, tháng, năm sinh:
+Nơi sinh:
+Lớp:................. Khóa:........................... Khoa:
+Mã số sinh viên:
+Thuộc đối tượng: (ghi rõ đối tượng được quy định tại Nghị định số /2021/NĐ-CP) Đã được hưởng chế độ miễn giảm học phí (ghi rõ tên cơ sở đã được hưởng chế độ miễn giảm học phí, cấp học và trình độ đào tạo):
+Căn cứ vào Nghị định số /2021/NĐ-CP của Chính phủ, tôi làm đơn này đề nghị được Nhà trường xem xét để được miễn, giảm học phí theo quy định hiện hành.
+..., ngày... tháng... năm... Người làm đơn (Ký tên và ghi rõ họ tên)
+Phụ lục VI
+ĐƠN ĐỀ NGHỊ CHI TRẢ TIỀN MIỄN, GIẢM HỌC PHÍ,
+HỖ TRỢ TIỀN ĐÓNG HỌC PHÍ (Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CHI TRẢ TIỀN MIỄN, GIẢM HỌC PHÍ, HỖ TRỢ TIỀN ĐÓNG HỌC PHÍ (Dùng cho cha mẹ (hoặc người giám hộ) trẻ em mẫu giáo và học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên dân lập, tư thục) Kính gửi: Tên cơ sở giáo dục mầm non, phổ thông dân lập, tư thục.
+Họ và tên (1):
+Là cha/mẹ (hoặc người giám hộ) của em (2):
+Hiện đang học tại lớp:
+Là học sinh trường:
+Thuộc đối tượng: (ghi rõ đối tượng được quy định tại Nghị định số /2021/NĐ-CP)
+Căn cứ vào Nghị định số /2021/NĐ-CP của Chính phủ, em làm đơn này đề nghị được xem xét để được cấp bù tiền miễn giảm học phí, cấp hỗ trợ tiền đóng học phí cho học sinh tiểu học tư thục theo quy định và chế độ hiện hành.
+..., ngày... tháng... năm... Người làm đơn (3) (Ký tên và ghi rõ họ tên) (1) Đối với đối tượng là trẻ em mẫu giáo ghi tên cha mẹ (hoặc người giám hộ) đối với học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên ghi tên của học sinh.
+(2) Nếu là học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên trực tiếp viết đơn thì không phải điền dòng này.
+(3) Cha mẹ (hoặc người giám hộ)/học sinh phổ thông, học viên học tại cơ sở giáo dục thường xuyên.
+Phụ lục VII
+ĐƠN ĐỀ NGHỊ CHI TRẢ TIỀN MIỄN, GIẢM HỌC PHÍ (Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐỀ NGHỊ CHI TRẢ TIỀN MIỄN, GIẢM HỌC PHÍ (Dùng cho học sinh, sinh viên đang học tại các cơ sở giáo dục nghề nghiệp và giáo dục đại học tư thục) Kính gửi: Tên cơ sở giáo dục nghề nghiệp và giáo dục đại học tư thục.
+Họ và tên:
+Ngày, tháng, năm sinh:
+Nơi sinh:
+Lớp:..........................Khóa.................................... Khoa:....................................
+Họ tên cha/mẹ học sinh, sinh viên:
+Hộ khẩu thường trú (ghi đầy đủ):
+Xã (Phường):.......................................... Huyện (Quận):....................................
+Tỉnh (Thành phố):..................................................................................................
+Thuộc đối tượng: (ghi rõ đối tượng được quy định tại Nghị định số /2021/NĐ-CP)
+Căn cứ vào Nghị định số /2021/NĐ-CP của Chính phủ, tôi làm đơn này đề nghị được xem xét, giải quyết để được cấp bù tiền hỗ trợ miễn, giảm học phí theo quy định và chế độ hiện hành.
+..., ngày .... tháng... năm... Người làm đơn (Ký tên và ghi rõ họ tên)
+Phụ lục VIII
+GIẤY XÁC NHẬN (Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ)
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc GIẤY XÁC NHẬN (Dùng cho các cơ sở giáo dục mầm non, phổ thông dân lập, tư thục;
+cơ sở giáo dục thường xuyên tư thục; cơ sở giáo dục nghề nghiệp và giáo dục đại học tư thục) Kính gửi:....................................(1)
+Phần I: Dùng cho cơ sở giáo dục mầm non, phổ thông dân lập, tư thục, cơ sở giáo dục thường xuyên tư thục xác nhận
+Trường:.................................................................................................................
+Xác nhận em:........................................................................................................
+Hiện đang học tại lớp............ Học kỳ:.......... Năm học:........................................
+Phần II: Dùng cho các cơ sở giáo dục nghề nghiệp và giáo dục đại học tư thục
+Trường:.................................................................................................................
+Xác nhận anh/chị:.................................................................................................
+Hiện là học sinh, sinh viên năm thứ....... Học kỳ:....... Năm học........ khoa........ khóa học......... thời gian khóa học.......... (năm).
+Hình thức đào tạo:.............................. (ghi rõ hình thức đào tạo: chính quy, liên thông...).
+Kỷ luật:.................................... (ghi rõ mức độ kỷ luật nếu có).
+Mức thu học phí:........................... đồng/tháng (nếu thu học phí theo tín chỉ thì phải quy đổi về mức thu theo niên chế).
+Đề nghị Phòng Giáo dục và Đào tạo/Sở Giáo dục và Đào tạo/Phòng Lao động - Thương binh và Xã hội xem xét giải quyết tiền hỗ trợ miễn, giảm học phí, hỗ trợ đóng học phí theo quy định hiện hành.
+..., ngày.... tháng... năm... Thủ trưởng đơn vị (Ký tên, đóng dấu) (1) Trẻ em học mẫu giáo, học sinh trung học cơ sở: gửi Phòng Giáo dục và Đào tạo; học sinh học trung học phổ thông: gửi Sở Giáo dục và Đào tạo; học sinh, sinh viên học ở cơ sở giáo dục nghề nghiệp và giáo dục đại học: gửi Phòng Lao động - Thương binh và Xã hội.
+Phụ lục IX
+DỰ TOÁN KINH PHÍ CẤP BÙ TIỀN MIỄN, GIẢM HỌC PHÍ (Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ) Tên cơ sở giáo dục nghề nghiệp/giáo dục đại học:...
+DỰ TOÁN KINH PHÍ CẤP BÙ TIỀN MIỄN, GIẢM HỌC PHÍ NĂM...
+TT
+Nội dung Số đối tượng được miễn, giảm học phí
+Mức thu học phí/tháng Số tháng miễn, giảm Tổng KP cấp bù tiền miễn, giảm học phí Ghi chú 1 Sau Đại học
+- Tiến sĩ Nhóm ngành...
+- Thạc sĩ Nhóm ngành...
+2 Đại học Nhóm ngành...
+...
+3 Cao đẳng Nhóm ngành...
+...
+4 Trung cấp Nhóm ngành...
+...
+Tổng cộng ..., ngày... tháng... năm... Thủ trưởng đơn vị (Ký tên, đóng dấu)
+Phụ lục X
+TỔNG HỢP DỰ TOÁN KINH PHÍ CẤP BÙ TIỀN MIỄN, GIẢM HỌC PHÍ (Kèm theo Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ) Bộ, ngành, địa phương...
+TỔNG HỢP DỰ TOÁN KINH PHÍ CẤP BÙ TIỀN MIỄN, GIẢM HỌC PHÍ NĂM...
+TT
+Tên cơ sở giáo dục nghề nghiệp/giáo dục đại học Số đối tượng được miễn, giảm học phí Tổng dự toán kinh phí Ghi chú 1 Trường.....
+2 Trường.....
+3 Trường.....
+...
+..........
+Tổng cộng PAGE \* MERGEFORMAT 2 PAGE \* MERGEFORMAT 2

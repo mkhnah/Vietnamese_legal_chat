@@ -1,0 +1,11 @@
+Token indices sequence length is longer than the specified maximum sequence length for this model (18741 > 8192). Running this sequence through the model will result in indexing errors
+Bắt đầu xuất dữ liệu chunks...
+  Input: /Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl
+  Output: /Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/03_chunks/legal_chunks.jsonl
+
+✅ Xuất dữ liệu hoàn tất thành công:
+  Tổng số Điều luật đầu vào: 1545
+  Tổng số Chunks được tạo : 1815
+  Phân bố theo cấp độ     : {'article': 1442, 'clause_group': 235, 'point_group': 97, 'sentence_fallback': 41}
+  Word Recall             : 100.0%
+  Token Stats (Min/Mean/Max): 65 / 341.4 / 800

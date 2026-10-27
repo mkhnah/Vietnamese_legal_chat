@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="167499"/>
+                    <FRBRuri value="167499"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2023-12-31T00:00"/>
+                    <FRBRnumber value="97/2023/NĐ-CP"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="167499/vie@2023"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="167499.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2023-12-31T00:00" name="Nghị định số 97/2023/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo" showAs="97/2023/NĐ-CP"/>
+            <classification>
+                <keyword value="0d08b84c-7de7-4800-8760-2a68265e7890"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2023-12-31T00:00" eId="e6ecd8f8b" type="generation"/>
+                <eventRef date="2023-12-31T00:00" eId="ecab77783" type="entryIntoForce"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Nghị định số 97/2023/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2015;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Giá ngày 20 tháng 6 năm 2012;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012; Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học ngày 19 tháng 11 năm 2018;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Giáo dục nghề nghiệp ngày 27 tháng 11 năm 2014;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Pháp lệnh Ưu đãi người có công với cách mạng ngày 09 tháng 12 năm 2020;</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo;</p>
+            </recital>
+            <recital>
+                <p>Chính phủ ban hành Nghị định sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo.</p>
+            </recital>
+            <recital>
+                <p>1. Sửa đổi khoản 3 Điều 9 như sau: "3. Học phí từ năm học 2023 - 2024: a) Đối với cơ sở giáo dục chưa tự bảo đảm chi thường xuyên: Giữ ổn định mức thu học phí từ năm học 2023 - 2024 bằng mức thu học phí của năm học 2021 - 2022 do Hội đồng nhân dân tỉnh đã ban hành áp dụng tại địa phương. b) Đối với cơ sở giáo dục tự bảo đảm chi thường xuyên, cơ sở giáo dục tự bảo đảm chi thường xuyên và chi đầu tư: Cơ sở giáo dục xây dựng mức thu học phí trên cơ sở định mức kinh tế - kỹ thuật, định mức chi phí, trình Ủy ban nhân dân để đề nghị Hội đồng nhân dân cấp tỉnh xem xét phê duyệt".</p>
+            </recital>
+            <recital>
+                <p>1. Nghị định này có hiệu lực kể từ ngày ký ban hành.</p>
+            </recital>
+            <recital>
+                <p>a) Đối với cơ sở giáo dục mầm non, giáo dục phổ thông công lập Trường hợp Hội đồng nhân dân các tỉnh và các cơ sở giáo dục đã ban hành khung học phí hoặc mức thu học phí năm học 2023 - 2024 theo quy định tại Nghị định số 81/2021/NĐ-CP với mức học phí tăng so với năm học 2021 - 2022 thì ngân sách địa phương đảm bảo phần chênh lệch tăng thêm so với số thu học phí năm học 2021 - 2022. Mức hỗ trợ cho từng cơ sở giáo dục do địa phương xem xét quyết định. Trường hợp Hội đồng nhân dân các tỉnh và các cơ sở giáo dục đã ban hành khung học phí hoặc mức thu học phí năm học 2023 - 2024 theo quy định tại Nghị định số 81/2021/NĐ-CP với mức học phí tăng so với năm học 2021 - 2022 nhưng ngân sách địa phương không đảm bảo phần chênh lệch tăng thêm so với mức thu học phí năm học 2021 - 2022 thì phải thực hiện điều chỉnh theo quy định của Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>b) Đối với cơ sở giáo dục nghề nghiệp, giáo dục đại học công lập Các cơ sở giáo dục nghề nghiệp, giáo dục đại học công lập đã ban hành mức thu học phí năm học 2023 - 2024 theo quy định tại Nghị định số 81/2021/NĐ-CP thực hiện rà soát, điều chỉnh theo quy định của Nghị định này.</p>
+            </recital>
+        </preamble>
+        <body>
+            <article eId="e1828730d">
+                <num>Điều 1.</num>
+                <heading>Sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo (sau đây gọi tắt là Nghị định số 81/2021/NĐ-CP) như sau:</heading>
+            </article>
+            <article eId="ebeb979e4">
+                <num>Điều 2.</num>
+                <heading>Bãi bỏ quy định sau</heading>
+            </article>
+            <article eId="ea73064ba">
+                <num>Điều 3.</num>
+                <heading>Điều khoản thi hành</heading>
+            </article>
+        </body>
+        <conclusions>
+            <block name="signature">
+                <role>Phó Thủ tướng</role>
+                <person>Trần Hồng Hà</person>
+                <organization>Chính phủ</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>VanBanGoc_97-2023-NĐ-CP..pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>97-2023-NĐ-CP..doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>167499_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Nghị định số 97/2023/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Document 167499</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

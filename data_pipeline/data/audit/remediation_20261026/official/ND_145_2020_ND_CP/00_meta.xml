@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="152668"/>
+                    <FRBRuri value="152668"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2020-12-14T00:00"/>
+                    <FRBRnumber value="145/2020/NĐ-CP"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="152668/vie@2020"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="152668.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2020-12-14T00:00" name="Nghị định số 145/2020/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động" showAs="145/2020/NĐ-CP"/>
+            <classification>
+                <keyword value="0d08b84c-7de7-4800-8760-2a68265e7890"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2020-12-14T00:00" eId="e54dbf1de" type="generation"/>
+                <eventRef date="2021-02-01T00:00" eId="ee9a5956d" type="entryIntoForce"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Nghị định số 145/2020/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Đầu tư ngày 17 tháng 6 năm 2020;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Doanh nghiệp ngày 17 tháng 6 năm 2020;</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;</p>
+            </recital>
+            <recital>
+                <p>Chính phủ ban hành Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động.</p>
+            </recital>
+            <recital>
+                <p>2. Định kỳ 06 tháng (trước ngày 05 tháng 6) và hằng năm (trước ngày 05 tháng 12), người sử dụng lao động phải báo cáo tình hình thay đổi lao động đến Sở Lao động - Thương binh và Xã hội thông qua Cổng Dịch vụ công Quốc gia theo Mẫu số 01/PLI Phụ lục I ban hành kèm theo Nghị định này và thông báo đến cơ quan bảo hiểm xã hội cấp huyện nơi đặt trụ sở, chi nhánh, văn phòng đại diện. Trường hợp người sử dụng lao động không thể báo cáo tình hình thay đổi lao động thông qua Cổng Dịch vụ công Quốc gia thì gửi báo cáo bằng bản giấy theo Mẫu số 01/PLI Phụ lục I ban hành kèm theo Nghị định này đến Sở Lao động - Thương binh và Xã hội và thông báo đến cơ quan bảo hiểm xã hội cấp huyện nơi đặt trụ sở, chi nhánh, văn phòng đại diện.</p>
+            </recital>
+            <recital>
+                <p>Sở Lao động - Thương binh và Xã hội có trách nhiệm tổng hợp tình hình thay đổi về lao động trong trường hợp người sử dụng lao động gửi báo cáo bằng bản giấy để cập nhật đầy đủ thông tin theo Mẫu số 02/PLI Phụ lục I ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>3. Định kỳ 06 tháng, trước ngày 15 tháng 6 và hàng năm, trước ngày 15 tháng 12, Sở Lao động - Thương binh và Xã hội có trách nhiệm báo cáo Bộ Lao động - Thương binh và Xã hội về tình hình sử dụng lao động trên địa bàn thông qua cổng Dịch vụ công Quốc gia theo Mẫu số 02/PLI Phụ lục I ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>Trường hợp Sở Lao động - Thương binh và Xã hội không thể báo cáo tình hình sử dụng lao động thông qua cổng Dịch vụ công Quốc gia thì gửi báo cáo bằng bản giấy đến Bộ Lao động - Thương binh và Xã hội theo Mẫu số 02/PLI Phụ lục I ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>2. Ngân hàng nhận ký quỹ có trách nhiệm cấp giấy chứng nhận tiền ký quỹ hoạt động cho thuê lại lao động theo Mẫu số 01/PLIII Phụ lục III ban hành kèm theo Nghị định này sau khi doanh nghiệp cho thuê lại hoàn thành thủ tục ký quỹ. Trường hợp thay đổi một trong các thông tin trên giấy chứng nhận tiền ký quỹ hoạt động cho thuê lại lao động, gồm: tên doanh nghiệp; địa chỉ trụ sở chính; số tài khoản ký quỹ thì doanh nghiệp cho thuê lại gửi văn bản đề nghị và các tài liệu chứng minh việc thay đổi thông tin tới ngân hàng nhận ký quỹ để thay đổi giấy chứng nhận tiền ký quỹ hoạt động cho thuê lại lao động.</p>
+            </recital>
+            <recital>
+                <p>b) Văn bản đồng ý về việc rút tiền ký quỹ của Chủ tịch Ủy ban nhân dân cấp tỉnh theo Mẫu số 02/PLIII Phụ lục III ban hành kèm theo Nghị định này;</p>
+            </recital>
+            <recital>
+                <p>b) Trong thời hạn 05 ngày làm việc kể từ ngày nhận được đề nghị của Sở Lao động - Thương binh và Xã hội, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định trích tiền ký quỹ của doanh nghiệp cho thuê lại. Quyết định trích tiền ký quỹ theo Mẫu số 03/PLIII Phụ lục III ban hành kèm theo Nghị định này;</p>
+            </recital>
+            <recital>
+                <p>2. Nội dung giấy phép hoạt động cho thuê lại lao động theo Mẫu số 04/PLIII Phụ lục III ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>1. Văn bản đề nghị cấp giấy phép của doanh nghiệp theo Mẫu số 05/PLIII Phụ lục III ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>2. Bản lý lịch tự thuật của người đại diện theo pháp luật của doanh nghiệp theo Mẫu số 07/PLIII Phụ lục III ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>5. Giấy chứng nhận tiền ký quỹ hoạt động cho thuê lại lao động theo Mẫu số 01/PLIII Phụ lục III ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>a) Văn bản đề nghị gia hạn giấy phép của doanh nghiệp theo Mẫu số 05/PLIII Phụ lục III ban hành kèm theo Nghị định này;</p>
+            </recital>
+            <recital>
+                <p>a) Văn bản đề nghị cấp lại giấy phép theo Mẫu số 05/PLIII Phụ lục III ban hành kèm theo Nghị định này;</p>
+            </recital>
+            <recital>
+                <p>a) Hồ sơ đề nghị cấp lại giấy phép bao gồm: văn bản đề nghị cấp lại giấy phép theo Mẫu số 05/PLIII Phụ lục III ban hành kèm theo Nghị định này; bản sao giấy chứng nhận đăng ký doanh nghiệp do cơ quan đăng ký kinh doanh nơi doanh nghiệp đặt trụ sở chính mới cấp theo quy định của pháp luật; giấy phép đã được cấp bởi Chủ tịch Ủy ban nhân dân cấp tỉnh nơi doanh nghiệp đặt trụ sở chính trước đây;</p>
+            </recital>
+            <recital>
+                <p>đ) Cho thuê lại lao động để thực hiện công việc không thuộc danh mục công việc được thực hiện cho thuê lại lao động tại Phụ lục II ban hành kèm theo Nghị định này;</p>
+            </recital>
+            <recital>
+                <p>a) Văn bản đề nghị thu hồi giấy phép theo Mẫu số 06/PLIII Phụ lục III ban hành kèm theo Nghị định này;</p>
+            </recital>
+            <recital>
+                <p>c) Báo cáo tình hình hoạt động cho thuê lại lao động của doanh nghiệp theo Mẫu số 09/PLIII Phụ lục III ban hành kèm theo Nghị định này;</p>
+            </recital>
+            <recital>
+                <p>c) Trong thời hạn 07 ngày làm việc kể từ ngày nhận được hồ sơ trình của Sở Lao động - Thương binh và Xã hội, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định thu hồi giấy phép. Quyết định thu hồi giấy phép theo Mẫu số 08/PLIII Phụ lục III ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>Danh mục công việc được thực hiện cho thuê lại lao động được quy định tại Phụ lục II ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>2. Định kỳ 06 tháng và hàng năm, báo cáo tình hình hoạt động cho thuê lại lao động theo Mẫu số 09/PLIII Phụ lục III ban hành kèm theo Nghị định này, gửi Chủ tịch Ủy ban nhân dân cấp tỉnh, Sở Lao động - Thương binh và Xã hội nơi doanh nghiệp đặt trụ sở chính; đồng thời báo cáo Sở Lao động - Thương binh và Xã hội nơi doanh nghiệp đến hoạt động cho thuê lại lao động về tình hình hoạt động cho thuê lại lao động trên địa bàn đó đối với trường hợp doanh nghiệp cho thuê lại sang địa bàn cấp tỉnh khác hoạt động. Báo cáo 06 tháng gửi trước ngày 20 tháng 6 và báo cáo năm gửi trước ngày 20 tháng 12.</p>
+            </recital>
+            <recital>
+                <p>2. Định kỳ hằng quý báo cáo về tình hình thực hiện ký quỹ của doanh nghiệp cho thuê lại theo Mẫu số 11/PLIII Phụ lục III ban hành kèm theo Nghị định này gửi Ngân hàng Nhà nước chi nhánh, tỉnh, thành phố trực thuộc trung ương, Chủ tịch Ủy ban nhân dân cấp tỉnh, Sở Lao động - Thương binh và Xã hội nơi doanh nghiệp đặt trụ sở chính trước ngày 15 của tháng đầu quý sau.</p>
+            </recital>
+            <recital>
+                <p>3. Theo dõi, tổng hợp và báo cáo định kỳ 06 tháng và hằng năm về tình hình ký quỹ, cấp Giấy phép hoạt động cho thuê lại lao động trên địa bàn quản lý theo Mẫu số 10/PLIII Phụ lục III ban hành kèm theo Nghị định này gửi Chủ tịch Ủy ban nhân dân cấp tỉnh và Bộ Lao động - Thương binh và Xã hội. Báo cáo 06 tháng gửi trước ngày 20 tháng 7 và báo cáo năm gửi trước ngày 20 tháng 01 năm sau.</p>
+            </recital>
+            <recital>
+                <p>Điều 48. Trách nhiệm ban hành quy chế dân chủ ở cơ sở tại nơi làm việc</p>
+            </recital>
+            <recital>
+                <p>1. Người sử dụng lao động có trách nhiệm ban hành quy chế dân chủ ở cơ sở tại nơi làm việc để thực hiện các nội dung quy định về đối thoại tại nơi làm việc và thực hiện dân chủ ở cơ sở tại nơi làm việc quy định tại Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>2. Khi xây dựng, sửa đổi, bổ sung quy chế dân chủ ở cơ sở tại nơi làm việc, người sử dụng lao động phải tham khảo ý kiến của tổ chức đại diện người lao động tại cơ sở (nếu có) và nhóm đại diện đối thoại của người lao động (nếu có) để hoàn thiện và ban hành. Đối với những góp ý của tổ chức đại diện người lao động tại cơ sở và nhóm đại diện đối thoại của người lao động mà người sử dụng lao động không tiếp thu thì phải nêu rõ lý do.</p>
+            </recital>
+            <recital>
+                <p>3. Chủ tịch Hội đồng tiền lương quốc gia có trách nhiệm trao đổi ý kiến với các Phó Chủ tịch Hội đồng, đề xuất, lựa chọn thành viên độc lập của Hội đồng để báo cáo Bộ trưởng Bộ Lao động - Thương binh và Xã hội xem xét, bổ nhiệm; ban hành quy chế làm việc của Hội đồng, Bộ phận kỹ thuật, Bộ phận thường trực của Hội đồng.</p>
+            </recital>
+            <recital>
+                <p>2. Trường hợp sự đồng ý của người lao động được ký thành văn bản riêng thì tham khảo Mẫu số 01/PLIV Phụ lục IV ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>3. Văn bản thông báo theo Mẫu số 02/PLIV Phụ lục IV ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>1. Người sử dụng lao động phải ban hành nội quy lao động, nếu sử dụng từ 10 người lao động trở lên thì nội quy lao động phải bằng văn bản, nếu sử dụng dưới 10 người lao động thì không bắt buộc ban hành nội quy lao động bằng văn bản nhưng phải thỏa thuận nội dung về kỷ luật lao động, trách nhiệm vật chất trong hợp đồng lao động.</p>
+            </recital>
+            <recital>
+                <p>3. Trước khi ban hành nội quy lao động hoặc sửa đổi, bổ sung nội quy lao động, người sử dụng lao động phải tham khảo ý kiến của tổ chức đại diện người lao động tại cơ sở đối với nơi có tổ chức đại diện người lao động tại cơ sở. Việc tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở thực hiện theo quy định tại khoản 1 Điều 41 Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>4. Nội quy lao động sau khi ban hành phải được gửi đến từng tổ chức đại diện người lao động tại cơ sở (nếu có) và thông báo đến toàn bộ người lao động, đồng thời niêm yết nội dung chính ở những nơi cần thiết tại nơi làm việc.</p>
+            </recital>
+            <recital>
+                <p>4. Trong thời hiệu xử lý kỷ luật lao động quy định tại khoản 1, khoản 2 Điều 123 của Bộ luật Lao động, người có thẩm quyền xử lý kỷ luật lao động ban hành quyết định xử lý kỷ luật lao động và gửi đến các thành phần phải tham dự quy định tại điểm b, điểm c khoản 1 Điều 122 của Bộ luật Lao động.</p>
+            </recital>
+            <recital>
+                <p>4. Quyết định xử lý bồi thường thiệt hại phải được ban hành trong thời hiệu xử lý bồi thường thiệt hại. Quyết định xử lý bồi thường thiệt hại phải nêu rõ mức thiệt hại; nguyên nhân thiệt hại; mức bồi thường thiệt hại; thời hạn, hình thức bồi thường thiệt hại và được gửi đến các thành phần phải tham dự họp quy định tại điểm a khoản 2 Điều này.</p>
+            </recital>
+            <recital>
+                <p>1. Khi khám sức khỏe định kỳ, lao động nữ được khám chuyên khoa phụ sản theo danh mục khám chuyên khoa phụ sản do Bộ Y tế ban hành.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ điều kiện cụ thể, người sử dụng lao động xây dựng phương án, kế hoạch giúp đỡ, hỗ trợ một phần chi phí gửi trẻ tại nhà trẻ, lớp mẫu giáo đối với người lao động có con trong độ tuổi gửi trẻ, mẫu giáo bằng tiền hoặc hiện vật. Người sử dụng lao động quyết định mức và thời gian hỗ trợ sau khi trao đổi, thảo luận với bên người lao động thông qua đối thoại tại nơi làm việc quy định tại Điều 63, Điều 64 của Bộ luật Lao động và Chương V Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>1. Quy định của người sử dụng lao động về phòng, chống quấy rối tình dục trong nội quy lao động hoặc bằng phụ lục ban hành kèm theo nội quy lao động, bao gồm các nội dung cơ bản sau:</p>
+            </recital>
+            <recital>
+                <p>c) Nội dung hợp đồng lao động theo quy định tại khoản 1 Điều 21 của Bộ luật Lao động. Căn cứ Mẫu số 01/PLV Phụ lục V ban hành kèm theo Nghị định này, người sử dụng lao động và người lao động có trách nhiệm thỏa thuận cụ thể các quyền, nghĩa vụ và lợi ích của mỗi bên trong hợp đồng lao động để thực hiện phù hợp với điều kiện thực tế nhưng phải bảo đảm các nội dung chủ yếu quy định tại khoản 1 Điều 21 của Bộ luật Lao động;</p>
+            </recital>
+            <recital>
+                <p>2. Người sử dụng lao động phải thông báo cho Ủy ban nhân dân xã, phường, thị trấn (sau đây gọi là Ủy ban nhân dân cấp xã) việc sử dụng lao động, chấm dứt sử dụng lao động tương ứng theo Mẫu số 02/PLV, Mẫu số 03/PLV Phụ lục V ban hành kèm theo Nghị định này trong thời hạn 10 ngày kể từ ngày ký hợp đồng lao động hoặc chấm dứt hợp đồng lao động.</p>
+            </recital>
+            <recital>
+                <p>a) Xây dựng, trình cơ quan có thẩm quyền ban hành hoặc ban hành theo thẩm quyền các văn bản pháp luật về hòa giải viên lao động;</p>
+            </recital>
+            <recital>
+                <p>Quyết định của Ban trọng tài lao động phải có các nội dung chính: Thời gian (ngày, tháng, năm) ban hành quyết định; tên, địa chỉ của các bên tranh chấp; nội dung đề nghị giải quyết tranh chấp; các căn cứ để giải quyết tranh chấp; nội dung cụ thể các phán quyết giải quyết tranh chấp của Ban trọng tài lao động; chữ ký của Trưởng Ban trọng tài lao động và đóng dấu của Hội đồng trọng tài lao động.</p>
+            </recital>
+            <recital>
+                <p>2. Thư ký Hội đồng trọng tài lao động được hưởng phụ cấp trách nhiệm công việc mức 0,5 so với mức lương cơ sở theo Nghị định số 204/2004/NĐ-CP ngày 14 tháng 12 năm 2004 của Chính phủ về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang. Khi Chính phủ ban hành chế độ tiền lương mới theo Nghị quyết số 27-NQ/TW ngày 21 tháng 5 năm 2018 của Hội nghị lần thứ bảy Ban Chấp hành Trung ương khóa XII về cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp thì thực hiện chế độ phụ cấp trách nhiệm công việc theo quy định mới.</p>
+            </recital>
+            <recital>
+                <p>a) Xây dựng, trình cơ quan có thẩm quyền ban hành hoặc ban hành theo thẩm quyền các văn bản pháp luật về trọng tài viên lao động, Hội đồng trọng tài lao động;</p>
+            </recital>
+            <recital>
+                <p>b) Tham gia ý kiến để Chủ tịch Hội đồng trọng tài lao động ban hành quy chế hoạt động của Hội đồng trọng tài lao động;</p>
+            </recital>
+            <recital>
+                <p>Ban hành Danh mục nơi sử dụng lao động không được đình công gồm những doanh nghiệp, bộ phận doanh nghiệp mà việc đình công có thể đe dọa đến quốc phòng, an ninh, trật tự công cộng, sức khỏe con người theo Phụ lục VI ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>4. Người sử dụng lao động sử dụng dưới 10 người lao động thì không phải tổ chức hội nghị người lao động và ban hành quy chế dân chủ ở cơ sở tại nơi làm việc quy định tại Điều 47, Điều 48 Nghị định này. Người sử dụng lao động là cơ quan hành chính nhà nước, đơn vị sự nghiệp công lập có thuê mướn, sử dụng lao động theo hợp đồng lao động quy định tại Nghị định số 68/2000/NĐ-CP ngày 17 tháng 11 năm 2000 của Chính phủ về thực hiện chế độ hợp đồng một số loại công việc trong cơ quan hành chính nhà nước, đơn vị sự nghiệp, Nghị định số 161/2018/NĐ-CP ngày 29 tháng 11 năm 2018 của Chính phủ sửa đổi, bổ sung một số quy định về tuyển dụng công chức, viên chức, nâng ngạch công chức, thăng hạng viên chức và thực hiện chế độ hợp đồng một số loại công việc trong cơ quan hành chính nhà nước, đơn vị sự nghiệp công lập thuộc đối tượng áp dụng của Nghị định số 04/2015/NĐ-CP ngày 09 tháng 01 năm 2015 của Chính phủ về thực hiện dân chủ trong hoạt động của cơ quan hành chính nhà nước và đơn vị sự nghiệp công lập thì không phải thực hiện tổ chức đối thoại và thực hiện quy chế dân chủ ở cơ sở tại nơi làm việc tại Chương V Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>7. Trường hợp các văn bản được viện dẫn tại Nghị định này được sửa đổi, bổ sung, thay thế thì thực hiện theo văn bản mới ban hành.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số ..../..../NĐ-CP ngày ....tháng ...năm ... của Chính phủ ....(ghi theo tên Nghị định của Chính phủ quy định chi tiết và hướng dẫn thi hành về nội dung cho thuê lại lao động theo khoản 2 Điều 54 của Bộ luật Lao động).</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số ..../..../NĐ-CP ngày ....tháng ....năm .... của Chính phủ ....(ghi theo tên Nghị định của Chính phủ quy định chi tiết và hướng dẫn thi hành về nội dung cho thuê lại lao động theo khoản 2 Điều 54 của Bộ luật Lao động);</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của ...(3)... đề nghị rút tiền ký quỹ hoạt động cho thuê lại lao động và hồ sơ kèm theo, ...(1)... có ý kiến như sau:</p>
+            </recital>
+            <recital>
+                <p>QUYẾT ĐỊNH</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2010:</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số ..../...../NĐ-CP ngày ... tháng ... năm ...... của Chính phủ.... (ghi tên Nghị định của Chính phủ quy định chi tiết và hướng dẫn thi hành về nội dung cho thuê lại lao động theo khoản 2 Điều 54 của Bộ luật Lao động);</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của Giám đốc Sở Lao động - Thương binh và Xã hội tỉnh, thành phố.....</p>
+            </recital>
+            <recital>
+                <p>QUYẾT ĐỊNH:</p>
+            </recital>
+            <recital>
+                <p>(1) Tên tỉnh, thành phố trực thuộc trung ương ban hành giấy phép.</p>
+            </recital>
+            <recital>
+                <p>(3) Năm ban hành.</p>
+            </recital>
+            <recital>
+                <p>(4) Mã tỉnh, thành phố trực thuộc trung ương theo Mẫu số 12/PLIII Phụ lục III ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>(5) Ngày, tháng, năm của giấy phép được cấp lần đầu, trường hợp giấy phép đã được cấp theo mẫu ban hành kèm theo Nghị định số 55/2013/NĐ-CP ngày 22 tháng 5 năm 2013, Nghị định số 29/2019/NĐ-CP ngày 20 tháng 3 năm 2019 của Chính phủ thì viết ngày tháng năm của giấy phép đã được cấp.</p>
+            </recital>
+            <recital>
+                <p>QUYẾT ĐỊNH</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số....../..../NĐ-CP ngày ....tháng ....năm .... của Chính phủ ....(ghi theo tên Nghị định của Chính phủ quy định chi tiết và hướng dẫn thi hành về nội dung cho thuê lại lao động theo khoản 2 Điều 54 của Bộ luật Lao động);</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của ...(2)......................... (3)...tại...(4)...... về việc đề nghị thu hồi giấy phép hoạt động cho thuê lại lao động:</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của ...(5)...</p>
+            </recital>
+            <recital>
+                <p>QUYẾT ĐỊNH:</p>
+            </recital>
+            <recital>
+                <p>(4) Số hiệu, ngày tháng năm ban hành văn bản đề nghị thu hồi giấy phép hoạt động cho thuê lại lao động của doanh nghiệp.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ vào Bộ luật Lao động năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số .../..../NĐ-CP ngày ...tháng ...năm .... của Chính phủ ....(ghi theo tên Nghị định của Chính phủ quy định chi tiết và hướng dẫn thi hành về nội dung lao động là người giúp việc gia đình theo khoản 2 Điều 161 của Bộ luật Lao động).</p>
+            </recital>
+        </preamble>
+        <body>
+            <chapter eId="e415d68a4">
+                <num>Chương I</num>
+                <heading> 
+NHỮNG QUY ĐỊNH CHUNG</heading>
+            </chapter>
+            <chapter eId="ed28ab91a">
+                <num>Chương II</num>
+                <heading>QUẢN LÝ LAO ĐỘNG</heading>
+            </chapter>
+            <chapter eId="ec5018e02">
+                <num>Chương III</num>
+                <heading>HỢP ĐỒNG LAO ĐỘNG</heading>
+            </chapter>
+            <chapter eId="e5c51371e">
+                <num>Chương IV</num>
+                <heading>CHO THUÊ LẠI LAO ĐỘNG</heading>
+            </chapter>
+            <chapter eId="e61dcef28">
+                <num>Chương V</num>
+                <heading>ĐỐI THOẠI TẠI NƠI LÀM VIỆC</heading>
+            </chapter>
+            <chapter eId="edafb6197">
+                <num>Chương VI</num>
+                <heading>TIỀN LƯƠNG</heading>
+            </chapter>
+            <chapter eId="e7b109b41">
+                <num>Chương VII</num>
+                <heading>THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI</heading>
+            </chapter>
+            <chapter eId="e3899a786">
+                <num>Chương VIII</num>
+                <heading>KỶ LUẬT LAO ĐỘNG, TRÁCH NHIỆM VẬT CHẤT</heading>
+            </chapter>
+            <chapter eId="edc4cff9e">
+                <num>Chương IX</num>
+                <heading>LAO ĐỘNG NỮ VÀ BẢO ĐẢM BÌNH ĐẲNG GIỚI</heading>
+            </chapter>
+            <chapter eId="e0c3143cb">
+                <num>Chương X</num>
+                <heading>NHỮNG QUY ĐỊNH RIÊNG ĐỐI VỚI LAO ĐỘNG LÀ NGƯỜI GIÚP VIỆC GIA ĐÌNH</heading>
+            </chapter>
+            <chapter eId="e112ceb36">
+                <num>Chương XI</num>
+                <heading>GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG</heading>
+            </chapter>
+            <chapter eId="e7daee1b7">
+                <num>Chương XI</num>
+                <heading>ĐIỀU KHOẢN THI HÀNH</heading>
+            </chapter>
+        </body>
+        <conclusions>
+            <block name="signature">
+                <role>Thủ tướng Chính phủ</role>
+                <person>Nguyễn Xuân Phúc</person>
+                <organization>Chính phủ</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>152668_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_nghi-dinh-145-2020-huong-dan-thi-hanh-dieu-kien-lao-dong-va-quan-he-lao-dong.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>nghi-dinh-145-2020-huong-dan-thi-hanh-dieu-kien-lao-dong-va-quan-he-lao-dong.doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Nghị định số 145/2020/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

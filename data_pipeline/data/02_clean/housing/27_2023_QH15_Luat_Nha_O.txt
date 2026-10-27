@@ -1,7 +1,6 @@
-QUỐC HỘI
-------------Luật số: 27/2023/QH15
-CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
-Độc lập - Tự do - Hạnh phúc ------------------------LUẬT NHÀ Ở
+QUỐC HỘI ------------- Luật số: 27/2023/QH15	CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc -------------------------
+LUẬT
+NHÀ Ở
 Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 Quốc hội ban hành Luật Nhà ở.
 Chương I
@@ -9,55 +8,32 @@ NHỮNG QUY ĐỊNH CHUNG
 Điều 1. Phạm vi điều chỉnh
 1. Luật này quy định về sở hữu, phát triển, quản lý vận hành, sử dụng nhà ở, giao dịch về nhà ở và quản lý nhà nước về nhà ở tại Việt Nam, trừ trường hợp quy định tại khoản 2 Điều này.
 2. Giao dịch mua bán, cho thuê mua, cho thuê nhà ở thương mại của doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã có chức năng kinh doanh bất động sản, giao dịch chuyển nhượng hợp đồng mua bán nhà ở được thực hiện theo quy định của pháp luật về kinh doanh bất động sản.
-Điều 2. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
-1.
-Nhà ở là công trình xây dựng với mục đích để ở và phục vụ nhu cầu sinh hoạt của gia đình, cá nhân. Nhà ở được sử dụng vào mục đích để ở và mục đích không phải để ở mà pháp luật không cấm là nhà ở có mục đích sử dụng hỗn hợp.
-2.
-Nhà ở riêng lẻ là nhà ở được xây dựng trên thửa đất ở riêng biệt thuộc quyền sử dụng của tổ chức, cá nhân hoặc trên đất thuê, đất mượn của tổ chức, cá nhân, bao gồm nhà biệt thự, nhà ở liền kề và nhà ở độc lập, được xây dựng với mục đích để ở hoặc mục đích sử dụng hỗn hợp.
-3.
-Nhà chung cư là nhà ở có từ 02 tầng trở lên, có nhiều căn hộ, có lối đi, cầu thang chung, có phần sở hữu riêng, phần sở hữu chung và hệ thống công trình hạ tầng sử dụng chung cho gia đình, cá nhân, tổ chức, bao gồm nhà chung cư được xây dựng với mục đích để ở và nhà chung cư được xây dựng có mục đích sử dụng hỗn hợp.
-4.
-Nhà ở thương mại là nhà ở được đầu tư xây dựng để bán, cho thuê mua, cho thuê theo cơ chế thị trường.
-5.
-Nhà ở công vụ là nhà ở được dùng để bố trí cho đối tượng thuộc trường hợp được ở nhà ở công vụ thuê trong thời gian đảm nhận chức vụ, công tác theo quy định của Luật này.
-6.
-Nhà ở phục vụ tái định cư là nhà ở để bố trí cho đối tượng thuộc trường hợp được tái định cư khi Nhà nước thu hồi đất ở, giải tỏa nhà ở theo quy định của pháp luật.
-7.
-Nhà ở xã hội là nhà ở có sự hỗ trợ của Nhà nước cho đối tượng được hưởng chính sách hỗ trợ nhà ở theo quy định của Luật này.
-8.
-Nhà lưu trú công nhân trong khu công nghiệp là công trình xây dựng được đầu tư xây dựng trên phần diện tích đất thương mại, dịch vụ thuộc phạm vi khu công nghiệp theo quy định của pháp luật về quản lý khu công nghiệp để bố trí cho cá nhân là công nhân thuê trong thời gian làm việc tại khu công nghiệp đó theo quy định của Luật này.
-9.
-Nhà ở cho lực lượng vũ trang nhân dân là nhà ở xã hội để bán, cho thuê mua, cho thuê cho đối tượng thuộc lực lượng vũ trang nhân dân theo quy định của Luật này.
-10.
-Nhà ở cũ là nhà ở được đầu tư xây dựng từ năm 1994 trở về trước, bao gồm cả nhà chung cư.
-11.
-Nhà ở thuộc tài sản công là nhà ở thuộc sở hữu toàn dân do Nhà nước làm đại diện chủ sở hữu và thống nhất quản lý.
-12.
-Dự án đầu tư xây dựng nhà ở là tập hợp đề xuất có liên quan đến việc sử dụng vốn để tiến hành hoạt động xây dựng mới, xây dựng lại, cải tạo hoặc sửa chữa nhà ở, công trình hạ tầng kỹ thuật, hạ tầng xã hội phục vụ nhu cầu ở trên một địa điểm nhất định trong thời hạn và chi phí xác định.
-13.
-Tổ chức trong nước bao gồm cơ quan nhà nước, đơn vị thuộc lực lượng vũ trang nhân dân, đơn vị sự nghiệp công lập, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức kinh tế và tổ chức khác theo quy định của pháp luật về dân sự (sau đây gọi chung là tổ chức).
-14.
-Chủ đầu tư dự án đầu tư xây dựng nhà ở là tổ chức được lựa chọn để thực hiện dự án đầu tư xây dựng nhà ở theo quy định của Luật này.
-15.
-Phát triển nhà ở là việc đầu tư xây dựng mới, xây dựng lại hoặc cải tạo nhà ở làm tăng diện tích nhà ở.
-16.
-Cải tạo nhà ở là việc nâng cấp chất lượng, tăng diện tích hoặc điều chỉnh cơ cấu diện tích của nhà ở hiện có.
-17.
-Bảo trì nhà ở là việc duy tu, bảo dưỡng theo định kỳ và sửa chữa nhà ở khi có hư hỏng nhằm duy trì chất lượng, hoạt động bình thường, an toàn của nhà ở trong quá trình khai thác, sử dụng.
-18.
-Chủ sở hữu nhà ở là tổ chức, cá nhân có quyền sở hữu nhà ở theo quy định của Luật này.
-19.
-Chủ sở hữu nhà chung cư là chủ sở hữu căn hộ chung cư, chủ sở hữu phần diện tích khác không phải là căn hộ trong nhà chung cư.
-20.
-Phần sở hữu riêng trong nhà chung cư là phần diện tích trong căn hộ hoặc trong phần diện tích không phải là căn hộ trong nhà chung cư được công nhận là sở hữu riêng của chủ sở hữu nhà chung cư và trang thiết bị sử dụng riêng trong căn hộ hoặc trong phần diện tích không phải là căn hộ của chủ sở hữu nhà chung cư theo quy định của Luật này.
-21.
-Phần sở hữu chung của nhà chung cư là phần diện tích còn lại của nhà chung cư ngoài phần diện tích thuộc sở hữu riêng của chủ sở hữu nhà chung cư và trang thiết bị sử dụng chung cho nhà chung cư đó theo quy định của Luật này.
-22.
-Thuê mua nhà ở là việc người thuê mua thanh toán trước cho bên cho thuê mua một tỷ lệ phần trăm nhất định của giá trị nhà ở thuê mua theo thỏa thuận nhưng không quá 50% giá trị hợp đồng thuê mua nhà ở; số tiền còn lại được tính thành tiền thuê nhà để trả hằng tháng cho bên cho thuê mua trong một thời hạn nhất định do các bên thỏa thuận; sau khi hết thời hạn thuê mua nhà ở và khi đã trả hết số tiền còn lại thì người thuê mua có quyền sở hữu đối với nhà ở đó.
-23.
-Nhà ở có sẵn là nhà ở đã hoàn thành việc xây dựng và đã được nghiệm thu đưa vào sử dụng theo quy định của pháp luật về xây dựng.
-24.
-Nhà ở hình thành trong tương lai là nhà ở đang trong quá trình đầu tư xây dựng hoặc chưa được nghiệm thu đưa vào sử dụng theo quy định của pháp luật về xây dựng.
+Điều 2. Giải thích từ ngữ
+Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+1. Nhà ở là công trình xây dựng với mục đích để ở và phục vụ nhu cầu sinh hoạt của gia đình, cá nhân. Nhà ở được sử dụng vào mục đích để ở và mục đích không phải để ở mà pháp luật không cấm là nhà ở có mục đích sử dụng hỗn hợp.
+2. Nhà ở riêng lẻ là nhà ở được xây dựng trên thửa đất ở riêng biệt thuộc quyền sử dụng của tổ chức, cá nhân hoặc trên đất thuê, đất mượn của tổ chức, cá nhân, bao gồm nhà biệt thự, nhà ở liền kề và nhà ở độc lập, được xây dựng với mục đích để ở hoặc mục đích sử dụng hỗn hợp.
+3. Nhà chung cư là nhà ở có từ 02 tầng trở lên, có nhiều căn hộ, có lối đi, cầu thang chung, có phần sở hữu riêng, phần sở hữu chung và hệ thống công trình hạ tầng sử dụng chung cho gia đình, cá nhân, tổ chức, bao gồm nhà chung cư được xây dựng với mục đích để ở và nhà chung cư được xây dựng có mục đích sử dụng hỗn hợp.
+4. Nhà ở thương mại là nhà ở được đầu tư xây dựng để bán, cho thuê mua, cho thuê theo cơ chế thị trường.
+5. Nhà ở công vụ là nhà ở được dùng để bố trí cho đối tượng thuộc trường hợp được ở nhà ở công vụ thuê trong thời gian đảm nhận chức vụ, công tác theo quy định của Luật này.
+6. Nhà ở phục vụ tái định cư là nhà ở để bố trí cho đối tượng thuộc trường hợp được tái định cư khi Nhà nước thu hồi đất ở, giải tỏa nhà ở theo quy định của pháp luật.
+7. Nhà ở xã hội là nhà ở có sự hỗ trợ của Nhà nước cho đối tượng được hưởng chính sách hỗ trợ nhà ở theo quy định của Luật này.
+8. Nhà lưu trú công nhân trong khu công nghiệp là công trình xây dựng được đầu tư xây dựng trên phần diện tích đất thương mại, dịch vụ thuộc phạm vi khu công nghiệp theo quy định của pháp luật về quản lý khu công nghiệp để bố trí cho cá nhân là công nhân thuê trong thời gian làm việc tại khu công nghiệp đó theo quy định của Luật này.
+9. Nhà ở cho lực lượng vũ trang nhân dân là nhà ở xã hội để bán, cho thuê mua, cho thuê cho đối tượng thuộc lực lượng vũ trang nhân dân theo quy định của Luật này.
+10. Nhà ở cũ là nhà ở được đầu tư xây dựng từ năm 1994 trở về trước, bao gồm cả nhà chung cư.
+11. Nhà ở thuộc tài sản công là nhà ở thuộc sở hữu toàn dân do Nhà nước làm đại diện chủ sở hữu và thống nhất quản lý.
+12. Dự án đầu tư xây dựng nhà ở là tập hợp đề xuất có liên quan đến việc sử dụng vốn để tiến hành hoạt động xây dựng mới, xây dựng lại, cải tạo hoặc sửa chữa nhà ở, công trình hạ tầng kỹ thuật, hạ tầng xã hội phục vụ nhu cầu ở trên một địa điểm nhất định trong thời hạn và chi phí xác định.
+13. Tổ chức trong nước bao gồm cơ quan nhà nước, đơn vị thuộc lực lượng vũ trang nhân dân, đơn vị sự nghiệp công lập, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức kinh tế và tổ chức khác theo quy định của pháp luật về dân sự (sau đây gọi chung là tổ chức).
+14. Chủ đầu tư dự án đầu tư xây dựng nhà ở là tổ chức được lựa chọn để thực hiện dự án đầu tư xây dựng nhà ở theo quy định của Luật này.
+15. Phát triển nhà ở là việc đầu tư xây dựng mới, xây dựng lại hoặc cải tạo nhà ở làm tăng diện tích nhà ở.
+16. Cải tạo nhà ở là việc nâng cấp chất lượng, tăng diện tích hoặc điều chỉnh cơ cấu diện tích của nhà ở hiện có.
+17. Bảo trì nhà ở là việc duy tu, bảo dưỡng theo định kỳ và sửa chữa nhà ở khi có hư hỏng nhằm duy trì chất lượng, hoạt động bình thường, an toàn của nhà ở trong quá trình khai thác, sử dụng.
+18. Chủ sở hữu nhà ở là tổ chức, cá nhân có quyền sở hữu nhà ở theo quy định của Luật này.
+19. Chủ sở hữu nhà chung cư là chủ sở hữu căn hộ chung cư, chủ sở hữu phần diện tích khác không phải là căn hộ trong nhà chung cư.
+20. Phần sở hữu riêng trong nhà chung cư là phần diện tích trong căn hộ hoặc trong phần diện tích không phải là căn hộ trong nhà chung cư được công nhận là sở hữu riêng của chủ sở hữu nhà chung cư và trang thiết bị sử dụng riêng trong căn hộ hoặc trong phần diện tích không phải là căn hộ của chủ sở hữu nhà chung cư theo quy định của Luật này.
+21. Phần sở hữu chung của nhà chung cư là phần diện tích còn lại của nhà chung cư ngoài phần diện tích thuộc sở hữu riêng của chủ sở hữu nhà chung cư và trang thiết bị sử dụng chung cho nhà chung cư đó theo quy định của Luật này.
+22. Thuê mua nhà ở là việc người thuê mua thanh toán trước cho bên cho thuê mua một tỷ lệ phần trăm nhất định của giá trị nhà ở thuê mua theo thỏa thuận nhưng không quá 50% giá trị hợp đồng thuê mua nhà ở; số tiền còn lại được tính thành tiền thuê nhà để trả hằng tháng cho bên cho thuê mua trong một thời hạn nhất định do các bên thỏa thuận; sau khi hết thời hạn thuê mua nhà ở và khi đã trả hết số tiền còn lại thì người thuê mua có quyền sở hữu đối với nhà ở đó.
+23. Nhà ở có sẵn là nhà ở đã hoàn thành việc xây dựng và đã được nghiệm thu đưa vào sử dụng theo quy định của pháp luật về xây dựng.
+24. Nhà ở hình thành trong tương lai là nhà ở đang trong quá trình đầu tư xây dựng hoặc chưa được nghiệm thu đưa vào sử dụng theo quy định của pháp luật về xây dựng.
 Điều 3. Các hành vi bị nghiêm cấm
 1. Xâm phạm quyền sở hữu nhà ở của tổ chức, cá nhân.
 2. Cản trở việc thực hiện trách nhiệm quản lý nhà nước về nhà ở, việc thực hiện quyền, nghĩa vụ về sở hữu, sử dụng và giao dịch về nhà ở của tổ chức, cá nhân.
@@ -245,7 +221,8 @@ CHIẾN LƯỢC PHÁT TRIỂN NHÀ Ở QUỐC GIA
 2. Điều kiện phát triển kinh tế - xã hội của đất nước.
 3. Kết quả thực hiện Chiến lược phát triển nhà ở quốc gia kỳ trước; hiện trạng nhà ở.
 4. Yêu cầu về phát triển nhà ở cho các đối tượng trong giai đoạn xây dựng Chiến lược phát triển nhà ở quốc gia.
-Điều 24. Nội dung Chiến lược phát triển nhà ở quốc gia Chiến lược phát triển nhà ở quốc gia bao gồm các nội dung chủ yếu sau đây:
+Điều 24. Nội dung Chiến lược phát triển nhà ở quốc gia
+Chiến lược phát triển nhà ở quốc gia bao gồm các nội dung chủ yếu sau đây:
 1. Quan điểm phát triển nhà ở;
 2. Mục tiêu phát triển nhà ở bao gồm:
 a) Mục tiêu tổng quát nhằm đáp ứng yêu cầu về nhà ở cho các đối tượng, bảo đảm phát triển thị trường bất động sản bền vững, minh bạch;
@@ -431,7 +408,7 @@ d) Dự kiến nguồn vốn để đầu tư xây dựng nhà ở công vụ, m
 a) Thủ tướng Chính phủ quyết định chủ trương đầu tư dự án đầu tư xây dựng nhà ở công vụ theo đề nghị của Bộ Xây dựng để bố trí cho đối tượng của cơ quan trung ương thuê, trừ trường hợp quy định tại điểm b khoản này;
 b) Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định chủ trương đầu tư dự án đầu tư xây dựng nhà ở công vụ sau khi có ý kiến thống nhất của Bộ Xây dựng để bố trí cho đối tượng thuộc lực lượng vũ trang nhân dân thuê;
 c) Hội đồng nhân dân cấp tỉnh quyết định chủ trương đầu tư hoặc giao Ủy ban nhân dân cùng cấp quyết định chủ trương đầu tư dự án đầu tư xây dựng nhà ở công vụ để bố trí cho đối tượng đến công tác tại địa phương thuê.
-2. Đối với trường hợp quy định tại điểm a và điểm b khoản 1 Điều này, người có thẩm quyền quyết định chủ trương đầu tư quyết định đầu tư, quyết định chủ đầu tư dự án đầu tư xây dựng nhà ở công vụ. Đối với trường hợp quy định tại điểm c khoản 1 Điều này, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định đầu tư, quyết định chủ đầu tư dự án đầu tư xây dựng nhà ở công vụ .
+2. Đối với trường hợp quy định tại điểm a và điểm b khoản 1 Điều này, người có thẩm quyền quyết định chủ trương đầu tư quyết định đầu tư, quyết định chủ đầu tư dự án đầu tư xây dựng nhà ở công vụ. Đối với trường hợp quy định tại điểm c khoản 1 Điều này, Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định đầu tư, quyết định chủ đầu tư dự án đầu tư xây dựng nhà ở công vụ.
 3. Chính phủ quy định chi tiết Điều này.
 Điều 43. Mua, thuê nhà ở thương mại để làm nhà ở công vụ
 1. Trường hợp trên địa bàn chưa có đủ quỹ nhà ở công vụ để bố trí cho đối tượng có đủ điều kiện được thuê mà có nhà ở thương mại được xây dựng theo dự án, bảo đảm chất lượng theo quy định của pháp luật về xây dựng, phù hợp với loại nhà và tiêu chuẩn diện tích nhà ở công vụ thì cơ quan có thẩm quyền quy định tại Điều 14 của Luật này có thể mua, thuê nhà ở này để làm nhà ở công vụ.
@@ -656,7 +633,8 @@ Trường hợp có nhà chung cư thuộc trường hợp phải phá dỡ như
 3. Việc phê duyệt kế hoạch cải tạo, xây dựng lại nhà chung cư chỉ được thực hiện sau khi đã có kết luận kiểm định, đánh giá chất lượng nhà chung cư của cơ quan quản lý nhà ở cấp tỉnh theo quy định của Luật này.
 4. Trường hợp sau khi kế hoạch cải tạo, xây dựng lại nhà chung cư đã được phê duyệt mà xuất hiện nhà chung cư thuộc trường hợp phải phá dỡ hoặc chương trình phát triển nhà ở cấp tỉnh có điều chỉnh nội dung liên quan đến kế hoạch cải tạo, xây dựng lại nhà chung cư đã được phê duyệt thì Ủy ban nhân dân cấp tỉnh thực hiện điều chỉnh kế hoạch.
 5. Kế hoạch cải tạo, xây dựng lại nhà chung cư đã được phê duyệt, bao gồm cả kế hoạch điều chỉnh, phải được đăng tải công khai trên Cổng thông tin điện tử của Ủy ban nhân dân cấp tỉnh, Ủy ban nhân dân cấp huyện nơi có nhà chung cư thuộc trường hợp cải tạo, xây dựng lại; được gửi đến Ủy ban nhân dân cấp xã nơi có nhà chung cư thuộc trường hợp cải tạo, xây dựng lại để thông báo cho các chủ sở hữu, người sử dụng nhà chung cư và gửi đến Bộ Xây dựng.
-Điều 66. Nội dung kế hoạch cải tạo, xây dựng lại nhà chung cư Kế hoạch cải tạo, xây dựng lại nhà chung cư bao gồm các nội dung chủ yếu sau đây:
+Điều 66. Nội dung kế hoạch cải tạo, xây dựng lại nhà chung cư
+Kế hoạch cải tạo, xây dựng lại nhà chung cư bao gồm các nội dung chủ yếu sau đây:
 1. Danh mục, địa điểm nhà chung cư, khu chung cư cần thực hiện cải tạo, xây dựng lại, trong đó phải xác định thời gian phá dỡ đối với từng loại nhà chung cư quy định tại khoản 2 Điều 59 của Luật này. Trường hợp cải tạo, xây dựng lại khu chung cư thì phải dự kiến thời gian thực hiện di dời, phá dỡ, xây dựng lại nhà chung cư đầu tiên của khu chung cư, dự kiến thời gian thực hiện di dời, phá dỡ, xây dựng lại nhà chung cư còn lại trong khu chung cư;
 2. Dự kiến nguồn vốn để thực hiện cải tạo, xây dựng lại nhà chung cư, khu chung cư trên địa bàn;
 3. Trách nhiệm của cơ quan chức năng và Ủy ban nhân dân các cấp trong việc thực hiện kế hoạch cải tạo, xây dựng lại nhà chung cư.
@@ -664,8 +642,8 @@ Mục 3
 QUYẾT ĐỊNH CHỦ TRƯƠNG ĐẦU TƯ, CHẤP THUẬN ·CHỦ TRƯƠNG ĐẦU TƯ, CHỦ ĐẦU TƯ DỰ ÁN ĐẦU TƯ CẢI TẠO, ·XÂY DỰNG LẠI NHÀ CHUNG CƯ
 Điều 67. Quyết định chủ trương đầu tư, chấp thuận chủ trương đầu tư
 1. Đối với nhà chung cư quy định tại khoản 2 và khoản 3 Điều 62 của Luật này thì việc quyết định chủ trương đầu tư, điều chỉnh chủ trương đầu tư thực hiện theo quy định của pháp luật về đầu tư công.
-2. Đối với nhà chung cư không thuộc quy định tại khoản 1 Điều này thì sau khi các chủ sở hữu nhà chung cư đã lựa chọn được nhà đầu tư thực hiện dự án thông qua Hội nghị nhà chung cư, nhà đầu tư được lựa chọn có trách nhiệm nộp hồ sơ và thực hiện trình tự, thủ tục chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư theo quy định tại khoản 1 và khoản 4 Điều 69 của Luật này mà không phải thực hiện theo quy định của Luật Đầu tư, trừ trường hợp thuộc thẩm quyền chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư của
-3. Đối với trường hợp quy định tại khoản 3 Điều 68 của Luật này thì cơ quan quản lý nhà ở cấp tỉnh chuẩn bị hồ sơ và trình Ủy ban nhân dân cấp tỉnh chấp thuận chủ trương đầu tư theo trình tự, thủ tục quy định tại khoản 2 và khoản 5 Điều 69 của Luật này, trừ trường hợp dự án thuộc thẩm quyền chấp thuận chủ trương đầu tư của
+2. Đối với nhà chung cư không thuộc quy định tại khoản 1 Điều này thì sau khi các chủ sở hữu nhà chung cư đã lựa chọn được nhà đầu tư thực hiện dự án thông qua Hội nghị nhà chung cư, nhà đầu tư được lựa chọn có trách nhiệm nộp hồ sơ và thực hiện trình tự, thủ tục chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư theo quy định tại khoản 1 và khoản 4 Điều 69 của Luật này mà không phải thực hiện theo quy định của Luật Đầu tư, trừ trường hợp thuộc thẩm quyền chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư của Thủ tướng Chính phủ thì thực hiện theo quy định tại khoản 3 Điều 69 của Luật này.
+3. Đối với trường hợp quy định tại khoản 3 Điều 68 của Luật này thì cơ quan quản lý nhà ở cấp tỉnh chuẩn bị hồ sơ và trình Ủy ban nhân dân cấp tỉnh chấp thuận chủ trương đầu tư theo trình tự, thủ tục quy định tại khoản 2 và khoản 5 Điều 69 của Luật này, trừ trường hợp dự án thuộc thẩm quyền chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ thì thực hiện theo quy định tại khoản 3 Điều 69 của Luật này.
 4. Đối với dự án đầu tư cải tạo, xây dựng lại nhà chung cư quy định tại khoản 2 và khoản 3 Điều này, nếu thuộc trường hợp điều chỉnh chủ trương đầu tư theo quy định của Luật Đầu tư thì cơ quan có thẩm quyền chấp thuận chủ trương đầu tư có thẩm quyền điều chỉnh chủ trương đầu tư; trình tự, thủ tục điều chỉnh chủ trương đầu tư thực hiện theo quy định tại Điều 69 của Luật này đối với nội dung điều chỉnh.
 Điều 68. Chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư
 1. Việc quyết định chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư đối với nhà chung cư quy định tại khoản 2 và khoản 3 Điều 62 của Luật này thực hiện theo quy định của pháp luật về đầu tư công và pháp luật về xây dựng.
@@ -692,7 +670,7 @@ e) Tài liệu liên quan khác (nếu có).
 a) Tờ trình đề nghị chấp thuận chủ trương đầu tư dự án;
 b) Đề xuất dự án đầu tư gồm các nội dung chủ yếu sau đây: mục tiêu đầu tư, quy mô đầu tư, vốn đầu tư, địa điểm, thời gian, tiến độ thực hiện; thông tin về hiện trạng sử dụng đất tại địa điểm thực hiện dự án, dự kiến nhu cầu sử dụng đất, đánh giá sơ bộ tác động môi trường theo quy định của pháp luật về bảo vệ môi trường (nếu có); hình thức lựa chọn chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư; cơ chế, chính sách ưu đãi;
 c) Tài liệu liên quan khác (nếu có).
-3. Trường hợp dự án đầu tư cải tạo, xây dựng lại nhà chung cư thuộc thẩm quyền chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư, chấp thuận chủ trương đầu tư của
+3. Trường hợp dự án đầu tư cải tạo, xây dựng lại nhà chung cư thuộc thẩm quyền chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư, chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ theo quy định của Luật đầu tư thì hồ sơ theo quy định thai khoản 1, khoản 2 Điều này, trình tự, thủ tục thực hiện theo quy định của Luật đầu tư.
 4. Việc chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư của Ủy ban nhân dân cấp tỉnh thực hiện theo trình tự, thủ tục sau đây:
 a) Nhà đầu tư được các chủ sở hữu nhà chung cư lựa chọn theo quy định tại khoản 2 Điều 67 của Luật này nộp hồ sơ quy định tại khoản 1 Điều này đến cơ quan quản lý nhà ở cấp tỉnh;
 b) Trong thời hạn 03 ngày làm việc, kể từ ngày nhận đủ hồ sơ, cơ quan quản lý nhà ở cấp tỉnh có trách nhiệm gửi lấy ý kiến thẩm định của các cơ quan nhà nước liên quan về nội dung dự án;
@@ -784,7 +762,7 @@ b) Trước khi thực hiện phá dỡ, chủ đầu tư dự án đầu tư c�
 c) Chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư tổ chức thực hiện phá dỡ theo phương án phá dỡ đã được cơ quan quản lý nhà ở cấp tỉnh phê duyệt.
 2. Trường hợp phải phá dỡ khẩn cấp nhà chung cư để bảo đảm an toàn cho các công trình xây dựng xung quanh thì cơ quan quản lý nhà ở cấp tỉnh có trách nhiệm lập phương án phá dỡ, báo cáo Ủy ban nhân dân cấp tỉnh quyết định để tổ chức việc phá dỡ.
 3. Kinh phí phá dỡ nhà chung cư được xác định trong tổng mức đầu tư dự án. Chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư có trách nhiệm hoàn trả kinh phí phá dỡ khẩn cấp quy định tại khoản 2 Điều này cho cơ quan nhà nước đã thực hiện phá dỡ khẩn cấp nhà chung cư.
-4. Trình tự, thủ tục phá dỡ nhà chung cư được thực hiện theo quy định của pháp luật về xây dựng. ·
+4. Trình tự, thủ tục phá dỡ nhà chung cư được thực hiện theo quy định của pháp luật về xây dựng.
 Chương VI
 CHÍNH SÁCH VỀ NHÀ Ở XÃ HỘI
 Mục 1
@@ -855,7 +833,7 @@ PHÁT TRIỂN NHÀ Ở XÃ HỘI
 3. Chủ đầu tư dự án đầu tư xây dựng nhà ở xã hội phải xây dựng nhà ở để bán, cho thuê mua, cho thuê, không được chuyển nhượng quyền sử dụng đất để cá nhân tự xây dựng nhà ở.
 Điều 82. Loại nhà và tiêu chuẩn diện tích nhà ở xã hội
 1. Loại nhà và tiêu chuẩn diện tích nhà ở xã hội được quy định như sau:
-a) Nhà ở xã hội là nhà chung cư, được đầu tư xây dựng theo dự án, phù hợp với quy hoạch chi tiết xây dựng đã được phê duyệt. Trường hợp dự án đầu tư xây dựng nhà ở xã hội được đầu tư xây dựng tại xã thuộc vùng đồng bào dân tộc thiểu số và miền núi theo quy định của
+a) Nhà ở xã hội là nhà chung cư, được đầu tư xây dựng theo dự án, phù hợp với quy hoạch chi tiết xây dựng đã được phê duyệt. Trường hợp dự án đầu tư xây dựng nhà ở xã hội được đầu tư xây dựng tại xã thuộc vùng đồng bào dân tộc thiểu số và miền núi theo quy định của Thủ tướng Chính phủ thi được xây dựng nhà ở riêng lẻ;
 b) Trường hợp nhà ở xã hội là nhà chung cư thì căn hộ phải được thiết kế, xây dựng theo quy chuẩn kỹ thuật quốc gia về nhà chung cư và tiêu chuẩn diện tích nhà ở xã hội;
 c) Trường hợp nhà ở xã hội là nhà ở riêng lẻ thì phải được thiết kế, xây dựng theo quy định của pháp luật về xây dựng và tiêu chuẩn diện tích nhà ở xã hội;
 d) Trường hợp cá nhân xây dựng nhà ở xã hội theo quy định tại khoản 6 Điều 80 của Luật này thì có thể xây dựng nhà ở nhiều tầng nhiều căn hộ hoặc nhà ở riêng lẻ theo quy định của Luật này.
@@ -897,7 +875,7 @@ b) Được ưu đãi thuế giá trị gia tăng, thuế thu nhập doanh nghi�
 c) Được hưởng lợi nhuận định mức tối đa 10% tổng chi phí đầu tư xây dựng đối với phần diện tích xây dựng nhà ở xã hội;
 d) Được dành tỷ lệ tối đa 20% tổng diện tích đất ở trong phạm vi dự án đã đầu tư xây dựng hệ thống hạ tầng kỹ thuật để đầu tư xây dựng công trình kinh doanh dịch vụ, thương mại, nhà ở thương mại. Chủ đầu tư dự án đầu tư xây dựng nhà ở xã hội được hạch toán riêng, không được tính chi phí đầu tư xây dựng phần công trình kinh doanh dịch vụ, thương mại, nhà ở thương mại này vào giá thành nhà ở xã hội và được hưởng toàn bộ lợi nhuận đối với phần diện tích công trình kinh doanh dịch vụ, thương mại, nhà ở thương mại này; trường hợp đầu tư xây dựng nhà ở thương mại thì chủ đầu tư nộp tiền sử dụng đất đối với phần diện tích xây dựng nhà ở thương mại theo quy định của pháp luật về đất đai.
 Trường hợp phương án quy hoạch chi tiết của dự án đầu tư xây dựng nhà ở xã hội do cơ quan nhà nước có thẩm quyền phê duyệt không bố trí quỹ đất riêng để xây dựng công trình kinh doanh dịch vụ, thương mại, nhà ở thương mại trong phạm vi dự án thì chủ đầu tư dự án được dành tỷ lệ tối đa 20% tổng diện tích sàn nhà ở của dự án để kinh doanh dịch vụ, thương mại. Chủ đầu tư dự án đầu tư xây dựng nhà ở xã hội được hạch toán riêng, không được tính chi phí đầu tư xây dựng phần diện tích kinh doanh dịch vụ, thương mại này vào giá thành nhà ở xã hội và được hưởng toàn bộ lợi nhuận đối với phần diện tích kinh doanh dịch vụ, thương mại này;
-đ) Được vay vốn với lãi suất ưu đãi; trường hợp xây dựng nhà ở xã hội để cho thuê thì được vay vốn với lãi suất thấp hơn và thời gian vay dài hơn so với trường hợp xây dựng nhà ở xã hội để bán, cho thuê mua theo quy định của
+đ) Được vay vốn với lãi suất ưu đãi; trường hợp xây dựng nhà ở xã hội để cho thuê thì được vay vốn với lãi suất thấp hơn và thời gian vay dài hơn so với trường hợp xây dựng nhà ở xã hội để bán, cho thuê mua theo quy định của Thủ tướng Chính phủ trong từng thời kỳ;
 e) Được Ủy ban nhân dân cấp tỉnh hỗ trợ thực hiện đấu nối hệ thống hạ tầng kỹ thuật của dự án với hệ thống hạ tầng kỹ thuật của khu vực, bảo đảm đồng bộ hạ tầng xã hội trong và ngoài phạm vi dự án;
 g) Hội đồng nhân dân cấp tỉnh căn cứ điều kiện của địa phương ban hành cơ chế hỗ trợ thực hiện dự án đầu tư xây dựng nhà ở xã hội trên phạm vi địa bàn phù hợp với thẩm quyền và quy định khác của pháp luật có liên quan;
 h) Ưu đãi khác theo quy định của pháp luật (nếu có).
@@ -999,7 +977,8 @@ d) Có hàng rào, lối đi riêng với các khu sản xuất trong khu công 
 a) Chi phí đầu tư hạ tầng kỹ thuật, hạ tầng xã hội nhà lưu trú công nhân trong khu công nghiệp được tính vào chi phí đầu tư hạ tầng khu công nghiệp;
 b) Chi phí đầu tư xây dựng nhà lưu trú công nhân trong khu công nghiệp được tính là khoản chi được trừ khi xác định thu nhập chịu thuế theo quy định của pháp luật về thuế thu nhập doanh nghiệp.
 2. Trường hợp doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã sản xuất trong khu công nghiệp thuê nhà lưu trú công nhân trong khu công nghiệp để cho công nhân của mình thuê lại thì chi phí thuê nhà lưu trú công nhân trong khu công nghiệp được tính là chi phí hợp lý trong giá thành sản xuất khi tính thuế thu nhập doanh nghiệp theo quy định của pháp luật về thuế.
-Điều 99. Giá cho thuê nhà lưu trú công nhân trong khu công nghiệp Giá cho thuê nhà lưu trú công nhân trong khu công nghiệp do bên cho thuê thỏa thuận với bên thuê theo khung giá do Ủy ban nhân dân cấp tỉnh quy định.
+Điều 99. Giá cho thuê nhà lưu trú công nhân trong khu công nghiệp
+Giá cho thuê nhà lưu trú công nhân trong khu công nghiệp do bên cho thuê thỏa thuận với bên thuê theo khung giá do Ủy ban nhân dân cấp tỉnh quy định.
 Điều 100. Nguyên tắc cho thuê và quản lý vận hành nhà lưu trú công nhân trong khu công nghiệp
 1. Nguyên tắc cho thuê nhà lưu trú công nhân trong khu công nghiệp bao gồm:
 a) Cá nhân là công nhân trong khu công nghiệp chỉ được thuê 01 nhà lưu trú công nhân trong khu công nghiệp trong cùng thời điểm và không được cho thuê lại hoặc chuyển nhượng hợp đồng thuê;
@@ -1013,12 +992,14 @@ PHÁT TRIỂN NHÀ Ở CHO LỰC LƯỢNG VŨ TRANG NHÂN DÂN
 Điều 101. Đối tượng được hưởng chính sách hỗ trợ về nhà ở cho lực lượng vũ trang nhân dân
 1. Đối tượng quy định tại khoản 7 Điều 76 của Luật này được hưởng chính sách hỗ trợ về nhà ở cho lực lượng vũ trang nhân dân.
 2. Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an ban hành mẫu giấy tờ chứng minh đối tượng được hưởng chính sách hỗ trợ về nhà ở cho lực lượng vũ trang nhân dân thuộc phạm vi quản lý.
-Điều 102. Phát triển nhà ở cho lực lượng vũ trang nhân dân Bộ Quốc phòng, Bộ Công an có trách nhiệm xác định nhu cầu nhà ở đối với đối tượng quy định tại khoản 7 Điều 76 của Luật này thuộc phạm vi quản lý và gửi Ủy ban nhân dân cấp tỉnh để tổng hợp trong kế hoạch phát triển nhà ở cấp tỉnh.
+Điều 102. Phát triển nhà ở cho lực lượng vũ trang nhân dân
+Bộ Quốc phòng, Bộ Công an có trách nhiệm xác định nhu cầu nhà ở đối với đối tượng quy định tại khoản 7 Điều 76 của Luật này thuộc phạm vi quản lý và gửi Ủy ban nhân dân cấp tỉnh để tổng hợp trong kế hoạch phát triển nhà ở cấp tỉnh.
 Điều 103. Hình thức phát triển nhà ở cho lực lượng vũ trang nhân dân
 1. Nhà nước đầu tư xây dựng nhà ở cho lực lượng vũ trang nhân dân bằng vốn đầu tư công để cho đối tượng quy định tại khoản 7 Điều 76 của Luật này thuê, thuê mua.
 2. Nhà nước đầu tư xây dựng nhà ở cho lực lượng vũ trang nhân dân bằng nguồn vốn quy định tại điểm b khoản 1 Điều 113 của Luật này để cho đối tượng quy định tại khoản 7 Điều 76 của Luật này mua, thuê mua, thuê.
 3. Doanh nghiệp kinh doanh bất động sản bỏ vốn đầu tư xây dựng nhà ở cho lực lượng vũ trang nhân dân để cho đối tượng quy định tại khoản 7 Điều 76 của Luật này mua, thuê mua, thuê.
-Điều 104. Đất để phát triển nhà ở cho lực lượng vũ trang nhân dân Việc bố trí đất để phát triển nhà ở cho lực lượng vũ trang nhân dân trong quỹ đất phát triển nhà ở xã hội của địa phương theo quy định tại Điều 83 của Luật này do Ủy ban nhân dân cấp tỉnh quyết định, bảo đảm kết nối với hệ thống hạ tầng kỹ thuật, hạ tầng xã hội của khu vực nơi có dự án và phù hợp với nhu cầu sinh sống, làm việc của đối tượng thuộc lực lượng vũ trang nhân dân.
+Điều 104. Đất để phát triển nhà ở cho lực lượng vũ trang nhân dân
+Việc bố trí đất để phát triển nhà ở cho lực lượng vũ trang nhân dân trong quỹ đất phát triển nhà ở xã hội của địa phương theo quy định tại Điều 83 của Luật này do Ủy ban nhân dân cấp tỉnh quyết định, bảo đảm kết nối với hệ thống hạ tầng kỹ thuật, hạ tầng xã hội của khu vực nơi có dự án và phù hợp với nhu cầu sinh sống, làm việc của đối tượng thuộc lực lượng vũ trang nhân dân.
 Điều 105. Loại dự án và yêu cầu đối với dự án đầu tư xây dựng nhà ở cho lực lượng vũ trang nhân dân; loại nhà và tiêu chuẩn diện tích nhà ở cho lực lượng vũ trang nhân dân
 1. Dự án đầu tư xây dựng nhà ở cho lực lượng vũ trang nhân dân bao gồm dự án quy định tại các điểm a, b, c, đ và e khoản 1 Điều 30 của Luật này.
 2. Dự án đầu tư xây dựng nhà ở cho lực lượng vũ trang nhân dân phải đáp ứng yêu cầu quy định tại Điều 33 của Luật này và yêu cầu khác theo quy định của Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an đối với dự án thuộc phạm vi quản lý. Việc bàn giao nhà ở cho lực lượng vũ trang nhân dân được thực hiện theo quy định tại khoản 3 và khoản 4 Điều 37 của Luật này.
@@ -1185,7 +1166,7 @@ c) Đối với nhà biệt thự nhóm hai phải giữ nguyên kiến trúc b�
 a) Chuyển đổi từ nhà ở phục vụ tái định cư sang nhà ở xã hội;
 b) Chuyển đổi từ nhà ở công vụ hoặc nhà ở xã hội khi không còn nhu cầu sử dụng sang nhà ở phục vụ tái định cư;
 c) Chuyển đổi nhà ở thuộc trường hợp quy định tại điểm d khoản 1 Điều 13 của Luật này sang nhà ở công vụ hoặc sang nhà ở xã hội để cho thuê;
-d) Trường hợp khác theo quyết định của
+d) Trường hợp khác theo quyết định của Thủ tướng Chính phủ trên cơ sở đề xuất của Bộ Xây dựng.
 2. Việc chuyển đổi công năng nhà ở quy định tại khoản 1 Điều này phải tuân thủ các nguyên tắc sau đây:
 a) Phải phù hợp với chương trình, kế hoạch phát triển nhà ở cấp tỉnh đã được phê duyệt, không gây thất thoát tài sản công;
 b) Nhà ở sau khi được chuyển đổi công năng phải sử dụng hiệu quả, đúng mục đích và phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật của nhà ở được chuyển đổi;
@@ -1196,7 +1177,7 @@ QUẢN LÝ, SỬ DỤNG NHÀ Ở THUỘC TÀI SẢN CÔNG
 Điều 125. Việc quản lý, sử dụng nhà ở thuộc tài sản công
 1. Nhà ở thuộc tài sản công phải được sử dụng đúng mục đích, có hiệu quả, tránh thất thoát, lãng phí; việc cho thuê, cho thuê mua và bán nhà ở phải đúng đối tượng, đủ điều kiện, theo đúng quy định của Luật này. Tiền bán, cho thuê mua nhà ở thuộc tài sản công sau khi trừ chi phí hợp lý phải được bố trí trong dự toán chi ngân sách dùng để đầu tư xây dựng nhà ở xã hội thuộc tài sản công.
 2. Đối với nhà ở công vụ thì chỉ được sử dụng để cho thuê; đối với nhà ở xã hội, nhà ở cho lực lượng vũ trang nhân dân thì được xây dựng để cho thuê, cho thuê mua, bán, trường hợp được đầu tư xây dựng bằng vốn đầu tư công thì chỉ để cho thuê, cho thuê mua.
-Trường hợp cần đầu tư xây dựng nhà ở xã hội, nhà ở cho lực lượng vũ trang nhân dân, đại diện chủ sở hữu nhà ở thuộc tài sản công có thể lập đề án bán nhà ở xã hội, nhà ở cho lực lượng vũ trang nhân dân đang cho thuê, trừ trường hợp nhà ở xã hội, nhà ở cho lực lượng vũ trang nhân dân được đầu tư xây dựng bằng nguồn vốn quy định tại điểm b khoản 1 Điều 113 của Luật này, gửi Bộ Xây dựng thẩm định, báo cáo
+Trường hợp cần đầu tư xây dựng nhà ở xã hội, nhà ở cho lực lượng vũ trang nhân dân, đại diện chủ sở hữu nhà ở thuộc tài sản công có thể lập đề án bán nhà ở xã hội, nhà ở cho lực lượng vũ trang nhân dân đang cho thuê, trừ trường hợp nhà ở xã hội, nhà ở cho lực lượng vũ trang nhân dân được đầu tư xây dựng bằng nguồn vốn quy định tại điểm b khoản 1 Điều 113 của Luật này, gửi Bộ Xây dựng thẩm định, báo cáo Thủ tướng Chính phủ quyết định theo quy định của Chính phủ.
 3. Việc cho thuê, bán nhà ở thuộc tài sản công quy định tại điểm d khoản 1 Điều 13 của Luật này chỉ được thực hiện khi không có tranh chấp, khiếu kiện về quyền sử dụng nhà ở đó theo quy định của pháp luật về giải quyết tranh chấp, khiếu nại, tố cáo và phải thuộc trường hợp được cho thuê hoặc được bán theo quy định của pháp luật về nhà ở.
 Các trường hợp bố trí sử dụng nhà ở thuộc tài sản công quy định tại điểm d khoản 1 Điều 13 của Luật này kể từ ngày 19 tháng 01 năm 2007 thì quản lý, sử dụng theo quy định của Luật này và pháp luật về quản lý, sử dụng tài sản công; nếu Nhà nước không còn nhu cầu sử dụng thì thực hiện bán theo quy định về bán tài sản công của pháp luật về quản lý, sử dụng tài sản công.
 4. Người thuê nhà ở công vụ khi không còn đủ điều kiện được thuê nhà ở hoặc chuyển đi nơi khác hoặc có hành vi vi phạm quy định về quản lý, sử dụng nhà ở mà thuộc trường hợp bị thu hồi thì phải trả lại nhà ở công vụ cho Nhà nước.
@@ -1489,7 +1470,8 @@ Chương X
 GIAO DỊCH VỀ NHÀ Ở
 Mục 1
 QUY ĐỊNH CHUNG
-Điều 159. Giao dịch về nhà ở Giao dịch về nhà ở bao gồm mua bán, thuê mua, thuê, tặng cho, đổi, thừa kế, thế chấp, góp vốn, cho mượn, cho ở nhờ, ủy quyền quản lý nhà ở.
+Điều 159. Giao dịch về nhà ở
+Giao dịch về nhà ở bao gồm mua bán, thuê mua, thuê, tặng cho, đổi, thừa kế, thế chấp, góp vốn, cho mượn, cho ở nhờ, ủy quyền quản lý nhà ở.
 Điều 160. Điều kiện của nhà ở tham gia giao dịch
 1. Giao dịch về mua bán, thuê mua, tặng cho, đổi, thế chấp, góp vốn bằng nhà ở thì nhà ở phải có đủ điều kiện sau đây:
 a) Có Giấy chứng nhận theo quy định của pháp luật, trừ trường hợp quy định tại khoản 2 Điều này;
@@ -1516,7 +1498,8 @@ b) Nếu là cá nhân nước ngoài, người Việt Nam định cư ở nư�
 1. Các bên tham gia giao dịch nhà ở thỏa thuận lập hợp đồng mua bán, thuê mua, thuê, tặng cho, đổi, thế chấp, góp vốn, cho mượn, cho ở nhờ, ủy quyền quản lý nhà ở (sau đây gọi chung là hợp đồng về nhà ở) có các nội dung quy định tại Điều 163 của Luật này; trường hợp tổ chức tặng cho nhà tình nghĩa, nhà tình thương, nhà đại đoàn kết thì chỉ cần lập hợp đồng tặng cho.
 2. Các bên thỏa thuận để một bên thực hiện nộp hồ sơ đề nghị cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận đối với nhà ở đó; trường hợp mua, thuê mua nhà ở của chủ đầu tư dự án thì chủ đầu tư có trách nhiệm làm thủ tục để cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận cho bên mua, bên thuê mua, trừ trường hợp bên mua, bên thuê mua tự nguyện làm thủ tục đề nghị cấp Giấy chứng nhận.
 3. Trường hợp bên mua, bên thuê mua, bên nhận tặng cho, nhận đổi, nhận góp vốn, nhận thừa kế nhà ở cùng với nhận chuyển quyền sử dụng đất ở và có quyền nhận quyền sử dụng đất ở có nhà ở đó thì khi thực hiện cấp Giấy chứng nhận, cơ quan nhà nước có thẩm quyền đồng thời công nhận quyền sở hữu nhà ở và quyền sử dụng đất ở cho bên nhận quyền sở hữu nhà ở.
-Điều 163. Hợp đồng về nhà ở Hợp đồng về nhà ở do các bên thỏa thuận và phải được lập thành văn bản bao gồm các nội dung sau đây:
+Điều 163. Hợp đồng về nhà ở
+Hợp đồng về nhà ở do các bên thỏa thuận và phải được lập thành văn bản bao gồm các nội dung sau đây:
 1. Họ và tên của cá nhân, tên của tổ chức và địa chỉ của các bên;
 2. Mô tả đặc điểm của nhà ở giao dịch và đặc điểm của thửa đất ở gắn với nhà ở đó.
 Đối với hợp đồng mua bán, hợp đồng thuê mua căn hộ chung cư thì các bên phải ghi rõ phần sở hữu chung, sử dụng chung; thời hạn sử dụng nhà chung cư theo hồ sơ thiết kế; diện tích sử dụng thuộc quyền sở hữu riêng; diện tích sàn căn hộ; mục đích sử dụng của phần sở hữu chung, sử dụng chung trong nhà chung cư theo đúng mục đích thiết kế đã được phê duyệt; giá dịch vụ quản lý vận hành nhà chung cư trong trường hợp chưa tổ chức Hội nghị nhà chung cư lần đầu; trách nhiệm đóng, mức đóng kinh phí bảo trì và thông tin tài khoản nộp kinh phí bảo trì;
@@ -1548,7 +1531,8 @@ b) Việc bàn giao lại nhà ở và người nhận bàn giao lại nhà ở 
 c) Việc xử lý Giấy chứng nhận khi hết thời hạn sở hữu và trách nhiệm của các bên trong việc thực hiện hợp đồng mua bán nhà ở;
 d) Thỏa thuận khác.
 3. Trường hợp giao dịch mua bán nhà ở có thỏa thuận về thời hạn sở hữu thì cơ quan có thẩm quyền cấp Giấy chứng nhận phải ghi rõ thời hạn sở hữu nhà ở trong Giấy chứng nhận.
-Điều 166. Xử lý đối với trường hợp mua bán nhà ở có thời hạn Trường hợp mua bán nhà ở có thời hạn theo quy định tại khoản 1 Điều 165 của Luật này thì xử lý như sau:
+Điều 166. Xử lý đối với trường hợp mua bán nhà ở có thời hạn
+Trường hợp mua bán nhà ở có thời hạn theo quy định tại khoản 1 Điều 165 của Luật này thì xử lý như sau:
 1. Trong thời hạn sở hữu nhà ở, bên mua nhà ở thực hiện quyền, nghĩa vụ theo thỏa thuận trong hợp đồng;
 2. Khi hết thời hạn sở hữu thì Giấy chứng nhận cấp cho bên mua không còn giá trị pháp lý. Quyền sở hữu nhà ở được chuyển lại cho bên bán nhà ở.
 Bên bán nhà ở hoặc người thừa kế hợp pháp của bên bán đề nghị cơ quan có thẩm quyền cấp Giấy chứng nhận đối với nhà ở đó. Trình tự, thủ tục cấp Giấy chứng nhận quy định tại khoản này thực hiện theo quy định của pháp luật về đất đai;
@@ -1564,7 +1548,8 @@ Trường hợp trong thời hạn trả chậm, trả dần mà bên mua nhà �
 Điều 168. Mua bán nhà ở đang cho thuê
 1. Trường hợp chủ sở hữu bán nhà ở đang cho thuê thì phải thông báo bằng văn bản cho bên thuê nhà ở biết về việc bán và điều kiện bán nhà ở; bên thuê nhà ở được quyền ưu tiên mua nếu đã thanh toán đủ tiền thuê nhà cho bên cho thuê tính đến thời điểm bên cho thuê có thông báo về việc bán nhà ở đang cho thuê, trừ trường hợp Bộ luật Dân sự có quy định khác. Trong thời hạn 30 ngày, kể từ ngày bên thuê nhà ở nhận được thông báo mà không mua thì chủ sở hữu nhà ở được quyền bán nhà ở đó cho người khác, trừ trường hợp các bên có thỏa thuận khác về thời hạn.
 2. Trường hợp bán nhà ở đang cho thuê thuộc tài sản công thì thực hiện theo quy định tại Mục 2 Chương VIII của Luật này.
-Điều 169. Mua trước nhà ở Khi các bên đã ký kết hợp đồng mua bán nhà ở nhưng Nhà nước có nhu cầu mua nhà ở đó để sử dụng vào mục đích quốc phòng, an ninh hoặc vì lợi ích quốc gia, tình trạng khẩn cấp, phòng, chống thiên tai thì Chủ tịch Ủy ban nhân dân cấp tỉnh ban hành quyết định mua trước nhà ở đó. Giá mua bán, điều kiện và phương thức thanh toán tiền mua nhà ở được thực hiện theo thỏa thuận trong hợp đồng mua bán nhà ở mà các bên đã ký kết. Nhà nước bồi thường thiệt hại cho các bên (nếu có). Hợp đồng mua bán nhà ở do các bên đã ký kết không còn giá trị pháp lý.
+Điều 169. Mua trước nhà ở
+Khi các bên đã ký kết hợp đồng mua bán nhà ở nhưng Nhà nước có nhu cầu mua nhà ở đó để sử dụng vào mục đích quốc phòng, an ninh hoặc vì lợi ích quốc gia, tình trạng khẩn cấp, phòng, chống thiên tai thì Chủ tịch Ủy ban nhân dân cấp tỉnh ban hành quyết định mua trước nhà ở đó. Giá mua bán, điều kiện và phương thức thanh toán tiền mua nhà ở được thực hiện theo thỏa thuận trong hợp đồng mua bán nhà ở mà các bên đã ký kết. Nhà nước bồi thường thiệt hại cho các bên (nếu có). Hợp đồng mua bán nhà ở do các bên đã ký kết không còn giá trị pháp lý.
 Mục 3
 THUÊ NHÀ Ở
 Điều 170. Thời hạn thuê, giá thuê, cho thuê lại nhà ở
@@ -1698,7 +1683,8 @@ Mục 7
 Điều 187. Ủy quyền quản lý nhà ở thuộc sở hữu chung
 1. Việc ủy quyền quản lý nhà ở thuộc sở hữu chung hợp nhất phải được các chủ sở hữu nhà ở thuộc sở hữu chung đồng ý.
 2. Trường hợp nhà ở thuộc sở hữu chung theo phần, chủ sở hữu nhà ở thuộc sở hữu chung theo phần có quyền ủy quyền cho tổ chức, cá nhân khác quản lý phần nhà ở thuộc quyền sở hữu của mình nhưng không được làm ảnh hưởng đến quyền lợi của chủ sở hữu chung khác; có trách nhiệm thông báo cho chủ sở hữu khác biết việc ủy quyền quản lý nhà ở.
-Điều 188. Chấm dứt thực hiện hợp đồng ủy quyền quản lý nhà ở Việc chấm dứt hợp đồng ủy quyền quản lý nhà ở thực hiện theo quy định của pháp luật về dân sự hoặc theo yêu cầu của cơ quan có thẩm quyền khi giải quyết tranh chấp, xử lý vi phạm pháp luật về nhà ở.
+Điều 188. Chấm dứt thực hiện hợp đồng ủy quyền quản lý nhà ở
+Việc chấm dứt hợp đồng ủy quyền quản lý nhà ở thực hiện theo quy định của pháp luật về dân sự hoặc theo yêu cầu của cơ quan có thẩm quyền khi giải quyết tranh chấp, xử lý vi phạm pháp luật về nhà ở.
 Chương XI
 QUẢN LÝ NHÀ NƯỚC VỀ NHÀ Ở
 Điều 189. Nội dung quản lý nhà nước về nhà ở
@@ -1719,19 +1705,19 @@ QUẢN LÝ NHÀ NƯỚC VỀ NHÀ Ở
 3. Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, thực hiện trách nhiệm quản lý nhà nước về nhà ở và phối hợp với Bộ Xây dựng thực hiện quản lý nhà nước về nhà ở.
 4. Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, thực hiện quản lý nhà nước về nhà ở tại địa phương.
 Điều 191. Trách nhiệm của Bộ Xây dựng
-1. Chủ trì xây dựng và trình Chính phủ,
-2. Xây dựng, trình cấp có thẩm quyền ban hành hoặc ban hành theo thẩm quyền cơ chế, chính sách huy động nguồn lực cho đầu tư phát triển nhà ở; chương trình, đề án, dự án phát triển nhà ở trọng điểm theo nhiệm vụ Chính phủ,
+1. Chủ trì xây dựng và trình Chính phủ, Thủ tướng Chính phủ văn bản pháp luật, chiến lược, đề án về lĩnh vực nhà ở.
+2. Xây dựng, trình cấp có thẩm quyền ban hành hoặc ban hành theo thẩm quyền cơ chế, chính sách huy động nguồn lực cho đầu tư phát triển nhà ở; chương trình, đề án, dự án phát triển nhà ở trọng điểm theo nhiệm vụ Chính phủ, Thủ tướng Chính phủ giao và hướng dẫn, kiểm tra, thực hiện sau khi được phê duyệt. Xây dựng, trình Chính phủ ban hành hoặc ban hành theo thẩm quyền quy định chi tiết, hướng dẫn thi hành Điều 198 của Luật này.
 3. Xác định chỉ tiêu cơ bản về phát triển nhà ở trong nhiệm vụ phát triển kinh tế - xã hội từng giai đoạn phù hợp với Chiến lược phát triển nhà ở quốc gia. Quy định cụ thể về mức kinh phí để xây dựng chương trình, kế hoạch phát triển nhà ở cấp tỉnh.
 4. Ban hành và tổ chức thực hiện văn bản pháp luật về nhà ở theo thẩm quyền; quy định tiêu chuẩn, quy chuẩn kỹ thuật về nhà ở, nhà lưu trú công nhân trong khu công nghiệp; ban hành mẫu hợp đồng mua bán, cho thuê mua, cho thuê nhà ở xã hội, nhà ở phục vụ tái định cư, nhà ở thuộc tài sản công.
 5. Thực hiện một số nhiệm vụ về nhà ở công vụ sau đây:
-a) Xây dựng, trình
+a) Xây dựng, trình Thủ tướng Chính phủ ban hành tiêu chuẩn, đhj mức nhà ở công vụ, báo cáo Thủ tướng Chính phủ quyết định đối tượng được sử dụng nhà ở công vụ theo quy định của Luật này;
 b) Thẩm định hoặc có ý kiến đối với nhu cầu về nhà ở công vụ, kế hoạch phát triển nhà ở công vụ theo quy định của Luật này;
-c) Tổ chức tạo lập, quản lý vận hành, bố trí cho thuê nhà ở công vụ của các cơ quan trung ương theo phân công của
+c) Tổ chức tạo lập, quản lý vận hành, bố trí cho thuê nhà ở công vụ của các cơ quan trung ương theo phân công của Thủ tướng Chính phủ.
 6. Hướng dẫn việc kiểm định, đánh giá các yếu tố để xác định chất lượng nhà chung cư theo quy định của Luật này và pháp luật về xây dựng.
-7. Thẩm định nội dung liên quan đến nhà ở đối với dự án đầu tư xây dựng nhà ở thuộc thẩm quyền quyết định hoặc chấp thuận chủ trương đầu tư của
-8. Chấp thuận hoặc báo cáo
+7. Thẩm định nội dung liên quan đến nhà ở đối với dự án đầu tư xây dựng nhà ở thuộc thẩm quyền quyết định hoặc chấp thuận chủ trương đầu tư của Thủ tướng Chính phủ.
+8. Chấp thuận hoặc báo cáo Thủ tướng Chính phủ quyết định chuyển đổi công năng nhà ở theo quy định của Luật này.
 9. Kiểm tra việc dành quỹ đất và sự phù hợp của việc bố trí quỹ đất để phát triển nhà ở xã hội, nhà lưu trú công nhân trong khu công nghiệp, nhà ở cho lực lượng vũ trang nhân dân trong các quy hoạch quy định tại Điều 32 của Luật này; kiểm tra chương trình, kế hoạch phát triển nhà ở cấp tỉnh theo quy định của Luật này.
-10. Căn cứ Chiến lược phát triển nhà ở quốc gia và tình hình thực tế, xây dựng và trình
+10. Căn cứ Chiến lược phát triển nhà ở quốc gia và tình hình thực tế, xây dựng và trình Thủ tướng Chính phủ quyết định đầu tư chương trình mục tiêu quốc gia có nội dung hỗ trợ nhà ở và phát triển nhà ở xã hội cho đối tượng quy định tại Điều 76 của Luật này; tổ chức chỉ đạo thực hiện chương trình mục tiêu quốc gia có nội dung hỗ trợ nhà ở và phát triển nhà ở xã hội.
 11. Quản lý nhà ở, lưu trữ hồ sơ nhà ở thuộc tài sản công của cơ quan trung ương theo quy định của Luật này.
 12. Điều tra, thống kê, xây dựng hệ thống cơ sở dữ liệu, thông tin về nhà ở quốc gia và tổ chức quản lý, vận hành, khai thác, cung cấp cơ sở dữ liệu, thông tin về nhà ở quốc gia.
 13. Tổ chức nghiên cứu, ứng dụng khoa học, công nghệ, phổ biến kiến thức pháp luật trong lĩnh vực nhà ở. Tổ chức đào tạo, bồi dưỡng chuyên môn, nghiệp vụ về phát triển và quản lý nhà ở trong phạm vi quản lý.
@@ -1758,17 +1744,18 @@ c) Bộ Quốc phòng, Bộ Công an giải quyết đối với nhà ở do B�
 d) Tòa án giải quyết theo quy định của pháp luật về tố tụng hành chính.
 4. Tranh chấp về kinh phí quản lý vận hành nhà chung cư, quản lý, sử dụng kinh phí bảo trì do Ủy ban nhân dân cấp huyện nơi có nhà ở đó hoặc Tòa án, trọng tài thương mại giải quyết theo quy định của pháp luật.
 5. Chính phủ quy định chi tiết khoản 3 Điều này.
-Điều 195. Xử lý vi phạm pháp luật về nhà ở Tổ chức, cá nhân có hành vi vi phạm pháp luật về nhà ở thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+Điều 195. Xử lý vi phạm pháp luật về nhà ở
+Tổ chức, cá nhân có hành vi vi phạm pháp luật về nhà ở thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 Chương XIII
 ĐIỀU KHOẢN THI HÀNH
 Điều 196. Sửa đổi, bổ sung một số điều của các luật có liên quan
-1. Sửa đổi, bổ sung khoản 1 Điều 19 của Luật Đầu tư số 61/2020/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 72/2020/QH14 , Luật số 03/2022/QH15 , Luật số 05/2022/QH15 , Luật số 08/2022/QH15 , Luật số 09/2022/QH15 , Luật số 20/2023/QH15 và Luật số 26/2023/QH15 như sau:
+1. Sửa đổi, bổ sung khoản 1 Điều 19 của Luật Đầu tư số 61/2020/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 72/2020/QH14, Luật số 03/2022/QH15, Luật số 05/2022/QH15, Luật số 08/2022/QH15, Luật số 09/2022/QH15, Luật số 20/2023/QH15 và Luật số 26/2023/QH15 như sau:
 "1. Căn cứ quy hoạch đã được quyết định hoặc phê duyệt theo quy định của pháp luật về quy hoạch, các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh xây dựng kế hoạch đầu tư phát triển và tổ chức xây dựng hệ thống kết cấu hạ tầng kỹ thuật, hạ tầng xã hội ngoài hàng rào khu công nghiệp, khu chế xuất, khu công nghệ cao, khu chức năng thuộc khu kinh tế; đối với khu công nghiệp có xây dựng nhà lưu trú công nhân trong khu công nghiệp còn phải thực hiện theo quy định của Luật Nhà ở.".
-2. Sửa đổi, bổ sung khoản 4 Điều 3 của Luật Đầu tư công số 39/2019/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 64/2020/QH14 , Luật số 72/2020/QH14 và Luật số 03/2022/QH15 như sau:
+2. Sửa đổi, bổ sung khoản 4 Điều 3 của Luật Đầu tư công số 39/2019/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 64/2020/QH14, Luật số 72/2020/QH14 và Luật số 03/2022/QH15 như sau:
 "4. Việc quản lý, sử dụng vốn đầu tư của Nhà nước tại doanh nghiệp thực hiện theo quy định của pháp luật về quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp. Việc quyết định chủ trương đầu tư, quyết định đầu tư dự án đầu tư xây dựng nhà ở công vụ và mua nhà ở thương mại để làm nhà ở công vụ thực hiện theo quy định của Luật Nhà ở.".
 Điều 197. Hiệu lực thi hành
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025.
-2. Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 40/2019/QH14 , Luật số 61/2020/QH14 , Luật số 62/2020/QH14 , Luật số 64/2020/QH14 và Luật số 03/2022/QH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại điểm b khoản 1, các điểm a, c, đ, e và g khoản 2, khoản 3, các điểm a, b, c, d, đ và e khoản 5 Điều 198 của Luật này.
+2. Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 40/2019/QH14, Luật số 61/2020/QH14, Luật số 62/2020/QH14, Luật số 64/2020/QH14 và Luật số 03/2022/QH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại điểm b khoản 1, các điểm a, c, đ, e và g khoản 2, khoản 3, các điểm a, b, c, d, đ và e khoản 5 Điều 198 của Luật này.
 3. Nhà ở thuộc sở hữu nhà nước được quy định tại văn bản quy phạm pháp luật về nhà ở ban hành trước ngày Luật này có hiệu lực thi hành là nhà ở thuộc tài sản công.
 Điều 198. Quy định chuyển tiếp
 1. Quy định chuyển tiếp đối với chương trình, kế hoạch phát triển nhà ở cấp tỉnh đã được thông qua, phê duyệt trước ngày Luật này có hiệu lực thi hành như sau:
@@ -1782,13 +1769,13 @@ c) Trường hợp dự án đầu tư xây dựng nhà ở xã hội, dự án 
 d) Trường hợp có nhiều nhà đầu tư được chấp thuận chủ trương đầu tư đồng thời với chấp thuận nhà đầu tư mà đang làm thủ tục công nhận chủ đầu tư nhưng cơ quan có thẩm quyền chưa ban hành văn bản công nhận chủ đầu tư theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành thì thực hiện theo quy định của Luật này;
 đ) Đối với dự án đầu tư xây dựng nhà ở công vụ đã có quyết định đầu tư trước ngày Luật này có hiệu lực thi hành thì tiếp tục thực hiện theo nội dung văn bản đã được quyết định;
 e) Đối với dự án đầu tư xây dựng nhà ở để phục vụ tái định cư đã được cơ quan có thẩm quyền quyết định hoặc chấp thuận chủ trương đầu tư, chấp thuận đầu tư dự án, quyết định phê duyệt dự án trước ngày Luật này có hiệu lực thi hành thì thực hiện theo nội dung văn bản đã được quyết định, chấp thuận, phê duyệt;
-g) Đối với nhà ở riêng lẻ của hộ gia đình, cá nhân quy định tại khoản 2 Điều 46 của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 40/2019/QH14 , Luật số 61/2020/QH14 , Luật số 62/2020/QH14 , Luật số 64/2020/QH14 và Luật số 03/2022/QH15 , trường hợp đã được cấp Giấy chứng nhận cho từng căn hộ trong nhà ở đó thì chủ sở hữu của căn hộ này tiếp tục thực hiện quyền và nghĩa vụ của chủ sở hữu theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành.
+g) Đối với nhà ở riêng lẻ của hộ gia đình, cá nhân quy định tại khoản 2 Điều 46 của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 40/2019/QH14, Luật số 61/2020/QH14, Luật số 62/2020/QH14, Luật số 64/2020/QH14 và Luật số 03/2022/QH15, trường hợp đã được cấp Giấy chứng nhận cho từng căn hộ trong nhà ở đó thì chủ sở hữu của căn hộ này tiếp tục thực hiện quyền và nghĩa vụ của chủ sở hữu theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành.
 Trường hợp nhà ở quy định tại khoản này đáp ứng yêu cầu theo quy định của pháp luật về nhà ở và quy định khác của pháp luật có liên quan trước ngày Luật này có hiệu lực thi hành nhưng đến ngày Luật này có hiệu lực thi hành chưa được cấp Giấy chứng nhận và hộ gia đình, cá nhân có nhu cầu thì được đề nghị cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành và pháp luật về đất đai.
 Trường hợp nhà ở quy định tại khoản này không đáp ứng yêu cầu theo quy định của pháp luật về nhà ở và quy định khác của pháp luật có liên quan trước ngày Luật này có hiệu lực thi hành thì phải xử lý vi phạm theo quy định của pháp luật về nhà ở, pháp luật về xây dựng, pháp luật về phòng cháy, chữa cháy và quy định khác của pháp luật có liên quan tại thời điểm xảy ra hành vi vi phạm; không cấp Giấy chứng nhận riêng cho từng căn hộ trong nhà ở này; việc xử lý giao dịch về nhà ở thực hiện theo quy định của Bộ luật Dân sự.
 3. Quy định chuyển tiếp đối với việc cải tạo, xây dựng lại nhà chung cư như sau:
 a) Đối với dự án đầu tư cải tạo, xây dựng lại nhà chung cư đang trong giai đoạn lựa chọn chủ đầu tư mà đến ngày Luật này có hiệu lực thi hành, cơ quan có thẩm quyền chưa ban hành văn bản lựa chọn chủ đầu tư thì tiếp tục lựa chọn chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành. Việc triển khai thực hiện dự án được thực hiện theo quy định của Luật này và quy định khác của pháp luật có liên quan;
 b) Đối với hồ sơ hợp lệ đề nghị chấp thuận chủ trương đầu tư đồng thời chấp thuận nhà đầu tư làm chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư; hồ sơ hợp lệ đề nghị chấp thuận chủ trương đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư đã được cơ quan nhà nước có thẩm quyền tiếp nhận trước ngày Luật này có hiệu lực thi hành mà chưa được giải quyết thì tiếp tục được giải quyết theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành;
-c) Trường hợp chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư đã bồi thường theo phương án bồi thường, hỗ trợ, tái định cư trước ngày 01 tháng 7 năm 2015 hoặc theo phương án bồi thường, hỗ trợ, tái định cư được phê duyệt theo quy định của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 40/2019/QH14 , Luật số 61/2020/QH14 , Luật số 62/2020/QH14 , Luật số 64/2020/QH14 và Luật số 03/2022/QH15 và các văn bản quy định chi tiết, hướng dẫn thi hành thì tiếp tục thực hiện theo phương án đã được phê duyệt, trừ trường hợp có diện tích nhà, đất, công trình xây dựng chưa đưa vào phương án bồi thường, hỗ trợ, tái định cư. Việc bồi thường đối với phần diện tích nhà, đất, công trình xây dựng chưa đưa vào phương án bồi thường, hỗ trợ, tái định cư được thực hiện theo quy định của Luật này;
+c) Trường hợp chủ đầu tư dự án đầu tư cải tạo, xây dựng lại nhà chung cư đã bồi thường theo phương án bồi thường, hỗ trợ, tái định cư trước ngày 01 tháng 7 năm 2015 hoặc theo phương án bồi thường, hỗ trợ, tái định cư được phê duyệt theo quy định của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 40/2019/QH14, Luật số 61/2020/QH14, Luật số 62/2020/QH14, Luật số 64/2020/QH14 và Luật số 03/2022/QH15 và các văn bản quy định chi tiết, hướng dẫn thi hành thì tiếp tục thực hiện theo phương án đã được phê duyệt, trừ trường hợp có diện tích nhà, đất, công trình xây dựng chưa đưa vào phương án bồi thường, hỗ trợ, tái định cư. Việc bồi thường đối với phần diện tích nhà, đất, công trình xây dựng chưa đưa vào phương án bồi thường, hỗ trợ, tái định cư được thực hiện theo quy định của Luật này;
 d) Đối với nhà chung cư cũ mà Ủy ban nhân dân cấp tỉnh đã ban hành hệ số K bồi thường diện tích sử dụng căn hộ áp dụng cho dự án đầu tư cải tạo, xây dựng lại nhà chung cư theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành thì tiếp tục sử dụng hệ số K này để xác định việc bồi thường, hỗ trợ, tái định cư cho các chủ sở hữu nhà chung cư.
 4. Quy định chuyển tiếp đối với quản lý, sử dụng nhà chung cư như sau:
 a) Đối với nhà chung cư được nghiệm thu, bàn giao đưa vào sử dụng trước ngày Luật này có hiệu lực thi hành mà trong quyết định hoặc chấp thuận chủ trương đầu tư hoặc văn bản có giá trị pháp lý tương đương theo quy định của pháp luật không có yêu cầu phải bàn giao công trình hạ tầng kỹ thuật thì chủ đầu tư có trách nhiệm duy tu, bảo dưỡng, bảo trì, khai thác, bảo đảm công trình hạ tầng kỹ thuật này được sử dụng đúng mục đích, công năng thiết kế; trường hợp có yêu cầu phải bàn giao nhưng chưa bàn giao thì phải bàn giao để quản lý, sử dụng theo quy định của Luật này;
@@ -1800,10 +1787,9 @@ c) Đối với dự án đầu tư xây dựng nhà ở thương mại, khu đ�
 d) Trường hợp dự án đầu tư xây dựng nhà ở xã hội đang trong giai đoạn lựa chọn chủ đầu tư dự án đầu tư xây dựng nhà ở xã hội mà chưa ban hành văn bản lựa chọn chủ đầu tư theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành thì tiếp tục áp dụng theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành;
 đ) Đối với trường hợp bán nhà ở xã hội phải nộp tiền sử dụng đất theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành mà đến ngày Luật này có hiệu lực thi hành vẫn chưa nộp tiền sử dụng đất thì tiếp tục nộp tiền theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành;
 e) Việc đăng ký hồ sơ, xét duyệt hồ sơ, thẩm định giá, ký hợp đồng, mua bán, cho thuê mua, cho thuê, bán lại nhà ở xã hội đang thực hiện theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành mà đến ngày Luật này có hiệu lực thi hành chưa thực hiện xong thì tiếp tục áp dụng theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành;
-g) Trường hợp chủ đầu tư dự án đầu tư xây dựng nhà ở xã hội đã dành diện tích nhà ở xã hội trong dự án đầu tư xây dựng nhà ở xã hội để cho thuê theo quy định tại khoản 3 Điều 54 của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 40/2019/QH14 , Luật số 61/2020/QH14 , Luật số 62/2020/QH14 , Luật số 64/2020/QH14 và Luật số 03/2022/QH15 nhưng đến ngày Luật này có hiệu lực thi hành chưa cho thuê được thì được bán, cho thuê mua quỹ nhà ở này theo quy định của Luật này.
+g) Trường hợp chủ đầu tư dự án đầu tư xây dựng nhà ở xã hội đã dành diện tích nhà ở xã hội trong dự án đầu tư xây dựng nhà ở xã hội để cho thuê theo quy định tại khoản 3 Điều 54 của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 40/2019/QH14, Luật số 61/2020/QH14, Luật số 62/2020/QH14, Luật số 64/2020/QH14 và Luật số 03/2022/QH15 nhưng đến ngày Luật này có hiệu lực thi hành chưa cho thuê được thì được bán, cho thuê mua quỹ nhà ở này theo quy định của Luật này.
 6. Đối với đơn vị quản lý vận hành nhà chung cư đã được đăng tải thông tin theo quy định của pháp luật về nhà ở trước ngày Luật này có hiệu lực thi hành thì không phải làm thủ tục đề nghị có văn bản thông báo đơn vị đủ điều kiện quản lý vận hành nhà chung cư theo quy định của Luật này, trừ trường hợp có thay đổi về thông tin, nội dung cung cấp dịch vụ hoặc không đáp ứng điều kiện theo quy định của Luật này.
 7. Hộ gia đình đã sở hữu nhà ở trước ngày Luật này có hiệu lực thi hành thì kể từ ngày Luật này có hiệu lực thi hành, việc tham gia quan hệ pháp luật về nhà ở được thực hiện với tư cách cá nhân là thành viên hộ gia đình sở hữu nhà ở; có quyền và nghĩa vụ của cá nhân là chủ sở hữu nhà ở theo quy định của Luật này.
-Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 6 thông qua ngày 27 tháng 11 năm 2023.
-/.
+Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 6 thông qua ngày 27 tháng 11 năm 2023./.
 CHỦ TỊCH QUỐC HỘI
 (Đã ký) Vương Đình Huệ

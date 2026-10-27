@@ -1,0 +1,107 @@
+{
+  "id": "136042",
+  "docType": {
+    "id": "11025e19-2dd6-4165-85ad-ab6241186a1a",
+    "name": "Luật",
+    "code": "Lu",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "43/2019/QH14",
+  "title": "Luật Giáo dục số 43/2019/QH14",
+  "applicationNote": null,
+  "issueDate": "2019-06-14T00:00:00",
+  "effFrom": "2020-07-01T00:00:00",
+  "effTo": null,
+  "publicDate": null,
+  "effStatus": {
+    "id": "1419f6be-4a15-44a7-97ac-ea042770a514",
+    "name": "Còn hiệu lực",
+    "code": "CHL",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "dungdvm_II.1",
+  "updatedDate": "2026-04-05T11:29:19",
+  "agencyName": "Quốc hội",
+  "organization": {
+    "id": "19fe3515-1ba7-4c14-8423-83c2d469d12a",
+    "code": "BGDVDT",
+    "name": "Bộ Giáo dục và Đào tạo",
+    "nameEn": "Bộ Giáo dục và Đào tạo",
+    "shortName": "BGDVDT",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "136042",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_43.signed.pdf",
+  "documentContentFileDocName": null,
+  "documentIssues": [
+    {
+      "id": "bc67942f-c3c1-4fbc-b1dc-72784854e620",
+      "agencyId": "55",
+      "agencyName": "Quốc hội",
+      "agencyNameEn": "National Assembly of Vietnam",
+      "agencyCode": "QH",
+      "personId": "132",
+      "personName": "Nguyễn Thị Kim Ngân",
+      "jobTitleId": "28da0087-8afd-420c-875c-b2369e212c3e",
+      "jobTitleCode": "CTQH",
+      "jobTitleName": "Chủ tịch Quốc hội",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [
+    {
+      "id": "nganh_51",
+      "name": "Giáo dục và đào tạo",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentFields": [
+    {
+      "id": "76e2c0d5-e93e-4ee9-8c72-59dae1167432",
+      "name": "Chưa phân loại",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [
+    {
+      "id": "15a69546-274b-4881-b4f2-8bd55319db07",
+      "fileName": "136042_body_content.html",
+      "relatedType": "MARKDOWN",
+      "fileTitle": "136042_body_content.html",
+      "fileOrder": null
+    }
+  ],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "RV_DONE",
+  "reviewed": true,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 188,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

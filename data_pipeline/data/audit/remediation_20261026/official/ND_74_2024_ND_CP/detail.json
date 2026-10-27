@@ -1,0 +1,107 @@
+{
+  "id": "168670",
+  "docType": {
+    "id": "0d08b84c-7de7-4800-8760-2a68265e7890",
+    "name": "Nghị định",
+    "code": "NĐ",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "74/2024/NĐ-CP",
+  "title": "Nghị định số 74/2024/NĐ-CP Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động.",
+  "applicationNote": null,
+  "issueDate": "2024-06-30T00:00:00",
+  "effFrom": "2024-07-01T00:00:00",
+  "effTo": "2026-01-01T00:00:00",
+  "publicDate": null,
+  "effStatus": {
+    "id": "f55c1469-4341-4274-93ef-32b283db4dbd",
+    "name": "Hết hiệu lực toàn bộ",
+    "code": "HHL",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "dungdvm_II.4",
+  "updatedDate": "2026-04-01T16:57:46",
+  "agencyName": "Chính phủ",
+  "organization": {
+    "id": "e1e1ef48-0054-4da3-bc4d-3d9921c03883",
+    "code": "BNV",
+    "name": "Bộ Nội vụ",
+    "nameEn": "Bộ Nội vụ",
+    "shortName": "BNV",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "168670",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_74.2024.NĐ-CP.pdf",
+  "documentContentFileDocName": "74_2024_ND-CP_603278.doc",
+  "documentIssues": [
+    {
+      "id": "a974ca79-3b1a-48bd-8261-b0c2e001cd5d",
+      "agencyId": "1",
+      "agencyName": "Chính phủ",
+      "agencyNameEn": "The Government",
+      "agencyCode": "CP",
+      "personId": "1343",
+      "personName": "Lê Minh Khái",
+      "jobTitleId": "1f64c755-938a-4c2b-8b84-d67d421878b2",
+      "jobTitleCode": "PTTCP",
+      "jobTitleName": "Phó Thủ tướng Chính phủ",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [
+    {
+      "id": "60",
+      "name": "Lao động - Thương binh và Xã hội",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentFields": [
+    {
+      "id": "6645",
+      "name": "Lao động, tiền lương, tiền công",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [
+    {
+      "id": "b31e2698-f07b-450e-8c54-d4696af9f847",
+      "fileName": "168670_body_content.html",
+      "relatedType": "MARKDOWN",
+      "fileTitle": "168670_body_content.html",
+      "fileOrder": null
+    }
+  ],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "RV_DONE",
+  "reviewed": true,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 120,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

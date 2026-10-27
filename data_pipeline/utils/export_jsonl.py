@@ -6,7 +6,7 @@ Task: 3.4 - Xuất dữ liệu cấu trúc pháp luật sang JSON Lines (JSONL)
 Purpose:
   - Chuyển đổi toàn bộ cây phân cấp AST Statutory Trees (từ Task 3.3) và metadata
     thành file JSON Lines chuẩn hóa: `data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl`.
-  - Mỗi bản ghi đại diện cho 1 Điều luật hoàn chỉnh (1.502 Điều trên toàn bộ 15 văn bản).
+  - Mỗi bản ghi đại diện cho 1 Điều luật hoàn chỉnh (1.525 Điều trên toàn bộ 15 văn bản).
   - Bảo toàn 100% ngữ cảnh, cấu trúc phân cấp, thứ tự và nội dung gốc (Zero Information Loss).
   - Cơ chế ghi file nguyên tử an toàn (Atomic File Replacement via temporary file).
   - Tích hợp bộ kiểm định toàn diện (Schema, Data Integrity, Word Recall = 100%).
@@ -49,6 +49,9 @@ def build_full_content(article_node: Dict[str, Any]) -> str:
     Tái dựng toàn bộ nội dung của một Điều luật từ cây AST StatutoryNode theo đúng
     thứ tự xuất hiện, tránh lặp lại văn bản giữa node cha và node con.
     """
+    source_content = article_node.get('metadata', {}).get('source_content')
+    if source_content:
+        return source_content
     lines: List[str] = []
     art_num = article_node.get("number", "").strip()
     art_title = article_node.get("title", "").strip()
@@ -157,7 +160,9 @@ def extract_clauses_and_points(article_node: Dict[str, Any]) -> List[Dict[str, A
                             })
                             clause_lines.append(f"{sp_num}) {sp_text}")
 
-            full_clause_content = "\n".join(clause_lines) if clause_lines else c_text
+            full_clause_content = child.get('metadata', {}).get('source_content') or ("\n".join(clause_lines) if clause_lines else c_text)
+            for point, sub in zip(points, [s for s in child.get('children', []) if s.get('node_type') == 'POINT']):
+                point['content'] = sub.get('metadata', {}).get('source_content') or point['content']
 
             clauses.append({
                 "clause_number": c_num,
@@ -229,6 +234,9 @@ def traverse_articles(
             "domain": manifest_meta.get("domain", ""),
             "source_file": manifest_meta.get("file_name", ""),
             "source_hash": manifest_meta.get("sha256", ""),
+            "source_url": manifest_meta.get("source_url", ""),
+            "record_type": "article",
+            "source_span": node.get('metadata', {}).get('content_source_span', node.get('source_span')),
             "part": current_part,
             "chapter": current_chapter,
             "section": current_section,
@@ -305,6 +313,8 @@ def export_all_articles_to_jsonl() -> Dict[str, Any]:
     thông qua cơ chế ghi an toàn (Atomic File Replacement).
     """
     manifest = load_manifest()
+    from data_pipeline.utils.remediate_corpus import attach_provenance
+    catalog = {m['document_number']:m for m in json.loads((WORKSPACE_ROOT/'data_pipeline/data/law_metadata.json').read_text())}
     tree_files = sorted(TREES_DIR.glob("**/*.json"))
 
     if len(tree_files) != 15:
@@ -328,6 +338,11 @@ def export_all_articles_to_jsonl() -> Dict[str, Any]:
             tree_data = json.load(fp)
 
         doc_records = traverse_articles(tree_data, meta)
+        for record in doc_records:
+            m = catalog[record['law_id']]
+            record['cleaned_source_file'] = f"data_pipeline/data/02_cleaned/{m['domain']}/{fname}"
+            if m.get('source_artifacts'):
+                attach_provenance(record,m)
         body_count = sum(1 for r in doc_records if not r["is_annex"])
         annex_count = sum(1 for r in doc_records if r["is_annex"])
         total_words = sum(len(tokenize_words(r["full_content"])) for r in doc_records)
@@ -457,14 +472,14 @@ def generate_audit_report(doc_stats: List[Dict[str, Any]], total_records: int, f
    - Phân lập rõ ràng giữa Điều thuộc thân văn bản (`is_annex=false`) và Điều trong Phụ lục/Quy chế đính kèm (`is_annex=true`, `annex_title` cụ thể).
 
 3. **Bảo Toàn Ngữ Cảnh Phả Hệ (`context_path`)**:
-   - Toàn bộ 1.502 bản ghi đều mang chuỗi phả hệ `context_path` đầy đủ từ Tiêu đề văn bản → Chương → Mục → Điều.
+   - Toàn bộ {total_records:,} bản ghi đều mang chuỗi phả hệ `context_path` đầy đủ từ Tiêu đề văn bản → Chương → Mục → Điều.
    - Sẵn sàng cung cấp nguyên liệu trực tiếp cho **Task 4.1 (Context Header Injection)**.
 
 4. **Trạng Thái Pháp Lý Minh Bạch (`status`)**:
    - Kế thừa chuẩn xác từ `manifest.csv` và `law_metadata.json`:
-     - Nghị định 38/2022/NĐ-CP: `Hết hiệu lực`.
-     - Nghị định 81/2021/NĐ-CP: `Được sửa đổi, bổ sung`.
-     - 13 văn bản còn lại: `Còn hiệu lực`.
+     - Trạng thái theo danh mục có nguồn đối chiếu tại ngày 26/10/2026; không mặc định các văn bản còn hiệu lực.
+     - version_kind=original, temporal_scope=document_snapshot, current_law_eligible=false.
+     - Kết quả schema/tập từ không phải chứng nhận nội dung; đối chiếu hash và đoạn nguồn có thứ tự tại `data_pipeline/data/audit/remediation_20261026/validation.json`.
 
 ---
 

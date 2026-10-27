@@ -1,0 +1,91 @@
+{
+  "id": "95942",
+  "docType": {
+    "id": "404b68a7-8e71-4ee5-a6c0-07e59f35f824",
+    "name": "Bộ luật",
+    "code": "BL",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "91/2015/QH13",
+  "title": "Bộ luật Dân sự số 91/2015/QH13",
+  "applicationNote": null,
+  "issueDate": "2015-11-24T00:00:00",
+  "effFrom": "2017-01-01T00:00:00",
+  "effTo": null,
+  "publicDate": null,
+  "effStatus": {
+    "id": "1419f6be-4a15-44a7-97ac-ea042770a514",
+    "name": "Còn hiệu lực",
+    "code": "CHL",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "dungdvm_II.3",
+  "updatedDate": "2026-04-04T20:22:16",
+  "agencyName": "Quốc hội",
+  "organization": {
+    "id": "506a0f37-34ee-454c-b40f-1313f572f54f",
+    "code": "BTP",
+    "name": "Bộ Tư pháp",
+    "nameEn": "Bộ Tư pháp",
+    "shortName": "BTP",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "95942",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_91.2015.QH13.P2.pdf",
+  "documentContentFileDocName": "91.2015.QH13.doc",
+  "documentIssues": [
+    {
+      "id": "4f3ce383-b46a-4d2e-9209-01ed25974d34",
+      "agencyId": "55",
+      "agencyName": "Quốc hội",
+      "agencyNameEn": "National Assembly of Vietnam",
+      "agencyCode": "QH",
+      "personId": "122",
+      "personName": "Nguyễn Sinh Hùng",
+      "jobTitleId": "28da0087-8afd-420c-875c-b2369e212c3e",
+      "jobTitleCode": "CTQH",
+      "jobTitleName": "Chủ tịch Quốc hội",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [],
+  "documentFields": [
+    {
+      "id": "76e2c0d5-e93e-4ee9-8c72-59dae1167432",
+      "name": "Chưa phân loại",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "RV_DONE",
+  "reviewed": true,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 1222,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

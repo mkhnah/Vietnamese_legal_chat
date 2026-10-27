@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="139264"/>
+                    <FRBRuri value="139264"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2019-11-20T00:00"/>
+                    <FRBRnumber value="45/2019/QH14"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="139264/vie@2019"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="139264.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2019-11-20T00:00" name="Bộ Luật lao động số 45/2019/QH14" showAs="45/2019/QH14"/>
+            <classification>
+                <keyword value="404b68a7-8e71-4ee5-a6c0-07e59f35f824"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2019-11-20T00:00" eId="e0e0fadf7" type="generation"/>
+                <eventRef date="2021-01-01T00:00" eId="e8f9e63bd" type="entryIntoForce"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Bộ Luật lao động số 45/2019/QH14</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;</p>
+            </recital>
+            <recital>
+                <p>Quốc hội ban hành Bộ luật Lao động.</p>
+            </recital>
+            <recital>
+                <p>a) Người lao động thường xuyên không hoàn thành công việc theo hợp đồng lao động được xác định theo tiêu chí đánh giá mức độ hoàn thành công việc trong quy chế của người sử dụng lao động. Quy chế đánh giá mức độ hoàn thành công việc do người sử dụng lao động ban hành nhưng phải tham khảo ý kiến tổ chức đại diện người lao động tại cơ sở đối với nơi có tổ chức đại diện người lao động tại cơ sở;</p>
+            </recital>
+            <recital>
+                <p>4. Người học nghề, người tập nghề phải đủ 14 tuổi trở lên và phải có đủ sức khỏe phù hợp với yêu cầu học nghề, tập nghề. Người học nghề, người tập nghề thuộc danh mục nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành phải từ đủ 18 tuổi trở lên, trừ lĩnh vực nghệ thuật, thể dục, thể thao.</p>
+            </recital>
+            <recital>
+                <p>2. Mức lao động phải là mức trung bình bảo đảm số đông người lao động thực hiện được mà không phải kéo dài thời giờ làm việc bình thường và phải được áp dụng thử trước khi ban hành chính thức.</p>
+            </recital>
+            <recital>
+                <p>Kỷ luật lao động là những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định.</p>
+            </recital>
+            <recital>
+                <p>1. Người sử dụng lao động phải ban hành nội quy lao động, nếu sử dụng từ 10 người lao động trở lên thì nội quy lao động phải bằng văn bản.</p>
+            </recital>
+            <recital>
+                <p>3. Trước khi ban hành nội quy lao động hoặc sửa đổi, bổ sung nội quy lao động, người sử dụng lao động phải tham khảo ý kiến của tổ chức đại diện người lao động tại cơ sở đối với nơi có tổ chức đại diện người lao động tại cơ sở.</p>
+            </recital>
+            <recital>
+                <p>2. Trong thời hạn 10 ngày kể từ ngày ban hành nội quy lao động, người sử dụng lao động phải nộp hồ sơ đăng ký nội quy lao động.</p>
+            </recital>
+            <recital>
+                <p>Trường hợp người sử dụng lao động sử dụng dưới 10 người lao động ban hành nội quy lao động bằng văn bản thì hiệu lực do người sử dụng lao động quyết định trong nội quy lao động.</p>
+            </recital>
+            <recital>
+                <p>3. Người sử dụng lao động phải ban hành quyết định xử lý kỷ luật lao động trong thời hạn quy định tại khoản 1 và khoản 2 Điều này.</p>
+            </recital>
+            <recital>
+                <p>1. Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành danh mục nghề, công việc có ảnh hưởng xấu tới chức năng sinh sản và nuôi con.</p>
+            </recital>
+            <recital>
+                <p>3. Người từ đủ 13 tuổi đến chưa đủ 15 tuổi chỉ được làm công việc nhẹ theo danh mục do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành.</p>
+            </recital>
+            <recital>
+                <p>2. Thời giờ làm việc của người từ đủ 15 tuổi đến chưa đủ 18 tuổi không được quá 08 giờ trong 01 ngày và 40 giờ trong 01 tuần. Người từ đủ 15 tuổi đến chưa đủ 18 tuổi có thể được làm thêm giờ, làm việc vào ban đêm trong một số nghề, công việc theo danh mục do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành.</p>
+            </recital>
+            <recital>
+                <p>2. Sử dụng người lao động là người khuyết tật làm công việc nặng nhọc, độc hại, nguy hiểm theo danh mục do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành mà không có sự đồng ý của người khuyết tật sau khi đã được người sử dụng lao động cung cấp đầy đủ thông tin về công việc đó.</p>
+            </recital>
+            <recital>
+                <p>b) Đủ tuổi theo quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành hoặc có đủ 15 năm làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021;</p>
+            </recital>
+            <recital>
+                <p>b) Có tuổi thấp hơn tối đa 05 tuổi so với tuổi nghỉ hưu quy định tại khoản 3 Điều 169 của Bộ luật Lao động và có đủ 15 năm làm nghề, công việc nặng nhọc, độc hại, nguy hiểm hoặc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành hoặc có đủ 15 năm làm việc ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn bao gồm cả thời gian làm việc ở nơi có phụ cấp khu vực hệ số 0,7 trở lên trước ngày 01 tháng 01 năm 2021;</p>
+            </recital>
+            <recital>
+                <p>c) Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành và bị suy giảm khả năng lao động từ 61% trở lên.</p>
+            </recital>
+            <recital>
+                <p>b) Có đủ 15 năm trở lên làm nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm thuộc danh mục do Bộ Lao động - Thương binh và Xã hội ban hành.”;</p>
+            </recital>
+        </preamble>
+        <body/>
+        <conclusions>
+            <block name="signature">
+                <role>Nữ Chủ tịch quốc hội</role>
+                <person>Nguyễn Thị Kim Ngân</person>
+                <organization>Quốc hội</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>Luật lao động số 45/2019/QH14</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_BO LUAT 45 QH14.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

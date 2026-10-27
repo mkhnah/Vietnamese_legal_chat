@@ -1,0 +1,136 @@
+{
+  "total": 2,
+  "pageNumber": 1,
+  "pageSize": 100,
+  "tokens": [
+    "2699/QĐ-BCT"
+  ],
+  "items": [
+    {
+      "id": "177218",
+      "title": "Quyết định số 32/2025/QĐ-UBND Ban hành định mức kinh tế kỹ thuật sản phẩm, dịch vụ thủy lợi khác trên địa bàn thành phố Hà Nội",
+      "docAbs": null,
+      "docNum": "32/2025/QĐ-UBND",
+      "docType": {
+        "id": "0a5362e8-cdca-436e-96cd-979598df3b16",
+        "name": "Quyết định",
+        "code": "QĐ",
+        "parentCode": "VBQPPL",
+        "parentName": ""
+      },
+      "issueDate": "2025-04-16T00:00:00",
+      "effFrom": "2025-04-26T00:00:00",
+      "effTo": null,
+      "publicDate": "2026-04-08T15:12:17.018",
+      "updatedDate": null,
+      "effStatus": {
+        "id": "1419f6be-4a15-44a7-97ac-ea042770a514",
+        "code": "CHL",
+        "name": "Còn hiệu lực",
+        "parentCode": null,
+        "parentName": null
+      },
+      "documentMajors": null,
+      "isNew": false,
+      "documentRelatedList": [
+        {
+          "id": "b0e611df-1b94-44d5-b188-1f3d9e3c2207",
+          "fileName": "177218_body_content.html",
+          "relatedType": "3",
+          "fileTitle": "177218_body_content.html",
+          "fileOrder": null
+        },
+        {
+          "id": "47eb6c2b-b203-43c6-a16b-3102814ad9e0",
+          "fileName": "VanBanGoc_QĐ 32.2025.pdf",
+          "relatedType": "1",
+          "fileTitle": "VanBanGoc_QĐ 32.2025.pdf",
+          "fileOrder": null
+        },
+        {
+          "id": "9b3a4930-ec81-11f0-95f8-fd63c2014818",
+          "fileName": "177218_content.html",
+          "relatedType": "5",
+          "fileTitle": "Quyết định số 32/2025/QĐ-UBND Ban hành định mức kinh tế kỹ thuật sản phẩm, dịch vụ thủy lợi khác trên địa bàn thành phố Hà Nội",
+          "fileOrder": null
+        }
+      ],
+      "sourceDocumentId": null,
+      "managementUnitIds": [
+        "040275c3-76f5-4ef1-9187-53b881d2cac2"
+      ],
+      "administrativeUnitIds": [
+        "ab856170-012c-11f1-82da-77e9c10967ec"
+      ],
+      "agencyIds": [
+        "e1d44419-d7d2-41f1-bfca-570193705dfc"
+      ],
+      "agencyName": "UBND Thành phố Hà Nội",
+      "isLw": false,
+      "document_url": "https://vbpl.vn/van-ban/chi-tiet/177218"
+    },
+    {
+      "id": "173655",
+      "title": "Quyết định số 68/2024/QĐ-UBND Ban hành Bộ đơn giá bồi thường thiệt hại thực tế về nhà, nhà ở, công trình xây dựng gắn liền với đất khi Nhà nước thu hồi đất trên địa bàn tỉnh Hòa Bình",
+      "docAbs": null,
+      "docNum": "68/2024/QĐ-UBND",
+      "docType": {
+        "id": "0a5362e8-cdca-436e-96cd-979598df3b16",
+        "name": "Quyết định",
+        "code": "QĐ",
+        "parentCode": "VBQPPL",
+        "parentName": ""
+      },
+      "issueDate": "2024-12-26T00:00:00",
+      "effFrom": "2024-12-26T00:00:00",
+      "effTo": "2025-06-27T00:00:00",
+      "publicDate": "2026-05-13T08:56:57.15",
+      "updatedDate": null,
+      "effStatus": {
+        "id": "f55c1469-4341-4274-93ef-32b283db4dbd",
+        "code": "HHL",
+        "name": "Hết hiệu lực toàn bộ",
+        "parentCode": null,
+        "parentName": null
+      },
+      "documentMajors": null,
+      "isNew": false,
+      "documentRelatedList": [
+        {
+          "id": "d61ac3e0-ec81-11f0-ad97-3b85887c06c3",
+          "fileName": "173655_content.html",
+          "relatedType": "5",
+          "fileTitle": "Quyết định số 68/2024/QĐ-UBND Ban hành Bộ đơn giá bồi thường thiệt hại thực tế về nhà, nhà ở, công trình xây\ndựng gắn liền với đất khi Nhà nước thu hồi đất trên địa bàn tỉnh Hòa Bình",
+          "fileOrder": null
+        },
+        {
+          "id": "136fa11d-1029-424c-82fe-1cf5acbe56b0",
+          "fileName": "173655_body_content.html",
+          "relatedType": "3",
+          "fileTitle": "173655_body_content.html",
+          "fileOrder": null
+        },
+        {
+          "id": "7689c681-8b03-4974-a024-f2f4922974f2",
+          "fileName": "173655_content_origin.html",
+          "relatedType": "6",
+          "fileTitle": "Document 173655",
+          "fileOrder": null
+        }
+      ],
+      "sourceDocumentId": null,
+      "managementUnitIds": [
+        "b6d53fb5-436c-4d31-9690-be84ce900b4d"
+      ],
+      "administrativeUnitIds": [
+        "3e3a8809-b04b-4ef0-9fc8-2daf47460869"
+      ],
+      "agencyIds": [
+        "550"
+      ],
+      "agencyName": "UBND tỉnh Hòa Bình",
+      "isLw": false,
+      "document_url": "https://vbpl.vn/van-ban/chi-tiet/173655"
+    }
+  ]
+}

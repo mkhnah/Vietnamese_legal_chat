@@ -27,13 +27,15 @@ def fingerprint(value):
 
 def corpus_fingerprints():
     return {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
-            for p in (CHUNKS, ARTICLES, METADATA)}
+            for p in (CHUNKS, ARTICLES, ARTICLES.with_name('parsed_legal_supplements.jsonl'), METADATA)}
 
 
 def load_corpus(chunks_path=CHUNKS, articles_path=ARTICLES, metadata_path=METADATA):
     # Missing inputs must fail closed; never silently skip corpus validation.
     chunks = [json.loads(line) for line in Path(chunks_path).read_text().splitlines() if line.strip()]
     articles = [json.loads(line) for line in Path(articles_path).read_text().splitlines() if line.strip()]
+    if Path(articles_path).resolve()==ARTICLES.resolve():
+        articles.extend(json.loads(line) for line in ARTICLES.with_name('parsed_legal_supplements.jsonl').read_text().splitlines() if line.strip())
     metadata = json.loads(Path(metadata_path).read_text())
     if len({c["chunk_id"] for c in chunks}) != len(chunks):
         raise ValueError("Duplicate corpus chunk IDs")
@@ -42,6 +44,7 @@ def load_corpus(chunks_path=CHUNKS, articles_path=ARTICLES, metadata_path=METADA
 
 def article_matches(record, ref):
     return (record["law_id"] == ref["law_id"]
+            and (not ref.get('source_record_id') or ref['source_record_id']==record.get('record_id',record.get('source_record_id')))
             and str(record["article_number"]) == str(ref["article_number"])
             and bool(record.get("is_annex")) == bool(ref.get("annex")))
 

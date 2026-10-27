@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://minhbach.moit.gov.vn/upload/2005517/20241014/2024-10-11_QD2699-QD-BCT_quy_dinh_ve_gia_dien_a5f1d.pdf",
+    "error": "HTTPSConnectionPool(host='minhbach.moit.gov.vn', port=443): Max retries exceeded with url: /upload/2005517/20241014/2024-10-11_QD2699-QD-BCT_quy_dinh_ve_gia_dien_a5f1d.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)')))"
+  },
+  {
+    "url": "https://www.evn.com.vn/d/vi-VN/news/Quyet-dinh-so-2699QD-BCT-ngay-11102024-quy-dinh-ve-gia-ban-dien-60-2025-126397",
+    "status": 200,
+    "file": "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/1.html",
+    "bytes": 81824,
+    "sha256": "5497e75aa7ff4d82bec7f007e5b288e6bd0ef9def45cecd5914db9467b3940e0",
+    "links": [
+      "https://www.evn.com.vn/userfile/User/tcdl/files/2024_10_11_QD2699_QD_BCT_quydinhvegiadien(1).pdf"
+    ]
+  },
+  {
+    "url": "https://www.eav.gov.vn/vb/vi-VN/officialDetail/Quyet-dinh-quy-dinh-ve-gia-ban-dien-60-123-3403",
+    "status": 200,
+    "file": "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/2.html",
+    "bytes": 61733,
+    "sha256": "512590e1d5f18a909f23f5dd9e353e6c20adcf26e4c68b3b376b7bbb30c82f6f",
+    "links": [
+      "https://www.eav.gov.vn/userfile/User/phapche/files/2024/10/qd_2699_gia_ban_dien.pdf"
+    ]
+  }
+]

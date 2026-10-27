@@ -387,8 +387,10 @@ class TestLegalEvidenceAudit:
     def test_point_text_checked_even_when_chunk_point_metadata_empty(self, audited_questions, audited_corpus):
         from data_pipeline.utils.benchmark_legal_audit import check_question_sources
         q = audited_questions["GD_016"]
-        assert not audited_corpus[0][q["relevant_chunk_ids"][0]]["point_ids"]
-        assert check_question_sources(q, *audited_corpus) == []
+        corpus = copy.deepcopy(audited_corpus)
+        for cid in q["relevant_chunk_ids"]:
+            corpus[0][cid]["point_ids"] = []
+        assert check_question_sources(q, *corpus) == []
 
     def test_quote_in_wrong_existing_clause_rejected(self, audited_questions, audited_corpus):
         from data_pipeline.utils.benchmark_legal_audit import check_question_sources

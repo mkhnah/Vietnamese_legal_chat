@@ -1,0 +1,107 @@
+{
+  "id": "152668",
+  "docType": {
+    "id": "0d08b84c-7de7-4800-8760-2a68265e7890",
+    "name": "Nghị định",
+    "code": "NĐ",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "145/2020/NĐ-CP",
+  "title": "Nghị định số 145/2020/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động",
+  "applicationNote": "Được sửa đổi, bổ sung, thay thê, bãi bỏ một phần bởi các văn bản:\n- Nghị định số 129/2025/NĐ-CP,\n- Nghị định số 10/2024/NĐ-CP,\n- Nghị định số 35/2022/NĐ-CP.",
+  "issueDate": "2020-12-14T00:00:00",
+  "effFrom": "2021-02-01T00:00:00",
+  "effTo": null,
+  "publicDate": null,
+  "effStatus": {
+    "id": "9c20e89d-e048-4f3a-b6c2-df87fe0b1ada",
+    "name": "Hết hiệu lực một phần",
+    "code": "HHL1P",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "System Account",
+  "updatedDate": "2026-05-08T18:43:47",
+  "agencyName": "Chính phủ",
+  "organization": {
+    "id": "e1e1ef48-0054-4da3-bc4d-3d9921c03883",
+    "code": "BNV",
+    "name": "Bộ Nội vụ",
+    "nameEn": "Bộ Nội vụ",
+    "shortName": "BNV",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "152668",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_nghi-dinh-145-2020-huong-dan-thi-hanh-dieu-kien-lao-dong-va-quan-he-lao-dong.pdf",
+  "documentContentFileDocName": "nghi-dinh-145-2020-huong-dan-thi-hanh-dieu-kien-lao-dong-va-quan-he-lao-dong.doc",
+  "documentIssues": [
+    {
+      "id": "b5e65a3e-8640-46e2-bb77-4f3883181939",
+      "agencyId": "1",
+      "agencyName": "Chính phủ",
+      "agencyNameEn": "The Government",
+      "agencyCode": "CP",
+      "personId": "1316",
+      "personName": "Nguyễn Xuân Phúc",
+      "jobTitleId": null,
+      "jobTitleCode": "TT",
+      "jobTitleName": "Thủ tướng Chính phủ",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [
+    {
+      "id": "60",
+      "name": "Lao động - Thương binh và Xã hội",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentFields": [
+    {
+      "id": "76e2c0d5-e93e-4ee9-8c72-59dae1167432",
+      "name": "Chưa phân loại",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [
+    {
+      "id": "0026e56b-8235-4b9c-a844-f3007c5ff8f4",
+      "fileName": "152668_body_content.html",
+      "relatedType": "MARKDOWN",
+      "fileTitle": "152668_body_content.html",
+      "fileOrder": null
+    }
+  ],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "RV_DONE",
+  "reviewed": true,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 400,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

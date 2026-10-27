@@ -1,0 +1,527 @@
+[
+  {
+    "law_id": "27/2023/QH15",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/00_meta.xml",
+    "sha256": "4bd385aa4b16d16ecc263115c43370f91c7064f48f34d15cc8066f2b0e5200e7",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "27/2023/QH15",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/01_3.html",
+    "sha256": "189c64e834e2eaf0ddedda1b499c8ad7c9007f33c679d70dc5bec2b365aeb6a0",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "27/2023/QH15",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/02_5.html",
+    "sha256": "3730dc0ac93d195d5aa6f8e8e26909875d75a9708b594c11358048179b76d49e",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "27/2023/QH15",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/03_meta.html",
+    "sha256": "2b3a1e4a0dd0ab8cab34a085d0cf73c9960a3a4d310a68d4d40c38c97085e246",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "27/2023/QH15",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/04_meta.html",
+    "sha256": "3235ae33e19c94eb98f97f1258c87c0975c5e8a22a2508f1914cb110bbaf2469",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "27/2023/QH15",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/05_2.doc",
+    "sha256": "a55634fc9c11280c8ca1ad29c78d97a109ade4eaf6cb1e791747acb8194caeaf",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "27/2023/QH15",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/06_2.doc",
+    "sha256": "a55634fc9c11280c8ca1ad29c78d97a109ade4eaf6cb1e791747acb8194caeaf",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "27/2023/QH15",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/07_2.doc",
+    "sha256": "91d4d58219230c185a4c8271cc8c1bdde61e3a9247177bf2862e1f115a60ba33",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "27/2023/QH15",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/08_2.doc",
+    "sha256": "91d4d58219230c185a4c8271cc8c1bdde61e3a9247177bf2862e1f115a60ba33",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "12/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/00_meta.xml",
+    "sha256": "c351c1c977690801c13767f4690f62ce36692cc0a5db0a8673f8e8c3ef7aef31",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "12/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/01_3.html",
+    "sha256": "e9c51d1cb88d5a24d87e7d763eff9fbddad664d0cbf5b6efdafdfed2e7283dff",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "12/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/02_5.html",
+    "sha256": "fdfae423310b757b8b496d30ccf641ae43382869f87442e0ed0cdd780894f033",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "12/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/03_6.html",
+    "sha256": "87542d958b3d193653ad2789cab454135d438a113d4a7f7b72aed8a2e547c7e6",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "12/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/04_1.pdf",
+    "sha256": "c3589ac97a73ee79f76907fc713165ee8b083d089cc1bed80867839fb608f5c4",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "12/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/05_2.doc",
+    "sha256": "01f6d7d840418673886e04c8752a7876102a806c25fe5b544023bed3b0c11a10",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "25/2018/TT-BCT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/00_meta.xml",
+    "sha256": "d7b5c810af84cb20fb7019fb298ddece22d164114edcb58a124a41395906d24f",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "25/2018/TT-BCT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/01_3.html",
+    "sha256": "1ded4d5a07d805f4d61ad9ced6c73d3c311904afa36c1765eaf7131e4f551b9d",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "25/2018/TT-BCT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/02_5.html",
+    "sha256": "ac26d6b3e3856d7d12da749bf2e407f332d668b25c1744d9838e3716b639cc6e",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "25/2018/TT-BCT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/03_2.docx",
+    "sha256": "4fe27811b0784f1f2556aee711f00fe85ee68e7dd3ac7b10a92c78e2519fc524",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "25/2018/TT-BCT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/04_1.pdf",
+    "sha256": "ce81f4261b8d43ef637e06e65b47b5a2ed7b805df9ef316cdad8347640111e68",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "08/2021/TT-BGDĐT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/00_meta.xml",
+    "sha256": "5eec308885dd058e7dffec32f2ddbc210048588ecfd3b2d3e378c9acdfd64dd6",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "08/2021/TT-BGDĐT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/01_3.html",
+    "sha256": "ad1bcebf483ed6c944dd2d44ae8196b53a872ca16a6933b9e066dbef432918c3",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "08/2021/TT-BGDĐT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/02_5.html",
+    "sha256": "fcf15583ec6d51b3a16e184b741c9d98457b9117ab33ee07f2c262f847663302",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "08/2021/TT-BGDĐT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/03_1.pdf",
+    "sha256": "897169d108a247657f0f978d3251577ab5c15a66c5ea6b18a66ec171e8ed9695",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "34/2018/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/00_meta.xml",
+    "sha256": "662fd15397ed7a2a4f71be9d28996ee98c467051b51667a2effdafa0acbf3610",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "34/2018/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/01_3.html",
+    "sha256": "14f1f8813386d78313a3b6106f1cdf99094a6c3df14c9f7d9c9693912e4f8d2d",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "34/2018/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/02_5.html",
+    "sha256": "1b7e47ab39731be5dc02b04ec979002948cff55c7b6d99d523ddfc6336a2e5fc",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "34/2018/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/03_6.html",
+    "sha256": "d9b755777896bee31f180d77353eb0a330e8ff8728a401772923c7465cb63aed",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "10/2016/TT-BGDĐT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/00_meta.xml",
+    "sha256": "ed23f66e86670dda5a84d32c5c538abcd9f3dfcaca02e8e5bf48da163878027b",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "10/2016/TT-BGDĐT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/01_3.html",
+    "sha256": "b4709ad1d450206a35e1afd15809edb7f2119b41a0aef14314101c34657b5dc8",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "10/2016/TT-BGDĐT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/02_5.html",
+    "sha256": "1cc59d5d02f308c5c26865bc9eb20bb8f9e4b3639da506c1a06cf112ef59f0d8",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "10/2016/TT-BGDĐT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/03_meta.html",
+    "sha256": "db64363c6c68b84d777f244d59cccfa7b7cf8711d82f017b18ba954196a11366",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "10/2016/TT-BGDĐT",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/04_1.pdf",
+    "sha256": "a69361dd9609a60b94a86000116d7730c0e5aee78dae728944235f78c968d0a7",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "43/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/00_meta.xml",
+    "sha256": "e8003463e5f6dfcc523199f07b83e5c9f8c653a2067455747eb08f19e841e12f",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "43/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/01_3.html",
+    "sha256": "de3902e1ebc33f6eeefd28209d2d08b649a5696f7c8687a71206509c3f8e4880",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "43/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/02_5.html",
+    "sha256": "cf0bd4171ac07278d1e1fa8b8828c3a4b1286652f484ef23eb317949696744b8",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "43/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/03_meta.html",
+    "sha256": "32757e587bdf0ddcd4e70d08151567c9e60a7d355f2d545e938451fc8c1aabb0",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "43/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/04_6.html",
+    "sha256": "d8c451ac35f91fcfb7902476c26de47411f2cbd84b4bc8a2458fc579c69f2068",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "43/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/05_1.pdf",
+    "sha256": "4e8c21c3901219bfbb36772ff6a448a08bbcd2537db00a2f3280d7b84f62e756",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "145/2020/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/00_meta.xml",
+    "sha256": "1afd2818cc603cbd194929eb3ea26e3d10fab04cb2f18b01c319a63933081822",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "145/2020/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/01_3.html",
+    "sha256": "10222a2f96ac16ad2610c4774d16d11f2f26eadf7a44f08356fbd7f2bfe3fd81",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "145/2020/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/02_5.html",
+    "sha256": "2c40a3e01c008aea6b23fbd802db440d14da377feefbb603b630cb9bfdc162bb",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "145/2020/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/03_meta.html",
+    "sha256": "6183e7222e6d33ba031cf1f7118ccbc5ad36a2caa082e9b1cefe4dc970156196",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "145/2020/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/04_1.pdf",
+    "sha256": "9def8ed628fb0e4fb48482e00c902cddaa0514e776da4c93647d07b93b57c8b4",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "145/2020/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/05_2.doc",
+    "sha256": "ca743f29c3fbd313adb8b6851edbb50660891a1e42e452638e41b83f683aaba6",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "45/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/00_meta.xml",
+    "sha256": "b44668adc0691f329d522b3ac06d4885908a8167f57d09dc64be155f4d180b7f",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "45/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/01_5.html",
+    "sha256": "14c2045a247eba799598fd6b1d3868f89eba8311a7f410a0bd95233d3c6a4d07",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "45/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/02_meta.html",
+    "sha256": "14c2045a247eba799598fd6b1d3868f89eba8311a7f410a0bd95233d3c6a4d07",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "45/2019/QH14",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/03_1.pdf",
+    "sha256": "cf6d8438e636d9baad89e9e1f70cd31d351f18e372170eeaa31814876b8bb1a4",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "81/2021/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/00_meta.xml",
+    "sha256": "645a5e785d8d46a6e300917f1fe86a5874c25a99b14544deede8d6c885826918",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "81/2021/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/01_3.html",
+    "sha256": "e8a7bf4dbd41e476b25129035bcf4a2858036a8fcf84290643f168ee7e187c6b",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "81/2021/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/02_5.html",
+    "sha256": "a214981bb57e8626d27ffffd5fe10dc76e1d1ae56e671239391064ad84e4d3ce",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "81/2021/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/03_6.html",
+    "sha256": "c3bc9c2a1e6e4f87f7bc1b09ace9baaf04132caa60cd7c9014221e5728cad293",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "81/2021/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/04_2.doc",
+    "sha256": "75cf51e61ee5fde18ee3bce5ced83839ff6b49f77a78ae4977f6a97c998bc5af",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "81/2021/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/05_1.pdf",
+    "sha256": "3a8e7c8a1244ab3d20641646c9c011c1ccfe77abb4698ad6858f81203a36d198",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "74/2024/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/00_meta.xml",
+    "sha256": "9d2995a5798bd8442516e794dda8e678eff2648b7b4eb429ec27bbaaaef14807",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "74/2024/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/01_3.html",
+    "sha256": "35748b89b442fb7f740a81b4d6ff81bd8742d464564120dc385cf0c2756e3755",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "74/2024/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/02_5.html",
+    "sha256": "5bb819bc9941c49c3aafabf461bc7d20e02503210d8b77fd2dd8d61f0effd7ef",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "74/2024/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/03_2.doc",
+    "sha256": "9625eab9ba8431da5a31e374738938a2df404172a8571e4f9075e21faed5fc62",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "74/2024/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/04_1.pdf",
+    "sha256": "ac1d767b26a3c7ced51d2e9d568f69c6ddd5fa760f777560cc86b42679fbed37",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "74/2024/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/05_1.pdf",
+    "sha256": "80f924cdefcbaf5ac601053ce1d1554d6f9a20ab563bba2f2e2eb691cc274efa",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "38/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/00_meta.xml",
+    "sha256": "9da231dddc40afb7f507103ef5b2f061125c3a8d4a9973a2bfa4c0ba8f4ba748",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "38/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/01_3.html",
+    "sha256": "77b2f4a782c85ef0e22ab0bcbd0eee1ca4f85535132b84279e0ca6bd324f490c",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "38/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/02_5.html",
+    "sha256": "2b162dbeecbded938a21538983aee69c4d06861c9eeca8b36abeb8910dad469e",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "38/2022/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/03_1.pdf",
+    "sha256": "6ab4d55b182fa52eae497ea661e252869a897b496d0e085f98f4cc68b7c716ab",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "97/2023/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/00_meta.xml",
+    "sha256": "214608f6c55195e08178fc61f206bb88a46c47ac4ab064c92627b29e394e2e3f",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "97/2023/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/01_3.html",
+    "sha256": "b8b7756c275eb9d1a1e2a63d3279d9bc3dd04e83c20f37758ac17a8b94d171a1",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "97/2023/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/02_5.html",
+    "sha256": "29765c51e2d72dd8e0e909e57fcefd1352587ad49443b8f5f23b58aa9103022b",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "97/2023/NĐ-CP",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/03_6.html",
+    "sha256": "e1f0a0d8577082cb21e1bf657f27437a828da85bf32d2a9c2101a76e374a8cb3",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "91/2015/QH13",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/00_2.doc",
+    "sha256": "045a5a4cbd8322f3e82a4193d3ce23ad051c169fd7fef7322897c1122380bc23",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "91/2015/QH13",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/01_meta.xml",
+    "sha256": "59df7764dc71f815cf107eebee8107862250ba2b0b84d36dd8b238d22f98644f",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "91/2015/QH13",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/02_5.html",
+    "sha256": "f78e913a3a636842bd9581036764fbbb52e2903e55eae84e8a12d2904caa4efb",
+    "canonical_source": true,
+    "scope": "Used in recorded extraction and source hash checks"
+  },
+  {
+    "law_id": "91/2015/QH13",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/03_meta.html",
+    "sha256": "a8370bda70e772898ccf37ed3337935b143462813f0be1b5880f82b9cda0aa8c",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "91/2015/QH13",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/04_1.pdf",
+    "sha256": "e8a97fb2f060f944a7d87716176de06e9fbd1d8049006797fea8185f253b5a6e",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  },
+  {
+    "law_id": "91/2015/QH13",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/05_1.pdf",
+    "sha256": "05e02a81f61ac6b110e5835a37acf6bc8ba5fd9d8e984cf9b6b023a9e960da5b",
+    "canonical_source": false,
+    "scope": "Downloaded candidate; not promoted and not certified as the matching legal text"
+  }
+]

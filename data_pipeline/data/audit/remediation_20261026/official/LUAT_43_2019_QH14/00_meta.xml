@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="136042"/>
+                    <FRBRuri value="136042"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2019-06-14T00:00"/>
+                    <FRBRnumber value="43/2019/QH14"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="136042/vie@2019"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="136042.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2019-06-14T00:00" name="Luật Giáo dục số 43/2019/QH14" showAs="43/2019/QH14"/>
+            <classification>
+                <keyword value="11025e19-2dd6-4165-85ad-ab6241186a1a"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2019-06-14T00:00" eId="e67a32bd0" type="generation"/>
+                <eventRef date="2020-07-01T00:00" eId="ed943cc85" type="entryIntoForce"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Luật Giáo dục số 43/2019/QH14</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;</p>
+            </recital>
+            <recital>
+                <p>Quốc hội ban hành Luật Giáo dục.</p>
+            </recital>
+            <recital>
+                <p>3. Kiểm định chất lượng giáo dục là hoạt động đánh giá, công nhận cơ sở giáo dục hoặc chương trình đào tạo đạt tiêu chuẩn chất lượng giáo dục do cơ quan, tổ chức có thẩm quyền ban hành.</p>
+            </recital>
+            <recital>
+                <p>5. Chính phủ ban hành hệ thống văn bằng giáo dục đại học và quy định văn bằng trình độ tương đương của một số ngành đào tạo chuyên sâu đặc thù.</p>
+            </recital>
+            <recital>
+                <p>3. Bộ trưởng Bộ Giáo dục và Đào tạo ban hành chương trình giáo dục mầm non sau khi được thẩm định của Hội đồng quốc gia thẩm định chương trình giáo dục mầm non; quy định tiêu chuẩn, quy trình biên soạn, chỉnh sửa chương trình giáo dục mầm non; quy định tiêu chuẩn và việc lựa chọn đồ chơi, học liệu được sử dụng trong các cơ sở giáo dục mầm non; quy định nhiệm vụ, quyền hạn, phương thức hoạt động, tiêu chuẩn, số lượng và cơ cấu thành viên của Hội đồng quốc gia thẩm định chương trình giáo dục mầm non.</p>
+            </recital>
+            <recital>
+                <p>đ) Được lấy ý kiến rộng rãi các tổ chức, cá nhân và thực nghiệm trước khi ban hành; được công bố công khai sau khi ban hành.</p>
+            </recital>
+            <recital>
+                <p>3. Bộ trưởng Bộ Giáo dục và Đào tạo chịu trách nhiệm về chất lượng chương trình giáo dục phổ thông; ban hành chương trình giáo dục phổ thông sau khi được Hội đồng quốc gia thẩm định chương trình giáo dục phổ thông thẩm định; quy định tiêu chuẩn, quy trình biên soạn, chỉnh sửa chương trình giáo dục phổ thông; quy định về mục tiêu, đối tượng, quy mô, thời gian thực nghiệm một số nội dung, phương pháp giáo dục mới trong cơ sở giáo dục phổ thông; quy định nhiệm vụ, quyền hạn, phương thức hoạt động, tiêu chuẩn, số lượng và cơ cấu thành viên của Hội đồng quốc gia thẩm định chương trình giáo dục phổ thông.</p>
+            </recital>
+            <recital>
+                <p>3. Bộ trưởng Bộ Giáo dục và Đào tạo, Bộ trưởng Bộ Lao động - Thương binh và Xã hội, trong phạm vi nhiệm vụ, quyền hạn của mình, ban hành điều lệ nhà trường, quy chế tổ chức và hoạt động của cơ sở giáo dục.</p>
+            </recital>
+            <recital>
+                <p>đ) Quyết định ban hành, sửa đổi, bổ sung quy chế tài chính; thông qua nội dung liên quan đến tài chính, tài sản trong quy chế tổ chức và hoạt động của nhà trường;</p>
+            </recital>
+            <recital>
+                <p>a) Được chăm sóc, nuôi dưỡng, giáo dục theo chương trình giáo dục mầm non do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành; được chăm sóc sức khỏe và bảo vệ theo quy định của Luật Trẻ em và quy định khác của pháp luật có liên quan;</p>
+            </recital>
+            <recital>
+                <p>2. Ban hành và tổ chức thực hiện văn bản quy phạm pháp luật về giáo dục; ban hành điều lệ nhà trường, chuẩn cơ sở giáo dục, quy chế tổ chức và hoạt động của cơ sở giáo dục, điều lệ ban đại diện cha mẹ học sinh; quy định hoạt động dạy học và giáo dục trong nhà trường và ngoài nhà trường; quy định về đánh giá kết quả học tập và rèn luyện; khen thưởng và kỷ luật đối với người học.</p>
+            </recital>
+            <recital>
+                <p>3. Quy định tiêu chuẩn chức danh, chế độ làm việc của nhà giáo và cán bộ quản lý giáo dục; danh mục khung vị trí việc làm và định mức số lượng người làm việc trong các cơ sở giáo dục; tiêu chuẩn người đứng đầu, cấp phó của người đứng đầu các cơ sở giáo dục; tiêu chuẩn chức danh người đứng đầu, cấp phó của người đứng đầu cơ quan chuyên môn về giáo dục thuộc Ủy ban nhân dân cấp tỉnh, cấp huyện; chuẩn nghề nghiệp nhà giáo; ban hành quy tắc ứng xử của nhà giáo, của cơ sở giáo dục; quy định về điều kiện, tiêu chuẩn và hình thức tuyển dụng giáo viên.</p>
+            </recital>
+            <recital>
+                <p>c) Văn bằng do cơ sở giáo dục nước ngoài hoạt động hợp pháp tại Việt Nam cấp, thực hiện hoạt động giáo dục theo quy định về hợp tác, đầu tư về giáo dục do Chính phủ ban hành, theo phê duyệt của cơ quan có thẩm quyền và đáp ứng quy định tại điểm a khoản này.</p>
+            </recital>
+        </preamble>
+        <body>
+            <chapter eId="e08a9bf61">
+                <num>Chương I</num>
+                <heading> 
+NHỮNG QUY ĐỊNH CHUNG</heading>
+            </chapter>
+            <chapter eId="e334fae93">
+                <num>Chương II</num>
+                <heading> HỆ THỐNG GIÁO DỤC QUỐC DÂN</heading>
+            </chapter>
+            <chapter eId="e87ee8a1f">
+                <num>Chương III</num>
+                <heading>NHÀ TRƯỜNG, TRƯỜNG CHUYÊN BIỆT VÀ CƠ SỞ GIÁO DỤC KHÁC</heading>
+            </chapter>
+            <chapter eId="e179b080c">
+                <num>Chương IV</num>
+                <heading>NHÀ GIÁO</heading>
+            </chapter>
+            <chapter eId="efbf39c0c">
+                <num>Chương V</num>
+                <heading>NGƯỜI HỌC</heading>
+            </chapter>
+            <chapter eId="e67143df9">
+                <num>Chương VI</num>
+                <heading>TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI TRONG GIÁO DỤC</heading>
+            </chapter>
+            <chapter eId="ea4429616">
+                <num>Chương VII</num>
+                <heading>ĐẦU TƯ VÀ TÀI CHÍNH TRONG GIÁO DỤC</heading>
+            </chapter>
+            <chapter eId="e88c31550">
+                <num>Chương VIII</num>
+                <heading>QUẢN LÝ NHÀ NƯỚC VỀ GIÁO DỤC</heading>
+            </chapter>
+            <chapter eId="e9d5fc7b8">
+                <num>Chương IX</num>
+                <heading>ĐIỀU KHOẢN THI HÀNH</heading>
+            </chapter>
+        </body>
+        <conclusions>
+            <block name="signature">
+                <role>Chủ tịch Quốc hội</role>
+                <person>Nguyễn Thị Kim Ngân</person>
+                <organization>Quốc hội</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>136042_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_43.signed.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_Luật GD 43-2019-QH14..pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Bộ Luật số 43/2019/QH14 Luật Giáo dục</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Document 136042</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

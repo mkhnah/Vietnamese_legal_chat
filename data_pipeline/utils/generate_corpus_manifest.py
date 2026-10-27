@@ -63,6 +63,14 @@ def analyze_statutory_text(file_path: Path):
 
 
 def generate_manifest():
+    # Delegate to the archived-source catalog; arbitrary line counts cannot
+    # establish main-article counts or legal source verification.
+    import sys
+    sys.path.insert(0,str(WORKSPACE_ROOT))
+    from data_pipeline.utils.remediate_corpus import update_catalog
+    update_catalog()
+    print('Manifest rebuilt from archived official-source extraction; no independent legal certification asserted.')
+    return True
     print("=" * 90)
     print("📋 KHỞI TẠO BẢNG KIỂM KÊ CORPUS PHÁP LUẬT (MANIFEST.CSV & SHA-256 PROVENANCE)")
     print("=" * 90)

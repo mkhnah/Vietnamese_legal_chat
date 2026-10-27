@@ -1,0 +1,98 @@
+==========================================================================================
+🚀 BẮT ĐẦU QUY TRÌNH TIỀN XỬ LÝ & CHUẨN HÓA UNICODE NFC (TASK 3.1)
+==========================================================================================
+[01] PASS ✅ | 45/2019/QH14       | Điều: 220 | Khoản:  645 | Điểm:  287 | Giảm    0 dòng thừa
+[02] PASS ✅ | 145/2020/NĐ-CP     | Điều: 133 | Khoản:  448 | Điểm:  400 | Giảm   63 dòng thừa
+[03] PASS ✅ | 12/2022/NĐ-CP      | Điều:  64 | Khoản:  334 | Điểm:  565 | Giảm   16 dòng thừa
+[04] PASS ✅ | 74/2024/NĐ-CP      | Điều:   5 | Khoản:   16 | Điểm:   10 | Giảm    2 dòng thừa
+[05] PASS ✅ | 38/2022/NĐ-CP      | Điều:   5 | Khoản:   16 | Điểm:   10 | Giảm    2 dòng thừa
+[06] PASS ✅ | 43/2019/QH14       | Điều: 115 | Khoản:  328 | Điểm:  149 | Giảm    7 dòng thừa
+[07] PASS ✅ | 34/2018/QH14       | Điều:   3 | Khoản:  187 | Điểm:  157 | Giảm    4 dòng thừa
+[08] PASS ✅ | 08/2021/TT-BGDĐT   | Điều:  25 | Khoản:   88 | Điểm:  120 | Giảm   46 dòng thừa
+[09] PASS ✅ | 10/2016/TT-BGDĐT   | Điều:  26 | Khoản:   85 | Điểm:   54 | Giảm  285 dòng thừa
+[10] PASS ✅ | 81/2021/NĐ-CP      | Điều:  33 | Khoản:  126 | Điểm:   85 | Giảm  328 dòng thừa
+[11] PASS ✅ | 97/2023/NĐ-CP      | Điều:   3 | Khoản:   74 | Điểm:   11 | Giảm    4 dòng thừa
+[12] PASS ✅ | 91/2015/QH13       | Điều: 689 | Khoản: 1418 | Điểm:  312 | Giảm   20 dòng thừa
+[13] PASS ✅ | 27/2023/QH15       | Điều: 198 | Khoản:  780 | Điểm:  609 | Giảm    1 dòng thừa
+[14] PASS ✅ | 25/2018/TT-BCT     | Điều:   2 | Khoản:   10 | Điểm:    0 | Giảm    3 dòng thừa
+[15] PASS ✅ | 2699/QĐ-BCT        | Điều:   4 | Khoản:    0 | Điểm:   39 | Giảm    3 dòng thừa
+📄 Báo cáo chi tiết đã lưu tại: docs/preprocessing_quality_report.md
+==========================================================================================
+🎉 HOÀN THÀNH TOÀN BỘ 15/15 VĂN BẢN ĐẠT CHUẨN TIỀN XỬ LÝ (TASK 3.1 - 100% PASS)
+==========================================================================================
+=====================================================================================
+🚀 BẮT ĐẦU CHẠY TASK 3.2: BỘ LỌC LOẠI BỎ NHIỄU VĂN BẢN PHÁP LUẬT CÓ KIỂM SOÁT
+🎯 TIÊU CHÍ KÉP: ĐỘ CHÍNH XÁC LỌC NHIỄU (100%) & ĐỘ BẢO TOÀN NỘI DUNG QUY PHẠM (100%)
+=====================================================================================
+[01/15] ✅ 45/2019/QH14     | Lọc sạch:  8 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[02/15] ✅ 145/2020/NĐ-CP   | Lọc sạch: 15 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[03/15] ✅ 12/2022/NĐ-CP    | Lọc sạch: 14 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[04/15] ✅ 74/2024/NĐ-CP    | Lọc sạch: 10 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[05/15] ✅ 38/2022/NĐ-CP    | Lọc sạch: 10 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[06/15] ✅ 43/2019/QH14     | Lọc sạch:  8 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[07/15] ✅ 34/2018/QH14     | Lọc sạch:  8 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[08/15] ✅ 08/2021/TT-BGDĐT | Lọc sạch: 25 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[09/15] ✅ 10/2016/TT-BGDĐT | Lọc sạch: 32 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[10/15] ✅ 81/2021/NĐ-CP    | Lọc sạch: 19 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[11/15] ✅ 97/2023/NĐ-CP    | Lọc sạch: 14 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[12/15] ✅ 91/2015/QH13     | Lọc sạch:  6 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[13/15] ✅ 27/2023/QH15     | Lọc sạch:  7 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[14/15] ✅ 25/2018/TT-BCT   | Lọc sạch: 14 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+[15/15] ✅ 2699/QĐ-BCT      | Lọc sạch: 19 dòng | Nhiễu dư:  0 dòng (Độ CX: 100.0%) | Bảo toàn QP: 100.0% | Trạng thái: PASS
+=====================================================================================
+📄 Báo cáo kiểm toán đã được ghi nhận tại: /Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/noise_cleaning_audit_report.md
+=== BẮT ĐẦU TASK 3.3: BÓC TÁCH CẤU TRÚC PHÂN CẤP (15 VĂN BẢN) ===
+[PASS] 08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH           | Chương: 5  | Điều: 3   (Tổng: 25 ) | Khoản: 88   | Điểm: 120 
+[PASS] 10_2016_TT_BGDDT_Quy_Che_HSSV                 | Chương: 6  | Điều: 3   (Tổng: 26 ) | Khoản: 85   | Điểm: 54  
+[PASS] 34_2018_QH14_Luat_Giao_Duc_Dai_Hoc            | Chương: 0  | Điều: 3   (Tổng: 3  ) | Khoản: 39   | Điểm: 157 
+[PASS] 43_2019_QH14_Luat_Giao_Duc                    | Chương: 9  | Điều: 115 (Tổng: 115) | Khoản: 329  | Điểm: 149 
+[PASS] 81_2021_ND_CP_Hoc_Phi                         | Chương: 6  | Điều: 33  (Tổng: 33 ) | Khoản: 126  | Điểm: 85  
+[PASS] 97_2023_ND_CP_Sua_Doi_Hoc_Phi                 | Chương: 0  | Điều: 3   (Tổng: 3  ) | Khoản: 10   | Điểm: 11  
+[PASS] 25_2018_TT_BCT_Gia_Dien_Thue_Tro              | Chương: 0  | Điều: 2   (Tổng: 2  ) | Khoản: 8    | Điểm: 0   
+[PASS] 2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh            | Chương: 0  | Điều: 4   (Tổng: 4  ) | Khoản: 0    | Điểm: 0   
+[PASS] 27_2023_QH15_Luat_Nha_O                       | Chương: 13 | Điều: 198 (Tổng: 198) | Khoản: 780  | Điểm: 609 
+[PASS] 91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha          | Chương: 27 | Điều: 689 (Tổng: 689) | Khoản: 1418 | Điểm: 312 
+[PASS] 12_2022_ND_CP_Xu_Phat_Lao_Dong                | Chương: 6  | Điều: 64  (Tổng: 64 ) | Khoản: 334  | Điểm: 565 
+[PASS] 145_2020_ND_CP_Huong_Dan_BLLD                 | Chương: 12 | Điều: 115 (Tổng: 133) | Khoản: 401  | Điểm: 418 
+[PASS] 38_2022_ND_CP_Luong_Toi_Thieu_Het_HL          | Chương: 0  | Điều: 5   (Tổng: 5  ) | Khoản: 12   | Điểm: 10  
+[PASS] 45_2019_QH14_Bo_Luat_Lao_Dong                 | Chương: 17 | Điều: 220 (Tổng: 220) | Khoản: 640  | Điểm: 287 
+[PASS] 74_2024_ND_CP_Luong_Toi_Thieu                 | Chương: 0  | Điều: 5   (Tổng: 5  ) | Khoản: 12   | Điểm: 10  
+
+================================================================================
+TỔNG KẾT BÓC TÁCH CẤU TRÚC: 15/15 văn bản HOÀN TẤT (100% PASS)
+- Tổng số Chương: 101
+- Tổng số Mục / Tiểu mục: 137 / 27
+- Tổng số Điều luật chính thức (Thân văn bản): 1462
+- Tổng số Điều luật Phụ lục / Quy chế: 63
+- TỔNG CỘNG ĐIỀU LUẬT (ALL ARTICLES): 1525
+- Tổng số Khoản: 4282
+- Tổng số Điểm: 2787
+- Tổng số sự kiện kiểm toán đặc thù: 264
+- File báo cáo lưu tại: /Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/statutory_parsing_audit_report.md
+================================================================================
+================================================================================
+BẮT ĐẦU XUẤT CẤU TRÚC PHÁP LUẬT SANG JSONL (TASK 3.4)
+================================================================================
+[EDUCATION] 08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH        ->  25 Điều (Thân:   3, Phụ lục: 22) |   8940 từ
+[EDUCATION] 10_2016_TT_BGDDT_Quy_Che_HSSV              ->  26 Điều (Thân:   3, Phụ lục: 23) |   6679 từ
+[EDUCATION] 34_2018_QH14_Luat_Giao_Duc_Dai_Hoc         ->   3 Điều (Thân:   3, Phụ lục:  0) |  16885 từ
+[EDUCATION] 43_2019_QH14_Luat_Giao_Duc                 -> 115 Điều (Thân: 115, Phụ lục:  0) |  21888 từ
+[EDUCATION] 81_2021_ND_CP_Hoc_Phi                      ->  33 Điều (Thân:  33, Phụ lục:  0) |  18657 từ
+[EDUCATION] 97_2023_ND_CP_Sua_Doi_Hoc_Phi              ->   3 Điều (Thân:   3, Phụ lục:  0) |   2483 từ
+[HOUSING  ] 25_2018_TT_BCT_Gia_Dien_Thue_Tro           ->   2 Điều (Thân:   2, Phụ lục:  0) |   1213 từ
+[HOUSING  ] 2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh         ->   4 Điều (Thân:   4, Phụ lục:  0) |    133 từ
+[HOUSING  ] 27_2023_QH15_Luat_Nha_O                    -> 198 Điều (Thân: 198, Phụ lục:  0) |  74991 từ
+[HOUSING  ] 91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha       -> 689 Điều (Thân: 689, Phụ lục:  0) |  81183 từ
+[LABOR    ] 12_2022_ND_CP_Xu_Phat_Lao_Dong             ->  64 Điều (Thân:  64, Phụ lục:  0) |  39370 từ
+[LABOR    ] 145_2020_ND_CP_Huong_Dan_BLLD              -> 133 Điều (Thân: 115, Phụ lục: 18) |  46300 từ
+[LABOR    ] 38_2022_ND_CP_Luong_Toi_Thieu_Het_HL       ->   5 Điều (Thân:   5, Phụ lục:  0) |   1227 từ
+[LABOR    ] 45_2019_QH14_Bo_Luat_Lao_Dong              -> 220 Điều (Thân: 220, Phụ lục:  0) |  41103 từ
+[LABOR    ] 74_2024_ND_CP_Luong_Toi_Thieu              ->   5 Điều (Thân:   5, Phụ lục:  0) |   1321 từ
+--------------------------------------------------------------------------------
+TỔNG CỘNG ĐÃ TRÍCH XUẤT: 1525 Điều luật
+
+ĐANG KIỂM ĐỊNH TÍNH HỢP LỆ VÀ ĐỘ TOÀN VẸN CỦA FILE JSONL...
+==> XUẤT THÀNH CÔNG VÀ AN TOÀN: /Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl (8653.93 KB, 1525 records)
+
+=> ĐÃ XUẤT BÁO CÁO KIỂM ĐỊNH TẠI: /Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/jsonl_export_audit_report.md
+Supplement annex blocks: 20

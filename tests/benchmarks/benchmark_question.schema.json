@@ -97,6 +97,17 @@
               "null"
             ],
             "description": "Đoạn trích ngắn làm căn cứ cho ground truth."
+          },
+          "source_record_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "record_type": {
+            "enum": [
+              "article",
+              "annex",
+              "table_row"
+            ]
           }
         }
       }

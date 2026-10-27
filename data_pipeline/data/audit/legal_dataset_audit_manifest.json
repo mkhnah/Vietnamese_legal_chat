@@ -1,0 +1,1088 @@
+{
+  "audit_date": "2026-10-26",
+  "audit_timezone": "Asia/Ho_Chi_Minh",
+  "scope": "15 documents; original versions and derived dataset; current-law claims audited separately",
+  "overall_verdict": "FAIL",
+  "source_identity_verified_documents": 15,
+  "historical_download_provenance_verified_documents": 0,
+  "fully_content_verified_documents": 0,
+  "fully_legally_verified_article_records": 0,
+  "automated_number_aligned_article_records": 1497,
+  "normalized_equal_article_transcripts": 284,
+  "severity_counts": {
+    "CRITICAL": 4,
+    "HIGH": 17,
+    "MEDIUM": 14,
+    "LOW": 2
+  },
+  "documents": [
+    {
+      "document_number": "45/2019/QH14",
+      "title": "Bộ luật Lao động 2019",
+      "document_type": "Bộ luật",
+      "issuing_authority": "Quốc hội",
+      "metadata_issue_date": "2019-11-20",
+      "official_landing_page_metadata": {
+        "document_number": "45/2019/QH14",
+        "full_title": "Bộ Luật Lao động",
+        "issue_date": "20-11-2019",
+        "effective_date_on_landing_page": "01-01-2021",
+        "issuing_authority": "Quốc hội",
+        "document_type_on_landing_page": "Luật"
+      },
+      "metadata_effective_date": "2021-01-01",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Hết hiệu lực một phần theo bản chỉ mục CSDL; toàn chuỗi đến ngày audit UNVERIFIED.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=139369",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198540",
+      "official_page_file": "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_official.html",
+      "official_page_sha256": "2a4e4bb23bb7b9837352fd870fe555c87861b4e9b5ba7dd94aa6705e92cd51df",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_attachment_1.pdf",
+          "sha256": "a0c0fcc3b9e040bcdcab70191f0ab95952183be94a6f5bc6424e8d3e85697139",
+          "retrieved_at": "2026-10-26T20:36:38.861891+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "45/2019/QH14",
+        "raw_path": "data_pipeline/data/01_raw/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt",
+        "raw_sha256": "aed5a51c870c4b243b043fc48657ced066ed403ed8c0b1074f7a1cf92219bc35",
+        "clean_sha256": "42e9d904bdc23c3b9e5023216239c221bc4d0509aca84e608cec81da97563519",
+        "cleaned_sha256": "94603680a6940251bf20f71c2ad07737b00975172220a297f37543ee5ea5e1fb",
+        "raw_bytes": 255325,
+        "manifest_hash_matches": true,
+        "metadata_articles": 220,
+        "manifest_heading_count": 222,
+        "parsed_articles": 220,
+        "main_articles": 220,
+        "chunks": 224,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "45/2019/QH14",
+        "dataset_records": 220,
+        "official_heading_candidates": 218,
+        "number_aligned_records": 218,
+        "normalized_equal_records": 37,
+        "unmatched_numbers": [
+          43,
+          219
+        ]
+      },
+      "finding_ids": [
+        "LSA-021",
+        "LSA-023",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "145/2020/NĐ-CP",
+      "title": "Nghị định 145/2020/NĐ-CP quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động",
+      "document_type": "Nghị định",
+      "issuing_authority": "Chính phủ",
+      "metadata_issue_date": "2020-12-14",
+      "official_landing_page_metadata": {
+        "document_number": "145/2020/NĐ-CP",
+        "full_title": "Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động",
+        "issue_date": "14-12-2020",
+        "effective_date_on_landing_page": "01-02-2021",
+        "issuing_authority": "Chính phủ",
+        "document_type_on_landing_page": "Nghị định"
+      },
+      "metadata_effective_date": "2021-02-01",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Có sửa đổi/bãi bỏ một phần theo CSDL; toàn chuỗi đến ngày audit UNVERIFIED.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=145558",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=201967",
+      "official_page_file": "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_official.html",
+      "official_page_sha256": "453316cde56521867a6b8c446b061623fe2cc8d69f43d9c16e32878fa2b4a830",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/145.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_attachment_1.pdf",
+          "sha256": "a72a1ff295cc06fbddd335d57257688f5118826968cd8b62d58f50fc1554b230",
+          "retrieved_at": "2026-10-26T20:36:38.862028+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "145/2020/NĐ-CP",
+        "raw_path": "data_pipeline/data/01_raw/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt",
+        "raw_sha256": "f20a7e9d0887a615e3ea10c3bb3c2d6d002ad3c084075bb8625cd263220a8b3f",
+        "clean_sha256": "b7899fd79afbfdb700fdee2513c7ad2bad6b1240430cbb1a3e733e4c1227beed",
+        "cleaned_sha256": "abac8389f1e17256402c843149d64d7e7119dacc4949cdd2f5d9771330c68567",
+        "raw_bytes": 320779,
+        "manifest_hash_matches": true,
+        "metadata_articles": 115,
+        "manifest_heading_count": 133,
+        "parsed_articles": 133,
+        "main_articles": 115,
+        "chunks": 210,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "145/2020/NĐ-CP",
+        "dataset_records": 133,
+        "official_heading_candidates": 131,
+        "number_aligned_records": 133,
+        "normalized_equal_records": 13,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-012",
+        "LSA-022",
+        "LSA-023",
+        "LSA-033",
+        "LSA-034",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "12/2022/NĐ-CP",
+      "title": "Nghị định 12/2022/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+      "document_type": "Nghị định",
+      "issuing_authority": "Chính phủ",
+      "metadata_issue_date": "2022-01-17",
+      "official_landing_page_metadata": {
+        "document_number": "12/2022/NĐ-CP",
+        "full_title": "Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+        "issue_date": "17-01-2022",
+        "effective_date_on_landing_page": "17-01-2022",
+        "issuing_authority": "Chính phủ",
+        "document_type_on_landing_page": "Nghị định"
+      },
+      "metadata_effective_date": "2022-01-17",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Hết hiệu lực từ 10/09/2026; xét chuyển tiếp NĐ283.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152349",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205182",
+      "official_page_file": "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_official.html",
+      "official_page_sha256": "0fafdcdae3901eb0fe319e826e2cf794ae55cd2cb601484e13eacee6c5295851",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/12-2022-nd.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_attachment_1.pdf",
+          "sha256": "6773588aae73522a26ddb1d5e5f4551912008e0ac62fcc0117be3e95e79c7ae1",
+          "retrieved_at": "2026-10-26T20:36:38.862112+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "12/2022/NĐ-CP",
+        "raw_path": "data_pipeline/data/01_raw/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt",
+        "raw_sha256": "ccac300e81d0fb0ef30ea52768c6f6068f839bfd7be1ac282dd8c23f15d3d004",
+        "clean_sha256": "dccfe23b6f16b20771c2699bb0fb021520e07e8cbf1563df0e9133ecad01c47b",
+        "cleaned_sha256": "f909700cb4593797a9eb6c303da9c70574369d0e0be556a00cd153336643b4c2",
+        "raw_bytes": 239331,
+        "manifest_hash_matches": true,
+        "metadata_articles": 57,
+        "manifest_heading_count": 64,
+        "parsed_articles": 64,
+        "main_articles": 64,
+        "chunks": 130,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "12/2022/NĐ-CP",
+        "dataset_records": 64,
+        "official_heading_candidates": 63,
+        "number_aligned_records": 63,
+        "normalized_equal_records": 4,
+        "unmatched_numbers": [
+          14
+        ]
+      },
+      "finding_ids": [
+        "LSA-018",
+        "LSA-023",
+        "LSA-025",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "74/2024/NĐ-CP",
+      "title": "Nghị định 74/2024/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+      "document_type": "Nghị định",
+      "issuing_authority": "Chính phủ",
+      "metadata_issue_date": "2024-06-30",
+      "official_landing_page_metadata": {
+        "document_number": "74/2024/NĐ-CP",
+        "full_title": "Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+        "issue_date": "30-06-2024",
+        "effective_date_on_landing_page": "01-07-2024",
+        "issuing_authority": "Chính phủ",
+        "document_type_on_landing_page": "Nghị định"
+      },
+      "metadata_effective_date": "2024-07-01",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Hết hiệu lực từ 01/01/2026 theo NĐ293.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=168019",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=210536",
+      "official_page_file": "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_official.html",
+      "official_page_sha256": "21f3468c62d60b46e27df3e1e4ccd469623d38f251812c52aa19fce7138e2b39",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/74-cp.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_attachment_1.pdf",
+          "sha256": "416134481b357b75ad2fbd1365e631d525007801483deaf1e19fdf63f3b344fb",
+          "retrieved_at": "2026-10-26T20:36:38.862212+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "74/2024/NĐ-CP",
+        "raw_path": "data_pipeline/data/01_raw/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt",
+        "raw_sha256": "dc073695dff2a82768a5c61b87abff49106b97b5d3d9a6f366b19bc076cd0faa",
+        "clean_sha256": "3b07d676972bf46296275bdd4a0d87a4798d867a00f3d9a071899abbab428c1c",
+        "cleaned_sha256": "8334e7fe28174909be5471d12e2ebe7e6e96632edf9b0e44079796a94e5d580a",
+        "raw_bytes": 9333,
+        "manifest_hash_matches": true,
+        "metadata_articles": 6,
+        "manifest_heading_count": 5,
+        "parsed_articles": 5,
+        "main_articles": 5,
+        "chunks": 5,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "74/2024/NĐ-CP",
+        "dataset_records": 5,
+        "official_heading_candidates": 5,
+        "number_aligned_records": 5,
+        "normalized_equal_records": 0,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-008",
+        "LSA-013",
+        "LSA-023",
+        "LSA-026",
+        "LSA-033",
+        "LSA-035",
+        "LSA-036",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "38/2022/NĐ-CP",
+      "title": "Nghị định 38/2022/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+      "document_type": "Nghị định",
+      "issuing_authority": "Chính phủ",
+      "metadata_issue_date": "2022-06-12",
+      "official_landing_page_metadata": {
+        "document_number": "38/2022/NĐ-CP",
+        "full_title": "Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+        "issue_date": "12-06-2022",
+        "effective_date_on_landing_page": "01-07-2022",
+        "issuing_authority": "Chính phủ",
+        "document_type_on_landing_page": "Nghị định"
+      },
+      "metadata_effective_date": "2022-07-01",
+      "metadata_status": "Hết hiệu lực",
+      "current_status_review": "Hết hiệu lực từ 01/07/2024 theo Điều 5 NĐ74.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=154942",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205950",
+      "official_page_file": "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_official.html",
+      "official_page_sha256": "d3a8507d331de08b86e9565fecf67974b2c86a26ee94de09a3803fc02335a3d2",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/06/38nd.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_attachment_1.pdf",
+          "sha256": "092677375bf6b34e861c9ee5fd55e8fb8de1a11a9aa8ecc01967b5c1f3684341",
+          "retrieved_at": "2026-10-26T20:36:38.862289+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "38/2022/NĐ-CP",
+        "raw_path": "data_pipeline/data/01_raw/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+        "raw_sha256": "2cbb0704cf9616f843dd62cf67a119e9933b7fad17a86ae42c3805293d4d533b",
+        "clean_sha256": "793f118a28ab006193d52fb71d5ed01b626a1b098272eb488cd8cb535db6701b",
+        "cleaned_sha256": "de6e62a0e510d0c4090776ab1bf8ab0e1fc1deecc0112452c6db4e888d501ae7",
+        "raw_bytes": 16408,
+        "manifest_hash_matches": true,
+        "metadata_articles": 6,
+        "manifest_heading_count": 5,
+        "parsed_articles": 5,
+        "main_articles": 5,
+        "chunks": 5,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "38/2022/NĐ-CP",
+        "dataset_records": 5,
+        "official_heading_candidates": 5,
+        "number_aligned_records": 5,
+        "normalized_equal_records": 1,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-011",
+        "LSA-023",
+        "LSA-027",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "43/2019/QH14",
+      "title": "Luật Giáo dục 2019",
+      "document_type": "Luật",
+      "issuing_authority": "Quốc hội",
+      "metadata_issue_date": "2019-06-14",
+      "official_landing_page_metadata": {
+        "document_number": "43/2019/QH14",
+        "full_title": "Luật Giáo dục",
+        "issue_date": "14-06-2019",
+        "effective_date_on_landing_page": "01-07-2020",
+        "issuing_authority": "Quốc hội",
+        "document_type_on_landing_page": "Luật"
+      },
+      "metadata_effective_date": "2020-07-01",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Đã được Luật123/2025 sửa đổi; toàn lịch sử hiện hành UNVERIFIED.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=136458",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=197310",
+      "official_page_file": "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_official.html",
+      "official_page_sha256": "9c37c7108924663f336963adba731706716498379ccfed5f551766efb3f3eaa0",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/07/43.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_attachment_1.pdf",
+          "sha256": "4e8c21c3901219bfbb36772ff6a448a08bbcd2537db00a2f3280d7b84f62e756",
+          "retrieved_at": "2026-10-26T20:36:38.862381+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "43/2019/QH14",
+        "raw_path": "data_pipeline/data/01_raw/education/43_2019_QH14_Luat_Giao_Duc.txt",
+        "raw_sha256": "ed21997ec90f04c4274aa2af9b02a669a39b5b3c36f6c0dd4df74eb342472be1",
+        "clean_sha256": "ed3fa5a2a9275aa80c177975ef861dac93ffec1cab0be8e6cb906ee30436ecbb",
+        "cleaned_sha256": "8a160ad44a08097f426d717093c012121a463069dd11b45d35079ccdfa7195c1",
+        "raw_bytes": 136753,
+        "manifest_hash_matches": true,
+        "metadata_articles": 115,
+        "manifest_heading_count": 115,
+        "parsed_articles": 115,
+        "main_articles": 115,
+        "chunks": 116,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "43/2019/QH14",
+        "dataset_records": 115,
+        "official_heading_candidates": 115,
+        "number_aligned_records": 115,
+        "normalized_equal_records": 24,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-020",
+        "LSA-023",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "34/2018/QH14",
+      "title": "Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học",
+      "document_type": "Luật",
+      "issuing_authority": "Quốc hội",
+      "metadata_issue_date": "2018-11-19",
+      "official_landing_page_metadata": {
+        "document_number": "34/2018/QH14",
+        "full_title": "Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học",
+        "issue_date": "19-11-2018",
+        "effective_date_on_landing_page": "01-07-2019",
+        "issuing_authority": "Quốc hội",
+        "document_type_on_landing_page": "Luật"
+      },
+      "metadata_effective_date": "2019-07-01",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Khung Luật08/2012 đã sửa đổi bị thay thế từ 01/01/2026; xét Điều46 Luật125.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132890",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206102",
+      "official_page_file": "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_official.html",
+      "official_page_sha256": "c45c0630366d18263a73666c1fe0b7e8fccae17c95ed11023cb9dd070f6a83d0",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/34-2018-qh14..pdf",
+          "file": "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_attachment_1.pdf",
+          "sha256": "7d7920d72ec7e64c61a67090fa80e3861b818b7b71c17237f20d7768516cb421",
+          "retrieved_at": "2026-10-26T20:36:39.763508+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "34/2018/QH14",
+        "raw_path": "data_pipeline/data/01_raw/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt",
+        "raw_sha256": "a04df5eeafba193c700e0e87eb0b9c2bead57a6804a5deb239a3be1ec81df619",
+        "clean_sha256": "4a67b827f9ad045bb1c97ea225cf05922f7030852a836fcc0cfc6e3a7e0f9729",
+        "cleaned_sha256": "68b6181d220f2001439b996c07a2ee4007eeeea3aadac8573b64dae873006a5c",
+        "raw_bytes": 105490,
+        "manifest_hash_matches": true,
+        "metadata_articles": 3,
+        "manifest_heading_count": 3,
+        "parsed_articles": 3,
+        "main_articles": 3,
+        "chunks": 77,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "34/2018/QH14",
+        "dataset_records": 3,
+        "official_heading_candidates": 3,
+        "number_aligned_records": 3,
+        "normalized_equal_records": 0,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-019",
+        "LSA-023",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "08/2021/TT-BGDĐT",
+      "title": "Thông tư 08/2021/TT-BGDĐT ban hành Quy chế đào tạo trình độ đại học",
+      "document_type": "Thông tư",
+      "issuing_authority": "Bộ Giáo dục và Đào tạo",
+      "metadata_issue_date": "2021-03-18",
+      "official_landing_page_metadata": {
+        "document_number": "08/2021/TT-BGDĐT",
+        "full_title": "Ban hành Quy chế đào tạo trình độ đại học",
+        "issue_date": "18-03-2021",
+        "effective_date_on_landing_page": "03-05-2021",
+        "issuing_authority": "Bộ Giáo dục và Đào tạo",
+        "document_type_on_landing_page": "Thông tư"
+      },
+      "metadata_effective_date": "2021-05-03",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "UNVERIFIED về hiệu lực đầy đủ tại 26/10/2026; đã tải thư đính chính 2024.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147138",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=203159",
+      "official_page_file": "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_official.html",
+      "official_page_sha256": "b5204004cb24e1c0f57a1e92b1b4f32224bceda3fb7b01be64bff794321c1766",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/04/08-bgd.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_1.pdf",
+          "sha256": "86666e5aad39da111a6de960f4f71ecbd1a42383397db60fca268363c90133ad",
+          "retrieved_at": "2026-10-26T20:36:39.869538+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/6/dinh-chinh-tt-08-2021-bgddt.pdf",
+          "file": "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_2.pdf",
+          "sha256": "a94a98f93812b4aedb72ff069b9f2861b1208d6bc51c868da2ed3bf765a46f97",
+          "retrieved_at": "2026-10-26T20:36:41.028878+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "08/2021/TT-BGDĐT",
+        "raw_path": "data_pipeline/data/01_raw/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt",
+        "raw_sha256": "e19d472bfe4e203bb61a36248833279cbf0992883dbe2ed15b1b6a5ef0f9ad56",
+        "clean_sha256": "6dee537eeacc535efeab0778702e60d79a669d5f62486e81fb9d7b2612542989",
+        "cleaned_sha256": "638b70026809b1c11480b2ed1ccce8dafb382cfe1746337a33b982382bbc6698",
+        "raw_bytes": 1953,
+        "manifest_hash_matches": true,
+        "metadata_articles": 24,
+        "manifest_heading_count": 4,
+        "parsed_articles": 4,
+        "main_articles": 4,
+        "chunks": 4,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "08/2021/TT-BGDĐT",
+        "dataset_records": 4,
+        "official_heading_candidates": 25,
+        "number_aligned_records": 3,
+        "normalized_equal_records": 0,
+        "unmatched_numbers": [
+          23
+        ]
+      },
+      "finding_ids": [
+        "LSA-001",
+        "LSA-002",
+        "LSA-023",
+        "LSA-028",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "10/2016/TT-BGDĐT",
+      "title": "Thông tư 10/2016/TT-BGDĐT ban hành Quy chế công tác học sinh, sinh viên đối với ngành đào tạo giáo viên trình độ đại học, cao đẳng, trung cấp và các ngành đào tạo trình độ đại học hệ chính quy",
+      "document_type": "Thông tư",
+      "issuing_authority": "Bộ Giáo dục và Đào tạo",
+      "metadata_issue_date": "2016-04-05",
+      "official_landing_page_metadata": {
+        "document_number": "10/2016/TT-BGDĐT",
+        "full_title": "Ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy",
+        "issue_date": "05-04-2016",
+        "effective_date_on_landing_page": "23-05-2016",
+        "issuing_authority": "Bộ Giáo dục và Đào tạo",
+        "document_type_on_landing_page": "Thông tư"
+      },
+      "metadata_effective_date": "2016-05-23",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "UNVERIFIED về hiệu lực đầy đủ tại 26/10/2026.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101850",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=184784",
+      "official_page_file": "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_official.html",
+      "official_page_sha256": "6eadd5b2fd78e3c5fcffd9b266a6337ba16d618826772fd5583d851058b99a7b",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/05/10.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_attachment_1.pdf",
+          "sha256": "5df632a445e305cdb0a7c5ecd39fb45459733b928c46939d2b55de18bd57052f",
+          "retrieved_at": "2026-10-26T20:36:41.545330+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "10/2016/TT-BGDĐT",
+        "raw_path": "data_pipeline/data/01_raw/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+        "raw_sha256": "1626388698642c2602b4d5dfa5a9b752b07fc56742722dae32554d8dbc1c9b5a",
+        "clean_sha256": "e643086060f81c4e319e1840ca8787cb3e0204b151a7e58585f6b0b532ff4e45",
+        "cleaned_sha256": "9c63f56088661e9d04aa374cef30c9075a9c024546814f83a4451ed62b4106d1",
+        "raw_bytes": 43380,
+        "manifest_hash_matches": true,
+        "metadata_articles": 18,
+        "manifest_heading_count": 26,
+        "parsed_articles": 26,
+        "main_articles": 3,
+        "chunks": 30,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "10/2016/TT-BGDĐT",
+        "dataset_records": 26,
+        "official_heading_candidates": 26,
+        "number_aligned_records": 26,
+        "normalized_equal_records": 2,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-010",
+        "LSA-023",
+        "LSA-024",
+        "LSA-029",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "81/2021/NĐ-CP",
+      "title": "Nghị định 81/2021/NĐ-CP quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+      "document_type": "Nghị định",
+      "issuing_authority": "Chính phủ",
+      "metadata_issue_date": "2021-08-27",
+      "official_landing_page_metadata": {
+        "document_number": "81/2021/NĐ-CP",
+        "full_title": "Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+        "issue_date": "27-08-2021",
+        "effective_date_on_landing_page": "15-10-2021",
+        "issuing_authority": "Chính phủ",
+        "document_type_on_landing_page": "Nghị định"
+      },
+      "metadata_effective_date": "2021-10-15",
+      "metadata_status": "Được sửa đổi, bổ sung",
+      "current_status_review": "Bị thay thế từ 03/09/2025 theo Điều29 NĐ238.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=150242",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=203950",
+      "official_page_file": "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_official.html",
+      "official_page_sha256": "b7cdb3d6732c84a89a6a0aa6558c6be74def6c747359fccb2aba8bf58dad36e5",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/08/81.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_attachment_1.pdf",
+          "sha256": "29aa3fe123b84bb074abc6d8c3512d9534fef620b22fbbe6680a2eca3d5d6f31",
+          "retrieved_at": "2026-10-26T20:36:41.938612+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "81/2021/NĐ-CP",
+        "raw_path": "data_pipeline/data/01_raw/education/81_2021_ND_CP_Hoc_Phi.txt",
+        "raw_sha256": "7ea786b1acaae1539a6899fd4193670a92b51954aff082866e6285f11de8342a",
+        "clean_sha256": "ea796f430920e9730f5b1667034aecbabd3291cde7de0c517e478aa3e32bc134",
+        "cleaned_sha256": "94e8936fc2b6169e741f5f7e3d7d768d28565565c057b7cb8dcfc36d3731985d",
+        "raw_bytes": 113610,
+        "manifest_hash_matches": true,
+        "metadata_articles": 33,
+        "manifest_heading_count": 32,
+        "parsed_articles": 33,
+        "main_articles": 33,
+        "chunks": 61,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 13
+      },
+      "automated_content_screen": {
+        "document_number": "81/2021/NĐ-CP",
+        "dataset_records": 33,
+        "official_heading_candidates": 33,
+        "number_aligned_records": 33,
+        "normalized_equal_records": 4,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-005",
+        "LSA-007",
+        "LSA-009",
+        "LSA-014",
+        "LSA-023",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "97/2023/NĐ-CP",
+      "title": "Nghị định 97/2023/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí...",
+      "document_type": "Nghị định",
+      "issuing_authority": "Chính phủ",
+      "metadata_issue_date": "2023-12-31",
+      "official_landing_page_metadata": {
+        "document_number": "97/2023/NĐ-CP",
+        "full_title": "Sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+        "issue_date": "31-12-2023",
+        "effective_date_on_landing_page": "31-12-2023",
+        "issuing_authority": "Chính phủ",
+        "document_type_on_landing_page": "Nghị định"
+      },
+      "metadata_effective_date": "2023-12-31",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Bị thay thế từ 03/09/2025 theo Điều29 NĐ238.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164627",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209344",
+      "official_page_file": "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_official.html",
+      "official_page_sha256": "6480838f90d641fb7ce3f21ee4178459c7c12ab9498e003acadb022a171df481",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/97-cp.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_attachment_1.pdf",
+          "sha256": "38baf8cdf2bc665712ee16710c94ef575c6bfda3d531027be18befe815537eae",
+          "retrieved_at": "2026-10-26T20:36:42.860254+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "97/2023/NĐ-CP",
+        "raw_path": "data_pipeline/data/01_raw/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt",
+        "raw_sha256": "b8e6e97f0fa69a01aa453dc67aa253d2faf59c0577d566fc068ada3ab9388eb1",
+        "clean_sha256": "50f9c50518d4afdfa80ec7011060e26eb363a6e89955aeda6c8a651fd2997f71",
+        "cleaned_sha256": "f617ceb72f6d696cca07f4d122ace457ba10edbbcb66ea9d3ca5d317f5bcaf30",
+        "raw_bytes": 15555,
+        "manifest_hash_matches": true,
+        "metadata_articles": 3,
+        "manifest_heading_count": 3,
+        "parsed_articles": 3,
+        "main_articles": 3,
+        "chunks": 11,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "97/2023/NĐ-CP",
+        "dataset_records": 3,
+        "official_heading_candidates": 3,
+        "number_aligned_records": 3,
+        "normalized_equal_records": 1,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-015",
+        "LSA-023",
+        "LSA-031",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "91/2015/QH13",
+      "title": "Bộ luật Dân sự 2015 (Chương Hợp đồng thuê tài sản & Đặt cọc)",
+      "document_type": "Bộ luật",
+      "issuing_authority": "Quốc hội",
+      "metadata_issue_date": "2015-11-24",
+      "official_landing_page_metadata": {
+        "document_number": "91/2015/QH13",
+        "full_title": "Bộ Luật Dân sự",
+        "issue_date": "24-11-2015",
+        "effective_date_on_landing_page": "01-01-2017",
+        "issuing_authority": "Quốc hội",
+        "document_type_on_landing_page": "Luật"
+      },
+      "metadata_effective_date": "2017-01-01",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "CSDL chỉ mục ghi Còn hiệu lực; xác nhận toàn lịch sử tại ngày audit UNVERIFIED.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "UNVERIFIED",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=96409",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=183188",
+      "official_page_file": "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_official.html",
+      "official_page_sha256": "754e2f049546b2204c3614ed8af736fea48f79de7c2b48ceef627cd3fd687282",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/91.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_1.pdf",
+          "sha256": "d2f9e486faa8aa205dff952c813251acb82475a614b388d2a52449a05dd37205",
+          "retrieved_at": "2026-10-26T20:36:43.991745+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/91_.pdf",
+          "file": "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_2.pdf",
+          "sha256": "dd2c45f8dee4e0d7b0416786b236e9588092863edcef64db07ef2b74954bba50",
+          "retrieved_at": "2026-10-26T20:36:44.178477+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "91/2015/QH13",
+        "raw_path": "data_pipeline/data/01_raw/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt",
+        "raw_sha256": "bd8bb46b9a1ad3038e391636d96b0b0c67478c0f4c153fdd08a6259d53ad54ee",
+        "clean_sha256": "987ddb9b24d5858b0a84112b7d1f82a283ca38e750f999001f6ee43255d1dd79",
+        "cleaned_sha256": "a35703c1b016f8f7a3b45b81d3343d2016a4bafa44a54a32797fb339065eddf2",
+        "raw_bytes": 499434,
+        "manifest_hash_matches": true,
+        "metadata_articles": 689,
+        "manifest_heading_count": 689,
+        "parsed_articles": 689,
+        "main_articles": 689,
+        "chunks": 689,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "91/2015/QH13",
+        "dataset_records": 689,
+        "official_heading_candidates": 688,
+        "number_aligned_records": 688,
+        "normalized_equal_records": 196,
+        "unmatched_numbers": [
+          56
+        ]
+      },
+      "finding_ids": [
+        "LSA-023",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "27/2023/QH15",
+      "title": "Luật Nhà ở 2023 (Chương Hợp đồng thuê nhà ở)",
+      "document_type": "Luật",
+      "issuing_authority": "Quốc hội",
+      "metadata_issue_date": "2023-11-27",
+      "official_landing_page_metadata": {
+        "document_number": "27/2023/QH15",
+        "full_title": "Luật Nhà ở",
+        "issue_date": "27-11-2023",
+        "effective_date_on_landing_page": "01-01-2025",
+        "issuing_authority": "Quốc hội",
+        "document_type_on_landing_page": "Luật"
+      },
+      "metadata_effective_date": "2024-08-01",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Ngày hiệu lực đã sửa thành 01/08/2024; toàn lịch sử đến ngày audit UNVERIFIED.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164104",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209627",
+      "official_page_file": "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_official.html",
+      "official_page_sha256": "415237d82490210860496647f589a640812731ab6cee2aa96f741a7d3d4b28e1",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27.pdf",
+          "file": "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_1.pdf",
+          "sha256": "c647b16e5570e74ade61f6fc23128f8d878a81d979753f95160579cb5a3fb907",
+          "retrieved_at": "2026-10-26T20:36:44.257886+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat27_tiep.pdf",
+          "file": "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_2.pdf",
+          "sha256": "04e0f3730aa2e1f3fc9c5e7e0c40485a88e5fac18b3a00b9b89e923591f520eb",
+          "retrieved_at": "2026-10-26T20:36:44.661901+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "27/2023/QH15",
+        "raw_path": "data_pipeline/data/01_raw/housing/27_2023_QH15_Luat_Nha_O.txt",
+        "raw_sha256": "bd5d985b89bd18a4dd11cd3bc0be43a2ccc51ce0c0f23f802b37aeedc6e10d4e",
+        "clean_sha256": "24c4aa287ee4662bbff4c55f1c6f84937d1b0d4ef272c678fcb92c6fd6968eaa",
+        "cleaned_sha256": "02268b19b3578d8415e5f2cf0b99c3b05ba9f5f39ec05a8652b813820eb5a942",
+        "raw_bytes": 439757,
+        "manifest_hash_matches": true,
+        "metadata_articles": 198,
+        "manifest_heading_count": 198,
+        "parsed_articles": 198,
+        "main_articles": 198,
+        "chunks": 257,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 196
+      },
+      "automated_content_screen": {
+        "document_number": "27/2023/QH15",
+        "dataset_records": 198,
+        "official_heading_candidates": 198,
+        "number_aligned_records": 198,
+        "normalized_equal_records": 2,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-004",
+        "LSA-006",
+        "LSA-023",
+        "LSA-032",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "25/2018/TT-BCT",
+      "title": "Thông tư 25/2018/TT-BCT sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT quy định về thực hiện giá bán điện (Quy định giá điện cho người thuê trọ)",
+      "document_type": "Thông tư",
+      "issuing_authority": "Bộ Công Thương",
+      "metadata_issue_date": "2018-09-12",
+      "official_landing_page_metadata": {
+        "document_number": "25/2018/TT-BCT",
+        "full_title": "Sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện",
+        "issue_date": "12-09-2018",
+        "effective_date_on_landing_page": "26-10-2018",
+        "issuing_authority": "Bộ Công thương",
+        "document_type_on_landing_page": "Thông tư"
+      },
+      "metadata_effective_date": "2018-10-26",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Hết hiệu lực theo TT60 từ 02/12/2025, trừ xét chuyển tiếp Điều20.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132223",
+      "official_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195145",
+      "official_page_file": "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_official.html",
+      "official_page_sha256": "9f7b4a990b5e15d8893a7790e6ed1661a59a0796f5ef20b84970dad06425c031",
+      "official_attachments": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/10/25-bct.signed.pdf",
+          "file": "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_attachment_1.pdf",
+          "sha256": "ce81f4261b8d43ef637e06e65b47b5a2ed7b805df9ef316cdad8347640111e68",
+          "retrieved_at": "2026-10-26T20:36:45.275080+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "25/2018/TT-BCT",
+        "raw_path": "data_pipeline/data/01_raw/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt",
+        "raw_sha256": "138a849de23fd588ea2081de676620dd365a51c40c8e213184bbcd9d7e861188",
+        "clean_sha256": "50552e4ee69cde0d21126dca23590e25c9cd6eef4659533e8d3b1ddc3bef9629",
+        "cleaned_sha256": "39a7e7eda3481494bb0fa28582abb229be36befcb4d458faa16c1e6d91b2da33",
+        "raw_bytes": 8793,
+        "manifest_hash_matches": true,
+        "metadata_articles": 5,
+        "manifest_heading_count": 2,
+        "parsed_articles": 2,
+        "main_articles": 2,
+        "chunks": 4,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "25/2018/TT-BCT",
+        "dataset_records": 2,
+        "official_heading_candidates": 2,
+        "number_aligned_records": 2,
+        "normalized_equal_records": 0,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-016",
+        "LSA-023",
+        "LSA-030",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    },
+    {
+      "document_number": "2699/QĐ-BCT",
+      "title": "Quyết định 2699/QĐ-BCT quy định về giá bán điện",
+      "document_type": "Quyết định",
+      "issuing_authority": "Bộ Công Thương",
+      "metadata_issue_date": "2024-10-11",
+      "official_landing_page_metadata": {
+        "document_number": "2699/QĐ-BCT",
+        "full_title": "Quyết định quy định về giá bán điện",
+        "issue_date": "11/10/2024",
+        "effective_date_on_landing_page": "11/10/2024",
+        "issuing_authority": "Bộ Công Thương",
+        "document_type_on_landing_page": "Quyết định"
+      },
+      "metadata_effective_date": "2024-10-11",
+      "metadata_status": "Còn hiệu lực",
+      "current_status_review": "Biểu giá đã có biểu thay sau đó từ 10/05/2025; toàn chuỗi giá tại 26/10/2026 UNVERIFIED.",
+      "checked_date": "2026-10-26",
+      "review_verdict": "FAIL",
+      "source_identity_status": "VERIFIED_OFFICIAL_ALTERNATIVE",
+      "historical_raw_provenance_status": "UNVERIFIED",
+      "content_verification_status": "PARTIAL_SCREENED_NOT_FULLY_VERIFIED",
+      "compared_version": "Original promulgated text, including attached regulations/annexes where available; amendments separate",
+      "declared_source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169729",
+      "official_page_url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/quyet-dinh-quy-dinh-ve-gia-ban-dien.html",
+      "official_page_file": "data_pipeline/data/audit/sources/QD_2699_QD_BCT_official.html",
+      "official_page_sha256": "2877402e77ee1a8b7d2340c7599a1ddf95ca3d96eabefe7abc62ce8e85cd8f06",
+      "official_attachments": [
+        {
+          "url": "https://moit.gov.vn/upload/2005517/20241014/2024-10-11_QD2699-QD-BCT_quy_dinh_ve_gia_dien_a5f1d.pdf",
+          "file": "data_pipeline/data/audit/sources/QD_2699_QD_BCT_attachment_1.pdf",
+          "sha256": "88b40145eb1ca5d9f200b94c0c1b5579c5a960a885d682f9a825906be74af0db",
+          "retrieved_at": "2026-10-26T20:36:45.567984+07:00",
+          "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s"
+        }
+      ],
+      "local_measurements": {
+        "document_number": "2699/QĐ-BCT",
+        "raw_path": "data_pipeline/data/01_raw/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+        "raw_sha256": "c22116e1936aee5d43f1a784bcb01fdb08fad0a762db87c83ac107e912ec8065",
+        "clean_sha256": "fe2de8a83cba21d9036caa558aab84833829267d8c46e21245a203ae66cd3590",
+        "cleaned_sha256": "0e9c8ea26c21644ecef5669a0aa93338d94e0017ab5a0ea63cdad6c3f206af0d",
+        "raw_bytes": 1251,
+        "manifest_hash_matches": true,
+        "metadata_articles": 4,
+        "manifest_heading_count": 2,
+        "parsed_articles": 2,
+        "main_articles": 2,
+        "chunks": 2,
+        "all_source_hashes_match_raw": true,
+        "false_part_article_contexts": 0
+      },
+      "automated_content_screen": {
+        "document_number": "2699/QĐ-BCT",
+        "dataset_records": 2,
+        "official_heading_candidates": 4,
+        "number_aligned_records": 2,
+        "normalized_equal_records": 0,
+        "unmatched_numbers": []
+      },
+      "finding_ids": [
+        "LSA-003",
+        "LSA-017",
+        "LSA-023",
+        "LSA-033",
+        "LSA-035",
+        "LSA-037"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+.................................F..................................F... [ 37%]
+...F........FF...F.FF.....FF........F................................... [ 75%]
+..............................F..F............                           [100%]
+=================================== FAILURES ===================================
+_ TestLegalEvidenceAudit.test_point_text_checked_even_when_chunk_point_metadata_empty _
+
+self = <tests.test_benchmark_schema.TestLegalEvidenceAudit object at 0x1087fd630>
+audited_questions = {'GD_001': {'answerable': True, 'domain': 'giao_duc', 'evaluation_metadata': {'difficulty': 'easy', 'expected_citation...hứng nhận chấp hành xong án treo trong trường hợp tương ứng.', 'Cơ sở xem xét tiếp nhận nếu đủ điều kiện.'], ...}, ...}
+audited_corpus = ({'education_08_2021_tt_bgd_t_annex_13_art1': {'annex_title': 'QUY CHẾ ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC', 'article_number': 1,...Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.', 'document_number': '145/2020/NĐ-CP', ...}, ...})
+
+    def test_point_text_checked_even_when_chunk_point_metadata_empty(self, audited_questions, audited_corpus):
+        from data_pipeline.utils.benchmark_legal_audit import check_question_sources
+        q = audited_questions["GD_016"]
+>       assert not audited_corpus[0][q["relevant_chunk_ids"][0]]["point_ids"]
+E       AssertionError: assert not ['a', 'b', 'c', 'd', 'a', 'b']
+
+tests/test_benchmark_schema.py:390: AssertionError
+___________________________ test_ground_truth_schema ___________________________
+
+ground_truth_data = [{'domain': 'labor', 'expected_articles': [{'annex_title': None, 'article_label': 'Điều 1', 'article_number': 1, 'is_a...: 6, 'is_annex': False, ...}, ...], 'file_name': '43_2019_QH14_Luat_Giao_Duc.txt', 'law_id': '43/2019/QH14', ...}, ...]
+
+    def test_ground_truth_schema(ground_truth_data):
+        """Kiểm tra schema từng văn bản trong Ground-Truth."""
+        required_keys = ["law_id", "law_name", "domain", "file_name", "source_reference", "scope", "expected_articles"]
+        total_articles = 0
+    
+        for doc in ground_truth_data:
+            for k in required_keys:
+                assert k in doc, f"Văn bản {doc.get('law_id')} thiếu trường '{k}'"
+            assert len(doc["expected_articles"]) > 0, f"Văn bản {doc['law_id']} có danh sách Điều rỗng"
+            total_articles += len(doc["expected_articles"])
+    
+>       assert total_articles == 1502, f"Kỳ vọng tổng 1.502 Điều, thực tế: {total_articles}"
+E       AssertionError: Kỳ vọng tổng 1.502 Điều, thực tế: 1525
+E       assert 1525 == 1502
+
+tests/test_coverage_validation.py:60: AssertionError
+_________________ test_legal_chunks_file_exists_and_not_empty __________________
+
+legal_chunks_data = [{'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}, {'annex_title': None, 'artic...ÌNH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}, ...]
+
+    def test_legal_chunks_file_exists_and_not_empty(legal_chunks_data):
+        """File tồn tại và chứa đủ số lượng chunks kỳ vọng."""
+        assert len(legal_chunks_data) >= 1502, f"Số lượng chunks ({len(legal_chunks_data)}) phải ít nhất bằng số Điều luật (1502)."
+>       assert len(legal_chunks_data) == 1825, f"Số lượng chunks thực tế phải đạt 1.825 chunks."
+E       AssertionError: Số lượng chunks thực tế phải đạt 1.825 chunks.
+E       assert 1814 == 1825
+E        +  where 1814 = len([{'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}, {'annex_title': None, 'artic...ÌNH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}, ...])
+
+tests/test_export_chunks.py:67: AssertionError
+________________ test_sequential_text_reconstruction_integrity _________________
+
+source_articles_data = [{'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}, {'annex_title': None, 'artic...ÌNH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}, ...]
+legal_chunks_data = [{'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}, {'annex_title': None, 'artic...ÌNH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}, ...]
+
+    def test_sequential_text_reconstruction_integrity(source_articles_data, legal_chunks_data):
+        """
+        Kiểm định tái dựng tuần tự:
+        Loại bỏ context header và các dòng dẫn nhập được sao chép có chủ đích,
+        đối chiếu tuần tự từng dòng của phần thân các chunks với nội dung nguồn full_content.
+        Bảo đảm 100% nội dung khớp chính xác tuyệt đối, không bị đảo câu, đảo đoạn.
+        """
+        import re
+    
+        def norm_lines(t: str):
+            return [re.sub(r"\s+", " ", l.strip()) for l in t.split("\n") if l.strip()]
+    
+        # Gom nhóm chunks theo từng Điều luật
+        groups = []
+        curr = []
+        for c in legal_chunks_data:
+            if not curr:
+                curr.append(c)
+            else:
+                if c["chunk_index"] == 1:
+                    groups.append(curr)
+                    curr = [c]
+                else:
+                    curr.append(c)
+        if curr:
+            groups.append(curr)
+    
+>       assert len(groups) == len(source_articles_data), "Số nhóm chunks phải khớp đúng 1.502 Điều luật nguồn."
+E       AssertionError: Số nhóm chunks phải khớp đúng 1.502 Điều luật nguồn.
+E       assert 1545 == 1525
+E        +  where 1545 = len([[{'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}], [{'annex_title': None, 'ar...NH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}], ...])
+E        +  and   1525 = len([{'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}, {'annex_title': None, 'artic...ÌNH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}, ...])
+
+tests/test_export_chunks.py:182: AssertionError
+________________________ test_file_exists_and_not_empty ________________________
+
+jsonl_records = [(1, {'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}), (2, {'annex_title': Non...NH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}), ...]
+
+    def test_file_exists_and_not_empty(jsonl_records):
+        """Kiểm tra tệp JSONL tồn tại và có đúng 1.502 bản ghi."""
+>       assert len(jsonl_records) == 1502, f"Kỳ vọng 1.502 bản ghi, thực tế: {len(jsonl_records)}"
+E       AssertionError: Kỳ vọng 1.502 bản ghi, thực tế: 1525
+E       assert 1525 == 1502
+E        +  where 1525 = len([(1, {'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}), (2, {'annex_title': Non...NH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}), ...])
+
+tests/test_jsonl_export.py:59: AssertionError
+____________________________ test_unique_record_ids ____________________________
+
+jsonl_records = [(1, {'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}), (2, {'annex_title': Non...NH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}), ...]
+
+    def test_unique_record_ids(jsonl_records):
+        """Kiểm tra tính duy nhất tuyệt đối của record_id (Zero Collision)."""
+        seen_ids = set()
+        for line_no, rec in jsonl_records:
+            rid = rec["record_id"]
+            assert rid not in seen_ids, f"Dòng {line_no}: Trùng lặp record_id '{rid}'"
+            seen_ids.add(rid)
+>       assert len(seen_ids) == 1502
+E       AssertionError: assert 1525 == 1502
+E        +  where 1525 = len({'DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XIX::ART-579', 'DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XIX::ART-580', '...LDS_91_2015_QH13::PART-thứ ba::CHAP-XIX::ART-583', 'DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-1::ART-274', ...})
+
+tests/test_jsonl_export.py:123: AssertionError
+________________________ test_status_mapping_exactness _________________________
+
+jsonl_records = [(1, {'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}), (2, {'annex_title': Non...NH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}), ...]
+
+    def test_status_mapping_exactness(jsonl_records):
+        """Kiểm tra các trạng thái pháp lý đặc thù."""
+        # Nghị định 38/2022/NĐ-CP phải là 'Hết hiệu lực'
+        nd38_records = [rec for _, rec in jsonl_records if rec["law_id"] == "38/2022/NĐ-CP"]
+        assert len(nd38_records) == 5
+        for r in nd38_records:
+            assert r["status"] == "Hết hiệu lực"
+    
+        # Nghị định 81/2021/NĐ-CP phải là 'Được sửa đổi, bổ sung'
+        nd81_records = [rec for _, rec in jsonl_records if rec["law_id"] == "81/2021/NĐ-CP"]
+        assert len(nd81_records) == 32 or len(nd81_records) == 33
+        for r in nd81_records:
+>           assert r["status"] == "Được sửa đổi, bổ sung"
+E           AssertionError: assert 'Hết hiệu lực' == 'Được sửa đổi, bổ sung'
+E             
+E             - Được sửa đổi, bổ sung
+E             + Hết hiệu lực
+
+tests/test_jsonl_export.py:152: AssertionError
+_________________________ test_annex_articles_handling _________________________
+
+jsonl_records = [(1, {'annex_title': None, 'article_number': 1, 'article_title': None, 'chapter': None, ...}), (2, {'annex_title': Non...NH ĐỘ ĐẠI HỌC', 'article_number': 3, 'article_title': 'Phương thức tổ chức đào tạo', 'chapter': 'Chương I', ...}), ...]
+
+    def test_annex_articles_handling(jsonl_records):
+        """Kiểm tra các Điều trong Phụ lục / Quy chế được đánh dấu chính xác."""
+        annex_records = [rec for _, rec in jsonl_records if rec["is_annex"]]
+>       assert len(annex_records) == 41, f"Kỳ vọng 41 Điều Phụ lục, thực tế: {len(annex_records)}"
+E       AssertionError: Kỳ vọng 41 Điều Phụ lục, thực tế: 63
+E       assert 63 == 41
+E        +  where 63 = len([{'annex_title': 'QUY CHẾ ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC', 'article_number': 1, 'article_title': 'Phạm vi điều chỉnh và đối ... ĐỘ ĐẠI HỌC', 'article_number': 6, 'article_title': 'Kế hoạch giảng dạy và học tập', 'chapter': 'Chương II', ...}, ...])
+
+tests/test_jsonl_export.py:164: AssertionError
+____________________ test_enforcement_provisions_preserved _____________________
+
+metadata = [{'amended_by': None, 'current_law_eligible': False, 'description': 'Bản gốc lưu trữ của Bộ luật Lao động 2019. Chưa h...9. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.', 'document_number': '43/2019/QH14', ...}, ...]
+
+    def test_enforcement_provisions_preserved(metadata):
+        """
+        METRIC 2B: Critical Statutory Provisions.
+        Ensure all enforcement/effective date provisions are preserved.
+        """
+        for doc in metadata:
+            domain = doc["domain"]
+            filename = Path(doc["file_raw_path"]).name
+            cleaned_file = CLEANED_DIR / domain / filename
+    
+            with open(cleaned_file, "r", encoding="utf-8") as f:
+                cleaned_text = f.read()
+    
+            counts = count_statutory_elements(cleaned_text)
+>           assert counts["enforcement"] is True, f"Enforcement provision lost in {filename}"
+E           AssertionError: Enforcement provision lost in 2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt
+E           assert False is True
+
+tests/test_noise_cleaning.py:132: AssertionError
+______________________ test_annex_preserved_when_present _______________________
+
+metadata = [{'amended_by': None, 'current_law_eligible': False, 'description': 'Bản gốc lưu trữ của Bộ luật Lao động 2019. Chưa h...9. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.', 'document_number': '43/2019/QH14', ...}, ...]
+
+    def test_annex_preserved_when_present(metadata):
+        """
+        METRIC 2C: Annex Preservation.
+        Ensure statutory annexes are preserved (e.g. Decree 74/2024/ND-CP).
+        """
+        for doc in metadata:
+            domain = doc["domain"]
+            filename = Path(doc["file_raw_path"]).name
+            src_file = CLEAN_DIR / domain / filename
+            cleaned_file = CLEANED_DIR / domain / filename
+    
+            with open(src_file, "r", encoding="utf-8") as f:
+                src_text = f.read()
+            with open(cleaned_file, "r", encoding="utf-8") as f:
+                cleaned_text = f.read()
+    
+            src_counts = count_statutory_elements(src_text)
+            cleaned_counts = count_statutory_elements(cleaned_text)
+    
+            if src_counts["annex"]:
+                assert cleaned_counts["annex"] is True, f"Annex was lost in {filename}"
+>               assert "PHỤ LỤC" in cleaned_text or "Phụ lục" in cleaned_text
+E               AssertionError: assert ('PHỤ LỤC' in 'Điều 1.\nBan hành kèm theo Thông tư này Quy chế đào tạo trình độ đại học.\n\nĐiều 2.\nThông tư này có hiệu lực thi hà...u tối thiểu đối với liên kết đào\n\ntạo vừa làm vừa học theo quy định tại khoản 2 và khoản 3 Điều 5 của Quy chế này.\n' or 'Phụ lục' in 'Điều 1.\nBan hành kèm theo Thông tư này Quy chế đào tạo trình độ đại học.\n\nĐiều 2.\nThông tư này có hiệu lực thi hà...u tối thiểu đối với liên kết đào\n\ntạo vừa làm vừa học theo quy định tại khoản 2 và khoản 3 Điều 5 của Quy chế này.\n')
+
+tests/test_noise_cleaning.py:156: AssertionError
+_______________ test_invalid_line_does_not_discard_valid_records _______________
+
+tmp_path = PosixPath('/private/var/folders/qg/gntc3qq93y93n5wljd7nxxb80000gn/T/pytest-of-minhkhanhnguyen/pytest-9/test_invalid_line_does_not_dis0')
+record = {'annex_title': None, 'article_number': 7, 'article_title': 'Quyền và nghĩa vụ', 'clauses': [{'clause_number': 1, 'con..., 'points': []}, {'clause_number': 2, 'content': 'Bên nhận có quyền kiểm tra tài liệu giao nhận.', 'points': []}], ...}
+
+    def test_invalid_line_does_not_discard_valid_records(tmp_path, record):
+        path = write_source(tmp_path, [record])
+        with path.open("a", encoding="utf-8") as stream:
+            stream.write('{broken\n\n[]\n')
+>       records, stats = sft.load_sources(path, strict=True)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_sft_dataset.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+path = PosixPath('/private/var/folders/qg/gntc3qq93y93n5wljd7nxxb80000gn/T/pytest-of-minhkhanhnguyen/pytest-9/test_invalid_line_does_not_dis0/source.jsonl')
+strict = True, domain = None
+
+    def load_sources(path, strict=False, domain=None):
+        if Path(path).resolve()==DEFAULT_INPUT.resolve():
+            from data_pipeline.utils.validate_official_corpus import read_jsonl,validate_source_records
+            errors=validate_source_records(read_jsonl(path))
+            if errors:
+                raise SourceError('official_source_validation_failed: '+str(errors[:3]))
+        records, rejected, seen, ids = [], Counter(), set(), set()
+        lines_read = 0
+        with Path(path).open(encoding="utf-8") as stream:
+            for line in stream:
+                lines_read += 1
+                if not line.strip():
+                    rejected["blank_line"] += 1
+                    continue
+                try:
+                    raw = json.loads(line)
+                except (ValueError, RecursionError):
+                    rejected["invalid_json"] += 1
+                    continue
+                try:
+>                   if raw.get('law_id')=='145/2020/NĐ-CP' and raw.get('is_annex'):
+                       ^^^^^^^
+E                   AttributeError: 'list' object has no attribute 'get'
+
+llm_finetuning_serving/data_processing/create_sft_dataset.py:170: AttributeError
+_______ TestFullCorpusParsingIntegration.test_parse_all_15_cleaned_laws ________
+
+self = <tests.test_statutory_parser.TestFullCorpusParsingIntegration object at 0x108817250>
+
+    def test_parse_all_15_cleaned_laws(self):
+        results, total_stats = run_statutory_parsing_pipeline()
+    
+        # 1. 15/15 văn bản xử lý hoàn tất không crash
+        assert len(results) == 15
+        assert total_stats["total_documents"] == 15
+    
+        # 2. Toàn bộ đạt trạng thái PASS
+        for r in results:
+            assert r["status"] == "PASS", f"Failed parsing on {r['stem']}"
+    
+        # 3. Tổng số Chương đạt chuẩn manifest = 98
+>       assert total_stats["total_chapters"] == 98
+E       assert 85 == 98
+
+tests/test_statutory_parser.py:248: AssertionError
+----------------------------- Captured stdout call -----------------------------
+=== BẮT ĐẦU TASK 3.3: BÓC TÁCH CẤU TRÚC PHÂN CẤP (15 VĂN BẢN) ===
+[PASS] 08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH           | Chương: 5  | Điều: 3   (Tổng: 25 ) | Khoản: 88   | Điểm: 120 
+[PASS] 10_2016_TT_BGDDT_Quy_Che_HSSV                 | Chương: 6  | Điều: 3   (Tổng: 26 ) | Khoản: 85   | Điểm: 54  
+[PASS] 34_2018_QH14_Luat_Giao_Duc_Dai_Hoc            | Chương: 0  | Điều: 3   (Tổng: 3  ) | Khoản: 39   | Điểm: 157 
+[PASS] 43_2019_QH14_Luat_Giao_Duc                    | Chương: 9  | Điều: 115 (Tổng: 115) | Khoản: 329  | Điểm: 149 
+[PASS] 81_2021_ND_CP_Hoc_Phi                         | Chương: 6  | Điều: 33  (Tổng: 33 ) | Khoản: 122  | Điểm: 85  
+[PASS] 97_2023_ND_CP_Sua_Doi_Hoc_Phi                 | Chương: 0  | Điều: 3   (Tổng: 3  ) | Khoản: 10   | Điểm: 11  
+[PASS] 25_2018_TT_BCT_Gia_Dien_Thue_Tro              | Chương: 0  | Điều: 2   (Tổng: 2  ) | Khoản: 8    | Điểm: 0   
+[PASS] 2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh            | Chương: 0  | Điều: 4   (Tổng: 4  ) | Khoản: 0    | Điểm: 0   
+[PASS] 27_2023_QH15_Luat_Nha_O                       | Chương: 13 | Điều: 198 (Tổng: 198) | Khoản: 780  | Điểm: 609 
+[PASS] 91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha          | Chương: 27 | Điều: 689 (Tổng: 689) | Khoản: 1418 | Điểm: 312 
+[PASS] 12_2022_ND_CP_Xu_Phat_Lao_Dong                | Chương: 6  | Điều: 64  (Tổng: 64 ) | Khoản: 334  | Điểm: 565 
+[PASS] 145_2020_ND_CP_Huong_Dan_BLLD                 | Chương: 12 | Điều: 115 (Tổng: 133) | Khoản: 401  | Điểm: 418 
+[PASS] 38_2022_ND_CP_Luong_Toi_Thieu_Het_HL          | Chương: 0  | Điều: 5   (Tổng: 5  ) | Khoản: 12   | Điểm: 10  
+[PASS] 45_2019_QH14_Bo_Luat_Lao_Dong                 | Chương: 1  | Điều: 220 (Tổng: 220) | Khoản: 640  | Điểm: 287 
+[PASS] 74_2024_ND_CP_Luong_Toi_Thieu                 | Chương: 0  | Điều: 5   (Tổng: 5  ) | Khoản: 12   | Điểm: 10  
+
+================================================================================
+TỔNG KẾT BÓC TÁCH CẤU TRÚC: 15/15 văn bản HOÀN TẤT (100% PASS)
+- Tổng số Chương: 85
+- Tổng số Mục / Tiểu mục: 137 / 27
+- Tổng số Điều luật chính thức (Thân văn bản): 1462
+- Tổng số Điều luật Phụ lục / Quy chế: 63
+- TỔNG CỘNG ĐIỀU LUẬT (ALL ARTICLES): 1525
+- Tổng số Khoản: 4278
+- Tổng số Điểm: 2787
+- Tổng số sự kiện kiểm toán đặc thù: 359
+- File báo cáo lưu tại: /Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/statutory_parsing_audit_report.md
+================================================================================
+_____________________ test_source_vs_ast_content_fidelity ______________________
+
+audit_results = {'article_continuity_results': [{'domain': 'education', 'duplicates': [], 'gap_explanation': 'Thứ tự liên tục 100% từ ..., 'status': 'PASS', ...}, {'domain': 'education', 'errors_count': 0, 'sample_errors': [], 'status': 'PASS', ...}, ...]}
+
+    def test_source_vs_ast_content_fidelity(audit_results):
+        """Nhiệm vụ 1: 15/15 văn bản đạt Vocabulary Recall = 100% (Zero Information Loss)."""
+        fidelity = audit_results["fidelity_results"]
+        assert len(fidelity) == 15
+        for item in fidelity:
+>           assert item["status"] == "PASS", f"Fidelity failed on {item['stem']}"
+E           AssertionError: Fidelity failed on 38_2022_ND_CP_Luong_Toi_Thieu_Het_HL
+E           assert 'FAIL' == 'PASS'
+E             
+E             - PASS
+E             + FAIL
+
+tests/test_statutory_tree_integrity.py:33: AssertionError
+---------------------------- Captured stdout setup -----------------------------
+================================================================================
+BẮT ĐẦU KIỂM TOÁN 3 NHIỆM VỤ ƯU TIÊN CHO AST STATUTORY TREES (15 VĂN BẢN)
+================================================================================
+[PASS] 08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH | Recall: 100.00% | Điều: 3   (Trùng: 0, Khuyết: 0) | Node: 240  (Lỗi: 0)
+[PASS] 10_2016_TT_BGDDT_Quy_Che_HSSV       | Recall: 100.00% | Điều: 3   (Trùng: 0, Khuyết: 0) | Node: 174  (Lỗi: 0)
+[PASS] 34_2018_QH14_Luat_Giao_Duc_Dai_Hoc  | Recall: 100.00% | Điều: 3   (Trùng: 0, Khuyết: 0) | Node: 200  (Lỗi: 0)
+[PASS] 43_2019_QH14_Luat_Giao_Duc          | Recall: 100.00% | Điều: 115 (Trùng: 0, Khuyết: 0) | Node: 620  (Lỗi: 0)
+[PASS] 81_2021_ND_CP_Hoc_Phi               | Recall: 100.00% | Điều: 33  (Trùng: 0, Khuyết: 0) | Node: 262  (Lỗi: 0)
+[PASS] 97_2023_ND_CP_Sua_Doi_Hoc_Phi       | Recall: 100.00% | Điều: 3   (Trùng: 0, Khuyết: 0) | Node: 25   (Lỗi: 0)
+[PASS] 25_2018_TT_BCT_Gia_Dien_Thue_Tro    | Recall: 100.00% | Điều: 2   (Trùng: 0, Khuyết: 0) | Node: 11   (Lỗi: 0)
+[PASS] 2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh  | Recall: 100.00% | Điều: 4   (Trùng: 0, Khuyết: 0) | Node: 6    (Lỗi: 0)
+[PASS] 27_2023_QH15_Luat_Nha_O             | Recall: 100.00% | Điều: 198 (Trùng: 0, Khuyết: 0) | Node: 1637 (Lỗi: 0)
+[PASS] 91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nh | Recall: 100.00% | Điều: 689 (Trùng: 0, Khuyết: 0) | Node: 2515 (Lỗi: 0)
+[PASS] 12_2022_ND_CP_Xu_Phat_Lao_Dong      | Recall: 100.00% | Điều: 64  (Trùng: 0, Khuyết: 0) | Node: 973  (Lỗi: 0)
+[PASS] 145_2020_ND_CP_Huong_Dan_BLLD       | Recall: 100.00% | Điều: 115 (Trùng: 0, Khuyết: 0) | Node: 990  (Lỗi: 0)
+[FAIL] 38_2022_ND_CP_Luong_Toi_Thieu_Het_H | Recall:  99.58% | Điều: 5   (Trùng: 0, Khuyết: 0) | Node: 29   (Lỗi: 0)
+[PASS] 45_2019_QH14_Bo_Luat_Lao_Dong       | Recall: 100.00% | Điều: 220 (Trùng: 0, Khuyết: 0) | Node: 1173 (Lỗi: 0)
+[FAIL] 74_2024_ND_CP_Luong_Toi_Thieu       | Recall:  99.61% | Điều: 5   (Trùng: 0, Khuyết: 0) | Node: 29   (Lỗi: 0)
+
+=> BÁO CÁO THẨM ĐỊNH KHOA HỌC ĐÃ ĐƯỢC XUẤT TẠI: /Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/statutory_tree_verification_report.md
+=========================== short test summary info ============================
+FAILED tests/test_benchmark_schema.py::TestLegalEvidenceAudit::test_point_text_checked_even_when_chunk_point_metadata_empty
+FAILED tests/test_coverage_validation.py::test_ground_truth_schema - Assertio...
+FAILED tests/test_export_chunks.py::test_legal_chunks_file_exists_and_not_empty
+FAILED tests/test_export_chunks.py::test_sequential_text_reconstruction_integrity
+FAILED tests/test_jsonl_export.py::test_file_exists_and_not_empty - Assertion...
+FAILED tests/test_jsonl_export.py::test_unique_record_ids - AssertionError: a...
+FAILED tests/test_jsonl_export.py::test_status_mapping_exactness - AssertionE...
+FAILED tests/test_jsonl_export.py::test_annex_articles_handling - AssertionEr...
+FAILED tests/test_noise_cleaning.py::test_enforcement_provisions_preserved - ...
+FAILED tests/test_noise_cleaning.py::test_annex_preserved_when_present - Asse...
+FAILED tests/test_sft_dataset.py::test_invalid_line_does_not_discard_valid_records
+FAILED tests/test_statutory_parser.py::TestFullCorpusParsingIntegration::test_parse_all_15_cleaned_laws
+FAILED tests/test_statutory_tree_integrity.py::test_source_vs_ast_content_fidelity
+13 failed, 177 passed in 7.77s

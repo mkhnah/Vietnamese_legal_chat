@@ -43,6 +43,7 @@ STRUCTURAL_PATTERNS = [
     re.compile(r"^(Hà Nội|TP\.|Thành phố|Tỉnh).+ngày\s+\d+", re.IGNORECASE),
     re.compile(r"^(QUỐC HỘI|CHÍNH PHỦ|THỦ TƯỚNG|BỘ TRƯỞNG|BỘ GIÁO DỤC|BỘ LAO ĐỘNG|BỘ CÔNG THƯƠNG)", re.IGNORECASE),
     re.compile(r"^PHỤ LỤC", re.IGNORECASE),
+    re.compile(r"^(?:QUY CHẾ|Quy chế)(?:$|\s+[A-ZÀ-ỴĐ\s]+$)"),
     re.compile(r"^Nơi nhận:", re.IGNORECASE),
     re.compile(r"^\(Đã ký\)", re.IGNORECASE),
     re.compile(r"^(CHỦ TỊCH QUỐC HỘI|THỦ TƯỚNG CHÍNH PHỦ|BỘ TRƯỞNG|KT\. BỘ TRƯỞNG|THỨ TRƯỞNG)", re.IGNORECASE),
@@ -103,7 +104,7 @@ def resolve_hard_wraps(text: str) -> str:
     while i < len(lines):
         raw_line = lines[i]
         # Normalize internal whitespace within line without breaking line boundary
-        line = re.sub(r"[^\S\n\r]+", " ", raw_line).strip()
+        line = re.sub(r"[^\S\n\r\t]+", " ", raw_line).strip(' ')
 
         if not line:
             # Preserve empty paragraph boundaries (collapse multiple consecutive empty lines to 1)
@@ -124,11 +125,12 @@ def resolve_hard_wraps(text: str) -> str:
         # 1. Current line is NOT a structural component
         # 2. Previous line does NOT end with terminal punctuation (., :, ;, !, ?)
         # 3. Previous line is NOT an all-caps header or structural heading
-        is_cur_structural = is_structural_line(line)
+        is_cur_structural = is_structural_line(line) or '\t' in line or '\t' in prev_line
         prev_has_terminal = prev_line[-1] in TERMINAL_PUNCTUATION if prev_line else True
         is_prev_structural_heading = (
             prev_line.isupper() and len(prev_line) < 60
-        ) or bool(re.match(r"^(Chương|Mục|Phần)\s+[IVXLCDM\d]+", prev_line, re.IGNORECASE))
+        ) or bool(re.match(r"^(?:Chương|Mục|Phần)\s+(?:[IVXLCDM\d]+|thứ\s+\w+)", prev_line, re.IGNORECASE)) \
+          or bool(re.match(r"^(?:Điều\s+\d+\s*[.:]|Phụ lục\b|QUY CHẾ\b)",prev_line,re.IGNORECASE))
 
         can_merge = (
             not is_cur_structural
@@ -137,11 +139,9 @@ def resolve_hard_wraps(text: str) -> str:
         )
 
         if can_merge:
-            # If previous line ends with a hyphen mid-word, join without extra space
-            if prev_line.endswith("-"):
-                cleaned_lines[-1] = prev_line[:-1] + line
-            else:
-                cleaned_lines[-1] = prev_line + " " + line
+            # A hyphen may be a date/range or a legal identifier. Never delete
+            # a visible source character based only on a line break.
+            cleaned_lines[-1] = prev_line + " " + line
         else:
             cleaned_lines.append(line)
 

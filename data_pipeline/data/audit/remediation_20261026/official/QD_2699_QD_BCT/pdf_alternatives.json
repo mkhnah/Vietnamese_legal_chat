@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.evn.com.vn/userfile/User/tcdl/files/2024_10_11_QD2699_QD_BCT_quydinhvegiadien(1).pdf",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/alternative_1.pdf",
+    "bytes": 2348421,
+    "sha256": "08dea286d3493583c01236e8e84b6efd5bc56a29f5e2b0149b9069427503591f"
+  },
+  {
+    "url": "https://www.eav.gov.vn/userfile/User/phapche/files/2024/10/qd_2699_gia_ban_dien.pdf",
+    "file": "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/alternative_2.pdf",
+    "bytes": 1803657,
+    "sha256": "bc926ecc94c23cf54ec48f642176b55c738b534fc3efba8ebe6132027d483cd0"
+  }
+]

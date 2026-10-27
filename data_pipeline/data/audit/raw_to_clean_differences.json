@@ -1,0 +1,106 @@
+{
+  "45/2019/QH14": [
+    {
+      "op": "replace",
+      "before": "--------------- Bộ",
+      "after": "--------------Bộ",
+      "context": "CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Bộ luật số: 45/2019/QH14 Hà Nội, ngày 20 tháng 11 năm 2019 BỘ"
+    }
+  ],
+  "145/2020/NĐ-CP": [],
+  "12/2022/NĐ-CP": [],
+  "74/2024/NĐ-CP": [],
+  "38/2022/NĐ-CP": [],
+  "43/2019/QH14": [
+    {
+      "op": "replace",
+      "before": "2019.­­­­­­­­­­­",
+      "after": "2019.",
+      "context": "XIV, kỳ họp thứ 7 thông qua ngày 14 tháng 6 năm 2019.­­­­­­­­­­­ CHỦ TỊCH QUỐC HỘI (Đã ký) Nguyễn Thị Kim Ngân"
+    }
+  ],
+  "34/2018/QH14": [
+    {
+      "op": "replace",
+      "before": "--------------- Luật",
+      "after": "--------------Luật",
+      "context": "CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Luật số: 34/2018/QH14 Hà Nội, ngày 19 tháng 11 năm 2018 LUẬT SỬA"
+    },
+    {
+      "op": "replace",
+      "before": "2018.­­­­­­­­­­­­­",
+      "after": "2018.",
+      "context": "kỳ họp thứ 6 thông qua ngày 19 tháng 11 n ăm 2018.­­­­­­­­­­­­­ CHỦ TỊCH QUỐC HỘI (Đã ký) Nguyễn Thị Kim Ngân"
+    }
+  ],
+  "08/2021/TT-BGDĐT": [],
+  "10/2016/TT-BGDĐT": [],
+  "81/2021/NĐ-CP": [],
+  "97/2023/NĐ-CP": [
+    {
+      "op": "delete",
+      "before": "-",
+      "after": "",
+      "context": "sinh, sinh viên/tháng TT Nhóm ngành, nghề đào tạo Năm học 2021 - 2022 và năm học 2022 - 2023 1 Khoa học xã hội"
+    },
+    {
+      "op": "delete",
+      "before": "-",
+      "after": "",
+      "context": "như sau: Đơn vị: nghìn đồng/sinh viên/tháng Khối ngành Năm học 2021 - 2022 và năm học 2022 - 2023 Khối ngành I: Khoa học"
+    },
+    {
+      "op": "delete",
+      "before": "-",
+      "after": "",
+      "context": "viên/tháng Khối ngành Năm học 2021 - 2022 và năm học 2022 - 2023 Khối ngành I: Khoa học giáo dục và đào tạo giáo"
+    },
+    {
+      "op": "delete",
+      "before": "-",
+      "after": "",
+      "context": "như sau: Đơn vị: nghìn đồng/sinh viên/tháng Khối ngành Năm học 2021 - 2022 và năm học 2022 - 2023 Khối ngành I: Khoa học"
+    },
+    {
+      "op": "delete",
+      "before": "-",
+      "after": "",
+      "context": "viên/tháng Khối ngành Năm học 2021 - 2022 và năm học 2022 - 2023 Khối ngành I: Khoa học giáo dục và đào tạo giáo"
+    },
+    {
+      "op": "delete",
+      "before": "-",
+      "after": "",
+      "context": "đồng/học sinh/tháng Khối ngành Năm học 2023 - 2024 Năm học 2024 - 2025 Năm học 2025 - 2026 Năm học 2026 - 2027 Khối"
+    },
+    {
+      "op": "delete",
+      "before": "-",
+      "after": "",
+      "context": "học 2023 - 2024 Năm học 2024 - 2025 Năm học 2025 - 2026 Năm học 2026 - 2027 Khối ngành I: Khoa học giáo"
+    },
+    {
+      "op": "delete",
+      "before": "-",
+      "after": "",
+      "context": "học 2024 - 2025 Năm học 2025 - 2026 Năm học 2026 - 2027 Khối ngành I: Khoa học giáo dục và đào tạo giáo"
+    }
+  ],
+  "91/2015/QH13": [],
+  "27/2023/QH15": [
+    {
+      "op": "replace",
+      "before": "------------- Luật",
+      "after": "------------Luật",
+      "context": "QUỐC HỘI ------------- Luật số: 27/2023/QH15 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập"
+    },
+    {
+      "op": "replace",
+      "before": "------------------------- LUẬT",
+      "after": "------------------------LUẬT",
+      "context": "CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ------------------------- LUẬT NHÀ Ở Căn cứ Hiến pháp nước Cộng hòa xã hội chủ"
+    }
+  ],
+  "25/2018/TT-BCT": [],
+  "2699/QĐ-BCT": []
+}

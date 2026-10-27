@@ -1,0 +1,58 @@
+{
+  "document_number": "10/2016/TT-BGDĐT",
+  "portal_document_id": "106917",
+  "portal_url": "https://vbpl.vn/van-ban/chi-tiet/106917",
+  "detail_file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/detail.json",
+  "artifacts": [
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/106917/106917.xml",
+      "portal_file_name": "106917.xml",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/00_meta.xml",
+      "sha256": "ed23f66e86670dda5a84d32c5c538abcd9f3dfcaca02e8e5bf48da163878027b",
+      "bytes": 7250,
+      "retrieved_at": "2026-10-26T21:15:47.593795+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/106917/106917_body_content.html",
+      "portal_file_name": "106917_body_content.html",
+      "related_type": 3,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/01_3.html",
+      "sha256": "b4709ad1d450206a35e1afd15809edb7f2119b41a0aef14314101c34657b5dc8",
+      "bytes": 61693,
+      "retrieved_at": "2026-10-26T21:15:48.042168+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/106917/106917_content.html",
+      "portal_file_name": "106917_content.html",
+      "related_type": 5,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/02_5.html",
+      "sha256": "1cc59d5d02f308c5c26865bc9eb20bb8f9e4b3639da506c1a06cf112ef59f0d8",
+      "bytes": 92377,
+      "retrieved_at": "2026-10-26T21:15:48.511259+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/106917/106917_content_origin.html",
+      "portal_file_name": "106917_content_origin.html",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/03_meta.html",
+      "sha256": "db64363c6c68b84d777f244d59cccfa7b7cf8711d82f017b18ba954196a11366",
+      "bytes": 71610,
+      "retrieved_at": "2026-10-26T21:15:48.857056+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/106917/VanBanGoc_10_2016_TT-BGDDT_16230919.pdf",
+      "portal_file_name": "VanBanGoc_10_2016_TT-BGDDT_16230919.pdf",
+      "related_type": 1,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/04_1.pdf",
+      "sha256": "a69361dd9609a60b94a86000116d7730c0e5aee78dae728944235f78c968d0a7",
+      "bytes": 5007785,
+      "retrieved_at": "2026-10-26T21:15:51.366544+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    }
+  ]
+}

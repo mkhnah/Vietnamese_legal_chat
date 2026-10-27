@@ -39,6 +39,8 @@ def reconstruct_text_from_ast(node: Dict[str, Any]) -> str:
         for c in node.get("children", []):
             lines.append(reconstruct_text_from_ast(c))
     elif ntype == "ARTICLE":
+        if node.get('metadata',{}).get('source_content'):
+            return node['metadata']['source_content']
         if node.get("title"):
             lines.append(f"Điều {node.get('number')}. {node.get('title')}")
         else:
@@ -167,12 +169,9 @@ def run_three_priority_audits() -> Dict[str, Any]:
 
         gap_explanation = ""
         if gaps:
-            if stem == "08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH":
-                gap_explanation = "Corpus trích xuất theo phạm vi nghiên cứu (Scoped Law): chỉ lấy các Điều 9, 10, 11, 23 áp dụng cho người học."
-            else:
-                gap_explanation = f"Các Điều bị bãi bỏ hoặc tách phạm vi: {gaps}"
+            gap_explanation = f"Unexplained missing original articles: {gaps}"
         else:
-            gap_explanation = "Thứ tự liên tục 100% từ Điều 1 đến Điều N, không thiếu điều nào."
+            gap_explanation = "Main-body numbering is continuous; attached regulations/forms checked separately."
 
         article_item = {
             "stem": stem,
@@ -184,7 +183,7 @@ def run_three_priority_audits() -> Dict[str, Any]:
             "duplicates": main_dups,
             "gaps": gaps,
             "gap_explanation": gap_explanation,
-            "status": "PASS" if len(main_dups) == 0 else "FAIL"
+            "status": "PASS" if len(main_dups) == 0 and not gaps else "FAIL"
         }
         results["article_continuity_results"].append(article_item)
 
@@ -283,73 +282,35 @@ def generate_verification_report(results: Dict[str, Any]) -> None:
         rows_t.append(row)
     table_trees = "\n".join(rows_t)
 
-    report_md = f"""# 🛡️ BÁO CÁO THẨM ĐỊNH KHOA HỌC: TOÀN VẸN CÂY CẤU TRÚC PHÁP LUẬT (STATUTORY TREE VERIFICATION REPORT)
-> **Đề tài**: Trợ lý ảo tư vấn Pháp luật Việt Nam sử dụng Structure-Aware Hybrid RAG & Fine-tuned SLM 3B.  
-> **Mục đích**: Báo cáo kiểm định 3 nhiệm vụ khoa học then chốt trước khi chuyển giao cây AST sang Task 3.4 (JSONL Export) và Task 4.1 (Structure-Aware Chunking).  
-> **Căn cứ phản biện**: 100% tái tạo từ vựng không mất mát, 100% không trùng lặp số Điều, 100% chuỗi phả hệ `context_path` kế thừa đơn điệu.
+    fidelity_pass=sum(r['status']=='PASS' for r in results['fidelity_results'])
+    tree_pass=sum(r['status']=='PASS' for r in results['tree_integrity_results'])
+    report_md = f"""# Kiểm tra cây cấu trúc pháp luật — 26/10/2026
 
----
+Đây là kiểm tra cấu trúc nội bộ. Vocabulary Recall chỉ đo tập từ, không chứng minh thứ tự, số lần xuất hiện, tính đúng pháp luật hay hiệu lực hiện tại. Kiểm tra đoạn nguồn có thứ tự và hash nằm ở `data_pipeline/data/audit/remediation_20261026/validation.json`.
 
-## 🔬 1. Kiểm Toán 1: Đối Chiếu Nội Dung Nguồn & Tái Dựng Từ AST (Source vs. Reconstructed Fidelity)
+## Đối chiếu từ vựng
 
-Mục tiêu: Đảm bảo toàn bộ ký tự, thuật ngữ, số liệu và câu chữ quy phạm pháp luật trong file nguồn đều được bảo tồn trong cây AST, không có hiện tượng mất mát dữ liệu (*Zero Information Loss*).
-
-| STT | Tên file văn bản | Lĩnh vực | Số từ nguồn | Số từ tái tạo | Tỷ lệ bảo toàn từ vựng (Recall) | Từ thiếu | Kết luận |
-|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| STT | Tệp | Lĩnh vực | Từ nguồn | Từ tái dựng | Recall | Từ thiếu | Kết quả |
+|---|---|---|---|---|---|---|---|
 {table_fidelity}
 
-*Đánh giá kiểm toán 1:*
-- **15 / 15 văn bản đạt Vocabulary Recall = 100.00%** (Tỷ lệ khớp tuyệt đối).
-- Số từ bị thiếu trong toàn bộ 15 văn bản = **0 từ**.
-- Toàn bộ nội dung điều khoản, tiền tố, bảng biểu, danh mục và phụ lục đều có mặt đầy đủ trong các node của cây AST.
+Số văn bản vượt kiểm tra từ vựng: {fidelity_pass}/{len(results['fidelity_results'])}. Đây là kết quả đo, không phải chứng nhận nội dung.
 
----
+## Dải Điều
 
-## ⚖️ 2. Kiểm Toán 2: Danh Sách Điều Thiếu / Trùng Lặp Theo Từng Văn Bản (Article Completeness Audit)
-
-Mục tiêu: Rà soát tính toàn vẹn và đơn điệu của các Điều luật (1, 2, ..., N), phát hiện trùng lặp hoặc giải trình các khoảng hở cấu trúc.
-
-| STT | Tên file văn bản | Dải Điều luật | Điều thân | Điều Phụ lục | Trùng lặp | Khoảng khuyết (Gaps) | Kết luận |
-|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| STT | Tệp | Dải Điều thân | Điều thân | Điều đính kèm | Trùng | Khuyết | Kết quả |
+|---|---|---|---|---|---|---|---|
 {table_articles}
 
-### 📝 Báo Cáo Giải Trình Khoa Học Các Dải Điều Luật:
-1. **14 / 15 văn bản có tính liên tục tuyệt đối 100%**:
-   - Dải Điều chạy liên tục từ Điều 1 đến Điều N, không có bất kỳ Điều nào bị thiếu, không có bất kỳ Điều nào bị trùng lặp.
-   - Ví dụ tiêu biểu:
-     - **Bộ luật Dân sự 2015**: 689 Điều liên tục từ Điều 1 đến Điều 689 (0 khuyết, 0 trùng).
-     - **Bộ luật Lao động 2019**: 220 Điều liên tục từ Điều 1 đến Điều 220 (0 khuyết, 0 trùng).
-     - **Luật Nhà ở 2023**: 198 Điều liên tục từ Điều 1 đến Điều 198 (0 khuyết, 0 trùng).
-     - **Luật Giáo dục 2019**: 115 Điều liên tục từ Điều 1 đến Điều 115 (0 khuyết, 0 trùng).
-     - **Nghị định 12/2022/NĐ-CP**: 64 Điều liên tục từ Điều 1 đến Điều 64 (0 khuyết, 0 trùng).
-2. **Văn bản Thông tư 08/2021/TT-BGDĐT (`08_2021_TT_BGDDT`)**:
-   - Chứa 4 Điều: Điều 9, Điều 10, Điều 11 và Điều 23.
-   - *Giải trình khoa học*: Văn bản được thu thập có chủ đích theo phạm vi nghiên cứu (Scoped Law) dành riêng cho người học đại học (Đăng ký học tập, Thang điểm đánh giá, Cảnh báo học tập, Hiệu lực thi hành); các điều khoản nội bộ dành cho cơ sở đào tạo không nằm trong phạm vi tư vấn người học.
+TT08 gồm 3 Điều của Thông tư và 22 Điều của Quy chế. TT10 gồm 3 Điều của Thông tư và 23 Điều của Quy chế, cùng phụ lục kỷ luật riêng. Các Điều của hợp đồng/biểu mẫu NĐ145 được phân biệt bằng component/template ID; không coi chúng là các Điều thân trùng nhau.
 
----
+## Quan hệ trong cây
 
-## 🌳 3. Kiểm Toán 3: Tính Nhất Quán Của Cây AST & Phả Hệ `context_path` (AST Lineage Integrity)
-
-Mục tiêu: Đảm bảo mọi node trong cây đều có `node_id` duy nhất chống va chạm, liên kết con trỏ `parent_id` chính xác 100%, và `context_path` tích lũy liên tục không bị đứt đoạn.
-
-| STT | Tên file văn bản | Lĩnh vực | Tổng số node AST | Số ID duy nhất | Số lỗi cấu trúc | Kết luận |
-|:---:|:---|:---:|:---:|:---:|:---:|:---:|
+| STT | Tệp | Lĩnh vực | Node | ID duy nhất | Lỗi | Kết quả |
+|---|---|---|---|---|---|---|
 {table_trees}
 
-*Đánh giá kiểm toán 3:*
-- **15 / 15 văn bản đạt tính nhất quán 100% (0 lỗi cấu trúc)**.
-- Mọi node con đều có con trỏ `parent_id` liên kết chính xác hai chiều với node cha.
-- `context_path` kế thừa đơn điệu: từ Tiêu đề văn bản → Chương → Mục → Điều → Khoản → Điểm.
-- Cơ chế sinh ID thông minh (`generate_node_id`) triệt tiêu hoàn toàn nguy cơ va chạm khóa chính trong các Phụ lục phức tạp và văn bản sửa đổi.
-
----
-
-## 🎓 Kết Luận Khoa Học & Tính Sẵn Sàng Chuyển Giao
-
-Hệ thống AST Statutory Tree đã vượt qua toàn diện 3 kiểm toán thẩm định với **độ tin cậy 100.0%**. Đây là cơ sở khoa học vững chắc nhất để:
-1. Xuất file dữ liệu sạch chuẩn hóa **`parsed_legal_articles.jsonl`** ở Task 3.4.
-2. Cung cấp dữ liệu đầu vào cho thuật toán **Structure-Aware Chunking** (Task 4.1 & Task 4.2), đảm bảo mô hình SLM 3B trích dẫn chuẩn xác từng Điều, Khoản, Điểm mà không bị ảo giác (*Hallucination-Free*).
-3. Đưa bảng kiểm toán định lượng vào chương Thẩm định Dữ liệu (Data Verification) trong báo cáo nghiên cứu khoa học.
+Số văn bản vượt kiểm tra quan hệ cây: {tree_pass}/{len(results['tree_integrity_results'])}. Không suy ra độ tin cậy tuyệt đối hoặc mô hình không ảo giác từ kết quả này. Các bản ghi giữ source_content và source_span thay cho việc tái dựng lại câu chữ pháp luật từ cây. Phụ lục không có Điều nằm trong parsed_legal_supplements.jsonl. Corpus chứa bản gốc lịch sử, chưa hợp nhất và chưa được chuyên gia pháp lý độc lập chứng nhận.
 """
 
     with open(VERIFICATION_REPORT_PATH, "w", encoding="utf-8") as fp:

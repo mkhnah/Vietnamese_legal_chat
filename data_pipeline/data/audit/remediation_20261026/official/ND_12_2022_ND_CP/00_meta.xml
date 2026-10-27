@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="153913"/>
+                    <FRBRuri value="153913"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2022-01-17T00:00"/>
+                    <FRBRnumber value="12/2022/NĐ-CP"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="153913/vie@2022"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="153913.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2022-01-17T00:00" name="Nghị định số 12/2022/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng" showAs="12/2022/NĐ-CP"/>
+            <classification>
+                <keyword value="0d08b84c-7de7-4800-8760-2a68265e7890"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2022-01-17T00:00" eId="ed7a4b276" type="generation"/>
+                <eventRef date="2022-01-17T00:00" eId="ed3f4fb4c" type="entryIntoForce"/>
+                <eventRef date="2026-09-10T00:00" eId="ed5028aa0" type="repeal"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Nghị định số 12/2022/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Xử lý vi phạm hành chính ngày 20 tháng 6 năm 2012; Luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính ngày 13 tháng 11 năm 2020;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Việc làm ngày 16 tháng 11 năm 2013;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật An toàn, vệ sinh lao động ngày 25 tháng 6 năm 2015;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Công đoàn ngày 20 tháng 6 năm 2012;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Bảo hiểm xã hội ngày 20 tháng 11 năm 2014;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng ngày 13 tháng 11 năm 2020;</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;</p>
+            </recital>
+            <recital>
+                <p>Chính phủ ban hành Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng.</p>
+            </recital>
+            <recital>
+                <p>1. Không xây dựng, ban hành hoặc sửa đổi, bổ sung quy chế dân chủ ở cơ sở tại nơi làm việc theo quy định của pháp luật.</p>
+            </recital>
+            <recital>
+                <p>b) Không xây dựng thang lương, bảng lương hoặc định mức lao động; không áp dụng thử mức lao động trước khi ban hành chính thức;</p>
+            </recital>
+            <recital>
+                <p>c) Không tham khảo ý kiến của tổ chức đại diện người lao động tại cơ sở đối với nơi có tổ chức đại diện người lao động tại cơ sở trước khi ban hành hoặc sửa đổi, bổ sung nội quy lao động;</p>
+            </recital>
+            <recital>
+                <p>a) Không xây dựng, ban hành hoặc không tổ chức thực hiện kế hoạch, nội quy, quy trình bảo đảm an toàn, vệ sinh lao động tại nơi làm việc hoặc khi xây dựng không lấy ý kiến Ban chấp hành công đoàn cơ sở;</p>
+            </recital>
+            <recital>
+                <p>c) Không xây dựng, ban hành kế hoạch xử lý sự cố hoặc ứng cứu khẩn cấp tại nơi làm việc;</p>
+            </recital>
+            <recital>
+                <p>a) Không thực hiện đúng quy trình kiểm định do cơ quan có thẩm quyền ban hành;</p>
+            </recital>
+            <recital>
+                <p>2. Công chức, viên chức, người thuộc lực lượng Quân đội nhân dân, Công an nhân dân đang thi hành công vụ, nhiệm vụ thanh tra, kiểm tra về lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng theo văn bản quy phạm pháp luật hoặc văn bản hành chính do cơ quan, người có thẩm quyền ban hành.</p>
+            </recital>
+            <recital>
+                <p>1. Chủ tịch Ủy ban nhân dân, Chánh thanh tra Bộ, Cục trưởng Cục Quản lý lao động ngoài nước, người đứng đầu cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan khác được ủy quyền thực hiện chức năng lãnh sự của Việt Nam ở nước ngoài (sau đây gọi chung là người có thẩm quyền xử phạt); công chức, viên chức đang thi hành công vụ, nhiệm vụ thanh tra, kiểm tra về người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng theo văn bản quy phạm pháp luật hoặc văn bản hành chính do cơ quan, người có thẩm quyền ban hành lập biên bản vi phạm hành chính đối với hành vi tự ý ở lại nước ngoài trái pháp luật sau khi chấm dứt hợp đồng lao động hoặc hợp đồng đào tạo nghề mà không phải do bị đe dọa, ép buộc dưới bất kỳ hình thức nào và không thuộc trường hợp bị truy cứu trách nhiệm hình sự khi có một trong các căn cứ sau đây:</p>
+            </recital>
+        </preamble>
+        <body/>
+        <conclusions>
+            <block name="signature">
+                <role>Phó Thủ tướng</role>
+                <person>Vũ Đức Đam</person>
+                <organization>Chính phủ</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>nghi-dinh-12-2022-nd-cp-chinh-phu.doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_nghi-dinh-12-2022-nd-cp-chinh-phu.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>153913_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Nghị định số 12/2022/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>153913_content_origin.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

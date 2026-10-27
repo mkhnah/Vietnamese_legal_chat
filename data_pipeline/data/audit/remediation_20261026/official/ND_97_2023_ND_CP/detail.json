@@ -1,0 +1,107 @@
+{
+  "id": "167499",
+  "docType": {
+    "id": "0d08b84c-7de7-4800-8760-2a68265e7890",
+    "name": "Nghị định",
+    "code": "NĐ",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "97/2023/NĐ-CP",
+  "title": "Nghị định số 97/2023/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+  "applicationNote": null,
+  "issueDate": "2023-12-31T00:00:00",
+  "effFrom": "2023-12-31T00:00:00",
+  "effTo": null,
+  "publicDate": null,
+  "effStatus": {
+    "id": "f55c1469-4341-4274-93ef-32b283db4dbd",
+    "name": "Hết hiệu lực toàn bộ",
+    "code": "HHL",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "System Account",
+  "updatedDate": "2026-05-08T18:37:01",
+  "agencyName": "Chính phủ",
+  "organization": {
+    "id": "19fe3515-1ba7-4c14-8423-83c2d469d12a",
+    "code": "BGDVDT",
+    "name": "Bộ Giáo dục và Đào tạo",
+    "nameEn": "Bộ Giáo dục và Đào tạo",
+    "shortName": "BGDVDT",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "167499",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_97-2023-NĐ-CP..pdf",
+  "documentContentFileDocName": "97-2023-NĐ-CP..doc",
+  "documentIssues": [
+    {
+      "id": "14b9b225-16b0-47de-b192-cb0a3529c14a",
+      "agencyId": "1",
+      "agencyName": "Chính phủ",
+      "agencyNameEn": "The Government",
+      "agencyCode": "CP",
+      "personId": "366",
+      "personName": "Trần Hồng Hà",
+      "jobTitleId": null,
+      "jobTitleCode": "PTT",
+      "jobTitleName": "Phó Thủ tướng",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [
+    {
+      "id": "nganh_51",
+      "name": "Giáo dục và đào tạo",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentFields": [
+    {
+      "id": "76e2c0d5-e93e-4ee9-8c72-59dae1167432",
+      "name": "Chưa phân loại",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [
+    {
+      "id": "cb39e549-0eca-4b01-b2ce-009b2b929e1a",
+      "fileName": "167499_body_content.html",
+      "relatedType": "MARKDOWN",
+      "fileTitle": "167499_body_content.html",
+      "fileOrder": null
+    }
+  ],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "INITIAL",
+  "reviewed": false,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 105,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

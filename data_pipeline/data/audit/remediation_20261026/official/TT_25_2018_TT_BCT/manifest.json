@@ -1,0 +1,58 @@
+{
+  "document_number": "25/2018/TT-BCT",
+  "portal_document_id": "132200",
+  "portal_url": "https://vbpl.vn/van-ban/chi-tiet/132200",
+  "detail_file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/detail.json",
+  "artifacts": [
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/132200/132200.xml",
+      "portal_file_name": "132200.xml",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/00_meta.xml",
+      "sha256": "d7b5c810af84cb20fb7019fb298ddece22d164114edcb58a124a41395906d24f",
+      "bytes": 9843,
+      "retrieved_at": "2026-10-26T21:15:53.817920+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/132200/132200_body_content.html",
+      "portal_file_name": "132200_body_content.html",
+      "related_type": 3,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/01_3.html",
+      "sha256": "1ded4d5a07d805f4d61ad9ced6c73d3c311904afa36c1765eaf7131e4f551b9d",
+      "bytes": 10809,
+      "retrieved_at": "2026-10-26T21:15:54.258579+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/132200/132200_content.html",
+      "portal_file_name": "132200_content.html",
+      "related_type": 5,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/02_5.html",
+      "sha256": "ac26d6b3e3856d7d12da749bf2e407f332d668b25c1744d9838e3716b639cc6e",
+      "bytes": 15306,
+      "retrieved_at": "2026-10-26T21:15:54.485502+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/132200/Thong%20tu%2028%20sua%20doi%20TT16%2012Sep17.docx",
+      "portal_file_name": "Thong tu 28 sua doi TT16 12Sep17.docx",
+      "related_type": 2,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/03_2.docx",
+      "sha256": "4fe27811b0784f1f2556aee711f00fe85ee68e7dd3ac7b10a92c78e2519fc524",
+      "bytes": 61258,
+      "retrieved_at": "2026-10-26T21:15:54.896744+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/132200/VanBanGoc_25-bct.signed.pdf",
+      "portal_file_name": "VanBanGoc_25-bct.signed.pdf",
+      "related_type": 1,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/04_1.pdf",
+      "sha256": "ce81f4261b8d43ef637e06e65b47b5a2ed7b805df9ef316cdad8347640111e68",
+      "bytes": 253769,
+      "retrieved_at": "2026-10-26T21:15:55.319774+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    }
+  ]
+}

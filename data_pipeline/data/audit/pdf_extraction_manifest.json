@@ -1,0 +1,236 @@
+[
+  {
+    "document_number": "45/2019/QH14",
+    "pdf": "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_attachment_1.txt",
+    "pages": 83,
+    "characters": 1484,
+    "nonempty_pages": 0,
+    "text_sha256": "c645afed7b4c7df8437f3adca87619bdf1cbeac495425a12127eb258c46e76da"
+  },
+  {
+    "document_number": "145/2020/NĐ-CP",
+    "pdf": "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_attachment_1.txt",
+    "pages": 122,
+    "characters": 2209,
+    "nonempty_pages": 0,
+    "text_sha256": "fb2acd218df11df135a0a1c611af272de44fefeccdb5a2d688e1d1f6dc8b5a38"
+  },
+  {
+    "document_number": "12/2022/NĐ-CP",
+    "pdf": "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_attachment_1.txt",
+    "pages": 83,
+    "characters": 1484,
+    "nonempty_pages": 0,
+    "text_sha256": "c645afed7b4c7df8437f3adca87619bdf1cbeac495425a12127eb258c46e76da"
+  },
+  {
+    "document_number": "74/2024/NĐ-CP",
+    "pdf": "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_attachment_1.txt",
+    "pages": 9,
+    "characters": 152,
+    "nonempty_pages": 0,
+    "text_sha256": "f83a77ff687a9a738af266da830bc577eea8cb4b0be55dbf7ef0c1f63460ea51"
+  },
+  {
+    "document_number": "38/2022/NĐ-CP",
+    "pdf": "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_attachment_1.txt",
+    "pages": 8,
+    "characters": 135,
+    "nonempty_pages": 0,
+    "text_sha256": "695feb88846f87a1376cc51e931d5af300dcfc3f70cab34881353bc4493b65d9"
+  },
+  {
+    "document_number": "43/2019/QH14",
+    "pdf": "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_attachment_1.txt",
+    "pages": 45,
+    "characters": 800,
+    "nonempty_pages": 0,
+    "text_sha256": "b7baaf1ad63a359dfaf513c1fee835f13a470e31b3df9161bfa0cf1101458ea8"
+  },
+  {
+    "document_number": "34/2018/QH14",
+    "pdf": "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_attachment_1.txt",
+    "pages": 36,
+    "characters": 82276,
+    "nonempty_pages": 35,
+    "text_sha256": "15d11e63b7435dfa8d3ab11ded41aa5cdd6cf8aa2223200c7a9aa3616d3b5115"
+  },
+  {
+    "document_number": "08/2021/TT-BGDĐT",
+    "pdf": "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_1.txt",
+    "pages": 22,
+    "characters": 386,
+    "nonempty_pages": 0,
+    "text_sha256": "726ed9f17183d84729669f09111f022c377a553230ff2089b133571ad8802515"
+  },
+  {
+    "document_number": "08/2021/TT-BGDĐT",
+    "pdf": "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_2.pdf",
+    "text": "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_2.txt",
+    "pages": 1,
+    "characters": 1764,
+    "nonempty_pages": 1,
+    "text_sha256": "4de46b34a4c447e6f6b08ae75f0efd6a772d79de8740c491ed3d5929c4313948"
+  },
+  {
+    "document_number": "10/2016/TT-BGDĐT",
+    "pdf": "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_attachment_1.txt",
+    "pages": 19,
+    "characters": 332,
+    "nonempty_pages": 0,
+    "text_sha256": "8aa744408a60fcdc397330b98347803ead81b4a5527251cfb02aa4687c6a7025"
+  },
+  {
+    "document_number": "81/2021/NĐ-CP",
+    "pdf": "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_attachment_1.txt",
+    "pages": 48,
+    "characters": 854,
+    "nonempty_pages": 0,
+    "text_sha256": "e7380c34a3d6226c0f197ab1c635829e6bdd5d98718249f4cc26522c07611eb7"
+  },
+  {
+    "document_number": "97/2023/NĐ-CP",
+    "pdf": "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_attachment_1.txt",
+    "pages": 7,
+    "characters": 118,
+    "nonempty_pages": 0,
+    "text_sha256": "d31fea5ebb041e06bf35fc0a63699e08e028687885698f3055e06f0b12422c7f"
+  },
+  {
+    "document_number": "91/2015/QH13",
+    "pdf": "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_1.txt",
+    "pages": 94,
+    "characters": 1682,
+    "nonempty_pages": 0,
+    "text_sha256": "53a49a099ca6db52bb38330164e9530cd59ffe7fee93be81333ff2332bf5daa5"
+  },
+  {
+    "document_number": "91/2015/QH13",
+    "pdf": "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_2.pdf",
+    "text": "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_2.txt",
+    "pages": 78,
+    "characters": 1394,
+    "nonempty_pages": 0,
+    "text_sha256": "1053f30c52f0aeb1cebdc14d134649e0bb1a5f6e46ae80a314704a8e46ddbac4"
+  },
+  {
+    "document_number": "27/2023/QH15",
+    "pdf": "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_1.txt",
+    "pages": 94,
+    "characters": 212901,
+    "nonempty_pages": 93,
+    "text_sha256": "03be167a06dbc905af3b52a0a643ae7ee5ae67c7dcf85f011169d919fef791db"
+  },
+  {
+    "document_number": "27/2023/QH15",
+    "pdf": "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_2.pdf",
+    "text": "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_2.txt",
+    "pages": 61,
+    "characters": 136320,
+    "nonempty_pages": 61,
+    "text_sha256": "4422aebdaad1cbaaeb3e0b0b20612a4c3ed58ac43f70454290395e08c24ef4ba"
+  },
+  {
+    "document_number": "25/2018/TT-BCT",
+    "pdf": "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_attachment_1.txt",
+    "pages": 4,
+    "characters": 67,
+    "nonempty_pages": 0,
+    "text_sha256": "faebf8cf97ee0e0ef044c8e59e58970be1d0c9d24b7b680fbaeea6354a9115a1"
+  },
+  {
+    "document_number": "2699/QĐ-BCT",
+    "pdf": "data_pipeline/data/audit/sources/QD_2699_QD_BCT_attachment_1.pdf",
+    "text": "data_pipeline/data/audit/sources/QD_2699_QD_BCT_attachment_1.txt",
+    "pages": 8,
+    "characters": 135,
+    "nonempty_pages": 0,
+    "text_sha256": "695feb88846f87a1376cc51e931d5af300dcfc3f70cab34881353bc4493b65d9"
+  },
+  {
+    "document_number": "293/2025/NĐ-CP",
+    "pdf": "data_pipeline/data/audit/sources/status_293_2025_pdf_1.pdf",
+    "text": "data_pipeline/data/audit/sources/status_293_2025_pdf_1.txt",
+    "pages": 14,
+    "characters": 242,
+    "nonempty_pages": 0,
+    "text_sha256": "4e04fa79fe7b552275a3d3724d1294fd9fdd572839aa43e34aee2d6cf4395f6d"
+  },
+  {
+    "document_number": "238/2025/NĐ-CP",
+    "pdf": "data_pipeline/data/audit/sources/status_238_2025_pdf_1.pdf",
+    "text": "data_pipeline/data/audit/sources/status_238_2025_pdf_1.txt",
+    "pages": 35,
+    "characters": 620,
+    "nonempty_pages": 0,
+    "text_sha256": "cfb071359d4cf35049d1414913e27889e65b4f0575e7244d4d47f48757988bcf"
+  },
+  {
+    "document_number": "1279/QĐ-BCT",
+    "pdf": "data_pipeline/data/audit/sources/status_1279_2025_pdf_1.pdf",
+    "text": "data_pipeline/data/audit/sources/status_1279_2025_pdf_1.txt",
+    "pages": 7,
+    "characters": 118,
+    "nonempty_pages": 0,
+    "text_sha256": "d31fea5ebb041e06bf35fc0a63699e08e028687885698f3055e06f0b12422c7f"
+  },
+  {
+    "document_number": "60/2025/TT-BCT",
+    "pdf": "data_pipeline/data/audit/sources/status_60_2025_pdf_1.pdf",
+    "text": "data_pipeline/data/audit/sources/status_60_2025_pdf_1.txt",
+    "pages": 27,
+    "characters": 62322,
+    "nonempty_pages": 27,
+    "text_sha256": "7e444e8acfa736f25d08b75bfb980b1b6c15b9321bfdbab42fe369013a76c263"
+  },
+  {
+    "document_number": "283/2026/NĐ-CP",
+    "pdf": "data_pipeline/data/audit/sources/status_283_2026_pdf_1.pdf",
+    "text": "data_pipeline/data/audit/sources/status_283_2026_pdf_1.txt",
+    "pages": 100,
+    "characters": 1791,
+    "nonempty_pages": 0,
+    "text_sha256": "330c661b0cc3d8836be01685c7d1351966faf5d7ffb1349e2bc3253768cd130f"
+  },
+  {
+    "document_number": "125/2025/QH15",
+    "pdf": "data_pipeline/data/audit/sources/status_125_2025_pdf_1.pdf",
+    "text": "data_pipeline/data/audit/sources/status_125_2025_pdf_1.txt",
+    "pages": 25,
+    "characters": 440,
+    "nonempty_pages": 0,
+    "text_sha256": "b69da2c34d2f129d616fe8a2efa38864d0d7786868ba4167fb132887753519ad"
+  },
+  {
+    "document_number": "123/2025/QH15",
+    "pdf": "data_pipeline/data/audit/sources/status_123_2025_pdf_1.pdf",
+    "text": "data_pipeline/data/audit/sources/status_123_2025_pdf_1.txt",
+    "pages": 18,
+    "characters": 314,
+    "nonempty_pages": 0,
+    "text_sha256": "9198427f1c7cc43c8a4dc3adcc29ab93c24f6f01adee8244618123f50006ec61"
+  },
+  {
+    "document_number": "43/2024/QH15",
+    "pdf": "data_pipeline/data/audit/sources/status_43_2024_pdf_1.pdf",
+    "text": "data_pipeline/data/audit/sources/status_43_2024_pdf_1.txt",
+    "pages": 2,
+    "characters": 3776,
+    "nonempty_pages": 2,
+    "text_sha256": "44063eddfb5462fedcc66861f49a96ee89c39a47c71020d8e63f8dd583935078"
+  }
+]

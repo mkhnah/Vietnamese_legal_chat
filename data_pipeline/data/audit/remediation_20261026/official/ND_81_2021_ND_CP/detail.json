@@ -1,0 +1,107 @@
+{
+  "id": "149789",
+  "docType": {
+    "id": "0d08b84c-7de7-4800-8760-2a68265e7890",
+    "name": "Nghị định",
+    "code": "NĐ",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "81/2021/NĐ-CP",
+  "title": "Nghị định số 81/2021/NĐ-CP Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+  "applicationNote": null,
+  "issueDate": "2021-08-27T00:00:00",
+  "effFrom": "2021-10-15T00:00:00",
+  "effTo": null,
+  "publicDate": "2023-01-01T07:00:00",
+  "effStatus": {
+    "id": "f55c1469-4341-4274-93ef-32b283db4dbd",
+    "name": "Hết hiệu lực toàn bộ",
+    "code": "HHL",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "System Account",
+  "updatedDate": "2026-05-08T18:42:30",
+  "agencyName": "Chính phủ",
+  "organization": {
+    "id": "19fe3515-1ba7-4c14-8423-83c2d469d12a",
+    "code": "BGDVDT",
+    "name": "Bộ Giáo dục và Đào tạo",
+    "nameEn": "Bộ Giáo dục và Đào tạo",
+    "shortName": "BGDVDT",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "149789",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_81-2021-NĐ-CP.pdf",
+  "documentContentFileDocName": "81-2021-NĐ-CP.doc",
+  "documentIssues": [
+    {
+      "id": "db56aa09-4e07-4190-95e4-c22e22c0c2d5",
+      "agencyId": "1",
+      "agencyName": "Chính phủ",
+      "agencyNameEn": "The Government",
+      "agencyCode": "CP",
+      "personId": "382",
+      "personName": "Vũ Đức Đam",
+      "jobTitleId": null,
+      "jobTitleCode": "PTT",
+      "jobTitleName": "Phó Thủ tướng",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [
+    {
+      "id": "nganh_51",
+      "name": "Giáo dục và đào tạo",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentFields": [
+    {
+      "id": "76e2c0d5-e93e-4ee9-8c72-59dae1167432",
+      "name": "Chưa phân loại",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [
+    {
+      "id": "d1388835-6374-49fb-b41c-4cb838e40d7f",
+      "fileName": "149789_body_content.html",
+      "relatedType": "MARKDOWN",
+      "fileTitle": "149789_body_content.html",
+      "fileOrder": null
+    }
+  ],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "INITIAL",
+  "reviewed": false,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 64,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

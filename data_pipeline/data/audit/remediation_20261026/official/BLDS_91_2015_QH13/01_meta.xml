@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="95942"/>
+                    <FRBRuri value="95942"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2015-11-24T00:00"/>
+                    <FRBRnumber value="91/2015/QH13"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="95942/vie@2015"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="95942.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2015-11-24T00:00" name="Bộ luật Dân sự số 91/2015/QH13" showAs="91/2015/QH13"/>
+            <classification>
+                <keyword value="404b68a7-8e71-4ee5-a6c0-07e59f35f824"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2015-11-24T00:00" eId="e3e5fd4a8" type="generation"/>
+                <eventRef date="2017-01-01T00:00" eId="e9c112ec4" type="entryIntoForce"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Bộ luật Dân sự số 91/2015/QH13</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;</p>
+            </recital>
+            <recital>
+                <p>Quốc hội ban hành Bộ luật dân sự.</p>
+            </recital>
+        </preamble>
+        <body>
+            <article eId="ee4e98c0a"/>
+            <article eId="ee51679e3"/>
+            <article eId="ebbcee254"/>
+            <article eId="e21ba3a73"/>
+            <article eId="e0f0bd305"/>
+            <article eId="e63f96109"/>
+        </body>
+        <conclusions>
+            <block name="signature">
+                <role>Chủ tịch Quốc hội</role>
+                <person>Nguyễn Sinh Hùng</person>
+                <organization>Quốc hội</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>91.2015.QH13.doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_91.2015.QH13.P2.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_91.2015.QH13.P1.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Bộ Luật số 91/2015/QH13 Dân sự</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

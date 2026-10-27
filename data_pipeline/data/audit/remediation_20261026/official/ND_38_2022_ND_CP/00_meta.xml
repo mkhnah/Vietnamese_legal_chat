@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="154245"/>
+                    <FRBRuri value="154245"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2022-06-12T00:00"/>
+                    <FRBRnumber value="38/2022/NĐ-CP"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="154245/vie@2022"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="154245.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2022-06-12T00:00" name="Nghị định số 38/2022/NĐ-CP Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động" showAs="38/2022/NĐ-CP"/>
+            <classification>
+                <keyword value="0d08b84c-7de7-4800-8760-2a68265e7890"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2022-06-12T00:00" eId="eea9b1186" type="generation"/>
+                <eventRef date="2022-07-01T00:00" eId="e50543c92" type="entryIntoForce"/>
+                <eventRef date="2024-07-01T00:00" eId="ef7853f33" type="repeal"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Nghị định số 38/2022/NĐ-CP Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;</p>
+            </recital>
+            <recital>
+                <p>Chính phủ ban hành Nghị định quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động.</p>
+            </recital>
+            <recital>
+                <p>2. Danh mục địa bàn vùng I, vùng II, vùng III, vùng IV được quy định tại Phụ lục ban hành kèm theo Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>e) Người sử dụng lao động hoạt động trên địa bàn là thành phố trực thuộc tỉnh được thành lập mới từ một địa bàn hoặc nhiều địa bàn thuộc vùng IV thì áp dụng mức lương tối thiểu quy định đối với địa bàn thành phố trực thuộc tỉnh còn lại tại khoản 3 Phụ lục ban hành kèm theo Nghị định này.</p>
+            </recital>
+        </preamble>
+        <body>
+            <article eId="eee51ba68">
+                <num>Điều 1.</num>
+                <heading>Phạm vi điều chỉnh</heading>
+                <content>
+                    <p>Nghị định này quy định mức lương tối thiểu tháng và mức lương tối thiểu giờ áp dụng đối với người lao động làm việc theo hợp đồng lao động.</p>
+                </content>
+            </article>
+            <article eId="e7baecd76">
+                <num>Điều 2.</num>
+                <heading>Đối tượng áp dụng</heading>
+                <content>
+                    <p>1. Người lao động làm việc theo hợp đồng lao động theo quy định của Bộ luật Lao động.&lt;br&gt;2. Người sử dụng lao động theo quy định của Bộ luật Lao động, bao gồm:&lt;br&gt;a) Doanh nghiệp theo quy định của Luật Doanh nghiệp.&lt;br&gt;b) Cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận.&lt;br&gt;3. Các cơ quan, tổ chức, cá nhân khác có liên quan đến việc thực hiện mức lương tối thiểu quy định tại Nghị định này.</p>
+                </content>
+            </article>
+            <article eId="eefbdb760">
+                <num>Điều 3.</num>
+                <heading>Mức lương tối thiểu</heading>
+                <content>
+                    <p>1. Quy định mức lương tối thiểu tháng và mức lương tối thiểu giờ đối với người lao động làm việc cho người sử dụng lao động theo vùng như sau: &lt;br&gt;&lt;table align="center" border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+ &lt;tbody&gt;
+  &lt;tr&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;Vùng&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;Mức lương tối thiểu tháng (Đơn vị: đồng/tháng)&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;Mức lương tối thiểu giờ (Đơn vị: đồng/giờ)&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;Vùng I&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;4.680.000&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;22.500&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;Vùng II&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;4.160.000&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;20.000&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;Vùng III&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;3.640.000&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;17.500&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content"&gt;&lt;span&gt;Vùng IV&lt;/span&gt;&lt;/p&gt;&lt;/td&gt;
+   &lt;td style="font-size: 14px;"&gt;&lt;span&gt;3.250.000&lt;/span&gt;&lt;/td&gt;
+   &lt;td&gt;
+    &lt;p class="prov-content" style="font-size: 14px;"&gt;15.600&lt;/p&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;&lt;br&gt;2. Danh mục địa bàn vùng I, vùng II, vùng III, vùng IV được quy định tại Phụ lục ban hành kèm theo Nghị định này.&lt;br&gt;3. Việc áp dụng địa bàn vùng được xác định theo nơi hoạt động của người sử dụng lao động như sau:&lt;br&gt;a) Người sử dụng lao động hoạt động trên địa bàn thuộc vùng nào thì áp dụng mức lương tối thiểu quy định đối với địa bàn đó.&lt;br&gt;b) Người sử dụng lao động có đơn vị, chi nhánh hoạt động trên các địa bàn có mức lương tối thiểu khác nhau thì đơn vị, chi nhánh hoạt động ở địa bàn nào, áp dụng mức lương tối thiểu quy định đối với địa bàn đó.&lt;br&gt;c) Người sử dụng lao động hoạt động trong khu công nghiệp, khu chế xuất nằm trên các địa bàn có mức lương tối thiểu khác nhau thì áp dụng theo địa bàn có mức lương tối thiểu cao nhất.&lt;br&gt;d) Người sử dụng lao động hoạt động trên địa bàn có sự thay đổi tên hoặc chia tách thì tạm thời áp dụng mức lương tối thiểu quy định đối với địa bàn trước khi thay đổi tên hoặc chia tách cho đến khi Chính phủ có quy định mới.&lt;br&gt;đ) Người sử dụng lao động hoạt động trên địa bàn được thành lập mới từ một địa bàn hoặc nhiều địa bàn có mức lương tối thiểu khác nhau thì áp dụng mức lương tối thiểu theo địa bàn có mức lương tối thiểu cao nhất.&lt;br&gt;e) Người sử dụng lao động hoạt động trên địa bàn là thành phố trực thuộc tỉnh được thành lập mới từ một địa bàn hoặc nhiều địa bàn thuộc vùng IV thì áp dụng mức lương tối thiểu quy định đối với địa bàn thành phố trực thuộc tỉnh còn lại tại khoản 3 Phụ lục ban hành kèm theo Nghị định này.</p>
+                </content>
+            </article>
+            <article eId="e095d2397">
+                <num>Điều 4.</num>
+                <heading>Áp dụng mức lương tối thiểu</heading>
+                <content>
+                    <p>1. Mức lương tối thiểu tháng là mức lương thấp nhất làm cơ sở để thỏa thuận và trả lương đối với người lao động áp dụng hình thức trả lương theo tháng, bảo đảm mức lương theo công việc hoặc chức danh của người lao động làm việc đủ thời giờ làm việc bình thường trong tháng và hoàn thành định mức lao động hoặc công việc đã thỏa thuận không được thấp hơn mức lương tối thiểu tháng.&lt;br&gt;2. Mức lương tối thiểu giờ là mức lương thấp nhất làm cơ sở để thỏa thuận và trả lương đối với người lao động áp dụng hình thức trả lương theo giờ, bảo đảm mức lương theo công việc hoặc chức danh của người lao động làm việc trong một giờ và hoàn thành định mức lao động hoặc công việc đã thỏa thuận không được thấp hơn mức lương tối thiểu giờ.&lt;br&gt;3. Đối với người lao động áp dụng hình thức trả lương theo tuần hoặc theo ngày hoặc theo sản phẩm hoặc lương khoán thì mức lương của các hình thức trả lương này nếu quy đổi theo tháng hoặc theo giờ không được thấp hơn mức lương tối thiểu tháng hoặc mức lương tối thiểu giờ. Mức lương quy đổi theo tháng hoặc theo giờ trên cơ sở thời giờ làm việc bình thường do người sử dụng lao động lựa chọn theo quy định của pháp luật lao động như sau:&lt;br&gt;a) Mức lương quy đổi theo tháng bằng mức lương theo tuần nhân với 52 tuần chia cho 12 tháng; hoặc mức lương theo ngày nhân với số ngày làm việc bình thường trong tháng; hoặc mức lương theo sản phẩm, lương khoán thực hiện trong thời giờ làm việc bình thường trong tháng.&lt;br&gt;b) Mức lương quy đổi theo giờ bằng mức lương theo tuần, theo ngày chia cho số giờ làm việc bình thường trong tuần, trong ngày; hoặc mức lương theo sản phẩm, lương khoán chia cho số giờ làm việc trong thời giờ làm việc bình thường để sản xuất sản phẩm, thực hiện nhiệm vụ khoán.</p>
+                </content>
+            </article>
+            <article eId="e3b0ba810">
+                <num>Điều 5.</num>
+                <heading>Hiệu lực và trách nhiệm thi hành</heading>
+                <content>
+                    <p>1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2022.&lt;br&gt;2. Nghị định số 90/2019/NĐ-CP ngày 15 tháng 11 năm 2019 của Chính phủ quy định mức lương tối thiểu vùng đối với người lao động làm việc theo hợp đồng lao động hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành.&lt;br&gt;3. Người sử dụng lao động có trách nhiệm tổ chức rà soát lại các thỏa thuận trong hợp đồng lao động, thoả ước lao động tập thể và các quy chế, quy định của người sử dụng lao động để điều chỉnh, bổ sung cho phù hợp; không được xoá bỏ hoặc cắt giảm các chế độ tiền lương khi người lao động làm thêm giờ, làm việc vào ban đêm, chế độ bồi dưỡng bằng hiện vật và các chế độ khác theo quy định của pháp luật lao động. Đối với các nội dung đã thỏa thuận, cam kết trong hợp đồng lao động, thoả ước lao động hoặc các thỏa thuận hợp pháp khác có lợi hơn cho người lao động so với quy định tại Nghị định này thì tiếp tục được thực hiện, trừ trường hợp các bên có thỏa thuận khác. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và người sử dụng lao động chịu trách nhiệm thi hành Nghị định này.</p>
+                </content>
+            </article>
+        </body>
+        <conclusions>
+            <block name="signature">
+                <role>Phó Thủ tướng Chính phủ</role>
+                <person>Phạm Bình Minh</person>
+                <organization>Chính phủ</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>Nghị định số 38/2022/NĐ-CP Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>nghi-dinh-38-2022-nd-cp-muc-luong-toi-thieu-doi-voi-nguoi-lao-dong-lam-viec-theo-hdld.doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_38_2022_ND_CP_12062022_signed.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>154245_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="137459"/>
+                    <FRBRuri value="137459"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2018-11-19T00:00"/>
+                    <FRBRnumber value="34/2018/QH14"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="137459/vie@2018"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="137459.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2018-11-19T00:00" name="Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học số 34/2018/QH14" showAs="34/2018/QH14"/>
+            <classification>
+                <keyword value="11025e19-2dd6-4165-85ad-ab6241186a1a"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2018-11-19T00:00" eId="e85d9ee3c" type="generation"/>
+                <eventRef date="2019-07-01T00:00" eId="e4abcb6de" type="entryIntoForce"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học số 34/2018/QH14</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;</p>
+            </recital>
+            <recital>
+                <p>Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học số 08/2012/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật số 74/2014/QH13 và Luật số 97/2015/QH13.</p>
+            </recital>
+            <recital>
+                <p>d) Quyết định về cơ cấu tổ chức, cơ cấu lao động, thành lập, sáp nhập, chia, tách, giải thể các đơn vị của trường đại học; ban hành danh mục vị trí việc làm, tiêu chuẩn và điều kiện làm việc của từng vị trí; quy định về tuyển dụng, sử dụng, quản lý cán bộ, giảng viên, viên chức và người lao động phù hợp với quy định của pháp luật;</p>
+            </recital>
+            <recital>
+                <p>c) Chủ tịch hội đồng trường có trách nhiệm và quyền hạn chỉ đạo, tổ chức thực hiện các nhiệm vụ và quyền hạn của hội đồng trường; chỉ đạo xây dựng chương trình, kế hoạch hoạt động hàng năm; chỉ đạo tổ chức và chủ trì các cuộc họp của hội đồng trường; ký văn bản thuộc thẩm quyền ban hành của hội đồng trường; sử dụng bộ máy tổ chức và con dấu của trường đại học để hoạt động trong phạm vi chức năng, nhiệm vụ của hội đồng trường; thực hiện nhiệm vụ của thành viên hội đồng trường, nhiệm vụ và quyền hạn khác theo quy định của pháp luật, quy chế tổ chức và hoạt động của trường đại học;</p>
+            </recital>
+            <recital>
+                <p>đ) Quyết định ban hành, sửa đổi, bổ sung quy chế tài chính của cơ sở giáo dục đại học; thông qua nội dung liên quan đến tài chính, tài sản trong quy chế tổ chức và hoạt động của cơ sở giáo dục đại học, về chính sách tiền lương, thưởng và quyền lợi khác của chức danh quản lý trong cơ sở giáo dục đại học;</p>
+            </recital>
+            <recital>
+                <p>c) Trình văn bản thuộc thẩm quyền ban hành của hội đồng trường, hội đồng đại học sau khi tổ chức lấy ý kiến của tổ chức, đơn vị, cá nhân có liên quan trong cơ sở giáo dục đại học; ban hành quy định khác của cơ sở giáo dục đại học theo quy chế tổ chức và hoạt động của cơ sở giáo dục đại học;</p>
+            </recital>
+            <recital>
+                <p>b) Đã ban hành và tổ chức thực hiện quy chế tổ chức và hoạt động; quy chế tài chính; quy chế, quy trình, quy định quản lý nội bộ khác và có chính sách bảo đảm chất lượng đáp ứng tiêu chuẩn do Nhà nước quy định;</p>
+            </recital>
+            <recital>
+                <p>3. Quyền tự chủ trong học thuật, trong hoạt động chuyên môn bao gồm ban hành, tổ chức thực hiện tiêu chuẩn, chính sách chất lượng, mở ngành, tuyển sinh, đào tạo, hoạt động khoa học và công nghệ, hợp tác trong nước và quốc tế phù hợp với quy định của pháp luật.</p>
+            </recital>
+            <recital>
+                <p>4. Quyền tự chủ trong tổ chức và nhân sự bao gồm ban hành và tổ chức thực hiện quy định nội bộ về cơ cấu tổ chức, cơ cấu lao động, danh mục, tiêu chuẩn, chế độ của từng vị trí việc làm; tuyển dụng, sử dụng và cho thôi việc đối với giảng viên, viên chức và người lao động khác, quyết định nhân sự quản trị, quản lý trong cơ sở giáo dục đại học phù hợp với quy định của pháp luật.</p>
+            </recital>
+            <recital>
+                <p>5. Quyền tự chủ trong tài chính và tài sản bao gồm ban hành và tổ chức thực hiện quy định nội bộ về nguồn thu, quản lý và sử dụng nguồn tài chính, tài sản; thu hút nguồn vốn đầu tư phát triển; chính sách học phí, học bổng cho sinh viên và chính sách khác phù hợp với quy định của pháp luật.</p>
+            </recital>
+            <recital>
+                <p>“3. Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế tuyển sinh, quy định nguồn tuyển sinh trình độ đại học từ học sinh tốt nghiệp trung học phổ thông, người tốt nghiệp cao đẳng, trung cấp; quy định tiêu chí, nguyên tắc, quy trình xác định chỉ tiêu tuyển sinh; quy định chỉ tiêu tuyển sinh đối với các ngành đào tạo giáo viên và chỉ tiêu tuyển sinh của cơ sở giáo dục đại học quy định tại điểm c khoản 1 Điều này; quy định ngưỡng bảo đảm chất lượng đầu vào đối với ngành đào tạo giáo viên và ngành thuộc lĩnh vực sức khỏe có cấp chứng chỉ hành nghề.”.</p>
+            </recital>
+            <recital>
+                <p>5. Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quy chế đào tạo các trình độ của giáo dục đại học.”.</p>
+            </recital>
+            <recital>
+                <p>6. Chính phủ ban hành hệ thống văn bằng giáo dục đại học và quy định văn bằng, chứng chỉ đối với một số ngành đào tạo chuyên sâu đặc thù.”.</p>
+            </recital>
+            <recital>
+                <p>3. Bộ trưởng Bộ Giáo dục và Đào tạo ban hành chuẩn chương trình đào tạo các trình độ của giáo dục đại học và yêu cầu tối thiểu để thực hiện chương trình đào tạo; tiêu chuẩn đánh giá chất lượng, quy trình và chu kỳ kiểm định chất lượng giáo dục đại học.</p>
+            </recital>
+            <recital>
+                <p>a) Ban hành hoặc trình cơ quan nhà nước có thẩm quyền ban hành và tổ chức thực hiện văn bản quy phạm pháp luật về giáo dục đại học; chiến lược, quy hoạch, chính sách phát triển giáo dục đại học để đào tạo nguồn nhân lực chất lượng cao, đáp ứng yêu cầu phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh của đất nước; việc công nhận, thành lập, cho phép thành lập, giải thể, cho phép giải thể cơ sở giáo dục đại học theo thẩm quyền;</p>
+            </recital>
+            <recital>
+                <p>b) Quy định chuẩn giáo dục đại học bao gồm chuẩn cơ sở giáo dục đại học, chuẩn chương trình đào tạo, chuẩn giảng viên, cán bộ quản lý và các chuẩn khác; quy định về xây dựng, thẩm định, ban hành chương trình đào tạo trình độ giáo dục đại học; ban hành danh mục thống kê ngành đào tạo của giáo dục đại học, quy chế tuyển sinh, đào tạo, kiểm tra đánh giá và cấp văn bằng, chứng chỉ trong hệ thống giáo dục quốc dân; quản lý việc bảo đảm chất lượng và kiểm định chất lượng giáo dục đại học;</p>
+            </recital>
+        </preamble>
+        <body/>
+        <conclusions>
+            <block name="signature">
+                <role>Chủ tịch Quốc hội</role>
+                <person>Nguyễn Thị Kim Ngân</person>
+                <organization>Quốc hội</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>137459_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_2018_1135   1136_Luat sd bs 1 so dieu cua LGDDH-QH14..pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_2018_1135 + 1136_Luat sd bs 1 so dieu cua LGDDH-QH14..pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Bộ Luật số 34/2018/QH14 Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>137459_content_origin.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

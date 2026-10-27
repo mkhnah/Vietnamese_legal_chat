@@ -1,3 +1,5 @@
+> Cập nhật 26/10/2026: ground_truth_articles hỗ trợ source_record_id và record_type (article/annex/table_row); giá QĐ2699 dẫn PL với annex thật. Corpus có 1.525 Điều + 20 khối phụ lục, giữ snapshot và needs_review.
+
 # BÁO CÁO THIẾT KẾ SCHEMA BENCHMARK 150 CÂU HỎI PHÁP LUẬT (TASK 5.1)
 ## HỆ THỐNG ĐÁNH GIÁ CHẤT LƯỢNG RETRIEVAL VÀ GENERATION CHO LEGAL CHATBOT NCKH
 

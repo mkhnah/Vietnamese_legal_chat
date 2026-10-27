@@ -30,7 +30,7 @@ DEFAULT_INPUT = ROOT / "data_pipeline/data/02_cleaned/parsed_legal_articles.json
 DEFAULT_METADATA = ROOT / "data_pipeline/data/law_metadata.json"
 DEFAULT_OUTPUT = Path(__file__).resolve().parent / "sft_dataset.jsonl"
 DEFAULT_REPORT = Path(__file__).resolve().parent / "sft_dataset_report.md"
-VERSION = "1.0"
+VERSION = "1.1-source-validated"
 MAX_WORDS = 160
 NEAR_THRESHOLD = 0.85
 HEADINGS = ("**Kết luận:**", "**Căn cứ pháp lý:**", "**Lời khuyên thực tiễn:**")
@@ -148,6 +148,11 @@ def normalize_record(raw, strict=False):
 
 
 def load_sources(path, strict=False, domain=None):
+    if Path(path).resolve()==DEFAULT_INPUT.resolve():
+        from data_pipeline.utils.validate_official_corpus import read_jsonl,validate_source_records
+        errors=validate_source_records(read_jsonl(path))
+        if errors:
+            raise SourceError('official_source_validation_failed: '+str(errors[:3]))
     records, rejected, seen, ids = [], Counter(), set(), set()
     lines_read = 0
     with Path(path).open(encoding="utf-8") as stream:
@@ -162,6 +167,8 @@ def load_sources(path, strict=False, domain=None):
                 rejected["invalid_json"] += 1
                 continue
             try:
+                if isinstance(raw,dict) and raw.get('law_id')=='145/2020/NĐ-CP' and raw.get('is_annex'):
+                    raise SourceError('form_template_not_legal_rule')
                 r = normalize_record(raw, strict)
             except SourceError as exc:
                 rejected[str(exc)] += 1
@@ -328,6 +335,12 @@ def make_sample(r, u, catalog=None):
             "source_record_id": r["record_id"], "source_record_id_origin": r["record_id_origin"],
             "source_content_sha256": digest(r["full_content"]),
             "source_file": r.get("source_file"), "source_hash": r.get("source_hash"),
+            "source_url": r.get('source_url'), "source_artifacts": r.get('source_artifacts'),
+            "source_span": r.get('source_span'), "temporal_scope": r.get('temporal_scope'),
+            "document_component_id": r.get('document_component_id'),
+            "valid_from": r.get('valid_from'), "valid_to": r.get('valid_to'),
+            "version_kind": r.get('version_kind'), "current_law_eligible": False,
+            "source_verification": r.get('source_verification'),
             "supporting_quote": u.quote, "parent_context": u.context,
             "generation_method": "template", "generator_version": VERSION, "instruction_type": kind,
             "source_status": {"corpus_presence": "present", "citation_match": "matches_corpus",
@@ -506,7 +519,7 @@ def report_text(stats, samples):
               "- Khử trùng nội dung căn cứ trên toàn corpus: token chính xác và Jaccard shingle 5 từ ≥ 0,85; bỏ boilerplate và tên văn bản khi so sánh. Không bảo đảm phát hiện mọi tương đương ngữ nghĩa.",
               "- Các loại instruction được bật theo dấu hiệu trong nội dung. Dấu hiệu từ vựng không thay thế phân tích ngữ nghĩa pháp lý; cần kiểm duyệt thủ công trước huấn luyện.",
               "- Không đọc đáp án/câu hỏi benchmark để sinh dữ liệu. Các điều luật có thể trùng nguồn benchmark; chưa tách train/validation/test theo văn bản và chưa đánh giá rò rỉ khi dùng làm benchmark truy hồi.",
-              "- Các tài liệu audit sẵn có ghi nhận nguồn rút gọn/khác kết cấu, đặc biệt TT 08/2021 và bảng giá điện. Khớp corpus không chứng minh nguồn đúng bản công bố chính thức.",
+              "- Corpus mặc định đã được trích xuất lại từ tệp trên cổng chính thức. load_sources bắt buộc kiểm hash artifact/raw và đoạn nguồn có thứ tự; lưu source_artifacts/source_url/source_span. Các biểu mẫu NĐ145 bị loại. Đây là kiểm tra nguồn kỹ thuật, chưa có thẩm định pháp lý độc lập.",
               "- strict bổ sung đối chiếu tiêu đề Điều và schema/NFC chuẩn. Các kiểm tra căn cứ/không thêm quy phạm áp dụng cả khi không bật strict.",
               "- Chọn ngẫu nhiên có seed trong các nhóm (lĩnh vực, loại instruction), lần lượt lấy mỗi nhóm để hạn chế một văn bản lớn lấn át. Không nhân bản để bù thiếu.",
               "- JSONL và báo cáo ghi nguyên tử từng file; dry-run chỉ ghi báo cáo. Không có xác minh chuyên gia hoặc hiệu lực bên ngoài trong pipeline này.", ""]

@@ -1,3 +1,5 @@
+> Cập nhật khắc phục nguồn 26/10/2026: 15 bản gốc, 1.525 Điều + 20 khối phụ lục, 1815 chunk; 150 benchmark và 2.500 SFT đã tái sinh. Đối chiếu nguồn kỹ thuật đã thực hiện; chuyên gia/hiệu lực hiện hành còn chờ. Số liệu trước đây được thay thế bởi [báo cáo khắc phục](docs/legal_dataset_remediation_report.md).
+
 # ⚖️ Vietnamese Legal Chat (LegalChat-NCKH)
 
 > **Hệ thống Trợ lý ảo Tư vấn Pháp luật Việt Nam chuyên sâu sử dụng Structure-Aware Hybrid RAG kết hợp Fine-tuned Small Language Model (SLM 3B)**  
@@ -50,7 +52,7 @@ Các mô hình ngôn ngữ lớn (LLMs) thương mại hiện nay khi áp dụng
 ### 💡 Giải pháp Đề xuất của Đề tài
 
 Hệ thống **Vietnamese Legal Chat (LegalChat-NCKH)** giải quyết triệt để các tồn tại trên thông qua:
-1. **Structure-Aware Chunking (Phân đoạn bảo toàn cấu trúc):** Xây dựng bộ Parser bóc tách cây cú pháp pháp luật AST (Phần $\rightarrow$ Chương $\rightarrow$ Mục $\rightarrow$ Điều $\rightarrow$ Khoản $\rightarrow$ Điểm) và tự động tiêm siêu dữ liệu phân cấp (*Context Header Injection*) vào từng chunk. Đạt **100.0% Word Recall (Zero Structural Loss)** trên toàn bộ 1.502 Điều luật.
+1. **Structure-Aware Chunking (Phân đoạn bảo toàn cấu trúc):** Xây dựng bộ Parser bóc tách cây cú pháp pháp luật AST (Phần $\rightarrow$ Chương $\rightarrow$ Mục $\rightarrow$ Điều $\rightarrow$ Khoản $\rightarrow$ Điểm) và tự động tiêm siêu dữ liệu phân cấp (*Context Header Injection*) vào từng chunk. Kiểm tra đoạn nguồn có thứ tự trên 1.525 Điều và 20 khối phụ lục; hash và kết quả nằm trong báo cáo khắc phục.
 2. **Hybrid Retrieval & Cross-Encoder Reranking:** Kết hợp tìm kiếm ngữ nghĩa đa chiều (*Dense Vector* với `BAAI/bge-m3`) và tìm kiếm từ khóa chính xác (*Sparse Lexical* với BM25Okapi tiếng Việt), kết hợp qua thuật toán **Reciprocal Rank Fusion (RRF)** và tái định hạng chuyên sâu bằng **Cross-Encoder Reranker** (`BAAI/bge-reranker-large`).
 3. **Fine-tuned Small Language Model (SLM 3B):** Tinh chỉnh mô hình tham số nhỏ (Llama-3.2-3B / Qwen2.5-3B) bằng kỹ thuật Unsloth QLoRA theo chuẩn văn phong tư vấn pháp luật 3 phần:  
    $$\text{[Kết luận trực tiếp]} \longrightarrow \text{[Căn cứ pháp lý trích dẫn Điều/Khoản]} \longrightarrow \text{[Khuyến nghị hành động thực tế]}$$
@@ -152,9 +154,9 @@ flowchart TD
 
     subgraph Phase2 ["Giai đoạn 2: Tiền xử lý & Bóc tách Cấu trúc AST"]
         Cleaner["Structure-Safe Noise Cleaner\n(Xóa tiêu ngữ, quốc hiệu, chữ ký hành chính)"]:::parse
-        AuditCleaner["Kiểm toán Kép:\nNoise Precision = 100%\nNormative Recall = 100%"]:::parse
+        AuditCleaner["Kiểm toán Kép:\nNoise regex checks\nOrdered source-span checks"]:::parse
         ASTParser["Statutory Regex Engine (AST Parser)\nPhần -> Chương -> Mục -> Điều -> Khoản -> Điểm"]:::parse
-        JSONL["parsed_legal_articles.jsonl\n(1.502 Điều luật hoàn chỉnh)"]:::parse
+        JSONL["parsed_legal_articles.jsonl\n(1.525 Điều luật hoàn chỉnh)"]:::parse
     end
 
     subgraph Phase3 ["Giai đoạn 3: Thuật toán Structure-Aware Chunking 4 Cấp"]
@@ -244,7 +246,7 @@ flowchart LR
 
 | Thành phần kỹ thuật | Phương pháp truyền thống | Phương pháp đề xuất trong Đề tài | Lợi ích khoa học & thực tiễn |
 |:---|:---|:---|:---|
-| **1. Làm sạch Dữ liệu** | Xóa regex thô hoặc dùng HTML parser dễ mất điều khoản. | **Structure-Safe Noise Cleaner** bảo toàn điều khoản thi hành, phụ lục và căn cứ pháp lý. | **100% Precision** loại bỏ nhiễu; **0% thất thoát** nội dung quy phạm. |
+| **1. Làm sạch Dữ liệu** | Xóa regex thô hoặc dùng HTML parser dễ mất điều khoản. | **Structure-Safe Noise Cleaner** bảo toàn điều khoản thi hành, phụ lục và căn cứ pháp lý. | Kiểm tra regex lọc nhiễu và truy vết nguồn có giới hạn được ghi rõ. |
 | **2. Bóc tách Văn bản** | Chia dòng thuần túy, mất quan hệ cha-con giữa các cấp. | **Statutory AST Parser** nhận diện 7 cấp: Phần, Chương, Mục, Điều, Khoản, Điểm, Phụ lục. | Bóc tách chính xác Điều trích dẫn sửa đổi (như Điều 219 BLLĐ) và Quy chế kèm theo. |
 | **3. Chiến lược Phân đoạn** | Fixed-size chunking (cắt cứng 512 hoặc 1024 ký tự). | **Structure-Aware 4-Tier Chunking** kết hợp **Context Header Injection**. | **100.0% Word Recall**; chunks luôn mang đủ tên Luật, Chương, Điều; không bị cụt câu. |
 | **4. Mô hình Tìm kiếm** | Chỉ dùng Vector search hoặc chỉ dùng từ khóa BM25. | **Hybrid Search (Dense BGE-M3 + BM25)** kết hợp **Reciprocal Rank Fusion (RRF)**. | Bắt trọn cả ngữ nghĩa tự nhiên đời thường lẫn số hiệu văn bản chính xác tuyệt đối. |
@@ -262,39 +264,36 @@ Dữ liệu được thu thập từ Cổng thông tin điện tử Văn bản Q
 
 | STT | Mã định danh văn bản | Số hiệu văn bản | Tên văn bản quy phạm pháp luật | Lĩnh vực | Tình trạng hiệu lực |
 |:---:|:---|:---|:---|:---:|:---:|
-| 1 | `BLLD_45_2019_QH14` | 45/2019/QH14 | Bộ luật Lao động 2019 | 👔 `labor` | Còn hiệu lực |
-| 2 | `ND_145_2020_ND_CP` | 145/2020/NĐ-CP | Quy định chi tiết một số điều của Bộ luật Lao động | 👔 `labor` | Còn hiệu lực |
-| 3 | `ND_12_2022_ND_CP` | 12/2022/NĐ-CP | Xử phạt vi phạm hành chính trong lĩnh vực lao động, BHXH | 👔 `labor` | Còn hiệu lực |
-| 4 | `ND_74_2024_ND_CP` | 74/2024/NĐ-CP | Quy định mức lương tối thiểu đối với người lao động (mới nhất) | 👔 `labor` | Còn hiệu lực |
+| 1 | `BLLD_45_2019_QH14` | 45/2019/QH14 | Bộ luật Lao động 2019 | 👔 `labor` | Hết hiệu lực một phần |
+| 2 | `ND_145_2020_ND_CP` | 145/2020/NĐ-CP | Quy định chi tiết một số điều của Bộ luật Lao động | 👔 `labor` | Hết hiệu lực một phần |
+| 3 | `ND_12_2022_ND_CP` | 12/2022/NĐ-CP | Xử phạt vi phạm hành chính trong lĩnh vực lao động, BHXH | 👔 `labor` | Hết hiệu lực |
+| 4 | `ND_74_2024_ND_CP` | 74/2024/NĐ-CP | Quy định mức lương tối thiểu đối với người lao động (mới nhất) | 👔 `labor` | Hết hiệu lực |
 | 5 | `ND_38_2022_ND_CP` | 38/2022/NĐ-CP | Quy định mức lương tối thiểu (văn bản đối chiếu lịch sử) | 👔 `labor` | Hết hiệu lực |
 | 6 | `LUAT_43_2019_QH14` | 43/2019/QH14 | Luật Giáo dục 2019 | 🎓 `education` | Còn hiệu lực |
 | 7 | `LUAT_34_2018_QH14` | 34/2018/QH14 | Luật Giáo dục đại học (sửa đổi, bổ sung 2018) | 🎓 `education` | Còn hiệu lực |
 | 8 | `TT_08_2021_TT_BGDDT`| 08/2021/TT-BGDĐT | Quy chế đào tạo trình độ đại học | 🎓 `education` | Còn hiệu lực |
-| 9 | `TT_10_2016_TT_BGDDT`| 10/2016/TT-BGDĐT | Quy chế công tác học sinh, sinh viên trong cơ sở giáo dục đại học | 🎓 `education` | Còn hiệu lực |
-| 10 | `ND_81_2021_ND_CP` | 81/2021/NĐ-CP | Cơ chế thu, quản lý học phí và chính sách miễn, giảm học phí | 🎓 `education` | Đã sửa đổi |
-| 11 | `ND_97_2023_ND_CP` | 97/2023/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định 81/2021/NĐ-CP | 🎓 `education` | Còn hiệu lực |
+| 9 | `TT_10_2016_TT_BGDDT`| 10/2016/TT-BGDĐT | Quy chế công tác học sinh, sinh viên trong cơ sở giáo dục đại học | 🎓 `education` | Hết hiệu lực |
+| 10 | `ND_81_2021_ND_CP` | 81/2021/NĐ-CP | Cơ chế thu, quản lý học phí và chính sách miễn, giảm học phí | 🎓 `education` | Hết hiệu lực |
+| 11 | `ND_97_2023_ND_CP` | 97/2023/NĐ-CP | Sửa đổi, bổ sung một số điều của Nghị định 81/2021/NĐ-CP | 🎓 `education` | Hết hiệu lực |
 | 12 | `BLDS_91_2015_QH13` | 91/2015/QH13 | Bộ luật Dân sự 2015 (Các quy định về Thuê tài sản & Đặt cọc) | 🏠 `housing` | Còn hiệu lực |
-| 13 | `LUAT_27_2023_QH15` | 27/2023/QH15 | Luật Nhà ở 2023 (Chương Hợp đồng thuê nhà ở - có hiệu lực 01/08/2024)| 🏠 `housing` | Còn hiệu lực |
-| 14 | `TT_25_2018_TT_BCT` | 25/2018/TT-BCT | Quy định về thực hiện giá bán điện cho người thuê trọ | 🏠 `housing` | Còn hiệu lực |
-| 15 | `QD_2699_QD_BCT` | 2699/QĐ-BCT | Quy định về giá bán điện sinh hoạt mới nhất | 🏠 `housing` | Còn hiệu lực |
+| 13 | `LUAT_27_2023_QH15` | 27/2023/QH15 | Luật Nhà ở 2023 (Chương Hợp đồng thuê nhà ở - có hiệu lực 01/08/2024)| 🏠 `housing` | Hết hiệu lực một phần |
+| 14 | `TT_25_2018_TT_BCT` | 25/2018/TT-BCT | Quy định về thực hiện giá bán điện cho người thuê trọ | 🏠 `housing` | Hết hiệu lực |
+| 15 | `QD_2699_QD_BCT` | 2699/QĐ-BCT | Biểu giá điện lịch sử 11/10/2024 | 🏠 `housing` | Biểu giá đã được thay thế |
 
 ---
 
 ### 4.2 Thống kê Bóc tách Cấu trúc & Phân đoạn Chunks
 
-| Chỉ số định lượng | Kết quả thực nghiệm | Đánh giá / Ghi chú |
-|:---|:---:|:---|
-| **Tổng số Văn bản pháp luật** | **15 văn bản** | Thu thập chính quy, có mã băm SHA-256 truy vết |
-| **Cấu trúc Phần / Chương / Mục** | **8 Phần • 98 Chương • 137 Mục** | Bảo toàn trọn vẹn trong cây AST |
-| **Tổng số Điều luật bóc tách** | **1.502 Điều** (1.461 Điều thân + 41 Điều Phụ lục/Quy chế) | Tỷ lệ bao phủ đạt **100.0%** (0 thiếu, 0 thừa) |
-| **Tổng số Khoản / Điểm** | **4.309 Khoản • 2.693 Điểm** | Nhận diện đệ quy |
-| **Tổng số Chunks sinh ra** | **1.802 Chunks** | Hệ số mở rộng trung bình 1.20 chunks/Điều |
-| **Tỷ lệ Bảo toàn Từ vựng (Word Recall)** | **100.0%** (Zero Loss) | Tuyệt đối không thất thoát ký tự quy phạm |
-| **Phân bố Cấp 1 (article)** | **1.404 chunks** (77.91%) | Điều luật vừa và nhỏ giữ nguyên toàn vẹn |
-| **Phân bố Cấp 2 (clause_group)** | **300 chunks** (16.65%) | Gom nhóm các Khoản liên kết chặt chẽ |
-| **Phân bố Cấp 3 (point_group)** | **85 chunks** (4.72%) | Khoản dài chia theo Điểm kèm `clause_intro` |
-| **Phân bố Cấp 4 (sentence_fallback)**| **13 chunks** (0.72%) | Ngắt an toàn theo ranh giới câu |
-| **Độ dài Token trung bình (BGE-M3)** | **~385 tokens** | Phù hợp tối ưu vùng biểu diễn ngữ nghĩa của Dense Vector |
+| Chỉ số định lượng | Kết quả | Phạm vi |
+|---|---|---|
+| Văn bản | 15 | Bản gốc lịch sử |
+| Điều | 1.525 | 1.462 thân, 45 quy chế, 18 biểu mẫu |
+| Khối phụ lục riêng | 20 | TSV/source_tables |
+| Chunk | 1,815 | Source record + contiguous character spans |
+| Token BAAI/bge-m3 | Mean 341.4; max 800 | Đo độc lập, không ước lượng |
+| Benchmark | 150 | needs_review; chưa chuyên gia độc lập duyệt |
+| SFT | 2.500 | Validator đối chiếu nguồn; chưa hợp nhất/current-law |
+| Test offline | 207 | Không gọi API hoặc DB trực tiếp |
 
 ---
 

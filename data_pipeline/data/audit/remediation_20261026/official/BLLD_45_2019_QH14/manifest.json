@@ -1,0 +1,48 @@
+{
+  "document_number": "45/2019/QH14",
+  "portal_document_id": "139264",
+  "portal_url": "https://vbpl.vn/van-ban/chi-tiet/139264",
+  "detail_file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/detail.json",
+  "artifacts": [
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/139264/139264.xml",
+      "portal_file_name": "139264.xml",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/00_meta.xml",
+      "sha256": "b44668adc0691f329d522b3ac06d4885908a8167f57d09dc64be155f4d180b7f",
+      "bytes": 9346,
+      "retrieved_at": "2026-10-26T21:15:09.810340+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/139264/139264_content.html",
+      "portal_file_name": "139264_content.html",
+      "related_type": 5,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/01_5.html",
+      "sha256": "14c2045a247eba799598fd6b1d3868f89eba8311a7f410a0bd95233d3c6a4d07",
+      "bytes": 413572,
+      "retrieved_at": "2026-10-26T21:15:10.341339+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/139264/139264_content_bk_202610119.html",
+      "portal_file_name": "139264_content_bk_202610119.html",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/02_meta.html",
+      "sha256": "14c2045a247eba799598fd6b1d3868f89eba8311a7f410a0bd95233d3c6a4d07",
+      "bytes": 413572,
+      "retrieved_at": "2026-10-26T21:15:11.714005+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/139264/VanBanGoc_BO%20LUAT%2045%20QH14.pdf",
+      "portal_file_name": "VanBanGoc_BO LUAT 45 QH14.pdf",
+      "related_type": 1,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/03_1.pdf",
+      "sha256": "cf6d8438e636d9baad89e9e1f70cd31d351f18e372170eeaa31814876b8bb1a4",
+      "bytes": 5517999,
+      "retrieved_at": "2026-10-26T21:15:34.509947+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    }
+  ]
+}

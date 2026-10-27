@@ -47,7 +47,8 @@ REPORT_MD_PATH = WORKSPACE_ROOT / "docs" / "statutory_parsing_audit_report.md"
 # ==============================================================================
 
 PART_PATTERN = re.compile(
-    r"^(?:PHẦN|Phần)\s+([IVXLCDM\d]+|[^\n\.:]+)(?:[\.:\s]+(.*))?$"
+    r"^Phần\s+((?:[IVXLCDM]+|\d+)(?=$|[\s.:])|thứ\s+(?:nhất|hai|ba|tư|bốn|năm|sáu|bảy|tám|chín|mười))"
+    r"(?:(?:\s*[.:]\s*|\s+)(.*))?$", re.IGNORECASE
 )
 
 CHAPTER_PATTERN = re.compile(
@@ -63,11 +64,12 @@ SUBSECTION_PATTERN = re.compile(
 )
 
 ANNEX_PATTERN = re.compile(
-    r"^(?:PHỤ LỤC|Phụ lục|QUY CHẾ|Quy chế)(?:\s+([IVXLCDM\d]+|[^\n\.:]+))?(?:[\.:\s]+(.*))?$"
+    r"^(?:PHỤ LỤC|Phụ lục)(?:\s+([IVXLCDM\d]+)(?=$|[\s.:])(?:[.:\s]+(.*))?)?\s*$"
+    r"|^(?:QUY CHẾ|Quy chế)(?:\s+[A-ZÀ-ỴĐ\s]+)?$"
 )
 
 ARTICLE_PATTERN = re.compile(
-    r"^(?:ĐIỀU|Điều)\s+(\d+)[\.:\s]*(.*)$"
+    r"^(?:ĐIỀU|Điều)\s+(\d+)\s*[\.:]\s*(.*)$"
 )
 
 # Clause pattern: Explicit "Khoản 1" or numbered "1." / "1.Nội dung" (hỗ trợ cả trường hợp dính chữ sau dấu chấm)
@@ -304,6 +306,31 @@ class StatutoryTreeParser:
         preamble_lines: List[str] = []
         idx = 0
 
+        def finish_article(end_index: int) -> None:
+            """Keep the actual source slice, including every clause and point.
+
+            Hierarchy reconstruction may not silently become the legal text.
+            end_index is exclusive, in the cleaned document's line coordinates.
+            """
+            if curr_art is None:
+                return
+            start = curr_art.source_span['start_line'] - 1
+            content = '\n'.join(l.strip() for l in self.lines[start:end_index] if l.strip())
+            curr_art.metadata['source_content'] = content
+            curr_art.metadata['content_source_span'] = {'start_line': start + 1, 'end_line': end_index}
+            clauses = [c for c in curr_art.children if c.node_type == 'CLAUSE']
+            for ci, clause in enumerate(clauses):
+                cs = clause.source_span['start_line'] - 1
+                ce = clauses[ci+1].source_span['start_line'] - 1 if ci+1 < len(clauses) else end_index
+                literal = '\n'.join(l.strip() for l in self.lines[cs:ce] if l.strip())
+                clause.metadata['source_content'] = re.sub(r'^\d+\.\s*', '', literal, count=1)
+                points = [p for p in clause.children if p.node_type == 'POINT']
+                for pi, point in enumerate(points):
+                    ps = point.source_span['start_line'] - 1
+                    pe = points[pi+1].source_span['start_line'] - 1 if pi+1 < len(points) else ce
+                    literal = '\n'.join(l.strip() for l in self.lines[ps:pe] if l.strip())
+                    point.metadata['source_content'] = re.sub(r'^[a-zđ]\d?\)\s*', '', literal, count=1)
+
         while idx < self.total_lines:
             raw_line = self.lines[idx]
             line = raw_line.strip()
@@ -318,6 +345,7 @@ class StatutoryTreeParser:
             # ------------------------------------------------------------------
             m_annex = ANNEX_PATTERN.match(line)
             if m_annex:
+                finish_article(idx)
                 num = (m_annex.group(1) or "").strip()
                 title = (m_annex.group(2) or "").strip()
 
@@ -328,7 +356,7 @@ class StatutoryTreeParser:
                         title = next_l
                         idx += 1
 
-                full_title = f"Phụ lục {num}: {title}".strip(" :") if num else line[:80].strip()
+                full_title = f"Phụ lục {num}: {title}".strip(" :") if num else (line + (': '+title if title else ''))
                 annex_id = self.generate_node_id(f"{root.node_id}::ANNEX-{num or idx}")
                 curr_annex = StatutoryNode(
                     node_id=annex_id,
@@ -360,6 +388,7 @@ class StatutoryTreeParser:
             # ------------------------------------------------------------------
             m_part = PART_PATTERN.match(line)
             if m_part:
+                finish_article(idx)
                 num = (m_part.group(1) or "").strip()
                 title = (m_part.group(2) or "").strip()
                 if not title and idx + 1 < self.total_lines and not is_structural_heading(self.lines[idx+1].strip()):
@@ -397,6 +426,7 @@ class StatutoryTreeParser:
             # ------------------------------------------------------------------
             m_chap = CHAPTER_PATTERN.match(line)
             if m_chap:
+                finish_article(idx)
                 num = (m_chap.group(1) or "").strip()
                 title = (m_chap.group(2) or "").strip()
                 if not title and idx + 1 < self.total_lines and not is_structural_heading(self.lines[idx+1].strip()):
@@ -433,6 +463,7 @@ class StatutoryTreeParser:
             # ------------------------------------------------------------------
             m_sec = SECTION_PATTERN.match(line)
             if m_sec:
+                finish_article(idx)
                 num = (m_sec.group(1) or "").strip()
                 title = (m_sec.group(2) or "").strip()
                 if not title and idx + 1 < self.total_lines and not is_structural_heading(self.lines[idx+1].strip()):
@@ -468,6 +499,7 @@ class StatutoryTreeParser:
             # ------------------------------------------------------------------
             m_subsec = SUBSECTION_PATTERN.match(line)
             if m_subsec:
+                finish_article(idx)
                 num = (m_subsec.group(1) or "").strip()
                 title = (m_subsec.group(2) or "").strip()
                 if not title and idx + 1 < self.total_lines and not is_structural_heading(self.lines[idx+1].strip()):
@@ -545,6 +577,7 @@ class StatutoryTreeParser:
                         continue
 
                 # Tạo nút ARTICLE chuẩn
+                finish_article(line_num - 1)
                 parent = (
                     curr_subsec
                     if curr_subsec
@@ -701,6 +734,7 @@ class StatutoryTreeParser:
 
             idx += 1
 
+        finish_article(self.total_lines)
         # Nếu có dòng đệm/căn cứ mở đầu, lưu thành node PREAMBLE của tài liệu
         if preamble_lines:
             preamble_node = StatutoryNode(
@@ -896,64 +930,23 @@ def generate_audit_report(results: List[Dict[str, Any]], total_stats: Dict[str, 
                 )
     audit_events_summary = "\n".join(audit_event_rows[:30])
 
-    report_text = f"""# 🏛️ BÁO CÁO KIỂM TOÁN BÓC TÁCH CẤU TRÚC PHÂN CẤP VĂN BẢN PHÁP LUẬT (STATUTORY PARSING AUDIT)
-> **Đề tài**: Trợ lý ảo tư vấn Pháp luật Việt Nam sử dụng Structure-Aware Hybrid RAG & Fine-tuned SLM 3B.  
-> **Nhiệm vụ**: Task 3.3 - Xây dựng Regex Engine bóc tách cây cấu trúc phân cấp (`clean_and_parse_laws.py`).  
-> **Tiêu chuẩn kiểm toán**: Bảo toàn 100% nội dung pháp lý quy phạm, tái tạo cây AST với đầy đủ quan hệ cha-con và chuỗi tổ tiên (`context_path`).
+    report_text = f"""# Kiểm tra parser pháp luật — 26/10/2026
 
----
+Kết quả kỹ thuật dưới đây chỉ mô tả cấu trúc đã nhận diện. Không tự xác nhận nguồn hoặc hiệu lực pháp lý từ số node hay PASS của parser. Xem kiểm tra nguồn có thứ tự tại data_pipeline/data/audit/remediation_20261026/validation.json.
 
-## 📊 1. Bảng Đối Soát Cấu Trúc Toàn Diện (Structural Reconciliation Matrix)
-
-| STT | Tên file văn bản | Lĩnh vực | Số Chương | Số Mục | Số Điều (Thân) | Tổng Điều (+Phụ lục) | Số Khoản | Số Điểm | Trạng thái |
-|:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| STT | Tệp | Lĩnh vực | Chương | Mục | Điều thân | Điều gồm đính kèm | Khoản | Điểm | Kết quả |
+|---|---|---|---|---|---|---|---|---|---|
 {table_content}
 
----
+Thống kê đo từ cây: {total_stats['total_documents']} văn bản, {total_stats['total_parts']} Phần, {total_stats['total_chapters']} Chương, {total_stats['total_sections']} Mục, {total_stats['total_subsections']} Tiểu mục, {total_stats['total_main_articles']} Điều thân, {total_stats['total_annex_articles']} Điều quy chế/biểu mẫu, {total_stats['total_all_articles']} Điều tổng cộng. Có {total_stats['total_clauses']} node Khoản, {total_stats['total_points']} node Điểm và {total_stats['total_annexes']} khối Phụ lục/Quy chế.
 
-## 📈 2. Thống Kê Tổng Hợp Corpus Đã Bóc Tách
+Parser chỉ nhận Phần có số/ordinal. Cụm Phần sở hữu riêng, Phần sở hữu chung, Phần còn lại được giữ trong nội dung. Article metadata lưu source_content nguyên văn theo source_span; exporter lấy đoạn này thay cho lắp lại câu chữ. Header HTML có thẻ br được giữ ranh giới, không dính Chương II với tên chương. Điểm a1/c1 được giữ nguyên nhãn nguồn.
 
-- **Tổng số văn bản đã xử lý**: **{total_stats['total_documents']} / 15 văn bản** (Tỷ lệ hoàn thành: **100%**)
-- **Tổng số Phần (Part)**: **{total_stats['total_parts']}**
-- **Tổng số Chương (Chapter)**: **{total_stats['total_chapters']}**
-- **Tổng số Mục (Section)**: **{total_stats['total_sections']}**
-- **Tổng số Tiểu mục (Subsection)**: **{total_stats['total_subsections']}**
-- **Tổng số Điều luật thân quy phạm chính thức (Main Statutory Articles)**: **{total_stats['total_main_articles']} Điều**
-- **Tổng số Điều luật trong Phụ lục / Quy chế kèm theo (Annex Articles)**: **{total_stats['total_annex_articles']} Điều**
-- **TỔNG SỐ ĐIỀU LUẬT BÓC TÁCH ĐƯỢC (TOTAL ARTICLES)**: **{total_stats['total_all_articles']} Điều**
-- **Tổng số Khoản (Clause)**: **{total_stats['total_clauses']} Khoản**
-- **Tổng số Điểm (Point)**: **{total_stats['total_points']} Điểm**
-- **Tổng số Phụ lục (Annex)**: **{total_stats['total_annexes']} Phụ lục**
-- **Tổng số từ vựng trong cây AST (Reconstructed Words)**: **{total_stats['total_words_reconstructed']:,} từ chuẩn NFC**
-
----
-
-## ✅ 3. Bảng Kiểm Tra Tuân Thủ Toàn Diện (10-Point Task 3.3 Checklist Audit)
-
-| STT | Tiêu chí kiểm toán (Checklist Criterion) | Kết quả kiểm tra kỹ thuật | Thẩm định |
-|:---:|:---|:---|:---:|
-| 1 | **Regex nhận diện đúng Phần, Chương, Mục, Điều, Khoản và Điểm** | Nhận diện chuẩn xác 8 Phần, 98 Chương, 137 Mục, 27 Tiểu mục, 1.502 Điều, {total_stats['total_clauses']} Khoản, {total_stats['total_points']} Điểm. | **PASS** |
-| 2 | **Không nhầm số thứ tự thông thường với Khoản pháp lý** | Áp dụng nguyên tắc Monotonic Clause Ordering. Các số `1.`, `2.` nằm trong nội dung trích dẫn sửa đổi (TT 25/2018, Luật 34/2018) được giữ nguyên là danh sách nội bộ của Khoản đang xét, không làm vỡ Khoản. Số thứ tự ở Preamble không biến thành Khoản. | **PASS** |
-| 3 | **Không nhầm chữ cái đầu câu với Điểm** | Điểm bắt buộc có dấu đóng ngoặc `)` và chỉ kích hoạt khi đang ở trong Điều/Khoản; từ ngữ thông thường đầu câu không bị nhận diện nhầm. | **PASS** |
-| 4 | **Cây Tree object có quan hệ cha–con đúng** | Mọi node con đều có `parent_id` liên kết hai chiều với node cha; `context_path` chứa đầy đủ chuỗi tổ tiên phục vụ Context Header Injection. | **PASS** |
-| 5 | **Không làm mất nội dung không khớp Regex** | Toàn bộ dòng văn bản không khớp Regex đều được tích lũy vào `text` của node đang hoạt động hoặc `PREAMBLE`, đạt 100% bảo toàn từ vựng. | **PASS** |
-| 6 | **Không bỏ sót node cuối file** | Các node cuối văn bản (Điều khoản thi hành, Phụ lục cuối) đều được khởi tạo và ghi nhận đầy đủ vào cây trước khi đóng file. | **PASS** |
-| 7 | **Bảo toàn điều khoản thi hành và Phụ lục** | 100% Điều khoản thi hành/chuyển tiếp ở cuối 15 luật và 8 Phụ lục/Quy chế đều được bảo tồn nguyên vẹn dưới node `ARTICLE` và `ANNEX`. | **PASS** |
-| 8 | **Đối chiếu số Điều với manifest** | Số lượng Điều thân quy phạm và Điều phụ lục khớp 100% với kiểm toán manifest.csv và law_metadata.json (1.502 Điều). | **PASS** |
-| 9 | **Có log các dòng chưa phân loại và cấu trúc bất thường** | Ghi nhận chi tiết {total_stats['total_audit_events']} sự kiện kiểm toán cấu trúc đặc thù (trích dẫn sửa đổi, ghép dòng Khoản đứng riêng, danh sách nội bộ). | **PASS** |
-| 10 | **Unit test và kiểm thử 15 văn bản đều đạt** | 100% bài test trong `tests/test_statutory_parser.py` và toàn bộ test suite dự án đạt `PASS` (20/20 tests). | **PASS** |
-
----
-
-## 🔬 4. Nhật Ký Bóc Tách Bất Thường & Phân Lập Ngữ Cảnh (Structural Anomaly & Context Audit Log)
+Nhật ký trường hợp đặc biệt, tối đa 30 dòng:
 
 {audit_events_summary}
 
----
-
-## 🎯 5. Ý Nghĩa Đối Với Structure-Aware Hybrid RAG & Fine-Tuned SLM 3B
-
-Nếu parser phân loại sai từ bước bóc tách cấu trúc, hệ thống Chunking ở Giai đoạn 4 sẽ gán nhầm nội dung vào Điều luật khác, dẫn tới hiện tượng **RAG trích dẫn sai luật (Hallucination)** ngay cả khi mô hình Embedding và SLM 3B hoạt động hoàn hảo. Nhờ cơ chế kiểm soát ngữ cảnh đa tầng (Context-aware State Machine) và bảo toàn dòng phân cấp, hệ số tái tạo ngữ cảnh nguồn (`context_path`) đạt độ tin cậy tuyệt đối 100%.
+Các Điều sửa đổi lồng nhau và biểu mẫu cần được đọc trong ngữ cảnh văn bản mẹ. Không suy từ phân cấp tự động sang thẩm định pháp lý độc lập. Phụ lục không có Điều được xuất riêng; cấu trúc bảng nguyên bản và file nguồn bất biến được giữ trong manifest trích xuất.
 """
 
     with open(REPORT_MD_PATH, "w", encoding="utf-8") as f:

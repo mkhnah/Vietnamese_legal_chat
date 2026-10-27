@@ -43,7 +43,7 @@ trong nguồn; còn lại hỏi trực tiếp nội dung quy định. Toàn Đi�
 được giữ trong input; câu trả lời giữ nguyên phần dẫn và đoạn quy định được hỏi.
 Không tự đặt mức phạt, thời hạn, thủ tục hoặc dữ kiện cá nhân.
 
-Không cố sửa parser nguồn: loại bản ghi thiếu ranh giới tiêu đề/nội dung,
+Parser nguồn đã được sửa và tái dựng ngày 26/10/2026; SFT vẫn loại bản ghi thiếu ranh giới tiêu đề/nội dung,
 Điều sửa đổi lồng nhau, khoản/điểm không khớp hoặc căn cứ không đủ xác định.
 Không cắt quy định thành các câu rời để đạt mục tiêu số lượng.
 Khử trùng trên nội dung căn cứ trước khi lấy mẫu; chọn luân phiên các nhóm
@@ -55,6 +55,8 @@ template được cho phép; không coi regex trích dẫn là bằng chứng h�
 Để kiểm định lời diễn giải do LLM hoặc con người viết, cần validator khác và
 thẩm định nội dung. Kiểm tra exact token và Jaccard shingle 5 từ ≥ 0,85 chỉ là
 khử trùng từ vựng, chưa thay thế đánh giá ngữ nghĩa.
+
+Corpus mặc định bắt buộc vượt kiểm tra SHA-256 artifact/raw và source_span bằng validate_official_corpus.py trước khi sinh/kiểm định. Các bản ghi giữ URL tệp chính thức, hash, component và phạm vi thời gian. Phụ lục biểu mẫu NĐ145 không được dùng làm quy tắc SFT.
 
 Trạng thái nguồn được tách riêng:
 

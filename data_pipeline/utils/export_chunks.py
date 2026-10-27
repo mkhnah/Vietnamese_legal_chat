@@ -188,6 +188,16 @@ def export_legal_chunks(
                 raise ValueError(f"Lỗi cú pháp JSON ở dòng {line_no} trong {input_jsonl_path}: {e}")
             source_articles.append(record)
 
+    if input_jsonl_path.resolve() == DEFAULT_INPUT_JSONL.resolve():
+        supplement_path=input_jsonl_path.with_name('parsed_legal_supplements.jsonl')
+        if not supplement_path.exists():
+            raise FileNotFoundError('Missing required annex export: '+str(supplement_path))
+        source_articles.extend(json.loads(line) for line in supplement_path.read_text().splitlines() if line.strip())
+        from data_pipeline.utils.validate_official_corpus import validate_source_records
+        errors=validate_source_records(source_articles)
+        if errors:
+            raise ValueError('Official-source validation failed: '+str(errors[:3]))
+
     all_chunks: List[Dict[str, Any]] = []
     seen_chunk_ids: Set[str] = set()
     chunks_by_level: Dict[str, int] = {}
@@ -202,7 +212,11 @@ def export_legal_chunks(
                 art["status"] = law_metadata[lid].get("status")
 
             # Gọi logic Sub-article Splitter từ Task 4.2
-            chunks = split_article_to_chunks(
+            if art.get('source_verification',{}).get('status')=='source_compared':
+                from data_pipeline.utils.verified_chunking import split_verified_record
+                chunks=split_verified_record(art,tokenizer,max_chunk_tokens,target_group_tokens)
+            else:
+                chunks = split_article_to_chunks(
                 art,
                 max_article_tokens=max_article_tokens,
                 target_group_tokens=target_group_tokens,
@@ -211,6 +225,13 @@ def export_legal_chunks(
             )
 
             for chunk in chunks:
+                for field in ('record_type','source_url','source_span','source_artifacts','source_content_sha256',
+                              'source_verification','version_kind','temporal_scope','current_law_eligible',
+                              'validity_as_of','version_relationships','source_tables','table_serialization'):
+                    if field in art:
+                        chunk[field]=art[field]
+                for field in ('document_component_id','template_id','content_kind','valid_from','valid_to'):
+                    if field in art:chunk[field]=art[field]
                 # Kiểm chứng từng chunk
                 validate_chunk_record(chunk, seen_chunk_ids)
 
@@ -283,6 +304,7 @@ def generate_export_report(report_path: Path, stats: Dict[str, Any], output_path
     content = f"""# 📦 BÁO CÁO XUẤT DỮ LIỆU LEGAL CHUNKS (TASK 4.3)
 > **Đề tài**: Trợ lý ảo tư vấn Pháp luật Việt Nam sử dụng Structure-Aware Hybrid RAG & Fine-tuned SLM 3B.  
 > **Tệp dữ liệu chính thức**: `{output_path}`  
+> **Giới hạn**: Bản gốc lịch sử; không xác nhận pháp luật hiện hành. Bảo toàn có thứ tự kiểm tra riêng bằng source_record_id và source_char_span.
 > **Mục đích**: Nguồn dữ liệu thống nhất (Single Source of Truth) cho Dense Retrieval (Qdrant) và Sparse Retrieval (BM25).
 
 ---
@@ -291,10 +313,10 @@ def generate_export_report(report_path: Path, stats: Dict[str, Any], output_path
 
 | Tiêu chuẩn kiểm toán | Kết quả thực nghiệm | Tiêu chí nghiệm thu | Trạng thái |
 |:---|:---:|:---:|:---:|
-| **Tổng số Điều luật đầu vào** | **{stats['total_articles']:,} Điều** | 1.502 Điều | **PASS** |
+| **Tổng số Điều luật đầu vào** | **{stats['total_articles']:,} Điều** | Điều và phụ lục từ nguồn chính thức | **PASS** |
 | **Tổng số Chunks sinh ra** | **{stats['total_chunks']:,} chunks** | Tham khảo: ~1.500 - 2.500 | **TỐI ƯU** |
 | **Hệ số mở rộng trung bình** | **{stats['chunks_per_article']} chunks/Điều** | 1.0 – 2.0 | **TỐI ƯU** |
-| **Tỷ lệ bảo toàn từ vựng (Word Recall)** | **{stats['word_recall']:.1f}%** | 100.0% (Zero Information Loss) | **HOÀN HẢO** |
+| **Tỷ lệ bảo toàn từ vựng (Word Recall)** | **{stats['word_recall']:.1f}%** | 100.0% tập từ; kiểm tra span riêng | **PASS tập từ** |
 | **Số Điều luật bị sót từ** | **{stats['missing_articles_count']} Điều** | 0 Điều | **PASS** |
 | **Cơ chế ghi file** | **Atomic Write (`.tmp` -> replace)** | An toàn tuyệt đối | **PASS** |
 | **Độ dài Token lớn nhất** | **{stats['token_max']} tokens** | $\\le 8.192$ tokens (BGE-M3 limit) | **AN TOÀN** |
@@ -307,7 +329,7 @@ def generate_export_report(report_path: Path, stats: Dict[str, Any], output_path
 |:---|:---:|:---:|:---:|:---|
 | **Cấp 1: Toàn Điều** | `article` | **{stats['chunks_by_level'].get('article', 0):,}** | **{stats['chunks_by_level'].get('article', 0)/tot*100:.2f}%** | Giữ nguyên vẹn 100% ngữ cảnh toàn văn Điều. |
 | **Cấp 2: Nhóm Khoản** | `clause_group` | **{stats['chunks_by_level'].get('clause_group', 0):,}** | **{stats['chunks_by_level'].get('clause_group', 0)/tot*100:.2f}%** | Gom các Khoản liền kề có liên hệ chặt chẽ. |
-| **Cấp 3: Nhóm Điểm** | `point_group` | **{stats['chunks_by_level'].get('point_group', 0):,}** | **{stats['chunks_by_level'].get('point_group', 0)/tot*100:.2f}%** | Khoản dài được gom theo Điểm kèm câu dẫn nhập. |
+| **Cấp 3: Nhóm Điểm** | `point_group` | **{stats['chunks_by_level'].get('point_group', 0):,}** | **{stats['chunks_by_level'].get('point_group', 0)/tot*100:.2f}%** | Đoạn nguồn nằm trong Khoản; đọc cùng toàn Điều khi áp dụng. |
 | **Cấp 4: Fallback Câu/Đoạn** | `sentence_fallback` | **{stats['chunks_by_level'].get('sentence_fallback', 0):,}** | **{stats['chunks_by_level'].get('sentence_fallback', 0)/tot*100:.2f}%** | Phân tách an toàn tại ranh giới đoạn văn. |
 
 ---

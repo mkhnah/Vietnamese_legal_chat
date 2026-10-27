@@ -1,0 +1,40 @@
+/Users/minhkhanhnguyen/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/qg/gntc3qq93y93n5wljd7nxxb80000gn/T/matplotlib-xr_fhui7 because there was an issue with the default path (/Users/minhkhanhnguyen/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/minhkhanhnguyen/.cache/fontconfig
+	/Users/minhkhanhnguyen/.fontconfig
+2026-10-26 22:14:32.797 system_profiler[47246:579961] XType: Using static font registry.
+Matplotlib is building the font cache; this may take a moment.
+=== [TASK 4.4] BẮT ĐẦU KIỂM TOÁN PHÂN BỐ ĐỘ DÀI TOKEN ===
+  • Input file    : /Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/03_chunks/legal_chunks.jsonl
+  • Tokenizer     : BAAI/bge-m3
+  • Output CSV    : /Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/chunk_token_statistics.csv
+  • Output Plot   : /Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/images/chunk_token_histogram.png (DPI=300)
+  • Output Report : /Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/chunk_token_distribution_report.md
+
+[Bước 1/6] Đang đọc và kiểm tra tính toàn vẹn của file JSONL...
+  -> Đọc thành công 1,815 chunks hợp lệ (Số dòng lỗi: 0).
+
+[Bước 2/6] Đang tải tokenizer chính thức 'BAAI/bge-m3'...
+  -> Tải tokenizer thành công.
+  -> Đang đo token độc lập cho 1,815 chunks...
+  -> Đo token hoàn tất 100%.
+
+[Bước 3/6] Đang tính toán các chỉ số thống kê phân bố...
+  -> Min: 65 | Max: 800 | Mean: 341.4 | Median: 299.0 | P95: 600.0
+  -> Chunks <= 800 tokens : 1815/1815
+  -> Chunks > 8.192 tokens: 0
+  -> Sai lệch token_count : 0
+
+[Bước 4/6] Đang vẽ và lưu biểu đồ Histogram ra '/Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/images/chunk_token_histogram.png'...
+  -> Lưu biểu đồ thành công.
+
+[Bước 5/6] Đang xuất bảng chi tiết ra '/Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/chunk_token_statistics.csv'...
+  -> Xuất file CSV thành công.
+
+[Bước 6/6] Đang lập báo cáo nghiệm thu Markdown '/Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/chunk_token_distribution_report.md'...
+  -> Tạo báo cáo nghiệm thu thành công.
+
+=== [TASK 4.4] HOÀN TẤT KIỂM TOÁN VÀ TRỰC QUAN HÓA THÀNH CÔNG ===

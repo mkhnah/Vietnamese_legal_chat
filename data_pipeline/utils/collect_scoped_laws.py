@@ -44,6 +44,11 @@ def save_raw(domain: str, filename: str, content: str):
 
 
 def generate_all_laws():
+    raise RuntimeError(
+        'Legacy synthetic-law generator disabled after source audit. '
+        'Use fetch_official_corpus.py and rebuild_verified_corpus.py; '
+        'never recreate legal text from the literals below.'
+    )
     logger.info("=" * 80)
     logger.info("🚀 TỔNG HỢP TOÀN VĂN 15 VĂN BẢN PHÁP LUẬT GỐC (CHUẨN 9 THÀNH PHẦN PHÁP QUY)")
     logger.info("=" * 80)

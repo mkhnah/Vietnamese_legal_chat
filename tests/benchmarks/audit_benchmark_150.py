@@ -48,6 +48,9 @@ def audit_dataset(dataset_path=DATASET, review_path=REVIEW):
                      "clause_ids": chunks[cid]["clause_ids"],
                      "source_file": chunks[cid]["source_file"],
                      "source_hash": chunks[cid]["source_hash"],
+                     "source_record_id": chunks[cid].get('source_record_id'),
+                     "source_url": chunks[cid].get('source_url'),
+                     "source_span": chunks[cid].get('source_span'),
                      "chunk_sha256": fingerprint(chunks[cid])}
                     for cid in question["relevant_chunk_ids"]]
         rows.append({

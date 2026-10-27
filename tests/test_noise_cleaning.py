@@ -153,7 +153,7 @@ def test_annex_preserved_when_present(metadata):
 
         if src_counts["annex"]:
             assert cleaned_counts["annex"] is True, f"Annex was lost in {filename}"
-            assert "PHỤ LỤC" in cleaned_text or "Phụ lục" in cleaned_text
+            assert any(label in cleaned_text for label in ("PHỤ LỤC", "Phụ lục", "QUY CHẾ", "Quy chế"))
 
 
 def test_normative_content_fidelity_audit(metadata):

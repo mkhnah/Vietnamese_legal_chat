@@ -57,7 +57,7 @@ def test_ground_truth_schema(ground_truth_data):
         assert len(doc["expected_articles"]) > 0, f"Văn bản {doc['law_id']} có danh sách Điều rỗng"
         total_articles += len(doc["expected_articles"])
 
-    assert total_articles == 1502, f"Kỳ vọng tổng 1.502 Điều, thực tế: {total_articles}"
+    assert total_articles == 1525, f"Kỳ vọng tổng 1.525 Điều, thực tế: {total_articles}"
 
 
 def test_coverage_100_percent(validation_result):

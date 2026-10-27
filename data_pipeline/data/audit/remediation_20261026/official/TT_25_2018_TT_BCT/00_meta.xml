@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="132200"/>
+                    <FRBRuri value="132200"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2018-09-12T00:00"/>
+                    <FRBRnumber value="25/2018/TT-BCT"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="132200/vie@2018"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="132200.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2018-09-12T00:00" name="Thông tư số 25/2018/TT-BCT Sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện" showAs="25/2018/TT-BCT"/>
+            <classification>
+                <keyword value="178c63a9-73ff-4fd4-9d91-18d690520090"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2018-09-12T00:00" eId="e14ca280e" type="generation"/>
+                <eventRef date="2018-10-26T00:00" eId="e0b4091a3" type="entryIntoForce"/>
+                <eventRef date="2025-12-02T00:00" eId="eb35ab4fe" type="repeal"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Thông tư số 25/2018/TT-BCT Sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Nghị định số 98/2017/NĐ-CP ngày 18 tháng 8 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Điện lực ngày 03 tháng 12 năm 2004 và Luật sửa đổi, bổ sung một số điều của Luật Điện lực ngày 20 tháng 11 năm 2012;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị định số 137/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật Điện lực và Luật sửa đổi, bổ sung một số điều của Luật Điện lực;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Quyết định số 24/2017/QĐ-TTg ngày 30/6/2017 quy định về cơ chế điều chỉnh mức giá bán lẻ điện bình quân;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Quyết định số 28/2014/QĐ-TTg ngày 07 tháng 4 năm 2014 của Thủ tướng Chính phủ quy định về cơ cấu biểu giá bán lẻ điện;</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của Cục trưởng Cục Điều tiết điện lực,</p>
+            </recital>
+            <recital>
+                <p>Bộ trưởng Bộ Công Thương ban hành Thông tư sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện.</p>
+            </recital>
+            <recital>
+                <p>"Điều 6. Nguyên tắc xác định giá bán buôn điện và điều kiện áp dụng giá bán buôn điện 1a. Nguyên tắc xác định giá bán buôn điệnKhi điều chỉnh giá bán lẻ điện thì giá bán buôn điện cho các đơn vị bán lẻ điện được điều chỉnh trên cơ sở mức trừ lùi giá bán buôn điện hiện hành nhân với mức tăng chỉ số giá tiêu dùng (CPI) kế hoạch do Quốc hội ban hành tại năm điều chỉnh giá bán lẻ điện. Đối với các đối tượng mua buôn điện mới chưa xác định được mức trừ lùi giá bán buôn điện hiện hành, Bộ Công Thương hướng dẫn xác định mức trừ lùi giá bán buôn điện cụ thể."</p>
+            </recital>
+        </preamble>
+        <body>
+            <article eId="e48c9f0ff">
+                <num>Điều 1.</num>
+                <heading>Sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện (Thông tư số 16/2014/TT-BCT) như sau:</heading>
+                <content>
+                    <p>1. Bổ sung Điểm c Khoản 2 Điều 3 như sau:&lt;br&gt;"c) Đối với khu đô thị, chung cư cao tầng, chủ đầu tư đã bàn giao nhà cho khách hàng nhưng chưa làm thủ tục thanh quyết toán tài sản để bàn giao lưới điện cho ngành điện quản lý: Trong thời gian chờ bàn giao lưới điện và khách hàng sử dụng điện, hai bên mua, bán điện căn cứ theo tình hình sử dụng điện thực tế để thỏa thuận tỷ lệ sản lượng điện áp dụng giá bán lẻ điện sinh hoạt và sản lượng điện áp dụng giá bán lẻ điện cho các mục đích ngoài mục đích sinh hoạt (sản xuất, kinh doanh, hành chính sự nghiệp) làm cơ sở áp dụng giá bán điện. Đối với điện năng sử dụng cho mục đích sinh hoạt, áp dụng giá bán điện theo nguyên tắc định mức chung của bên mua điện bằng định mức của từng bậc nhân với số hộ sử dụng điện sinh hoạt (căn cứ theo mục đích sử dụng điện thực tế, hợp đồng mua bán nhà, biên bản bàn giao căn hộ, sổ hộ khẩu, sổ tạm trú hoặc chứng từ xác nhận tạm trú của cơ quan Công an quản lý địa bàn)."&lt;br&gt;2. Sửa đổi tên Điều 6 và bổ sung Khoản 1a trước Khoản 1 Điều 6 như sau:&lt;br&gt;"Điều 6. Nguyên tắc xác định giá bán buôn điện và điều kiện áp dụng giá bán buôn điện 1a. Nguyên tắc xác định giá bán buôn điệnKhi điều chỉnh giá bán lẻ điện thì giá bán buôn điện cho các đơn vị bán lẻ điện được điều chỉnh trên cơ sở mức trừ lùi giá bán buôn điện hiện hành nhân với mức tăng chỉ số giá tiêu dùng (CPI) kế hoạch do Quốc hội ban hành tại năm điều chỉnh giá bán lẻ điện. Đối với các đối tượng mua buôn điện mới chưa xác định được mức trừ lùi giá bán buôn điện hiện hành, Bộ Công Thương hướng dẫn xác định mức trừ lùi giá bán buôn điện cụ thể."&lt;br&gt;3. Sửa đổi Khoản 1 Điều 12 như sau:&lt;br&gt;"1. Giá bán buôn điện nông thôn được áp dụng đối với các đơn vị bán lẻ điện nông thôn (trừ các đối tượng quy định tại Điều 13, Điều 14, Điều 15 Thông tư số 16/2014/TT-BCT và Khoản 4 Điều 1 Thông tư này) cho sản lượng điện mua buôn đo đếm được tại công tơ tổng đặt tại trạm biến áp, không phân biệt trạm biến áp của bên mua điện hay bên bán điện."&lt;br&gt;4. Bổ sung Điều 15a sau Điều 15 như sau:</p>
+                </content>
+            </article>
+            <article eId="e31ee105e">
+                <num>Điều 2.</num>
+                <heading>Hiệu lực thi hành</heading>
+                <content>
+                    <p>1. Thông tư này có hiệu lực thi hành từ ngày 26 tháng 10 năm 2018.&lt;br&gt;2. Trong quá trình thực hiện nếu có vướng mắc, yêu cầu các đơn vị có liên quan phản ánh về Cục Điều tiết điện lực để xem xét, giải quyết theo thẩm quyền hoặc báo cáo Bộ Công Thương để giải quyết.</p>
+                </content>
+            </article>
+        </body>
+        <conclusions>
+            <block name="signature">
+                <role>Bộ trưởng</role>
+                <person>Trần Tuấn Anh</person>
+                <organization>Bộ Công Thương</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>132200_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Thong tu 28 sua doi TT16 12Sep17.docx</docTitle>
+                <docType>application/vnd.openxmlformats-wordprocessingml</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_25-bct.signed.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Thông tư số 25/2018/TT-BCT Sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

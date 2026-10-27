@@ -1,0 +1,68 @@
+{
+  "document_number": "145/2020/NĐ-CP",
+  "portal_document_id": "152668",
+  "portal_url": "https://vbpl.vn/van-ban/chi-tiet/152668",
+  "detail_file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/detail.json",
+  "artifacts": [
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/152668/152668.xml",
+      "portal_file_name": "152668.xml",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/00_meta.xml",
+      "sha256": "1afd2818cc603cbd194929eb3ea26e3d10fab04cb2f18b01c319a63933081822",
+      "bytes": 31669,
+      "retrieved_at": "2026-10-26T21:15:09.814755+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/152668/152668_body_content.html",
+      "portal_file_name": "152668_body_content.html",
+      "related_type": 3,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/01_3.html",
+      "sha256": "10222a2f96ac16ad2610c4774d16d11f2f26eadf7a44f08356fbd7f2bfe3fd81",
+      "bytes": 535154,
+      "retrieved_at": "2026-10-26T21:15:10.376652+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/152668/152668_content.html",
+      "portal_file_name": "152668_content.html",
+      "related_type": 5,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/02_5.html",
+      "sha256": "2c40a3e01c008aea6b23fbd802db440d14da377feefbb603b630cb9bfdc162bb",
+      "bytes": 749144,
+      "retrieved_at": "2026-10-26T21:15:11.623332+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/152668/152668_content_bk_20260530.html",
+      "portal_file_name": "152668_content_bk_20260530.html",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/03_meta.html",
+      "sha256": "6183e7222e6d33ba031cf1f7118ccbc5ad36a2caa082e9b1cefe4dc970156196",
+      "bytes": 758310,
+      "retrieved_at": "2026-10-26T21:15:12.252907+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/152668/VanBanGoc_nghi-dinh-145-2020-huong-dan-thi-hanh-dieu-kien-lao-dong-va-quan-he-lao-dong.pdf",
+      "portal_file_name": "VanBanGoc_nghi-dinh-145-2020-huong-dan-thi-hanh-dieu-kien-lao-dong-va-quan-he-lao-dong.pdf",
+      "related_type": 1,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/04_1.pdf",
+      "sha256": "9def8ed628fb0e4fb48482e00c902cddaa0514e776da4c93647d07b93b57c8b4",
+      "bytes": 12194854,
+      "retrieved_at": "2026-10-26T21:15:51.576365+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/152668/nghi-dinh-145-2020-huong-dan-thi-hanh-dieu-kien-lao-dong-va-quan-he-lao-dong.doc",
+      "portal_file_name": "nghi-dinh-145-2020-huong-dan-thi-hanh-dieu-kien-lao-dong-va-quan-he-lao-dong.doc",
+      "related_type": 2,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/05_2.doc",
+      "sha256": "ca743f29c3fbd313adb8b6851edbb50660891a1e42e452638e41b83f683aaba6",
+      "bytes": 1478656,
+      "retrieved_at": "2026-10-26T21:15:53.057749+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    }
+  ]
+}

@@ -7,15 +7,41 @@
     "issuing_authority": "Quốc hội",
     "issue_date": "2019-11-20",
     "effective_date": "2021-01-01",
-    "status": "Còn hiệu lực",
+    "status": "Hết hiệu lực một phần",
     "domain": "labor",
-    "description": "Văn bản luật gốc quy định tiêu chuẩn lao động; quyền, nghĩa vụ của NLĐ và NSDLĐ; hợp đồng lao động, thử việc, tiền lương, thời giờ làm việc, kỷ luật lao động và giải quyết tranh chấp.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=139369",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Bộ luật Lao động 2019. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/139264",
+    "last_verified_at": "2026-10-26",
     "supersedes": "10/2012/QH13",
     "amended_by": null,
     "total_articles": 220,
-    "file_raw_path": "data_pipeline/data/01_raw/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt"
+    "file_raw_path": "data_pipeline/data/01_raw/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt",
+    "official_title": "Bộ Luật lao động số 45/2019/QH14",
+    "official_status": "Hết hiệu lực một phần",
+    "expiry_date": null,
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/139264/139264_content.html",
+        "portal_file_name": "139264_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/01_5.html",
+        "sha256": "14c2045a247eba799598fd6b1d3868f89eba8311a7f410a0bd95233d3c6a4d07",
+        "bytes": 413572,
+        "retrieved_at": "2026-10-26T21:15:10.341339+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "c521e2a1ef0131eac93f300146254bd7fa793e90676fd1ee27d0880c349a9510",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [],
+    "main_article_count": 220,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2021-01-01",
+    "valid_to": null
   },
   {
     "id": "ND_145_2020_ND_CP",
@@ -25,15 +51,41 @@
     "issuing_authority": "Chính phủ",
     "issue_date": "2020-12-14",
     "effective_date": "2021-02-01",
-    "status": "Còn hiệu lực",
+    "status": "Hết hiệu lực một phần",
     "domain": "labor",
-    "description": "Hướng dẫn chi tiết về hợp đồng lao động, thử việc, trợ cấp thôi việc, đối thoại nơi làm việc, tiền lương làm thêm giờ, thời giờ nghỉ ngơi và thủ tục xử lý kỷ luật lao động.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=145558",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Nghị định 145/2020/NĐ-CP quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/152668",
+    "last_verified_at": "2026-10-26",
     "supersedes": "05/2015/NĐ-CP",
     "amended_by": null,
     "total_articles": 115,
-    "file_raw_path": "data_pipeline/data/01_raw/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt"
+    "file_raw_path": "data_pipeline/data/01_raw/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt",
+    "official_title": "Nghị định số 145/2020/NĐ-CP Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động",
+    "official_status": "Hết hiệu lực một phần",
+    "expiry_date": null,
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/152668/152668_content.html",
+        "portal_file_name": "152668_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/02_5.html",
+        "sha256": "2c40a3e01c008aea6b23fbd802db440d14da377feefbb603b630cb9bfdc162bb",
+        "bytes": 749144,
+        "retrieved_at": "2026-10-26T21:15:11.623332+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "739ab87b323363a39eecca95c79fbcdddaa1637dfafb8ac9ff716b25d5eee259",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [],
+    "main_article_count": 115,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 18,
+    "valid_from": "2021-02-01",
+    "valid_to": null
   },
   {
     "id": "ND_12_2022_ND_CP",
@@ -43,15 +95,49 @@
     "issuing_authority": "Chính phủ",
     "issue_date": "2022-01-17",
     "effective_date": "2022-01-17",
-    "status": "Còn hiệu lực",
+    "status": "Hết hiệu lực",
     "domain": "labor",
-    "description": "Quy định mức xử phạt tiền đối với các hành vi vi phạm của NSDLĐ: giữ bản chính văn bằng/CCCD, chậm trả lương, phạt tiền thay kỷ luật, không đóng BHXH, ép làm thêm giờ.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152349",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Nghị định 12/2022/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/153913",
+    "last_verified_at": "2026-10-26",
     "supersedes": "28/2020/NĐ-CP",
     "amended_by": null,
-    "total_articles": 57,
-    "file_raw_path": "data_pipeline/data/01_raw/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt"
+    "total_articles": 64,
+    "file_raw_path": "data_pipeline/data/01_raw/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt",
+    "official_title": "Nghị định số 12/2022/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+    "official_status": "Hết hiệu lực toàn bộ",
+    "expiry_date": "2026-09-10",
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/153913/153913_content.html",
+        "portal_file_name": "153913_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/02_5.html",
+        "sha256": "fdfae423310b757b8b496d30ccf641ae43382869f87442e0ed0cdd780894f033",
+        "bytes": 380970,
+        "retrieved_at": "2026-10-26T21:15:11.980630+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "7ae3a2acd48d314e6869bd084aff626d202d5be37db1ccebeeeb1fa586d2a063",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "replaced_by",
+        "document_number": "283/2026/NĐ-CP",
+        "effective_from": "2026-09-10",
+        "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218871",
+        "qualification": "Original provision and transition rules must be checked; not a consolidated version."
+      }
+    ],
+    "main_article_count": 64,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2022-01-17",
+    "valid_to": "2026-09-10"
   },
   {
     "id": "ND_74_2024_ND_CP",
@@ -61,15 +147,59 @@
     "issuing_authority": "Chính phủ",
     "issue_date": "2024-06-30",
     "effective_date": "2024-07-01",
-    "status": "Còn hiệu lực",
+    "status": "Hết hiệu lực",
     "domain": "labor",
-    "description": "Quy định mức lương tối thiểu tháng và lương tối thiểu giờ mới nhất áp dụng từ 01/07/2024 theo 4 vùng kinh tế tại Việt Nam (thay thế Nghị định 38/2022/NĐ-CP).",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=168019",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Nghị định 74/2024/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/168670",
+    "last_verified_at": "2026-10-26",
     "supersedes": "38/2022/NĐ-CP",
     "amended_by": null,
-    "total_articles": 6,
-    "file_raw_path": "data_pipeline/data/01_raw/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt"
+    "total_articles": 5,
+    "file_raw_path": "data_pipeline/data/01_raw/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt",
+    "official_title": "Nghị định số 74/2024/NĐ-CP Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động.",
+    "official_status": "Hết hiệu lực toàn bộ",
+    "expiry_date": "2026-01-01",
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/168670/168670_content.html",
+        "portal_file_name": "168670_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/02_5.html",
+        "sha256": "5bb819bc9941c49c3aafabf461bc7d20e02503210d8b77fd2dd8d61f0effd7ef",
+        "bytes": 23052,
+        "retrieved_at": "2026-10-26T21:15:12.425565+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      },
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/168670/74_2024_ND-CP_603278.doc",
+        "portal_file_name": "74_2024_ND-CP_603278.doc",
+        "related_type": 2,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/03_2.doc",
+        "sha256": "9625eab9ba8431da5a31e374738938a2df404172a8571e4f9075e21faed5fc62",
+        "bytes": 59904,
+        "retrieved_at": "2026-10-26T21:15:13.296513+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "e8a1bddee4853e482d40d55c5e5226d97468f3d934f7c82813aad95257cd9a95",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "replaced_by",
+        "document_number": "293/2025/NĐ-CP",
+        "effective_from": "2026-01-01",
+        "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215832",
+        "qualification": "Original provision and transition rules must be checked; not a consolidated version."
+      }
+    ],
+    "main_article_count": 5,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2024-07-01",
+    "valid_to": "2026-01-01"
   },
   {
     "id": "ND_38_2022_ND_CP",
@@ -81,13 +211,39 @@
     "effective_date": "2022-07-01",
     "status": "Hết hiệu lực",
     "domain": "labor",
-    "description": "Quy định mức lương tối thiểu vùng giai đoạn 01/07/2022 - 30/06/2024 (Đã hết hiệu lực và được thay thế bởi NĐ 74/2024/NĐ-CP từ 01/07/2024).",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=154942",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Nghị định 38/2022/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/154245",
+    "last_verified_at": "2026-10-26",
     "supersedes": "90/2019/NĐ-CP",
     "amended_by": "74/2024/NĐ-CP",
-    "total_articles": 6,
-    "file_raw_path": "data_pipeline/data/01_raw/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt"
+    "total_articles": 5,
+    "file_raw_path": "data_pipeline/data/01_raw/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+    "official_title": "Nghị định số 38/2022/NĐ-CP Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+    "official_status": "Hết hiệu lực toàn bộ",
+    "expiry_date": "2024-07-01",
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/154245/154245_content.html",
+        "portal_file_name": "154245_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/02_5.html",
+        "sha256": "2b162dbeecbded938a21538983aee69c4d06861c9eeca8b36abeb8910dad469e",
+        "bytes": 38040,
+        "retrieved_at": "2026-10-26T21:15:34.927348+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "e409e802aefde05cb64177b322ccc8aff058c23fb3837c3c1d90f519183f261b",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [],
+    "main_article_count": 5,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2022-07-01",
+    "valid_to": "2024-07-01"
   },
   {
     "id": "LUAT_43_2019_QH14",
@@ -99,13 +255,47 @@
     "effective_date": "2020-07-01",
     "status": "Còn hiệu lực",
     "domain": "education",
-    "description": "Quy định hệ thống giáo dục quốc dân, quyền và nghĩa vụ của người học, nhà giáo; chính sách học bổng, trợ cấp xã hội và tín dụng đào tạo cho học sinh, sinh viên.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=136458",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Luật Giáo dục 2019. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/136042",
+    "last_verified_at": "2026-10-26",
     "supersedes": "38/2005/QH11",
     "amended_by": null,
     "total_articles": 115,
-    "file_raw_path": "data_pipeline/data/01_raw/education/43_2019_QH14_Luat_Giao_Duc.txt"
+    "file_raw_path": "data_pipeline/data/01_raw/education/43_2019_QH14_Luat_Giao_Duc.txt",
+    "official_title": "Luật Giáo dục số 43/2019/QH14",
+    "official_status": "Còn hiệu lực",
+    "expiry_date": null,
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/136042/136042_content.html",
+        "portal_file_name": "136042_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/02_5.html",
+        "sha256": "cf0bd4171ac07278d1e1fa8b8828c3a4b1286652f484ef23eb317949696744b8",
+        "bytes": 256424,
+        "retrieved_at": "2026-10-26T21:15:36.369614+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "e7710f26d80610a228393b1acef5b9f338e0d91aebf452db7afd06af7448b142",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "amended_by",
+        "document_number": "123/2025/QH15",
+        "effective_from": "2026-01-01",
+        "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504",
+        "qualification": "Original provision and transition rules must be checked; not a consolidated version."
+      }
+    ],
+    "main_article_count": 115,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2020-07-01",
+    "valid_to": null
   },
   {
     "id": "LUAT_34_2018_QH14",
@@ -117,13 +307,48 @@
     "effective_date": "2019-07-01",
     "status": "Còn hiệu lực",
     "domain": "education",
-    "description": "Quy định về cơ chế tự chủ đại học, chuẩn chương trình đào tạo, hội đồng trường, quyền lợi học tập, nghiên cứu và văn bằng của sinh viên đại học.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132890",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/137459",
+    "last_verified_at": "2026-10-26",
     "supersedes": null,
     "amended_by": null,
     "total_articles": 3,
-    "file_raw_path": "data_pipeline/data/01_raw/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt"
+    "file_raw_path": "data_pipeline/data/01_raw/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt",
+    "official_title": "Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học số 34/2018/QH14",
+    "official_status": "Còn hiệu lực",
+    "expiry_date": null,
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/137459/137459_content.html",
+        "portal_file_name": "137459_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/02_5.html",
+        "sha256": "1b7e47ab39731be5dc02b04ec979002948cff55c7b6d99d523ddfc6336a2e5fc",
+        "bytes": 142341,
+        "retrieved_at": "2026-10-26T21:15:46.472022+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "fa561b4552b5b23b9000ad3be8ba6d49594e58904f0a8941be40f1bde84a55cf",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "amended_framework_replaced_by",
+        "document_number": "125/2025/QH15",
+        "effective_from": "2026-01-01",
+        "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216506",
+        "qualification": "Original provision and transition rules must be checked; not a consolidated version."
+      }
+    ],
+    "main_article_count": 3,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2019-07-01",
+    "valid_to": null,
+    "temporal_review_note": "Portal declares còn hiệu lực, while Law 125/2025 replaces the amended framework subject to transitions; current applicability is not certified."
   },
   {
     "id": "TT_08_2021_TT_BGDDT",
@@ -135,31 +360,89 @@
     "effective_date": "2021-05-03",
     "status": "Còn hiệu lực",
     "domain": "education",
-    "description": "Quy chế đào tạo theo hệ thống tín chỉ, đăng ký môn học, thang điểm đánh giá, học cải thiện, cảnh báo học vụ, điều kiện xét tốt nghiệp và cấp bằng đại học.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=147138",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Thông tư 08/2021/TT-BGDĐT ban hành Quy chế đào tạo trình độ đại học. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/147704",
+    "last_verified_at": "2026-10-26",
     "supersedes": "43/2007/QĐ-BGDĐT",
     "amended_by": null,
-    "total_articles": 24,
-    "file_raw_path": "data_pipeline/data/01_raw/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt"
+    "total_articles": 3,
+    "file_raw_path": "data_pipeline/data/01_raw/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt",
+    "official_title": "Thông tư số 08/2021/TT-BGDĐT Ban hành Quy chế đào tạo trình độ đại học",
+    "official_status": "Còn hiệu lực",
+    "expiry_date": null,
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/147704/VanBanGoc_08-2021-TT-BGD%C4%90T%20full.pdf",
+        "portal_file_name": "VanBanGoc_08-2021-TT-BGDĐT full.pdf",
+        "related_type": 1,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/03_1.pdf",
+        "sha256": "897169d108a247657f0f978d3251577ab5c15a66c5ea6b18a66ec171e8ed9695",
+        "bytes": 470074,
+        "retrieved_at": "2026-10-26T21:15:47.665215+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "f516d7d0760139d2c439d37b247b3cd81b72353208e4126beefdb4ff1a24edb6",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "corrected_by",
+        "document_number": "2684/BGDĐT-GDĐH",
+        "effective_from": "2024-06-05",
+        "source_url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-2684-bgddt-gddh-42032.htm",
+        "artifact_file": "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_2.pdf",
+        "sha256": "a94a98f93812b4aedb72ff069b9f2861b1208d6bc51c868da2ed3bf765a46f97",
+        "scope": "Article 2 legal identifier correction; preserved separately, not silently applied to original."
+      }
+    ],
+    "main_article_count": 3,
+    "attached_regulation_article_count": 22,
+    "annex_form_article_count": 0,
+    "valid_from": "2021-05-03",
+    "valid_to": null
   },
   {
     "id": "TT_10_2016_TT_BGDDT",
     "document_number": "10/2016/TT-BGDĐT",
-    "title": "Thông tư 10/2016/TT-BGDĐT ban hành Quy chế công tác học sinh, sinh viên đối với ngành đào tạo giáo viên trình độ đại học, cao đẳng, trung cấp và các ngành đào tạo trình độ đại học hệ chính quy",
+    "title": "Thông tư 10/2016/TT-BGDĐT ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy",
     "document_type": "Thông tư",
     "issuing_authority": "Bộ Giáo dục và Đào tạo",
     "issue_date": "2016-04-05",
     "effective_date": "2016-05-23",
-    "status": "Còn hiệu lực",
+    "status": "Hết hiệu lực",
     "domain": "education",
-    "description": "Quy định quyền và nghĩa vụ của sinh viên; những hành vi sinh viên không được làm; thang kỷ luật sinh viên (khiển trách, cảnh cáo, đình chỉ học tập có thời hạn, buộc thôi học).",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=101850",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Thông tư 10/2016/TT-BGDĐT ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/106917",
+    "last_verified_at": "2026-10-26",
     "supersedes": "42/2007/QĐ-BGDĐT",
     "amended_by": null,
-    "total_articles": 18,
-    "file_raw_path": "data_pipeline/data/01_raw/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt"
+    "total_articles": 3,
+    "file_raw_path": "data_pipeline/data/01_raw/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+    "official_title": "Thông tư số 10/2016/TT-BGDĐT ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy.",
+    "official_status": "Hết hiệu lực toàn bộ",
+    "expiry_date": "2026-06-30",
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLDJtt1Ove7LcuiPbWNF3jSK7RIlaPetdUNAwH-xYCSg477FPpk_KJnDlfoPFiZSi&file_name=10_2016_TT-BGD%c4%90T(13959).pdf",
+        "file": "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/congbao_full.pdf",
+        "sha256": "3c1c25f87ace30de491627536c04e7ce8f678ee3ef1b8ab5f2abeedec81161cd",
+        "method": "GET PDF linked by Official Gazette"
+      }
+    ],
+    "raw_sha256": "35d198bfe6c73d200e027086de970f5f35b12becac68cd7e6620c4e5cbc0e70e",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [],
+    "main_article_count": 3,
+    "attached_regulation_article_count": 23,
+    "annex_form_article_count": 0,
+    "valid_from": "2016-05-23",
+    "valid_to": "2026-06-30"
   },
   {
     "id": "ND_81_2021_ND_CP",
@@ -169,15 +452,59 @@
     "issuing_authority": "Chính phủ",
     "issue_date": "2021-08-27",
     "effective_date": "2021-10-15",
-    "status": "Được sửa đổi, bổ sung",
+    "status": "Hết hiệu lực",
     "domain": "education",
-    "description": "Quy định nguyên tắc xác định học phí, khung học phí đại học công lập, các đối tượng sinh viên được miễn 100%, giảm 70%, giảm 50% học phí và hỗ trợ chi phí sinh hoạt.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=150242",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Nghị định 81/2021/NĐ-CP quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/149789",
+    "last_verified_at": "2026-10-26",
     "supersedes": "86/2015/NĐ-CP",
     "amended_by": "97/2023/NĐ-CP",
     "total_articles": 33,
-    "file_raw_path": "data_pipeline/data/01_raw/education/81_2021_ND_CP_Hoc_Phi.txt"
+    "file_raw_path": "data_pipeline/data/01_raw/education/81_2021_ND_CP_Hoc_Phi.txt",
+    "official_title": "Nghị định số 81/2021/NĐ-CP Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+    "official_status": "Hết hiệu lực toàn bộ",
+    "expiry_date": null,
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/149789/149789_content.html",
+        "portal_file_name": "149789_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/02_5.html",
+        "sha256": "a214981bb57e8626d27ffffd5fe10dc76e1d1ae56e671239391064ad84e4d3ce",
+        "bytes": 162284,
+        "retrieved_at": "2026-10-26T21:15:50.820705+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      },
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/149789/81-2021-N%C4%90-CP.doc",
+        "portal_file_name": "81-2021-NĐ-CP.doc",
+        "related_type": 2,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/04_2.doc",
+        "sha256": "75cf51e61ee5fde18ee3bce5ced83839ff6b49f77a78ae4977f6a97c998bc5af",
+        "bytes": 748544,
+        "retrieved_at": "2026-10-26T21:15:53.140348+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "3615778e391ea6197e43cb96ab6c44b06ac29f160b8562de416ec6b362f35596",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "replaced_by",
+        "document_number": "238/2025/NĐ-CP",
+        "effective_from": "2025-09-03",
+        "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215169",
+        "qualification": "Original provision and transition rules must be checked; not a consolidated version."
+      }
+    ],
+    "main_article_count": 33,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2021-10-15",
+    "valid_to": "2025-09-03"
   },
   {
     "id": "ND_97_2023_ND_CP",
@@ -187,15 +514,49 @@
     "issuing_authority": "Chính phủ",
     "issue_date": "2023-12-31",
     "effective_date": "2023-12-31",
-    "status": "Còn hiệu lực",
+    "status": "Hết hiệu lực",
     "domain": "education",
-    "description": "Sửa đổi trần học phí đại học công lập theo khối ngành từ năm học 2023-2024 đến năm học 2026-2027.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164627",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Nghị định 97/2023/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí.... Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/167499",
+    "last_verified_at": "2026-10-26",
     "supersedes": null,
     "amended_by": null,
     "total_articles": 3,
-    "file_raw_path": "data_pipeline/data/01_raw/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt"
+    "file_raw_path": "data_pipeline/data/01_raw/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt",
+    "official_title": "Nghị định số 97/2023/NĐ-CP Sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+    "official_status": "Hết hiệu lực toàn bộ",
+    "expiry_date": null,
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/167499/167499_content.html",
+        "portal_file_name": "167499_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/02_5.html",
+        "sha256": "29765c51e2d72dd8e0e909e57fcefd1352587ad49443b8f5f23b58aa9103022b",
+        "bytes": 32207,
+        "retrieved_at": "2026-10-26T21:15:52.615896+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "21096726cf85a70e36d68eef77b4e16f6f3a0e7497a73b16eeec84ab8d5f9bbf",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "replaced_by",
+        "document_number": "238/2025/NĐ-CP",
+        "effective_from": "2025-09-03",
+        "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215169",
+        "qualification": "Original provision and transition rules must be checked; not a consolidated version."
+      }
+    ],
+    "main_article_count": 3,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2023-12-31",
+    "valid_to": "2025-09-03"
   },
   {
     "id": "BLDS_91_2015_QH13",
@@ -207,13 +568,39 @@
     "effective_date": "2017-01-01",
     "status": "Còn hiệu lực",
     "domain": "housing",
-    "description": "Quy định về hợp đồng thuê tài sản (Điều 472-482), biện pháp đặt cọc giữ chỗ (Điều 328), quyền đơn phương chấm dứt hợp đồng khi có vi phạm nghĩa vụ và bồi thường thiệt hại.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=96409",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Bộ luật Dân sự 2015 (Chương Hợp đồng thuê tài sản & Đặt cọc). Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/95942",
+    "last_verified_at": "2026-10-26",
     "supersedes": "33/2005/QH11",
     "amended_by": null,
     "total_articles": 689,
-    "file_raw_path": "data_pipeline/data/01_raw/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt"
+    "file_raw_path": "data_pipeline/data/01_raw/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt",
+    "official_title": "Bộ luật Dân sự số 91/2015/QH13",
+    "official_status": "Còn hiệu lực",
+    "expiry_date": null,
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/95942/95942_content.html",
+        "portal_file_name": "95942_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/02_5.html",
+        "sha256": "f78e913a3a636842bd9581036764fbbb52e2903e55eae84e8a12d2904caa4efb",
+        "bytes": 880157,
+        "retrieved_at": "2026-10-26T21:15:55.019992+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "a5d12f0539d3b129f6e998baccf0fa61850d209cf54591c4a0ef6434d4fa0745",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [],
+    "main_article_count": 689,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2017-01-01",
+    "valid_to": null
   },
   {
     "id": "LUAT_27_2023_QH15",
@@ -223,15 +610,50 @@
     "issuing_authority": "Quốc hội",
     "issue_date": "2023-11-27",
     "effective_date": "2024-08-01",
-    "status": "Còn hiệu lực",
+    "status": "Hết hiệu lực một phần",
     "domain": "housing",
-    "description": "Quy định quyền và nghĩa vụ của bên thuê nhà ở; quyền đơn phương chấm dứt hợp đồng khi chủ nhà tự ý tăng giá thuê; tiêu chuẩn an toàn PCCC cho nhà trọ (có hiệu lực từ 01/08/2024 theo Luật 43/2024/QH15).",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=164104",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Luật Nhà ở 2023 (Chương Hợp đồng thuê nhà ở). Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/169032",
+    "last_verified_at": "2026-10-26",
     "supersedes": "65/2014/QH13",
     "amended_by": null,
     "total_articles": 198,
-    "file_raw_path": "data_pipeline/data/01_raw/housing/27_2023_QH15_Luat_Nha_O.txt"
+    "file_raw_path": "data_pipeline/data/01_raw/housing/27_2023_QH15_Luat_Nha_O.txt",
+    "official_title": "Luật Nhà ở số 27/2023/QH15",
+    "official_status": "Hết hiệu lực một phần",
+    "expiry_date": null,
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/169032/169032_content.html",
+        "portal_file_name": "169032_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/02_5.html",
+        "sha256": "3730dc0ac93d195d5aa6f8e8e26909875d75a9708b594c11358048179b76d49e",
+        "bytes": 684263,
+        "retrieved_at": "2026-10-26T21:15:57.616375+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "b5ed38b76d0a4db7c779b1507738349f281fe5d56ae8c30026a8a2116754120f",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "effective_date_amended_by",
+        "document_number": "43/2024/QH15",
+        "effective_from": "2024-08-01",
+        "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211201",
+        "qualification": "Original provision and transition rules must be checked; not a consolidated version."
+      }
+    ],
+    "original_effective_date": "2025-01-01",
+    "main_article_count": 198,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2024-08-01",
+    "valid_to": null
   },
   {
     "id": "TT_25_2018_TT_BCT",
@@ -241,15 +663,49 @@
     "issuing_authority": "Bộ Công Thương",
     "issue_date": "2018-09-12",
     "effective_date": "2018-10-26",
-    "status": "Còn hiệu lực",
+    "status": "Hết hiệu lực",
     "domain": "housing",
-    "description": "Quy định quyền lợi của sinh viên, người lao động thuê nhà được áp giá điện sinh hoạt bậc thang (nếu có HĐ từ 12 tháng) hoặc giá bán lẻ điện bậc 3 (nếu HĐ dưới 12 tháng); cấm chủ trọ thu chênh lệch giá điện.",
-    "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=132223",
-    "last_verified_at": "2026-10-08",
+    "description": "Bản gốc lưu trữ của Thông tư 25/2018/TT-BCT sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT quy định về thực hiện giá bán điện (Quy định giá điện cho người thuê trọ). Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
+    "source_url": "https://vbpl.vn/van-ban/chi-tiet/132200",
+    "last_verified_at": "2026-10-26",
     "supersedes": null,
     "amended_by": null,
-    "total_articles": 5,
-    "file_raw_path": "data_pipeline/data/01_raw/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt"
+    "total_articles": 2,
+    "file_raw_path": "data_pipeline/data/01_raw/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt",
+    "official_title": "Thông tư số 25/2018/TT-BCT Sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện",
+    "official_status": "Hết hiệu lực toàn bộ",
+    "expiry_date": "2025-12-02",
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/132200/132200_content.html",
+        "portal_file_name": "132200_content.html",
+        "related_type": 5,
+        "file": "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/02_5.html",
+        "sha256": "ac26d6b3e3856d7d12da749bf2e407f332d668b25c1744d9838e3716b639cc6e",
+        "bytes": 15306,
+        "retrieved_at": "2026-10-26T21:15:54.485502+07:00",
+        "method": "GET official public artifact referenced by vbpl.vn file-list action"
+      }
+    ],
+    "raw_sha256": "4e57b9e327239195858786d1897d4cf9e9a0e633ee8583074cea014712837312",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "repealed_by",
+        "document_number": "60/2025/TT-BCT",
+        "effective_from": "2025-12-02",
+        "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216125",
+        "qualification": "Original provision and transition rules must be checked; not a consolidated version."
+      }
+    ],
+    "main_article_count": 2,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2018-10-26",
+    "valid_to": "2025-12-02"
   },
   {
     "id": "QD_2699_QD_BCT",
@@ -259,14 +715,42 @@
     "issuing_authority": "Bộ Công Thương",
     "issue_date": "2024-10-11",
     "effective_date": "2024-10-11",
-    "status": "Còn hiệu lực",
+    "status": "Biểu giá đã được thay thế",
     "domain": "housing",
-    "description": "Biểu giá bán lẻ điện sinh hoạt 6 bậc thang hiện hành áp dụng để tính định mức và giá điện tối đa chủ trọ được phép thu đối với người thuê nhà.",
+    "description": "Bản gốc lưu trữ của Quyết định 2699/QĐ-BCT quy định về giá bán điện. Chưa hợp nhất sửa đổi; không dùng để khẳng định pháp luật hiện hành.",
     "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169729",
-    "last_verified_at": "2026-10-08",
+    "last_verified_at": "2026-10-26",
     "supersedes": "2941/QĐ-BCT",
     "amended_by": null,
     "total_articles": 4,
-    "file_raw_path": "data_pipeline/data/01_raw/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt"
+    "file_raw_path": "data_pipeline/data/01_raw/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+    "official_title": "Quyết định quy định về giá bán điện",
+    "official_status": "Biểu giá được thay thế từ 2025-05-10; chưa xác minh toàn bộ lịch sử quyết định",
+    "version_kind": "original",
+    "temporal_scope": "document_snapshot",
+    "current_law_eligible": false,
+    "source_artifacts": [
+      {
+        "source_url": "https://moit.gov.vn/upload/2005517/20241014/2024-10-11_QD2699-QD-BCT_quy_dinh_ve_gia_dien_a5f1d.pdf",
+        "file": "data_pipeline/data/audit/sources/QD_2699_QD_BCT_attachment_1.pdf",
+        "sha256": "88b40145eb1ca5d9f200b94c0c1b5579c5a960a885d682f9a825906be74af0db"
+      }
+    ],
+    "raw_sha256": "122555a3ef6f90421e773e483ed5a4b09884ed25a28b2001599ae331004b078f",
+    "source_extraction_manifest": "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json",
+    "version_relationships": [
+      {
+        "relationship": "tariff_superseded_by",
+        "document_number": "1279/QĐ-BCT",
+        "effective_from": "2025-05-10",
+        "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213617",
+        "qualification": "Original provision and transition rules must be checked; not a consolidated version."
+      }
+    ],
+    "main_article_count": 4,
+    "attached_regulation_article_count": 0,
+    "annex_form_article_count": 0,
+    "valid_from": "2024-10-11",
+    "valid_to": "2025-05-10"
   }
 ]

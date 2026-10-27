@@ -51,6 +51,7 @@ def normalize_text(text: str) -> str:
 
 
 def upgrade_raw_corpus():
+    raise RuntimeError('Legacy unverified cache import is disabled. Use fetch_official_corpus.py and rebuild_verified_corpus.py.')
     print("=" * 80)
     print("🚀 NÂNG CẤP KHO DỮ LIỆU TOÀN VĂN THỰC THỤ (FULL-TEXT STATUTORY CORPUS UPGRADE)")
     print("=" * 80)

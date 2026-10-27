@@ -1,0 +1,91 @@
+{
+  "id": "139264",
+  "docType": {
+    "id": "404b68a7-8e71-4ee5-a6c0-07e59f35f824",
+    "name": "Bộ luật",
+    "code": "BL",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "45/2019/QH14",
+  "title": "Bộ Luật lao động số 45/2019/QH14",
+  "applicationNote": null,
+  "issueDate": "2019-11-20T00:00:00",
+  "effFrom": "2021-01-01T00:00:00",
+  "effTo": null,
+  "publicDate": null,
+  "effStatus": {
+    "id": "9c20e89d-e048-4f3a-b6c2-df87fe0b1ada",
+    "name": "Hết hiệu lực một phần",
+    "code": "HHL1P",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "System Account",
+  "updatedDate": "2026-05-08T18:46:32",
+  "agencyName": "Quốc hội",
+  "organization": {
+    "id": "e1e1ef48-0054-4da3-bc4d-3d9921c03883",
+    "code": "BNV",
+    "name": "Bộ Nội vụ",
+    "nameEn": "Bộ Nội vụ",
+    "shortName": "BNV",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "139264",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_BO LUAT 45 QH14.pdf",
+  "documentContentFileDocName": null,
+  "documentIssues": [
+    {
+      "id": "9e0f51f8-87f4-4cf1-a0c5-c12f43cf403c",
+      "agencyId": "55",
+      "agencyName": "Quốc hội",
+      "agencyNameEn": "National Assembly of Vietnam",
+      "agencyCode": "QH",
+      "personId": "132",
+      "personName": "Nguyễn Thị Kim Ngân",
+      "jobTitleId": "28da0087-8afd-420c-875c-b2369e212c3e",
+      "jobTitleCode": "CTQH",
+      "jobTitleName": "Nữ Chủ tịch quốc hội",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [],
+  "documentFields": [
+    {
+      "id": "76e2c0d5-e93e-4ee9-8c72-59dae1167432",
+      "name": "Chưa phân loại",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "RV_DONE",
+  "reviewed": true,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 1157,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

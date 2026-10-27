@@ -4,8 +4,8 @@
     "law_name": "Bộ luật Lao động 2019",
     "domain": "labor",
     "file_name": "45_2019_QH14_Bo_Luat_Lao_Dong.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=139369)",
-    "scope": "Toàn văn Bộ luật Lao động 2019 (220 Điều thân từ Điều 1 đến Điều 220)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/139264",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -1554,8 +1554,8 @@
     "law_name": "Nghị định 145/2020/NĐ-CP quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động",
     "domain": "labor",
     "file_name": "145_2020_ND_CP_Huong_Dan_BLLD.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=145558)",
-    "scope": "Toàn văn Nghị định (115 Điều thân) và Phụ lục ban hành kèm theo (Phụ lục III: 7 Điều, Phụ lục V: 11 Điều)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/152668",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -2495,8 +2495,8 @@
     "law_name": "Nghị định 12/2022/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
     "domain": "labor",
     "file_name": "12_2022_ND_CP_Xu_Phat_Lao_Dong.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=152349)",
-    "scope": "Toàn văn Nghị định gốc (64 Điều thân từ Điều 1 đến Điều 64)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/153913",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -2953,8 +2953,8 @@
     "law_name": "Nghị định 74/2024/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
     "domain": "labor",
     "file_name": "74_2024_ND_CP_Luong_Toi_Thieu.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=168019)",
-    "scope": "Toàn văn Nghị định gốc (5 Điều thân từ Điều 1 đến Điều 5)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/168670",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -2998,8 +2998,8 @@
     "law_name": "Nghị định 38/2022/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
     "domain": "labor",
     "file_name": "38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=154942)",
-    "scope": "Toàn văn Nghị định gốc (5 Điều thân từ Điều 1 đến Điều 5, lưu trữ đối soát lịch sử)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/154245",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -3043,8 +3043,8 @@
     "law_name": "Luật Giáo dục 2019",
     "domain": "education",
     "file_name": "43_2019_QH14_Luat_Giao_Duc.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=136458)",
-    "scope": "Toàn văn Luật Giáo dục 2019 (115 Điều thân từ Điều 1 đến Điều 115)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/136042",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -3858,8 +3858,8 @@
     "law_name": "Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học",
     "domain": "education",
     "file_name": "34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=132890)",
-    "scope": "Văn bản Luật sửa đổi năm 2018 gồm 3 Điều (Điều 1 sửa đổi, Điều 2 bãi bỏ/thay thế, Điều 3 hiệu lực thi hành)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/137459",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -3889,46 +3889,193 @@
     "law_name": "Thông tư 08/2021/TT-BGDĐT ban hành Quy chế đào tạo trình độ đại học",
     "domain": "education",
     "file_name": "08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=147138)",
-    "scope": "Trích xuất có chủ đích theo phạm vi nghiên cứu quyền lợi người học (Điều 9: Đăng ký học tập, Điều 10: Thang điểm, Điều 11: Cảnh báo học tập, Điều 23: Hiệu lực thi hành)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/147704",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
-        "article_number": 9,
-        "article_label": "Điều 9",
+        "article_number": 1,
+        "article_label": "Điều 1",
         "is_annex": false,
         "scope": "body",
         "annex_title": null
+      },
+      {
+        "article_number": 2,
+        "article_label": "Điều 2",
+        "is_annex": false,
+        "scope": "body",
+        "annex_title": null
+      },
+      {
+        "article_number": 3,
+        "article_label": "Điều 3",
+        "is_annex": false,
+        "scope": "body",
+        "annex_title": null
+      },
+      {
+        "article_number": 1,
+        "article_label": "Điều 1",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 2,
+        "article_label": "Điều 2",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 3,
+        "article_label": "Điều 3",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 4,
+        "article_label": "Điều 4",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 5,
+        "article_label": "Điều 5",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 6,
+        "article_label": "Điều 6",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 7,
+        "article_label": "Điều 7",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 8,
+        "article_label": "Điều 8",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 9,
+        "article_label": "Điều 9",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
       },
       {
         "article_number": 10,
         "article_label": "Điều 10",
-        "is_annex": false,
-        "scope": "body",
-        "annex_title": null
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
       },
       {
         "article_number": 11,
         "article_label": "Điều 11",
-        "is_annex": false,
-        "scope": "body",
-        "annex_title": null
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
       },
       {
-        "article_number": 23,
-        "article_label": "Điều 23",
-        "is_annex": false,
-        "scope": "body",
-        "annex_title": null
+        "article_number": 12,
+        "article_label": "Điều 12",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 13,
+        "article_label": "Điều 13",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 14,
+        "article_label": "Điều 14",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 15,
+        "article_label": "Điều 15",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 16,
+        "article_label": "Điều 16",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 17,
+        "article_label": "Điều 17",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 18,
+        "article_label": "Điều 18",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 19,
+        "article_label": "Điều 19",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 20,
+        "article_label": "Điều 20",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 21,
+        "article_label": "Điều 21",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
+      },
+      {
+        "article_number": 22,
+        "article_label": "Điều 22",
+        "is_annex": true,
+        "scope": "annex",
+        "annex_title": "QUY CHẾ"
       }
     ]
   },
   {
     "law_id": "10/2016/TT-BGDĐT",
-    "law_name": "Thông tư 10/2016/TT-BGDĐT ban hành Quy chế công tác học sinh, sinh viên đối với ngành đào tạo giáo viên trình độ đại học, cao đẳng, trung cấp và các ngành đào tạo trình độ đại học hệ chính quy",
+    "law_name": "Thông tư 10/2016/TT-BGDĐT ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy",
     "domain": "education",
     "file_name": "10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=101850)",
-    "scope": "Thân Thông tư (Điều 1 đến Điều 3) và Quy chế ban hành kèm theo (23 Điều từ Điều 1 đến Điều 23)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/106917",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -4119,8 +4266,8 @@
     "law_name": "Nghị định 81/2021/NĐ-CP quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
     "domain": "education",
     "file_name": "81_2021_ND_CP_Hoc_Phi.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=150242)",
-    "scope": "Toàn văn Nghị định gốc (33 Điều thân từ Điều 1 đến Điều 33)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/149789",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -4360,8 +4507,8 @@
     "law_name": "Nghị định 97/2023/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí...",
     "domain": "education",
     "file_name": "97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=164627)",
-    "scope": "Toàn văn Nghị định sửa đổi (3 Điều thân từ Điều 1 đến Điều 3)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/167499",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -4391,8 +4538,8 @@
     "law_name": "Bộ luật Dân sự 2015 (Chương Hợp đồng thuê tài sản & Đặt cọc)",
     "domain": "housing",
     "file_name": "91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=96409)",
-    "scope": "Toàn văn Bộ luật Dân sự 2015 (689 Điều thân từ Điều 1 đến Điều 689)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/95942",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -9224,8 +9371,8 @@
     "law_name": "Luật Nhà ở 2023 (Chương Hợp đồng thuê nhà ở)",
     "domain": "housing",
     "file_name": "27_2023_QH15_Luat_Nha_O.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=164104)",
-    "scope": "Toàn văn Luật Nhà ở 2023 (198 Điều thân từ Điều 1 đến Điều 198)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/169032",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -10620,8 +10767,8 @@
     "law_name": "Thông tư 25/2018/TT-BCT sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT quy định về thực hiện giá bán điện (Quy định giá điện cho người thuê trọ)",
     "domain": "housing",
     "file_name": "25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=132223)",
-    "scope": "Toàn văn Thông tư sửa đổi (2 Điều thân: Điều 1 sửa đổi giá điện trọ, Điều 2 hiệu lực thi hành)",
+    "source_reference": "https://vbpl.vn/van-ban/chi-tiet/132200",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -10644,8 +10791,8 @@
     "law_name": "Quyết định 2699/QĐ-BCT quy định về giá bán điện",
     "domain": "housing",
     "file_name": "2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
-    "source_reference": "CSDL Quốc gia về Văn bản Pháp luật (vbpl.vn, ItemID=169729)",
-    "scope": "Toàn văn Quyết định ban hành (2 Điều thân: Điều 1 Biểu giá điện 6 bậc, Điều 2 Tổ chức thực hiện & hiệu lực)",
+    "source_reference": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=169729",
+    "scope": "Original document snapshot; main-body counts checked against official originals; attached regulations/forms scoped separately.",
     "expected_articles": [
       {
         "article_number": 1,
@@ -10657,6 +10804,20 @@
       {
         "article_number": 2,
         "article_label": "Điều 2",
+        "is_annex": false,
+        "scope": "body",
+        "annex_title": null
+      },
+      {
+        "article_number": 3,
+        "article_label": "Điều 3",
+        "is_annex": false,
+        "scope": "body",
+        "annex_title": null
+      },
+      {
+        "article_number": 4,
+        "article_label": "Điều 4",
         "is_annex": false,
         "scope": "body",
         "annex_title": null

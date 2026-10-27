@@ -6,7 +6,7 @@ Task: 3.4 - Kiểm định chất lượng xuất dữ liệu pháp luật sang 
 Các kiểm định then chốt:
   1. Tính hợp lệ của tệp JSONL (mỗi dòng parse được độc lập, là JSON object).
   2. Tính toàn vẹn Schema (100% trường bắt buộc tồn tại và đúng kiểu dữ liệu).
-  3. Tính duy nhất của record_id (Zero Collision trên 1.502 Điều luật).
+  3. Tính duy nhất của record_id (Zero Collision trên 1.525 Điều luật).
   4. Tính chính xác của số lượng Điều theo từng văn bản (Khớp 100% AST & Manifest).
   5. Xử lý chính xác các trường hợp biên:
      - Điều đầu tiên & Điều cuối cùng của từng văn bản.
@@ -55,8 +55,8 @@ def manifest_dict():
 
 
 def test_file_exists_and_not_empty(jsonl_records):
-    """Kiểm tra tệp JSONL tồn tại và có đúng 1.502 bản ghi."""
-    assert len(jsonl_records) == 1502, f"Kỳ vọng 1.502 bản ghi, thực tế: {len(jsonl_records)}"
+    """Kiểm tra tệp JSONL tồn tại và có đúng 1.525 bản ghi."""
+    assert len(jsonl_records) == 1525, f"Kỳ vọng 1.525 bản ghi, thực tế: {len(jsonl_records)}"
 
 
 def test_every_line_is_valid_json_object(jsonl_records):
@@ -120,7 +120,7 @@ def test_unique_record_ids(jsonl_records):
         rid = rec["record_id"]
         assert rid not in seen_ids, f"Dòng {line_no}: Trùng lặp record_id '{rid}'"
         seen_ids.add(rid)
-    assert len(seen_ids) == 1502
+    assert len(seen_ids) == 1525
 
 
 def test_manifest_metadata_inheritance(jsonl_records, manifest_dict):
@@ -149,19 +149,19 @@ def test_status_mapping_exactness(jsonl_records):
     nd81_records = [rec for _, rec in jsonl_records if rec["law_id"] == "81/2021/NĐ-CP"]
     assert len(nd81_records) == 32 or len(nd81_records) == 33
     for r in nd81_records:
-        assert r["status"] == "Được sửa đổi, bổ sung"
+        assert r["status"] == "Hết hiệu lực"
 
     # Bộ luật Lao động 2019 phải là 'Còn hiệu lực'
     bbld_records = [rec for _, rec in jsonl_records if rec["law_id"] == "45/2019/QH14"]
     assert len(bbld_records) == 220
     for r in bbld_records:
-        assert r["status"] == "Còn hiệu lực"
+        assert r["status"] == "Hết hiệu lực một phần"
 
 
 def test_annex_articles_handling(jsonl_records):
     """Kiểm tra các Điều trong Phụ lục / Quy chế được đánh dấu chính xác."""
     annex_records = [rec for _, rec in jsonl_records if rec["is_annex"]]
-    assert len(annex_records) == 41, f"Kỳ vọng 41 Điều Phụ lục, thực tế: {len(annex_records)}"
+    assert len(annex_records) == 63, f"Kỳ vọng 63 Điều Phụ lục, thực tế: {len(annex_records)}"
 
     for r in annex_records:
         assert r["annex_title"] is not None and len(r["annex_title"].strip()) > 0

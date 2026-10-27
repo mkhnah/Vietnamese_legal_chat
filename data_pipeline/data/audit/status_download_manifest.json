@@ -1,0 +1,241 @@
+[
+  {
+    "label": "status_293_2025",
+    "document_number": "293/2025/NĐ-CP",
+    "requested_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215832",
+    "checked_at": "2026-10-26T20:42:13.946988+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215832",
+    "sha256": "3d444d33372c47069526588c35ac291dba4bd5bfa1dd8d69fab9acaaaf9d1ff1",
+    "bytes": 83668,
+    "response_file": "data_pipeline/data/audit/sources/status_293_2025.html",
+    "title": "Nghị định số 293/2025/NĐ-CP của Chính phủ: Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+    "links": [
+      {
+        "text": "293-cp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/293-cp.signed.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_238_2025",
+    "document_number": "238/2025/NĐ-CP",
+    "requested_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215169",
+    "checked_at": "2026-10-26T20:42:13.947224+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215169",
+    "sha256": "198a834dfb9879c77891f8ca9b0ed09e9693236f46c13bb4159712fe5af3d66a",
+    "bytes": 84300,
+    "response_file": "data_pipeline/data/audit/sources/status_238_2025.html",
+    "title": "Nghị định số 238/2025/NĐ-CP của Chính phủ: Quy định về chính sách học phí, miễn, giảm, hỗ trợ học phí, hỗ trợ chi phí học tập và giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+    "links": [
+      {
+        "text": "238-ndcp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/238-ndcp.signed.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_1279_2025",
+    "document_number": "1279/QĐ-BCT",
+    "requested_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213617",
+    "checked_at": "2026-10-26T20:42:13.947391+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213617",
+    "sha256": "e847a1af72e4999c18eb6ae980f03131fd4767602ce44319dfc581a35c8e4956",
+    "bytes": 82836,
+    "response_file": "data_pipeline/data/audit/sources/status_1279_2025.html",
+    "title": "Quyết định số 1279/QĐ-BCT của Bộ Công thương: Quy định về giá bán điện",
+    "links": [
+      {
+        "text": "1279-bct.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/5/1279-bct.signed.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_60_2025",
+    "document_number": "60/2025/TT-BCT",
+    "requested_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216125",
+    "checked_at": "2026-10-26T20:42:13.947474+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216125",
+    "sha256": "db6af6b21540d56d364cfde1d9444a221173d1fff6d84212eed277997e163148",
+    "bytes": 82916,
+    "response_file": "data_pipeline/data/audit/sources/status_60_2025.html",
+    "title": "Thông tư số 60/2025/TT-BCT của Bộ Công thương: Quy định về thực hiện giá bán điện",
+    "links": [
+      {
+        "text": "60-bct.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/60-bct.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_tuition_full",
+    "document_number": "238/2025/NĐ-CP",
+    "requested_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-so-238-2025-nd-cp-ve-hoc-phi-mien-giam-ho-tro-hoc-phi-ho-tro-chi-phi-hoc-tap-119250905173629965.htm",
+    "checked_at": "2026-10-26T20:42:13.947600+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-so-238-2025-nd-cp-ve-hoc-phi-mien-giam-ho-tro-hoc-phi-ho-tro-chi-phi-hoc-tap-119250905173629965.htm",
+    "sha256": "5e0a73da7999b0a7b7b304c3802264692fc21a3a19385567c496e9ccf55e3150",
+    "bytes": 548409,
+    "response_file": "data_pipeline/data/audit/sources/status_tuition_full.html",
+    "title": "TOÀN VĂN: Nghị định số 238/2025/NĐ-CP về học phí, miễn, giảm, hỗ trợ học phí, hỗ trợ chi phí học tập...",
+    "links": [
+      {
+        "text": "TOÀN VĂN: Nghị định số 238/2025/NĐ-CP về học phí, miễn, giảm, hỗ trợ học phí, hỗ trợ chi phí học tập...",
+        "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2025/9/5/238-ndcp-signed-1757068432852480030076.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_wage_full",
+    "document_number": "293/2025/NĐ-CP",
+    "requested_url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-293-2025-nd-cp-quy-dinh-muc-luong-toi-thieu-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-lao-dong-119251110172808433.htm",
+    "checked_at": "2026-10-26T20:42:13.948137+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-293-2025-nd-cp-quy-dinh-muc-luong-toi-thieu-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-lao-dong-119251110172808433.htm",
+    "sha256": "80e058ba0cb212e545cbbc27adfbc3f7030c3d5e376f2df6d667f9ad9b9ff015",
+    "bytes": 572704,
+    "response_file": "data_pipeline/data/audit/sources/status_wage_full.html",
+    "title": "Nghị định số 293/2025/NĐ-CP: Quy định mức lương tối thiểu",
+    "links": [
+      {
+        "text": "Danh mục địa bàn vùng I, vùng II, vùng III, vùng IV được quy định tại Phụ lục ban hành kèm theo Nghị định này.",
+        "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2025/11/10/293-2025-nd-cp-10112025-4-signed-17627702819891838494117.pdf"
+      },
+      {
+        "text": "Toàn văn: Nghị định số 293/2025/NĐ-CP, ngày 10/11/2025 quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+        "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2025/11/10/293-2025-nd-cp-10112025-3-signed-1762770239794100377083.pdf"
+      },
+      {
+        "text": "Phụ lục: Danh mục Địa bàn áp dụng mức lương tối thiểu từ 1/1/2026",
+        "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2025/11/10/293-2025-nd-cp-10112025-4-signed-17627702819891838494117.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_283_2026",
+    "document_number": "283/2026/NĐ-CP",
+    "requested_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218871",
+    "checked_at": "2026-10-26T20:42:42.959603+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218871",
+    "sha256": "3b85e2ec51083918eef4691b98b98e823757dbb0437f1b0bc6341a7a421bc019",
+    "bytes": 84436,
+    "response_file": "data_pipeline/data/audit/sources/status_283_2026.html",
+    "title": "Nghị định số 283/2026/NĐ-CP của Chính phủ: Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+    "links": [
+      {
+        "text": "283-ndcp.signed.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/283-ndcp.signed.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_283_full",
+    "document_number": "283/2026/NĐ-CP",
+    "requested_url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-283-2026-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-linh-vuc-lao-dong-bhxh-119260717170445787.htm",
+    "checked_at": "2026-10-26T20:42:42.959920+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-283-2026-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-linh-vuc-lao-dong-bhxh-119260717170445787.htm",
+    "sha256": "fa69fcd0310a249888269d74ce6d86d7e2686d71e453946ed8c48377dbbdfaeb",
+    "bytes": 615032,
+    "response_file": "data_pipeline/data/audit/sources/status_283_full.html",
+    "title": "Nghị định 283/2026/NĐ-CP Quy định xử phạt vi phạm hành chính lĩnh vực lao động, bảo hiểm xã hội, người lao động đi làm việc ở nước ngoài",
+    "links": [
+      {
+        "text": "TOÀN VĂN: Nghị định 283/2026/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+        "url": "https://xdcs.cdnchinhphu.vn/446259493575335936/2026/7/17/283-ndcp-signed-1784281656788524670675.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_125_2025",
+    "document_number": "125/2025/QH15",
+    "requested_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216506",
+    "checked_at": "2026-10-26T20:42:42.960115+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216506",
+    "sha256": "a32465b5f7c6fb9f8cb6acccf1189528873b80d26495c16a1a8d1d91da2b0e81",
+    "bytes": 82651,
+    "response_file": "data_pipeline/data/audit/sources/status_125_2025.html",
+    "title": "Luật số 125/2025/QH15 của Quốc hội: Luật Giáo dục đại học",
+    "links": [
+      {
+        "text": "luat125-2025.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat125-2025.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_123_2025",
+    "document_number": "123/2025/QH15",
+    "requested_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504",
+    "checked_at": "2026-10-26T20:42:42.960218+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504",
+    "sha256": "f20b9bb1840b4c0e3f279512ee6f57447e0f27961ed0b65ca1217ce8e474adbf",
+    "bytes": 83102,
+    "response_file": "data_pipeline/data/audit/sources/status_123_2025.html",
+    "title": "Luật số 123/2025/QH15 của Quốc hội: Luật sửa đổi, bổ sung một số điều của Luật Giáo dục",
+    "links": [
+      {
+        "text": "luat123-2025.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat123-2025.pdf"
+      }
+    ],
+    "contains_document_number": true
+  },
+  {
+    "label": "status_43_2024",
+    "document_number": "43/2024/QH15",
+    "requested_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211201",
+    "checked_at": "2026-10-26T20:42:42.960354+07:00",
+    "method": "requests GET; User-Agent Mozilla/5.0; timeout 45s",
+    "verification_status": "UNVERIFIED",
+    "http_status": 200,
+    "final_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211201",
+    "sha256": "651aae1b9c605ce38da62300af2d02780ebade347519b121485e4b9e32102b41",
+    "bytes": 83201,
+    "response_file": "data_pipeline/data/audit/sources/status_43_2024.html",
+    "title": "Luật số 43/2024/QH15 của Quốc hội: Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15",
+    "links": [
+      {
+        "text": "43-2024-qh15.pdf",
+        "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/43-2024-qh15.pdf"
+      }
+    ],
+    "contains_document_number": true
+  }
+]

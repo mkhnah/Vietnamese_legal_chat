@@ -46,7 +46,8 @@ def load_bge_m3_tokenizer(model_name: str = DEFAULT_MODEL_NAME):
     tuyệt đối không chuyển sang tokenizer của model khác hoặc phép ước lượng từ.
     """
     try:
-        tok = AutoTokenizer.from_pretrained(model_name)
+        local = WORKSPACE_ROOT/'data_pipeline/data/tokenizer/BAAI_bge-m3'
+        tok = AutoTokenizer.from_pretrained(str(local) if model_name == DEFAULT_MODEL_NAME and local.exists() else model_name)
         return tok
     except Exception as exc:
         raise RuntimeError(
@@ -436,7 +437,7 @@ Báo cáo này thực hiện kiểm toán độc lập trên toàn bộ corpus c
 
 | Chỉ số thống kê | Ký hiệu / Phương pháp | Giá trị đo được | Đơn vị | Tiêu chí tham chiếu |
 |:---|:---:|:---:|:---:|:---|
-| **Tổng số Điều luật đầu vào** | $N_{{\\text{{art}}}}$ | **1.502** | Điều | Nguồn sạch Task 3 |
+| **Số bản ghi nguồn đầu vào** | $N_{{\\text{{art}}}}$ | **{stats.get('source_records', 'Không cung cấp')}** | Điều/phụ lục | Nguồn sạch Task 3 |
 | **Tổng số Chunks kiểm toán** | $N$ | **{stats['total_chunks']:,}** | chunks | 100% JSONL hợp lệ ({input_valid_count:,}/{input_valid_count + input_error_count:,}) |
 | **Token Nhỏ nhất (Minimum)** | $\\text{{Min}}$ | **{stats['min']}** | tokens | $\\ge 50$ tokens |
 | **Token Lớn nhất (Maximum)** | $\\text{{Max}}$ | **{stats['max']}** | tokens | $\\le 800$ (Soft) / $\\le 8.192$ (Hard) |
@@ -567,6 +568,7 @@ def main():
     # Bước 3: Tính toán chỉ số thống kê
     print("\n[Bước 3/6] Đang tính toán các chỉ số thống kê phân bố...")
     stats = compute_token_statistics(records)
+    stats['source_records']=len({c.get('source_record_id',c['chunk_id']) for c in chunks})
     print(f"  -> Min: {stats['min']} | Max: {stats['max']} | Mean: {stats['mean']:.1f} | Median: {stats['median']:.1f} | P95: {stats['p95']:.1f}")
     print(f"  -> Chunks <= 800 tokens : {valid_count - stats['bins']['over_800']['count']}/{valid_count}")
     print(f"  -> Chunks > 8.192 tokens: {stats['bins']['over_8192']['count']}")

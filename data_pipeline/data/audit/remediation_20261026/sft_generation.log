@@ -1,0 +1,1 @@
+{"eligible": 5183, "selected": 2500, "shortfall": 0, "dry_run": false, "output": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/llm_finetuning_serving/data_processing/sft_dataset.jsonl", "report": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/llm_finetuning_serving/data_processing/sft_dataset_report.md"}

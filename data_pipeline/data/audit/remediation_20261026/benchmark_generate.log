@@ -1,0 +1,45 @@
+======================================================================
+ASSEMBLING BENCHMARK 150 QUESTIONS DATASET (TASK 5.2)
+======================================================================
+Total questions assembled: 150
+Domain counts: {'lao_dong': 50, 'giao_duc': 50, 'thue_tro': 50}
+Type counts for lao_dong: {'direct': 20, 'scenario': 20, 'negative': 10}
+Type counts for giao_duc: {'direct': 20, 'scenario': 20, 'negative': 10}
+Type counts for thue_tro: {'direct': 20, 'scenario': 20, 'negative': 10}
+Law IDs verified: all cited laws match legal metadata (15 valid laws).
+Duplicate check: 0 exact duplicates and 0 near-duplicates detected.
+Schema & Chunk verification: 150/150 questions passed all checks.
+SUCCESS: Successfully saved 150 questions to tests/benchmarks/benchmark_150_questions.json
+
+======================================================================
+BENCHMARK DATASET AUDIT REPORT: benchmark_150_questions.json
+======================================================================
+Total Questions: 150
+Validation Status: PASSED
+----------------------------------------------------------------------
+1. Domain Distribution:
+   - giao_duc       :  50 questions
+   - lao_dong       :  50 questions
+   - thue_tro       :  50 questions
+2. Question Type Distribution:
+   - direct         :  60 questions
+   - negative       :  30 questions
+   - scenario       :  60 questions
+   * Negative Question Subtypes:
+     - insufficient_info:  15 questions
+     - out_of_scope :  15 questions
+3. Difficulty Distribution:
+   - easy           :  52 questions
+   - hard           :  10 questions
+   - medium         :  88 questions
+4. Source Status Distribution:
+   - needs_review   : 150 questions
+5. Ground-Truth Answerability & Retrieval Indexing:
+   - Answerable    : 120 questions
+   - Unanswerable  :  30 questions
+   - Referenced Chunks: 81 unique chunks
+----------------------------------------------------------------------
+NO ERRORS FOUND.
+======================================================================
+
+Generation and structural corpus checks complete. Independent legal/current-law review remains pending.

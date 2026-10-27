@@ -1,0 +1,114 @@
+{
+  "id": "147704",
+  "docType": {
+    "id": "178c63a9-73ff-4fd4-9d91-18d690520090",
+    "name": "Thông tư",
+    "code": "TT",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "08/2021/TT-BGDĐT",
+  "title": "Thông tư số 08/2021/TT-BGDĐT Ban hành Quy chế đào tạo trình độ đại học",
+  "applicationNote": null,
+  "issueDate": "2021-03-18T00:00:00",
+  "effFrom": "2021-05-03T00:00:00",
+  "effTo": null,
+  "publicDate": null,
+  "effStatus": {
+    "id": "1419f6be-4a15-44a7-97ac-ea042770a514",
+    "name": "Còn hiệu lực",
+    "code": "CHL",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "dungdvm_II.4",
+  "updatedDate": "2026-03-17T12:29:56",
+  "agencyName": "Bộ Giáo dục và Đào tạo",
+  "organization": {
+    "id": "19fe3515-1ba7-4c14-8423-83c2d469d12a",
+    "code": "BGDVDT",
+    "name": "Bộ Giáo dục và Đào tạo",
+    "nameEn": "Bộ Giáo dục và Đào tạo",
+    "shortName": "BGDVDT",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "147704",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_08-2021-TT-BGDĐT full.pdf",
+  "documentContentFileDocName": null,
+  "documentIssues": [
+    {
+      "id": "c025adc3-f862-4309-92d3-bc303941fa31",
+      "agencyId": "13",
+      "agencyName": "Bộ Giáo dục và Đào tạo",
+      "agencyNameEn": "Ministry of Education and Training",
+      "agencyCode": "BGDĐT",
+      "personId": "3629",
+      "personName": "Hoàng Minh Sơn",
+      "jobTitleId": "63ddff76-7a56-49d8-9458-6eda5e1a4df6",
+      "jobTitleCode": "TT3",
+      "jobTitleName": "Thứ trưởng",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [
+    {
+      "id": "nganh_51",
+      "name": "Giáo dục và đào tạo",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentFields": [
+    {
+      "id": "6894",
+      "name": "Giáo dục đại học",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [
+    {
+      "id": "9bb9a1a5-2a2c-4b1c-bb99-764532f3fe80",
+      "fileName": "08-2021-TT-BGDĐT..doc",
+      "relatedType": "APPENDIX",
+      "fileTitle": "08-2021-TT-BGDĐT..doc",
+      "fileOrder": 1
+    },
+    {
+      "id": "860e59bb-4c17-4462-afee-1e0068d933c9",
+      "fileName": "147704_body_content.html",
+      "relatedType": "MARKDOWN",
+      "fileTitle": "147704_body_content.html",
+      "fileOrder": null
+    }
+  ],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "RV_DONE",
+  "reviewed": true,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 112,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": null,
+  "aiResults": []
+}

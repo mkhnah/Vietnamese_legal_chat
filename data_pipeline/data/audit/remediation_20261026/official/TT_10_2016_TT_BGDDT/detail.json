@@ -1,0 +1,99 @@
+{
+  "id": "106917",
+  "docType": {
+    "id": "178c63a9-73ff-4fd4-9d91-18d690520090",
+    "name": "Thông tư",
+    "code": "TT",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "10/2016/TT-BGDĐT",
+  "title": "Thông tư số 10/2016/TT-BGDĐT ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy.",
+  "applicationNote": null,
+  "issueDate": "2016-04-05T00:00:00",
+  "effFrom": "2016-05-23T00:00:00",
+  "effTo": "2026-06-30T00:00:00",
+  "publicDate": null,
+  "effStatus": {
+    "id": "f55c1469-4341-4274-93ef-32b283db4dbd",
+    "name": "Hết hiệu lực toàn bộ",
+    "code": "HHL",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "System Scheduler",
+  "updatedDate": "2026-06-30T00:00:01",
+  "agencyName": "Bộ Giáo dục và Đào tạo",
+  "organization": {
+    "id": "19fe3515-1ba7-4c14-8423-83c2d469d12a",
+    "code": "BGDVDT",
+    "name": "Bộ Giáo dục và Đào tạo",
+    "nameEn": "Bộ Giáo dục và Đào tạo",
+    "shortName": "BGDVDT",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "106917",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_10_2016_TT-BGDDT_16230919.pdf",
+  "documentContentFileDocName": null,
+  "documentIssues": [
+    {
+      "id": "3d28bf42-fedb-40d2-b259-ca077b831178",
+      "agencyId": "13",
+      "agencyName": "Bộ Giáo dục và Đào tạo",
+      "agencyNameEn": "Ministry of Education and Training",
+      "agencyCode": "BGDĐT",
+      "personId": "820",
+      "personName": "Nguyễn Thị Nghĩa",
+      "jobTitleId": "63ddff76-7a56-49d8-9458-6eda5e1a4df6",
+      "jobTitleCode": "TT3",
+      "jobTitleName": "Thứ trưởng",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [],
+  "documentFields": [
+    {
+      "id": "76e2c0d5-e93e-4ee9-8c72-59dae1167432",
+      "name": "Chưa phân loại",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [
+    {
+      "id": "5181b5ba-9dec-439d-a5b7-fd27957b0d99",
+      "fileName": "106917_body_content.html",
+      "relatedType": "MARKDOWN",
+      "fileTitle": "106917_body_content.html",
+      "fileOrder": null
+    }
+  ],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "RV_DONE",
+  "reviewed": true,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 81,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

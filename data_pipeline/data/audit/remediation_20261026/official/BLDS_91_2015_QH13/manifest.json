@@ -1,0 +1,68 @@
+{
+  "document_number": "91/2015/QH13",
+  "portal_document_id": "95942",
+  "portal_url": "https://vbpl.vn/van-ban/chi-tiet/95942",
+  "detail_file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/detail.json",
+  "artifacts": [
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/95942/91.2015.QH13.doc",
+      "portal_file_name": "91.2015.QH13.doc",
+      "related_type": 2,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/00_2.doc",
+      "sha256": "045a5a4cbd8322f3e82a4193d3ce23ad051c169fd7fef7322897c1122380bc23",
+      "bytes": 1059328,
+      "retrieved_at": "2026-10-26T21:15:53.836384+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/95942/95942.xml",
+      "portal_file_name": "95942.xml",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/01_meta.xml",
+      "sha256": "59df7764dc71f815cf107eebee8107862250ba2b0b84d36dd8b238d22f98644f",
+      "bytes": 3245,
+      "retrieved_at": "2026-10-26T21:15:54.254741+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/95942/95942_content.html",
+      "portal_file_name": "95942_content.html",
+      "related_type": 5,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/02_5.html",
+      "sha256": "f78e913a3a636842bd9581036764fbbb52e2903e55eae84e8a12d2904caa4efb",
+      "bytes": 880157,
+      "retrieved_at": "2026-10-26T21:15:55.019992+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/95942/95942_content_bk_20260530.html",
+      "portal_file_name": "95942_content_bk_20260530.html",
+      "related_type": null,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/03_meta.html",
+      "sha256": "a8370bda70e772898ccf37ed3337935b143462813f0be1b5880f82b9cda0aa8c",
+      "bytes": 891943,
+      "retrieved_at": "2026-10-26T21:15:55.575272+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/95942/VanBanGoc_91.2015.QH13.P1.pdf",
+      "portal_file_name": "VanBanGoc_91.2015.QH13.P1.pdf",
+      "related_type": 1,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/04_1.pdf",
+      "sha256": "e8a97fb2f060f944a7d87716176de06e9fbd1d8049006797fea8185f253b5a6e",
+      "bytes": 1324726,
+      "retrieved_at": "2026-10-26T21:15:58.935760+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    },
+    {
+      "source_url": "https://s3-han02.fptcloud.com/nts-vbpl/95942/VanBanGoc_91.2015.QH13.P2.pdf",
+      "portal_file_name": "VanBanGoc_91.2015.QH13.P2.pdf",
+      "related_type": 1,
+      "file": "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/05_1.pdf",
+      "sha256": "05e02a81f61ac6b110e5835a37acf6bc8ba5fd9d8e984cf9b6b023a9e960da5b",
+      "bytes": 863227,
+      "retrieved_at": "2026-10-26T21:16:00.423989+07:00",
+      "method": "GET official public artifact referenced by vbpl.vn file-list action"
+    }
+  ]
+}

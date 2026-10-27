@@ -1,0 +1,1008 @@
+[
+  {
+    "filename": "45_2019_QH14_Bo_Luat_Lao_Dong.txt",
+    "initial_counts": {
+      "chapters": 17,
+      "sections": 24,
+      "articles": 220,
+      "clauses": 645,
+      "points": 287,
+      "enforcement": true,
+      "annex": false
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": "Bộ luật số: 45/2019/QH14\tHà Nội, ngày 20 tháng 11 năm 2019",
+      "promulgation_date": null,
+      "document_title": "BỘ LUẬT",
+      "legal_bases": [
+        "Quốc hội ban hành Bộ luật Lao động."
+      ],
+      "removed_administrative_lines": [
+        "QUỐC HỘI --------\tCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------",
+        "Bộ luật số: 45/2019/QH14\tHà Nội, ngày 20 tháng 11 năm 2019",
+        "BỘ LUẬT",
+        "LAO ĐỘNG",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Quốc hội ban hành Bộ luật Lao động."
+      ]
+    },
+    "removed_signatures": [
+      "CHỦ TỊCH QUỐC HỘI Đã ký: Nguyễn Thị Kim Ngân",
+      "VĂN PHÒNG CHỦ TỊCH NƯỚC ____________ Số: 15/SY-VPCTN\tSAO Y BẢN CHÍNH Hà Nội, ngày 06 tháng 12 năm 2019 KT. CHỦ NHIỆM PHÓ CHỦ NHIỆM (đã ký) Phạm Thanh Hà"
+    ],
+    "preserved_annex": false,
+    "final_counts": {
+      "chapters": 17,
+      "sections": 24,
+      "articles": 220,
+      "clauses": 645,
+      "points": 287,
+      "enforcement": true,
+      "annex": false
+    },
+    "metrics": {
+      "noise_lines_removed": 8,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "labor",
+    "document_number": "45/2019/QH14",
+    "title": "Bộ luật Lao động 2019"
+  },
+  {
+    "filename": "145_2020_ND_CP_Huong_Dan_BLLD.txt",
+    "initial_counts": {
+      "chapters": 12,
+      "sections": 19,
+      "articles": 133,
+      "clauses": 449,
+      "points": 400,
+      "enforcement": true,
+      "annex": true
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": "Số: 145/2020/NĐ-CP\tHà Nội, ngày 14 tháng 12 năm 2020",
+      "promulgation_date": null,
+      "document_title": "NGHỊ ĐỊNH",
+      "legal_bases": [
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;",
+        "Căn cứ Luật Đầu tư ngày 17 tháng 6 năm 2020;",
+        "Căn cứ Luật Doanh nghiệp ngày 17 tháng 6 năm 2020;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động."
+      ],
+      "removed_administrative_lines": [
+        "CHÍNH PHỦ _______\tCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _______________________",
+        "Số: 145/2020/NĐ-CP\tHà Nội, ngày 14 tháng 12 năm 2020",
+        "NGHỊ ĐỊNH",
+        "Quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động _________",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;",
+        "Căn cứ Luật Đầu tư ngày 17 tháng 6 năm 2020;",
+        "Căn cứ Luật Doanh nghiệp ngày 17 tháng 6 năm 2020;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động."
+      ]
+    },
+    "removed_signatures": [
+      "Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ; - HĐND, UBND các tỉnh, thành phố trực thuộc trung ương; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán Nhà nước; - Ủy ban Giám sát tài chính Quốc gia; - Ngân hàng Chính sách xã hội; - Ngân hàng Phát triển Việt Nam; - Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; - Cơ quan trung ương của các đoàn thể; - Các Tập đoàn kinh tế và tổng công ty nhà nước; - VPCP: BTCN, các PCN, Trợ lý TTg, TGĐ Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: VT, KGVX (2).\tTM. CHÍNH PHỦ THỦ TƯỚNG (Đã ký) Nguyễn Xuân Phúc",
+      "Nơi nhận: - Như trên; - ..........;\tNGƯỜI SỬ DỤNG LAO ĐỘNG HOẶC NGƯỜI ĐƯỢC ỦY QUYỀN (Ký tên, đóng dấu)",
+      "Ghi chú:",
+      "(1) Phải phù hợp với các trường hợp được quy định.",
+      "(2) Khuyến khích các thỏa thuận có lợi hơn cho người lao động khi tham gia làm thêm giờ, như: tăng cường bồi dưỡng bằng hiện vật, thực hiện ăn ca, tăng cường kiểm tra sức khỏe..."
+    ],
+    "preserved_annex": true,
+    "final_counts": {
+      "chapters": 12,
+      "sections": 19,
+      "articles": 133,
+      "clauses": 449,
+      "points": 400,
+      "enforcement": true,
+      "annex": true
+    },
+    "metrics": {
+      "noise_lines_removed": 15,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "labor",
+    "document_number": "145/2020/NĐ-CP",
+    "title": "Nghị định 145/2020/NĐ-CP quy định chi tiết và hướng dẫn thi hành một số điều của Bộ luật Lao động về điều kiện lao động và quan hệ lao động"
+  },
+  {
+    "filename": "12_2022_ND_CP_Xu_Phat_Lao_Dong.txt",
+    "initial_counts": {
+      "chapters": 6,
+      "sections": 3,
+      "articles": 64,
+      "clauses": 334,
+      "points": 565,
+      "enforcement": true,
+      "annex": false
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": null,
+      "promulgation_date": null,
+      "document_title": "NGHỊ ĐỊNH",
+      "legal_bases": [
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Luật Xử lý vi phạm hành chính ngày 20 tháng 6 năm 2012; Luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính ngày 13 tháng 11 năm 2020;",
+        "Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;",
+        "Căn cứ Luật Việc làm ngày 16 tháng 11 năm 2013;",
+        "Căn cứ Luật An toàn, vệ sinh lao động ngày 25 tháng 6 năm 2015;",
+        "Căn cứ Luật Công đoàn ngày 20 tháng 6 năm 2012;",
+        "Căn cứ Luật Bảo hiểm xã hội ngày 20 tháng 11 năm 2014;",
+        "Căn cứ Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng ngày 13 tháng 11 năm 2020;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng."
+      ],
+      "removed_administrative_lines": [
+        "CHÍNH PHỦ ______ Số: 12/2022/NĐ-CP\tCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc _________________________ Hà Nội, ngày 17 tháng 01 năm 2022",
+        "NGHỊ ĐỊNH",
+        "Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng ___________",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Luật Xử lý vi phạm hành chính ngày 20 tháng 6 năm 2012; Luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính ngày 13 tháng 11 năm 2020;",
+        "Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;",
+        "Căn cứ Luật Việc làm ngày 16 tháng 11 năm 2013;",
+        "Căn cứ Luật An toàn, vệ sinh lao động ngày 25 tháng 6 năm 2015;",
+        "Căn cứ Luật Công đoàn ngày 20 tháng 6 năm 2012;",
+        "Căn cứ Luật Bảo hiểm xã hội ngày 20 tháng 11 năm 2014;",
+        "Căn cứ Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng ngày 13 tháng 11 năm 2020;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng."
+      ]
+    },
+    "removed_signatures": [
+      "Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ; - HĐND, UBND các tỉnh, thành phố trực thuộc trung ương; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán nhà nước; - Ủy ban Giám sát tài chính Quốc gia; - Ngân hàng Chính sách xã hội; - Ngân hàng Phát triển Việt Nam; - Ủy ban trung ương Mặt trận Tổ quốc Việt Nam; - Cơ quan trung ương của các đoàn thể; - VPCP: BTCN, các PCN, Trợ lý TTg, TGĐ Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: VT, KGVX (2b).\tTM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG (Đã ký) Vũ Đức Đam"
+    ],
+    "preserved_annex": false,
+    "final_counts": {
+      "chapters": 6,
+      "sections": 3,
+      "articles": 64,
+      "clauses": 334,
+      "points": 565,
+      "enforcement": true,
+      "annex": false
+    },
+    "metrics": {
+      "noise_lines_removed": 14,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "labor",
+    "document_number": "12/2022/NĐ-CP",
+    "title": "Nghị định 12/2022/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng"
+  },
+  {
+    "filename": "74_2024_ND_CP_Luong_Toi_Thieu.txt",
+    "initial_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 5,
+      "clauses": 16,
+      "points": 10,
+      "enforcement": true,
+      "annex": true
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": "Số: 74/2024/NĐ-CP",
+      "promulgation_date": "Hà Nội, ngày 30 tháng 6 năm 2024 NGHỊ ĐỊNH QUY ĐỊNH MỨC LƯƠNG TỐI THIỂU ĐỐI VỚI NGƯỜI LAO ĐỘNG LÀM VIỆC THEO HỢP ĐỒNG LAO ĐỘNG",
+      "document_title": null,
+      "legal_bases": [
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động."
+      ],
+      "removed_administrative_lines": [
+        "CHÍNH PHỦ -------",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------",
+        "Số: 74/2024/NĐ-CP",
+        "Hà Nội, ngày 30 tháng 6 năm 2024 NGHỊ ĐỊNH QUY ĐỊNH MỨC LƯƠNG TỐI THIỂU ĐỐI VỚI NGƯỜI LAO ĐỘNG LÀM VIỆC THEO HỢP ĐỒNG LAO ĐỘNG",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động."
+      ]
+    },
+    "removed_signatures": [
+      "Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ; - HĐND, UBND các tỉnh, thành phố trực thuộc trung ương; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán nhà nước; - Ủy ban Giám sát tài chính Quốc gia; - Ngân hàng Chính sách xã hội; - Ngân hàng Phát triển Việt Nam; - Ủy ban trung ương Mặt trận Tổ quốc Việt Nam; - Cơ quan trung ương của các đoàn thể; - VPCP: BTCN, các PCN, Trợ lý TTg, TGĐ Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: VT, KTTH (2).",
+      "TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Minh Khái"
+    ],
+    "preserved_annex": true,
+    "final_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 5,
+      "clauses": 16,
+      "points": 10,
+      "enforcement": true,
+      "annex": true
+    },
+    "metrics": {
+      "noise_lines_removed": 10,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "labor",
+    "document_number": "74/2024/NĐ-CP",
+    "title": "Nghị định 74/2024/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động"
+  },
+  {
+    "filename": "38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+    "initial_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 5,
+      "clauses": 16,
+      "points": 10,
+      "enforcement": true,
+      "annex": true
+    },
+    "removed_header_metadata": {
+      "issuing_authority": "CHÍNH PHỦ",
+      "document_number": "Số: 38/2022/NĐ-CP",
+      "promulgation_date": "Hà Nội, ngày 12 tháng 6 năm 2022 NGHỊ ĐỊNH Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+      "document_title": null,
+      "legal_bases": [
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động."
+      ],
+      "removed_administrative_lines": [
+        "CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 38/2022/NĐ-CP",
+        "Hà Nội, ngày 12 tháng 6 năm 2022 NGHỊ ĐỊNH Quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Bộ luật Lao động ngày 20 tháng 11 năm 2019;",
+        "Theo đề nghị của Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động."
+      ]
+    },
+    "removed_signatures": [
+      "TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG (Đã ký) Phạm Bình Minh"
+    ],
+    "preserved_annex": true,
+    "final_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 5,
+      "clauses": 16,
+      "points": 10,
+      "enforcement": true,
+      "annex": true
+    },
+    "metrics": {
+      "noise_lines_removed": 10,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "labor",
+    "document_number": "38/2022/NĐ-CP",
+    "title": "Nghị định 38/2022/NĐ-CP quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động"
+  },
+  {
+    "filename": "43_2019_QH14_Luat_Giao_Duc.txt",
+    "initial_counts": {
+      "chapters": 9,
+      "sections": 13,
+      "articles": 115,
+      "clauses": 328,
+      "points": 149,
+      "enforcement": true,
+      "annex": false
+    },
+    "removed_header_metadata": {
+      "issuing_authority": "QUỐC HỘI",
+      "document_number": "Số: 43/2019/QH14 LUẬT GIÁO DỤC",
+      "promulgation_date": null,
+      "document_title": null,
+      "legal_bases": [
+        "Quốc hội ban hành Luật Giáo dục."
+      ],
+      "removed_administrative_lines": [
+        "QUỐC HỘI",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 43/2019/QH14 LUẬT GIÁO DỤC",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Quốc hội ban hành Luật Giáo dục."
+      ]
+    },
+    "removed_signatures": [
+      "CHỦ TỊCH QUỐC HỘI",
+      "(Đã ký) Nguyễn Thị Kim Ngân"
+    ],
+    "preserved_annex": false,
+    "final_counts": {
+      "chapters": 9,
+      "sections": 13,
+      "articles": 115,
+      "clauses": 328,
+      "points": 149,
+      "enforcement": true,
+      "annex": false
+    },
+    "metrics": {
+      "noise_lines_removed": 8,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "education",
+    "document_number": "43/2019/QH14",
+    "title": "Luật Giáo dục 2019"
+  },
+  {
+    "filename": "34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt",
+    "initial_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 3,
+      "clauses": 187,
+      "points": 157,
+      "enforcement": true,
+      "annex": false
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": null,
+      "promulgation_date": "Luật số: 34/2018/QH14\tHà Nội, ngày 19 tháng 11 năm 2018",
+      "document_title": "LUẬT",
+      "legal_bases": [
+        "Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học số 08/2012/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật số 74/2014/QH13 và Luật số 97/2015/QH13."
+      ],
+      "removed_administrative_lines": [
+        "QUỐC HỘI -------\tCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------",
+        "Luật số: 34/2018/QH14\tHà Nội, ngày 19 tháng 11 năm 2018",
+        "LUẬT",
+        "SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT GIÁO DỤC ĐẠI HỌC",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học số 08/2012/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật số 74/2014/QH13 và Luật số 97/2015/QH13."
+      ]
+    },
+    "removed_signatures": [
+      "CHỦ TỊCH QUỐC HỘI",
+      "(Đã ký) Nguyễn Thị Kim Ngân"
+    ],
+    "preserved_annex": false,
+    "final_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 3,
+      "clauses": 187,
+      "points": 157,
+      "enforcement": true,
+      "annex": false
+    },
+    "metrics": {
+      "noise_lines_removed": 8,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "education",
+    "document_number": "34/2018/QH14",
+    "title": "Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học"
+  },
+  {
+    "filename": "08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt",
+    "initial_counts": {
+      "chapters": 5,
+      "sections": 0,
+      "articles": 25,
+      "clauses": 88,
+      "points": 120,
+      "enforcement": true,
+      "annex": true
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": "Số: 08/2021/TT-BGDĐT",
+      "promulgation_date": "Hà Nội, ngày 18 tháng 3 năm 2021",
+      "document_title": "Người ký: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 04.05.2021 15:18:35 +07:00",
+      "legal_bases": [
+        "Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2019;",
+        "Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012;",
+        "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học ngày 19 tháng 11 năm 2018;",
+        "Căn cứ Nghị định số 69/2017/NĐ-CP ngày 25 tháng 5 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo;",
+        "Căn cứ Nghị định số 99/2019/NĐ-CP ngày 30 tháng 12 năm 2019 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học;",
+        "Theo đề nghị của Vụ trưởng Vụ Giáo dục Đại học;",
+        "Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư ban hành Quy chế đào tạo trình độ đại học."
+      ],
+      "removed_administrative_lines": [
+        "Người ký: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 04.05.2021 15:18:35 +07:00",
+        "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc",
+        "Hà Nội, ngày 18 tháng 3 năm 2021",
+        "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+        "Số: 08/2021/TT-BGDĐT",
+        "THÔNG TƯ",
+        "Ban hành Quy chế đào tạo trình độ đại học",
+        "Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2019;",
+        "Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012;",
+        "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học ngày 19 tháng 11 năm 2018;",
+        "Căn cứ Nghị định số 69/2017/NĐ-CP ngày 25 tháng 5 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo;",
+        "Căn cứ Nghị định số 99/2019/NĐ-CP ngày 30 tháng 12 năm 2019 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học;",
+        "Theo đề nghị của Vụ trưởng Vụ Giáo dục Đại học;",
+        "Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư ban hành Quy chế đào tạo trình độ đại học."
+      ]
+    },
+    "removed_signatures": [
+      "KT. BỘ TRƯỞNG",
+      "THỨ TRƯỞNG",
+      "Hoàng Minh Sơn",
+      "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+      "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "Độc lập - Tự do - Hạnh phúc",
+      "KT. BỘ TRƯỞNG",
+      "THỨ TRƯỞNG",
+      "Hoàng Minh Sơn"
+    ],
+    "preserved_annex": true,
+    "final_counts": {
+      "chapters": 5,
+      "sections": 0,
+      "articles": 25,
+      "clauses": 88,
+      "points": 120,
+      "enforcement": true,
+      "annex": true
+    },
+    "metrics": {
+      "noise_lines_removed": 25,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "education",
+    "document_number": "08/2021/TT-BGDĐT",
+    "title": "Thông tư 08/2021/TT-BGDĐT ban hành Quy chế đào tạo trình độ đại học"
+  },
+  {
+    "filename": "10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+    "initial_counts": {
+      "chapters": 6,
+      "sections": 0,
+      "articles": 26,
+      "clauses": 85,
+      "points": 54,
+      "enforcement": true,
+      "annex": true
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": "Số: 10/2016/TT-BGDĐT",
+      "promulgation_date": "Hà Nội, ngày 05 tháng 4 năm 2016",
+      "document_title": "Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 19.04.2016 11:05:38 +07:00",
+      "legal_bases": [
+        "Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012;",
+        "Căn cứ Nghị định số 32/2008/NĐ-CP ngày 19 tháng 3 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo;",
+        "Căn cứ Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giáo dục; Nghị định số 31/2011/NĐ-CP ngày 11 tháng 5 năm 2011 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của",
+        "Căn cứ Nghị định số 141/2013/NĐ-CP ngày 24/10/2013 của Chính phủ quy",
+        "Theo đề nghị của Vụ trưởng Vụ Công tác học sinh, sinh viên;",
+        "Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy."
+      ],
+      "removed_administrative_lines": [
+        "Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 19.04.2016 11:05:38 +07:00",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc",
+        "Hà Nội, ngày 05 tháng 4 năm 2016",
+        "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+        "Số: 10/2016/TT-BGDĐT",
+        "THÔNG TƯ",
+        "Ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy",
+        "Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012;",
+        "Căn cứ Nghị định số 32/2008/NĐ-CP ngày 19 tháng 3 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo;",
+        "Căn cứ Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giáo dục; Nghị định số 31/2011/NĐ-CP ngày 11 tháng 5 năm 2011 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của",
+        "Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giáo dục;",
+        "Nghị định số 07/2013/NĐ-CP ngày 09 tháng 01 năm 2013\t\t\tcủa Chính phủ sửa đổi",
+        "điểm b khoản 13 Điều 1 của Nghị định số 31/2011/NĐ-CP ngày 11 tháng 5 năm 2011",
+        "sửa đổi, bổ sung một số điều của Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8",
+        "năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của",
+        "Luật Giáo dục;",
+        "Căn cứ Nghị định số 141/2013/NĐ-CP ngày 24/10/2013 của Chính phủ quy",
+        "định chi tiết và hướng dẫn thi hành một số điều của Luật giáo dục đại học;",
+        "Theo đề nghị của Vụ trưởng Vụ Công tác học sinh, sinh viên;",
+        "Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Thông tư ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy."
+      ]
+    },
+    "removed_signatures": [
+      "KT. BỘ TRƯỞNG",
+      "THỨ TRƯỞNG",
+      "Nguyễn Thị Nghĩa",
+      "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+      "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+      "Độc lập - Tự do - Hạnh phúc",
+      "KT. BỘ TRƯỞNG",
+      "THỨ TRƯỞNG",
+      "Nguyễn Thị Nghĩa",
+      "",
+      "BỘ GIÁO DỤC VÀ ĐÀO TẠO"
+    ],
+    "preserved_annex": true,
+    "final_counts": {
+      "chapters": 6,
+      "sections": 0,
+      "articles": 26,
+      "clauses": 85,
+      "points": 54,
+      "enforcement": true,
+      "annex": true
+    },
+    "metrics": {
+      "noise_lines_removed": 32,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "education",
+    "document_number": "10/2016/TT-BGDĐT",
+    "title": "Thông tư 10/2016/TT-BGDĐT ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy"
+  },
+  {
+    "filename": "81_2021_ND_CP_Hoc_Phi.txt",
+    "initial_counts": {
+      "chapters": 6,
+      "sections": 3,
+      "articles": 33,
+      "clauses": 126,
+      "points": 85,
+      "enforcement": true,
+      "annex": true
+    },
+    "removed_header_metadata": {
+      "issuing_authority": "CHÍNH PHỦ",
+      "document_number": "Số: 81/2021/NĐ-CP",
+      "promulgation_date": "Hà Nội, ngày 27 tháng 8 năm 2021 NGHỊ ĐỊNH Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+      "document_title": null,
+      "legal_bases": [
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng11 năm 2019;",
+        "Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2015;",
+        "Căn cứ Luật Giá ngày 20 tháng 6 năm 2012;",
+        "Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012; Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học ngày 19 tháng 11 năm 2018;",
+        "Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2019;",
+        "Căn cứ Luật Giáo dục nghề nghiệp ngày 27 tháng 11 năm 2014;",
+        "Căn cứ Pháp lệnh Ưu đãi người có công với cách mạng ngày 09 tháng 12 năm 2020;",
+        "Căn cứ Nghị quyết số 134/2020/QH14 ngày 17 tháng 11 năm 2020 của Quốc hội về tiếp tục thực hiện các Nghị quyết của Quốc hội về giám sát chuyên đề, chất vấn trong nhiệm kỳ khóa XIV và một số Nghị quyết trong nhiệm kỳ khóa XIII;",
+        "Theo đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo, Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo."
+      ],
+      "removed_administrative_lines": [
+        "CHÍNH PHỦ",
+        "Số: 81/2021/NĐ-CP",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc",
+        "Hà Nội, ngày 27 tháng 8 năm 2021 NGHỊ ĐỊNH Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng11 năm 2019;",
+        "Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2015;",
+        "Căn cứ Luật Giá ngày 20 tháng 6 năm 2012;",
+        "Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012; Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học ngày 19 tháng 11 năm 2018;",
+        "Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2019;",
+        "Căn cứ Luật Giáo dục nghề nghiệp ngày 27 tháng 11 năm 2014;",
+        "Căn cứ Pháp lệnh Ưu đãi người có công với cách mạng ngày 09 tháng 12 năm 2020;",
+        "Căn cứ Nghị quyết số 134/2020/QH14 ngày 17 tháng 11 năm 2020 của Quốc hội về tiếp tục thực hiện các Nghị quyết của Quốc hội về giám sát chuyên đề, chất vấn trong nhiệm kỳ khóa XIV và một số Nghị quyết trong nhiệm kỳ khóa XIII;",
+        "Theo đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo, Bộ trưởng Bộ Lao động - Thương binh và Xã hội;",
+        "Chính phủ ban hành Nghị định quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo."
+      ]
+    },
+    "removed_signatures": [
+      "TM. CHÍNH PHỦ",
+      "KT. THỦ TƯỚNG",
+      "PHÓ THỦ TƯỚNG",
+      "Vũ Đức Đam"
+    ],
+    "preserved_annex": true,
+    "final_counts": {
+      "chapters": 6,
+      "sections": 3,
+      "articles": 33,
+      "clauses": 126,
+      "points": 85,
+      "enforcement": true,
+      "annex": true
+    },
+    "metrics": {
+      "noise_lines_removed": 19,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "education",
+    "document_number": "81/2021/NĐ-CP",
+    "title": "Nghị định 81/2021/NĐ-CP quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo"
+  },
+  {
+    "filename": "97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt",
+    "initial_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 3,
+      "clauses": 74,
+      "points": 11,
+      "enforcement": true,
+      "annex": false
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": null,
+      "promulgation_date": null,
+      "document_title": "NGHỊ ĐỊNH",
+      "legal_bases": [
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2015;",
+        "Căn cứ Luật Giá ngày 20 tháng 6 năm 2012;",
+        "Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012; Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học ngày 19 tháng 11 năm 2018;",
+        "Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2019;",
+        "Căn cứ Luật Giáo dục nghề nghiệp ngày 27 tháng 11 năm 2014;",
+        "Căn cứ Pháp lệnh Ưu đãi người có công với cách mạng ngày 09 tháng 12 năm 2020;",
+        "Theo đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo;",
+        "Chính phủ ban hành Nghị định sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo."
+      ],
+      "removed_administrative_lines": [
+        "NGHỊ ĐỊNH",
+        "Sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập;",
+        "giá dịch vụ trong lĩnh vực giáo dục, đào tạo",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2015;",
+        "Căn cứ Luật Giá ngày 20 tháng 6 năm 2012;",
+        "Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012; Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học ngày 19 tháng 11 năm 2018;",
+        "Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2019;",
+        "Căn cứ Luật Giáo dục nghề nghiệp ngày 27 tháng 11 năm 2014;",
+        "Căn cứ Pháp lệnh Ưu đãi người có công với cách mạng ngày 09 tháng 12 năm 2020;",
+        "Theo đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo;",
+        "Chính phủ ban hành Nghị định sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo."
+      ]
+    },
+    "removed_signatures": [
+      "TM. CHÍNH PHỦ KT. THỦ TƯỚNG CHÍNH PHỦ PHÓ THỦ TƯỚNG CHÍNH PHỦ",
+      "(Đã ký) Trần Hồng Hà"
+    ],
+    "preserved_annex": false,
+    "final_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 3,
+      "clauses": 74,
+      "points": 11,
+      "enforcement": true,
+      "annex": false
+    },
+    "metrics": {
+      "noise_lines_removed": 14,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "education",
+    "document_number": "97/2023/NĐ-CP",
+    "title": "Nghị định 97/2023/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí..."
+  },
+  {
+    "filename": "91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt",
+    "initial_counts": {
+      "chapters": 27,
+      "sections": 39,
+      "articles": 689,
+      "clauses": 1418,
+      "points": 312,
+      "enforcement": true,
+      "annex": false
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": null,
+      "promulgation_date": "Luật số: 91/2015/QH13\tHà Nội, ngày 24 tháng 11 năm 2015",
+      "document_title": "BỘ LUẬT DÂN SỰ",
+      "legal_bases": [
+        "Quốc hội ban hành Bộ luật dân sự."
+      ],
+      "removed_administrative_lines": [
+        "QUỐC HỘI\tCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc",
+        "Luật số: 91/2015/QH13\tHà Nội, ngày 24 tháng 11 năm 2015",
+        "BỘ LUẬT DÂN SỰ",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Quốc hội ban hành Bộ luật dân sự."
+      ]
+    },
+    "removed_signatures": [
+      "CHỦ TỊCH QUỐC HỘI Nguyễn Sinh Hùng"
+    ],
+    "preserved_annex": false,
+    "final_counts": {
+      "chapters": 27,
+      "sections": 39,
+      "articles": 689,
+      "clauses": 1418,
+      "points": 312,
+      "enforcement": true,
+      "annex": false
+    },
+    "metrics": {
+      "noise_lines_removed": 6,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "housing",
+    "document_number": "91/2015/QH13",
+    "title": "Bộ luật Dân sự 2015 (Chương Hợp đồng thuê tài sản & Đặt cọc)"
+  },
+  {
+    "filename": "27_2023_QH15_Luat_Nha_O.txt",
+    "initial_counts": {
+      "chapters": 13,
+      "sections": 36,
+      "articles": 198,
+      "clauses": 780,
+      "points": 609,
+      "enforcement": true,
+      "annex": false
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": null,
+      "promulgation_date": null,
+      "document_title": "LUẬT",
+      "legal_bases": [
+        "Quốc hội ban hành Luật Nhà ở."
+      ],
+      "removed_administrative_lines": [
+        "QUỐC HỘI ------------- Luật số: 27/2023/QH15\tCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc -------------------------",
+        "LUẬT",
+        "NHÀ Ở",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Quốc hội ban hành Luật Nhà ở."
+      ]
+    },
+    "removed_signatures": [
+      "CHỦ TỊCH QUỐC HỘI",
+      "(Đã ký) Vương Đình Huệ"
+    ],
+    "preserved_annex": false,
+    "final_counts": {
+      "chapters": 13,
+      "sections": 36,
+      "articles": 198,
+      "clauses": 780,
+      "points": 609,
+      "enforcement": true,
+      "annex": false
+    },
+    "metrics": {
+      "noise_lines_removed": 7,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "housing",
+    "document_number": "27/2023/QH15",
+    "title": "Luật Nhà ở 2023 (Chương Hợp đồng thuê nhà ở)"
+  },
+  {
+    "filename": "25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt",
+    "initial_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 2,
+      "clauses": 10,
+      "points": 0,
+      "enforcement": true,
+      "annex": false
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": "Số: 25/2018/TT-BCT",
+      "promulgation_date": "Hà Nội, ngày 12 tháng 9 năm 2018 THÔNG TƯ Sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện",
+      "document_title": "BỘ CÔNG THƯƠNG",
+      "legal_bases": [
+        "Căn cứ Nghị định số 98/2017/NĐ-CP ngày 18 tháng 8 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương;",
+        "Căn cứ Luật Điện lực ngày 03 tháng 12 năm 2004 và Luật sửa đổi, bổ sung một số điều của Luật Điện lực ngày 20 tháng 11 năm 2012;",
+        "Căn cứ Nghị định số 137/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật Điện lực và Luật sửa đổi, bổ sung một số điều của Luật Điện lực;",
+        "Căn cứ Quyết định số 24/2017/QĐ-TTg ngày 30/6/2017 quy định về cơ chế điều chỉnh mức giá bán lẻ điện bình quân;",
+        "Căn cứ Quyết định số 28/2014/QĐ-TTg ngày 07 tháng 4 năm 2014 của Thủ tướng Chính phủ quy định về cơ cấu biểu giá bán lẻ điện;",
+        "Theo đề nghị của Cục trưởng Cục Điều tiết điện lực,",
+        "Bộ trưởng Bộ Công Thương ban hành Thông tư sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện."
+      ],
+      "removed_administrative_lines": [
+        "BỘ CÔNG THƯƠNG",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập – Tự do – Hạnh phúc",
+        "Số: 25/2018/TT-BCT",
+        "Hà Nội, ngày 12 tháng 9 năm 2018 THÔNG TƯ Sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện",
+        "Căn cứ Nghị định số 98/2017/NĐ-CP ngày 18 tháng 8 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương;",
+        "Căn cứ Luật Điện lực ngày 03 tháng 12 năm 2004 và Luật sửa đổi, bổ sung một số điều của Luật Điện lực ngày 20 tháng 11 năm 2012;",
+        "Căn cứ Nghị định số 137/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật Điện lực và Luật sửa đổi, bổ sung một số điều của Luật Điện lực;",
+        "Căn cứ Quyết định số 24/2017/QĐ-TTg ngày 30/6/2017 quy định về cơ chế điều chỉnh mức giá bán lẻ điện bình quân;",
+        "Căn cứ Quyết định số 28/2014/QĐ-TTg ngày 07 tháng 4 năm 2014 của Thủ tướng Chính phủ quy định về cơ cấu biểu giá bán lẻ điện;",
+        "Theo đề nghị của Cục trưởng Cục Điều tiết điện lực,",
+        "Bộ trưởng Bộ Công Thương ban hành Thông tư sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện."
+      ]
+    },
+    "removed_signatures": [
+      "BỘ TRƯỞNG",
+      "(Đã ký) Trần Tuấn Anh"
+    ],
+    "preserved_annex": false,
+    "final_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 2,
+      "clauses": 10,
+      "points": 0,
+      "enforcement": true,
+      "annex": false
+    },
+    "metrics": {
+      "noise_lines_removed": 14,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "housing",
+    "document_number": "25/2018/TT-BCT",
+    "title": "Thông tư 25/2018/TT-BCT sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT quy định về thực hiện giá bán điện (Quy định giá điện cho người thuê trọ)"
+  },
+  {
+    "filename": "2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+    "initial_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 4,
+      "clauses": 0,
+      "points": 39,
+      "enforcement": true,
+      "annex": true
+    },
+    "removed_header_metadata": {
+      "issuing_authority": null,
+      "document_number": "Số: 2699/QĐ-BCT",
+      "promulgation_date": "Hà Nội, ngày 11 tháng 10 năm 2024 QUYẾT ĐỊNH Quy định về giá bán điện",
+      "document_title": "BỘ CÔNG THƯƠNG",
+      "legal_bases": [
+        "Căn cứ Nghị định số 96/2022/NĐ-CP ngày 29 tháng 11 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương; Nghị định số 105/2024/NĐ-CP ngày 01 tháng 8 năm 2024 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 96/2022/NĐ-CP ngày 29 tháng 11 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương và Nghị định số 26/2018/NĐ-CP ngày 28 tháng 02 năm 2018 của Chính phủ về Điều lệ tổ chức và hoạt động của Tập đoàn Điện lực Việt Nam;",
+        "Căn cứ Luật Điện lực ngày 03 tháng 12 năm 2004; Luật sửa đổi, bổ sung một số điều của Luật Điện lực ngày 20 tháng 11 năm 2012;",
+        "Căn cứ Nghị định số 137/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật Điện lực và Luật sửa đổi, bổ sung một số điều của Luật Điện lực;",
+        "Căn cứ Nghị định số 104/2022/NĐ-CP ngày 21 tháng 12 năm 2022 của Chính phủ sửa đổi, bổ sung một số điều của các nghị định liên quan đến việc nộp, xuất trình sổ hộ khẩu, sổ tạm trú giấy khi thực hiện thủ tục hành chính, cung cấp dịch vụ công;",
+        "Căn cứ Quyết định số 05/2024/QĐ-TTg ngày 26 tháng 3 năm 2024 của Thủ tướng Chính phủ quy định về cơ chế điều chỉnh mức giá bán điện lẻ bình quân;",
+        "Căn cứ Quyết định số 28/2014/QĐ-TTg ngày 07 tháng 4 năm 2014 của Thủ tướng Chính phủ quy định về cơ cấu biểu giá bán lẻ điện;",
+        "Căn cứ Quyết định số 02/2023/QĐ-TTg ngày 03 tháng 2 năm 2023 của Thủ tướng Chính phủ về khung giá của mức giá bán lẻ điện bình quân;",
+        "Căn cứ Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện; Thông tư số 25/2018/TT-BCT ngày 12 tháng 09 năm 2018 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT; Thông tư số 06/2021/TT-BCT ngày 06 tháng 8 năm 2021 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT; Thông tư số 09/2023/TT-BCT ngày 21 tháng 4 năm 2023 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT và Thông tư số 25/2018/TT-BCT;",
+        "Theo đề nghị của Cục trưởng Cục Điều tiết điện lực, QUYẾT ĐỊNH:"
+      ],
+      "removed_administrative_lines": [
+        "BỘ CÔNG THƯƠNG",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc",
+        "Số: 2699/QĐ-BCT",
+        "Hà Nội, ngày 11 tháng 10 năm 2024 QUYẾT ĐỊNH Quy định về giá bán điện",
+        "BỘ TRƯỞNG BỘ CÔNG THƯƠNG",
+        "Căn cứ Nghị định số 96/2022/NĐ-CP ngày 29 tháng 11 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương; Nghị định số 105/2024/NĐ-CP ngày 01 tháng 8 năm 2024 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 96/2022/NĐ-CP ngày 29 tháng 11 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương và Nghị định số 26/2018/NĐ-CP ngày 28 tháng 02 năm 2018 của Chính phủ về Điều lệ tổ chức và hoạt động của Tập đoàn Điện lực Việt Nam;",
+        "Căn cứ Luật Điện lực ngày 03 tháng 12 năm 2004; Luật sửa đổi, bổ sung một số điều của Luật Điện lực ngày 20 tháng 11 năm 2012;",
+        "Căn cứ Nghị định số 137/2013/NĐ-CP ngày 21 tháng 10 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật Điện lực và Luật sửa đổi, bổ sung một số điều của Luật Điện lực;",
+        "Căn cứ Nghị định số 104/2022/NĐ-CP ngày 21 tháng 12 năm 2022 của Chính phủ sửa đổi, bổ sung một số điều của các nghị định liên quan đến việc nộp, xuất trình sổ hộ khẩu, sổ tạm trú giấy khi thực hiện thủ tục hành chính, cung cấp dịch vụ công;",
+        "Căn cứ Quyết định số 05/2024/QĐ-TTg ngày 26 tháng 3 năm 2024 của Thủ tướng Chính phủ quy định về cơ chế điều chỉnh mức giá bán điện lẻ bình quân;",
+        "Căn cứ Quyết định số 28/2014/QĐ-TTg ngày 07 tháng 4 năm 2014 của Thủ tướng Chính phủ quy định về cơ cấu biểu giá bán lẻ điện;",
+        "Căn cứ Quyết định số 02/2023/QĐ-TTg ngày 03 tháng 2 năm 2023 của Thủ tướng Chính phủ về khung giá của mức giá bán lẻ điện bình quân;",
+        "Căn cứ Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện; Thông tư số 25/2018/TT-BCT ngày 12 tháng 09 năm 2018 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT; Thông tư số 06/2021/TT-BCT ngày 06 tháng 8 năm 2021 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT; Thông tư số 09/2023/TT-BCT ngày 21 tháng 4 năm 2023 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT và Thông tư số 25/2018/TT-BCT;",
+        "Quyết định số 1046/QĐ-EVN ngày 11 tháng 10 năm 2024 của Tập đoàn Điện lực Việt Nam về việc điều chỉnh mức giá bán lẻ điện bình quân;",
+        "Theo đề nghị của Cục trưởng Cục Điều tiết điện lực, QUYẾT ĐỊNH:"
+      ]
+    },
+    "removed_signatures": [
+      "KT. BỘ TRƯỞNG",
+      "THỨ TRƯỞNG",
+      "Trương Thanh Hoài"
+    ],
+    "preserved_annex": true,
+    "final_counts": {
+      "chapters": 0,
+      "sections": 0,
+      "articles": 4,
+      "clauses": 0,
+      "points": 39,
+      "enforcement": true,
+      "annex": true
+    },
+    "metrics": {
+      "noise_lines_removed": 19,
+      "residual_noise_lines": 0,
+      "noise_removal_precision": 100.0,
+      "normative_fidelity_rate": 100.0,
+      "structural_recall": 100.0
+    },
+    "status": "PASS",
+    "notes": [
+      "Đạt chuẩn kép: 100% sạch nhiễu hành chính (0 dòng dư thừa) & 100% bảo toàn nội dung quy phạm pháp luật."
+    ],
+    "domain": "housing",
+    "document_number": "2699/QĐ-BCT",
+    "title": "Quyết định 2699/QĐ-BCT quy định về giá bán điện"
+  }
+]

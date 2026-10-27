@@ -1,0 +1,107 @@
+{
+  "id": "153913",
+  "docType": {
+    "id": "0d08b84c-7de7-4800-8760-2a68265e7890",
+    "name": "Nghị định",
+    "code": "NĐ",
+    "parentCode": "VBQPPL",
+    "parentName": null
+  },
+  "docGroup": "VBQPPL",
+  "docNum": "12/2022/NĐ-CP",
+  "title": "Nghị định số 12/2022/NĐ-CP Quy định xử phạt vi phạm hành chính trong lĩnh vực lao động, bảo hiểm xã hội, người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng",
+  "applicationNote": null,
+  "issueDate": "2022-01-17T00:00:00",
+  "effFrom": "2022-01-17T00:00:00",
+  "effTo": "2026-09-10T00:00:00",
+  "publicDate": null,
+  "effStatus": {
+    "id": "f55c1469-4341-4274-93ef-32b283db4dbd",
+    "name": "Hết hiệu lực toàn bộ",
+    "code": "HHL",
+    "parentCode": null,
+    "parentName": null
+  },
+  "status": "Publish",
+  "lang": "vi",
+  "defaultLanguage": "VN",
+  "updatedBy": "System Scheduler",
+  "updatedDate": "2026-09-10T00:00:02",
+  "agencyName": "Chính phủ",
+  "organization": {
+    "id": "e1e1ef48-0054-4da3-bc4d-3d9921c03883",
+    "code": "BNV",
+    "name": "Bộ Nội vụ",
+    "nameEn": "Bộ Nội vụ",
+    "shortName": "BNV",
+    "orgType": "0"
+  },
+  "isLw": true,
+  "documentContent": {
+    "id": "153913",
+    "title": null,
+    "content": "$9"
+  },
+  "documentContentEn": null,
+  "documentContentFileName": "VanBanGoc_nghi-dinh-12-2022-nd-cp-chinh-phu.pdf",
+  "documentContentFileDocName": "nghi-dinh-12-2022-nd-cp-chinh-phu.doc",
+  "documentIssues": [
+    {
+      "id": "5454e284-1f34-41b9-b43b-85f7f64937d6",
+      "agencyId": "1",
+      "agencyName": "Chính phủ",
+      "agencyNameEn": "The Government",
+      "agencyCode": "CP",
+      "personId": "382",
+      "personName": "Vũ Đức Đam",
+      "jobTitleId": null,
+      "jobTitleCode": "PTT",
+      "jobTitleName": "Phó Thủ tướng",
+      "orderIndex": 1
+    }
+  ],
+  "documentMajors": [
+    {
+      "id": "60",
+      "name": "Lao động - Thương binh và Xã hội",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentFields": [
+    {
+      "id": "6645",
+      "name": "Lao động, tiền lương, tiền công",
+      "code": null,
+      "parentCode": null,
+      "parentName": null
+    }
+  ],
+  "documentRelatedList": [
+    {
+      "id": "edce940a-efe5-49ae-b193-bc33b7abfe75",
+      "fileName": "153913_body_content.html",
+      "relatedType": "MARKDOWN",
+      "fileTitle": "153913_body_content.html",
+      "fileOrder": null
+    }
+  ],
+  "provisionTree": null,
+  "references": null,
+  "isEffectAllDocument": false,
+  "isOld": true,
+  "reviewStatus": "RV_DONE",
+  "reviewed": true,
+  "isTranslationDoc": false,
+  "isConsolidatedDocument": false,
+  "isConstitutionDocument": false,
+  "isAdministrativeDocument": false,
+  "viewCount": 167,
+  "showViewCount": true,
+  "hasContent": true,
+  "hasOriginalPdf": true,
+  "hasAIProcessed": false,
+  "hasClauseRelation": true,
+  "aiResults": []
+}

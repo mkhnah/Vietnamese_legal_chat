@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+    <act contains="originalVersion" name="act">
+        <meta>
+            <identification source="#source">
+                <FRBRWork>
+                    <FRBRthis value="149789"/>
+                    <FRBRuri value="149789"/>
+                    <FRBRcountry value="vn"/>
+                    <FRBRdate value="2021-08-27T00:00"/>
+                    <FRBRnumber value="81/2021/NĐ-CP"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="149789/vie@2021"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="149789.xml"/>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2021-08-27T00:00" name="Nghị định số 81/2021/NĐ-CP Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo" showAs="81/2021/NĐ-CP"/>
+            <classification>
+                <keyword value="0d08b84c-7de7-4800-8760-2a68265e7890"/>
+            </classification>
+            <lifecycle source="#source">
+                <eventRef date="2021-08-27T00:00" eId="efa359e7a" type="generation"/>
+                <eventRef date="2021-10-15T00:00" eId="e75bcdd26" type="entryIntoForce"/>
+            </lifecycle>
+            <references source="#source">
+                <TLCOrganization eId="gov" href="/ontology/org/vn/government" showAs="Chính phủ"/>
+                <TLCPerson eId="signer" showAs="Quốc Hội"/>
+            </references>
+        </meta>
+        <preface>
+            <docTitle>Nghị định số 81/2021/NĐ-CP Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo</docTitle>
+        </preface>
+        <preamble>
+            <recital>
+                <p>Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng11 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Ngân sách nhà nước ngày 25 tháng 6 năm 2015;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Giá ngày 20 tháng 6 năm 2012;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Giáo dục đại học ngày 18 tháng 6 năm 2012; Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học ngày 19 tháng 11 năm 2018;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Giáo dục ngày 14 tháng 6 năm 2019;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Luật Giáo dục nghề nghiệp ngày 27 tháng 11 năm 2014;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Pháp lệnh Ưu đãi người có công với cách mạng ngày 09 tháng 12 năm 2020;</p>
+            </recital>
+            <recital>
+                <p>Căn cứ Nghị quyết số 134/2020/QH14 ngày 17 tháng 11 năm 2020 của Quốc hội về tiếp tục thực hiện các Nghị quyết của Quốc hội về giám sát chuyên đề, chất vấn trong nhiệm kỳ khóa XIV và một số Nghị quyết trong nhiệm kỳ khóa XIII;</p>
+            </recital>
+            <recital>
+                <p>Theo đề nghị của Bộ trưởng Bộ Giáo dục và Đào tạo, Bộ trưởng Bộ Lao động - Thương binh và Xã hội;</p>
+            </recital>
+            <recital>
+                <p>Chính phủ ban hành Nghị định quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo.</p>
+            </recital>
+            <recital>
+                <p>3. Kiểm định chất lượng giáo dục tại Nghị định này bao gồm kiểm định chất lượng giáo dục đối với cơ sở giáo dục mầm non, cơ sở giáo dục thường xuyên, cơ sở giáo dục phổ thông, cơ sở giáo dục đại học, kiểm định chất lượng giáo dục đối với chương trình đào tạo của cơ sở giáo dục đại học theo tiêu chuẩn đánh giá chất lượng trong nước do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành và kiểm định chất lượng cơ sở giáo dục nghề nghiệp, kiểm định chất lượng chương trình đào tạo các trình độ giáo dục nghề nghiệp do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành (sau đây gọi tắt là kiểm định theo tiêu chuẩn trong nước) hoặc theo tiêu chuẩn đánh giá chất lượng của tổ chức kiểm định chất lượng giáo dục nước ngoài được công nhận hoạt động ở Việt Nam (sau đây gọi tắt là kiểm định theo tiêu chuẩn nước ngoài).</p>
+            </recital>
+            <recital>
+                <p>a) Hướng dẫn quy trình và xây dựng, thẩm định, ban hành định mức kinh tế - kỹ thuật, phương pháp xác định học phí, giá các dịch vụ khác trong lĩnh vực giáo dục, đào tạo áp dụng chung trong lĩnh vực giáo dục, đào tạo theo phân cấp quản lý;</p>
+            </recital>
+            <recital>
+                <p>2. Bộ, cơ quan ngang bộ, trong phạm vi nhiệm vụ, quyền hạn của mình thực hiện quản lý nhà nước về học phí, giá các dịch vụ khác trong lĩnh vực giáo dục, đào tạo; ban hành định mức kinh tế - kỹ thuật, định mức chi phí hoặc phối hợp với Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội xây dựng và ban hành định mức kinh tế - kỹ thuật đối với ngành nghề chuyên môn đặc thù; quyết định phương thức giao nhiệm vụ, đặt hàng, đấu thầu cung cấp sản phẩm, dịch vụ trong lĩnh vực giáo dục, đào tạo từ nguồn ngân sách trung ương; quyết định giá đặt hàng dịch vụ trong lĩnh vực giáo dục, đào tạo thuộc danh mục dịch vụ công sử dụng ngân sách trung ương đối với các dịch vụ thuộc phạm vi quản lý được phân cấp.</p>
+            </recital>
+            <recital>
+                <p>3. Ủy ban nhân dân cấp tỉnh thực hiện quản lý nhà nước về học phí, giá các dịch vụ khác trong lĩnh vực giáo dục, đào tạo; ban hành định mức kinh tế - kỹ thuật, định mức chi phí áp dụng trong lĩnh vực giáo dục, đào tạo đối với các dịch vụ chưa ban hành định mức kinh tế - kỹ thuật thuộc thẩm quyền quản lý của địa phương; quyết định phương thức giao nhiệm vụ, đặt hàng, đấu thầu cung cấp sản phẩm, dịch vụ trong lĩnh vực giáo dục, đào tạo; quyết định giá đặt hàng dịch vụ trong lĩnh vực giáo dục, đào tạo thuộc danh mục dịch vụ công sử dụng ngân sách thuộc thẩm quyền quản lý của địa phương. Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh quyết định khung hoặc mức học phí giáo dục mầm non, giáo dục phổ thông công lập; quy định chi tiết danh mục các khoản thu và mức thu, cơ chế quản lý thu chi đối với các dịch vụ hỗ trợ hoạt động giáo dục, đào tạo đối với cơ sở giáo dục công lập theo thẩm quyền quản lý để áp dụng tại địa phương.</p>
+            </recital>
+            <recital>
+                <p>c) Đối với chương trình đào tạo của cơ sở giáo dục đại học công lập đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định hoặc đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn nước ngoài hoặc tương đương, cơ sở giáo dục đại học được tự xác định mức thu học phí của chương trình đó trên cơ sở định mức kinh tế - kỹ thuật do cơ sở giáo dục ban hành, thực hiện công khai giải trình với người học, xã hội.</p>
+            </recital>
+            <recital>
+                <p>1. Khung học phí năm học 2021 - 2022 Căn cứ vào tình hình thực tế của địa phương, Hội đồng nhân dân cấp tỉnh quyết định khung học phí hoặc mức học phí cụ thể nhưng không vượt mức trần khung học phí hoặc mức học phí do Hội đồng nhân dân cấp tỉnh đã ban hành năm học 2020 - 2021 đối với từng cấp học và từng khu vực thuộc thẩm quyền quản lý của địa phương.</p>
+            </recital>
+            <recital>
+                <p>d) Cơ sở giáo dục mầm non, giáo dục phổ thông công lập tự bảo đảm chi thường xuyên hoặc tự bảo đảm chi thường xuyên và chi đầu tư đạt mức kiểm định chất lượng cơ sở giáo dục theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định thì được tự xác định mức thu học phí trên cơ sở định mức kinh tế - kỹ thuật, định mức chi phí do cơ sở giáo dục ban hành; trình Ủy ban nhân dân cấp tỉnh để đề nghị Hội đồng nhân dân cấp tỉnh xem xét phê duyệt mức thu học phí.</p>
+            </recital>
+            <recital>
+                <p>4. Ở các địa bàn có khả năng xã hội hóa cao, căn cứ chính sách phát triển giáo dục của Nhà nước và tình hình thực tế của địa phương, Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh xem xét, quyết định khung học phí hoặc mức học phí đối với các cơ sở giáo dục mầm non, giáo dục phổ thông công lập (gồm cả cơ sở giáo dục mầm non, giáo dục phổ thông do các trường đại học, cao đẳng, viện nghiên cứu thành lập) trên cơ sở định mức kinh tế - kỹ thuật, định mức chi phí do cơ quan có thẩm quyền ban hành bảo đảm mức thu học phí tương xứng với chất lượng dịch vụ giáo dục đồng thời phải bảo đảm thực hiện các mục tiêu giáo dục bắt buộc theo quy định của Luật Giáo dục và các văn bản hướng dẫn thi hành.</p>
+            </recital>
+            <recital>
+                <p>5. Trường hợp học trực tuyến (học online), Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh quy định cụ thể mức thu học phí đối với cơ sở giáo dục công lập theo phân cấp quản lý trên cơ sở chi phí phát sinh thực tế hợp lý, tối đa bằng mức học phí của cơ sở giáo dục đã được ban hành.</p>
+            </recital>
+            <recital>
+                <p>d) Đối với chương trình đào tạo của cơ sở giáo dục đại học công lập đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định hoặc đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn nước ngoài hoặc tương đương, cơ sở giáo dục đại học được tự xác định mức thu học phí của chương trình đó trên cơ sở định mức kinh tế - kỹ thuật do cơ sở giáo dục ban hành, thực hiện công khai giải trình với người học, xã hội.</p>
+            </recital>
+            <recital>
+                <p>Căn cứ quyết định giao dự toán ngân sách nhà nước của</p>
+            </recital>
+            <recital>
+                <p>3. Mức trần của giá dịch vụ giáo dục mầm non, giáo dục phổ thông, đào tạo đại học, giáo dục nghề nghiệp thực hiện đặt hàng ở các địa bàn có khả năng xã hội hóa cao hoặc yêu cầu đặc biệt về chất lượng đào tạo do bộ, ngành hoặc Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cấp tỉnh xem xét phê duyệt trên cơ sở định mức kinh tế - kỹ thuật, định mức chi phí do cơ quan có thẩm quyền ban hành, đảm bảo bù đắp chi phí hợp lý, hợp lệ, nhu cầu đào tạo và tương xứng với chất lượng dịch vụ giáo dục đào tạo.</p>
+            </recital>
+            <recital>
+                <p>d) Cơ sở giáo dục mầm non, giáo dục phổ thông tự bảo đảm chi thường xuyên hoặc tự bảo đảm chi thường xuyên và chi đầu tư nếu đạt mức kiểm định chất lượng cơ sở giáo dục theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định được tự xác định mức giá dịch vụ trên cơ sở định mức kinh tế - kỹ thuật, định mức chi phí do cơ sở giáo dục ban hành; trình Ủy ban nhân dân cấp tỉnh để đề nghị Hội đồng nhân dân cấp tỉnh xem xét phê duyệt mức giá dịch vụ.</p>
+            </recital>
+            <recital>
+                <p>d) Đối với chương trình đào tạo của cơ sở giáo dục đại học đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định hoặc đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn nước ngoài hoặc tương đương được tự xác định mức giá dịch vụ đào tạo của chương trình đó trên cơ sở định mức kinh tế - kỹ thuật do cơ sở giáo dục ban hành, thực hiện công khai giải trình với người học, xã hội;</p>
+            </recital>
+            <recital>
+                <p>a) Mức trần giá dịch vụ giáo dục nghề nghiệp được xác định trên cơ sở định mức kinh tế - kỹ thuật do cơ quan có thẩm quyền ban hành, bảo đảm công khai, minh bạch các yếu tố hình thành giá;</p>
+            </recital>
+            <recital>
+                <p>b) Trường hợp chưa ban hành được mức trần giá dịch vụ giáo dục nghề nghiệp: - Đối với cơ sở giáo dục nghề nghiệp chưa tự bảo đảm chi thường xuyên: Mức trần giá dịch vụ giáo dục nghề nghiệp tối đa bằng mức trần học phí quy định tại điểm a khoản 2 Điều 10 Nghị định này. - Đối với cơ sở giáo dục nghề nghiệp tự bảo đảm chi thường xuyên: Mức trần giá dịch vụ giáo dục nghề nghiệp tối đa bằng mức trần học phí quy định tại điểm b khoản 2 Điều 10 Nghị định này. - Đối với cơ sở giáo dục nghề nghiệp công lập tự bảo đảm chi thường xuyên và chi đầu tư và các chương trình chất lượng cao: Mức trần giá dịch vụ giáo dục nghề nghiệp tối đa bằng 2,5 lần mức trần học phí quy định tại điểm a khoản 2 Điều 10 Nghị định này.</p>
+            </recital>
+            <recital>
+                <p>1. Đối với cơ sở giáo dục mầm non, phổ thông công lập đang thực hiện chương trình chất lượng cao theo quy định tại khoản 3 Điều 3 Nghị định số 86/2015/NĐ-CP ngày 02 tháng 10 năm 2015 của Chính phủ nếu đạt mức kiểm định chất lượng cơ sở giáo dục theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định được tự xác định mức thu học phí trên cơ sở định mức kinh tế - kỹ thuật, định mức chi phí do cơ sở giáo dục ban hành; trình Ủy ban nhân dân cấp tỉnh để đề nghị Hội đồng nhân dân cấp tỉnh xem xét phê duyệt mức thu học phí. Trường hợp không đạt kiểm định chất lượng theo quy định trên thì tiếp tục áp dụng mức thu học phí theo Đề án chương trình chất lượng cao đã được phê duyệt tối đa trong thời gian 02 năm tính từ năm học 2021 - 2022 để thực hiện công tác kiểm định chất lượng. Nếu sau thời gian 02 năm vẫn không đạt yêu cầu về kiểm định chất lượng thì áp dụng mức học phí tương ứng với cấp học và mức độ tự chủ tài chính do Hội đồng nhân dân cấp tỉnh quyết định.</p>
+            </recital>
+            <recital>
+                <p>3. Đối với cơ sở giáo dục đại học đang thực hiện chương trình chất lượng cao theo quy định tại khoản 3 Điều 3 Nghị định số 86/2015/NĐ-CP ngày 02 tháng 10 năm 2015 của Chính phủ nếu đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn do Bộ Giáo dục và Đào tạo quy định hoặc đạt mức kiểm định chất lượng chương trình đào tạo theo tiêu chuẩn nước ngoài hoặc tương đương được tự xác định học phí của chương trình đó trên cơ sở định mức kinh tế - kỹ thuật do cơ sở giáo dục ban hành, thực hiện công khai giải trình với người học và xã hội. Trường hợp không đạt kiểm định chất lượng chương trình theo quy định trên thì được áp dụng mức thu học phí theo Đề án chương trình chất lượng cao đã được phê duyệt trong thời gian tối đa 02 năm tính từ năm học 2021 - 2022 để thực hiện công tác kiểm định chất lượng. Nếu sau thời gian 02 năm vẫn không đạt yêu cầu kiểm định chất lượng thì áp dụng mức trần học phí tương ứng với từng nhóm ngành và mức độ tự chủ tài chính theo quy định tại Nghị định này.</p>
+            </recital>
+        </preamble>
+        <body>
+            <chapter eId="ec66f75fd">
+                <num>Chương I</num>
+                <heading>QUY ĐỊNH CHUNG</heading>
+            </chapter>
+            <chapter eId="e40ed4570">
+                <num>Chương II</num>
+                <heading>QUY ĐỊNH VỀ HỌC PHÍ</heading>
+            </chapter>
+            <chapter eId="eaf5ee936">
+                <num>Chương III</num>
+                <heading>THU, QUẢN LÝ VÀ SỬ DỤNG HỌC PHÍ</heading>
+            </chapter>
+            <chapter eId="e1be2d49b">
+                <num>Chương IV</num>
+                <heading>CHÍNH SÁCH MIỄN GIẢM HỌC PHÍ VÀ HỖ TRỢ CHI PHÍ HỌC TẬP, HỖ TRỢ TIỀN ĐÓNG HỌC PHÍ, PHƯƠNG THỨC CHI TRẢ</heading>
+            </chapter>
+            <chapter eId="ea5e01043">
+                <num>Chương V</num>
+                <heading>GIÁ DỊCH VỤ TRONG LĨNH VỰC GIÁO DỤC, ĐÀO TẠO KHI THỰC HIỆN GIAO NHIỆM VỤ, ĐẶT HÀNG, ĐẤU THẦU</heading>
+            </chapter>
+            <chapter eId="e573c47e6">
+                <num>Chương VI</num>
+                <heading>ĐIỀU KHOẢN THI HÀNH</heading>
+            </chapter>
+        </body>
+        <conclusions>
+            <block name="signature">
+                <role>Phó Thủ tướng</role>
+                <person>Vũ Đức Đam</person>
+                <organization>Chính phủ</organization>
+            </block>
+        </conclusions>
+        <attachments>
+            <attachment>
+                <docTitle>149789_body_content.html</docTitle>
+                <docType>application/octet-stream</docType>
+            </attachment>
+            <attachment>
+                <docTitle>81-2021-NĐ-CP.doc</docTitle>
+                <docType>application/msword</docType>
+            </attachment>
+            <attachment>
+                <docTitle>VanBanGoc_81-2021-NĐ-CP.pdf</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Nghị định số 81/2021/NĐ-CP Quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+            <attachment>
+                <docTitle>Document 149789</docTitle>
+                <docType>application/pdf</docType>
+            </attachment>
+        </attachments>
+    </act>
+</akomaNtoso>

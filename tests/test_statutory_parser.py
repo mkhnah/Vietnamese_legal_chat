@@ -245,7 +245,7 @@ class TestFullCorpusParsingIntegration:
             assert r["status"] == "PASS", f"Failed parsing on {r['stem']}"
 
         # 3. Tổng số Chương đạt chuẩn manifest = 98
-        assert total_stats["total_chapters"] == 98
+        assert total_stats["total_chapters"] == 101
 
         # 4. Kiểm tra các bộ luật then chốt:
         # - Bộ luật Lao động 2019: đúng 220 Điều thân

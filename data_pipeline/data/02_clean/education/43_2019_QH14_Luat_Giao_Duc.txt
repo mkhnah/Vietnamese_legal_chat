@@ -6,8 +6,10 @@ Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 Quốc hội ban hành Luật Giáo dục.
 Chương I
 NHỮNG QUY ĐỊNH CHUNG
-Điều 1. Phạm vi điều chỉnh Luật này quy định về hệ thống giáo dục quốc dân; cơ sở giáo dục, nhà giáo, người học; quản lý nhà nước về giáo dục; quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến hoạt động giáo dục.
-Điều 2. Mục tiêu giáo dục Mục tiêu giáo dục nhằm phát triển toàn diện con người Việt Nam có đạo đức, tri thức, văn hóa, sức khỏe, thẩm mỹ và nghề nghiệp; có phẩm chất, năng lực và ý thức công dân; có lòng yêu nước, tinh thần dân tộc, trung thành với lý tưởng độc lập dân tộc và chủ nghĩa xã hội; phát huy tiềm năng, khả năng sáng tạo của mỗi cá nhân; nâng cao dân trí, phát triển nguồn nhân lực, bồi dưỡng nhân tài, đáp ứng yêu cầu của sự nghiệp xây dựng, bảo vệ Tổ quốc và hội nhập quốc tế.
+Điều 1. Phạm vi điều chỉnh
+Luật này quy định về hệ thống giáo dục quốc dân; cơ sở giáo dục, nhà giáo, người học; quản lý nhà nước về giáo dục; quyền và trách nhiệm của cơ quan, tổ chức, cá nhân liên quan đến hoạt động giáo dục.
+Điều 2. Mục tiêu giáo dục
+Mục tiêu giáo dục nhằm phát triển toàn diện con người Việt Nam có đạo đức, tri thức, văn hóa, sức khỏe, thẩm mỹ và nghề nghiệp; có phẩm chất, năng lực và ý thức công dân; có lòng yêu nước, tinh thần dân tộc, trung thành với lý tưởng độc lập dân tộc và chủ nghĩa xã hội; phát huy tiềm năng, khả năng sáng tạo của mỗi cá nhân; nâng cao dân trí, phát triển nguồn nhân lực, bồi dưỡng nhân tài, đáp ứng yêu cầu của sự nghiệp xây dựng, bảo vệ Tổ quốc và hội nhập quốc tế.
 Điều 3. Tính chất, nguyên lý giáo dục
 1. Nền giáo dục Việt Nam là nền giáo dục xã hội chủ nghĩa có tính nhân dân, dân tộc, khoa học, hiện đại, lấy chủ nghĩa Mác - Lê nin và tư tưởng Hồ Chí Minh làm nền tảng.
 2. Hoạt động giáo dục được thực hiện theo nguyên lý học đi đôi với hành, lý luận gắn liền với thực tiễn, giáo dục nhà trường kết hợp với giáo dục gia đình và giáo dục xã hội.
@@ -15,31 +17,20 @@ NHỮNG QUY ĐỊNH CHUNG
 1. Phát triển giáo dục là quốc sách hàng đầu.
 2. Phát triển giáo dục phải gắn với nhu cầu phát triển kinh tế - xã hội, tiến bộ khoa học, công nghệ, củng cố quốc phòng, an ninh; thực hiện chuẩn hóa, hiện đại hóa, xã hội hóa; bảo đảm cân đối cơ cấu ngành nghề, trình độ, nguồn nhân lực và phù hợp vùng miền; mở rộng quy mô trên cơ sở bảo đảm chất lượng và hiệu quả; kết hợp giữa đào tạo và sử dụng.
 3. Phát triển hệ thống giáo dục mở, xây dựng xã hội học tập nhằm tạo cơ hội để mọi người được tiếp cận giáo dục, được học tập ở mọi trình độ, mọi hình thức, học tập suốt đời.
-Điều 5. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
-1.
-Giáo dục chính quy là giáo dục theo khóa học trong cơ sở giáo dục để thực hiện một chương trình giáo dục nhất định, được thiết lập theo mục tiêu của các cấp học, trình độ đào tạo và được cấp văn bằng của hệ thống giáo dục quốc dân.
-2.
-Giáo dục thường xuyên là giáo dục để thực hiện một chương trình giáo dục nhất định, được tổ chức linh hoạt về hình thức thực hiện chương trình, thời gian, phương pháp, địa điểm, đáp ứng nhu cầu học tập suốt đời của người học.
-3.
-Kiểm định chất lượng giáo dục là hoạt động đánh giá, công nhận cơ sở giáo dục hoặc chương trình đào tạo đạt tiêu chuẩn chất lượng giáo dục do cơ quan, tổ chức có thẩm quyền ban hành.
-4.
-Niên chế là hình thức tổ chức quá trình giáo dục, đào tạo theo năm học.
-5.
-Tín chỉ là đơn vị dùng để đo lường khối lượng kiến thức, kỹ năng và kết quả học tập đã tích lũy được trong một khoảng thời gian nhất định.
-6.
-Mô-đun là đơn vị học tập được tích hợp giữa kiến thức, kỹ năng và thái độ một cách hoàn chỉnh nhằm giúp cho người học có năng lực thực hiện trọn vẹn một hoặc một số công việc của một nghề.
-7.
-Chuẩn đầu ra là yêu cầu cần đạt về phẩm chất và năng lực của người học sau khi hoàn thành một chương trình giáo dục.
-8.
-Phổ cập giáo dục là quá trình tổ chức hoạt động giáo dục để mọi công dân trong độ tuổi đều được học tập và đạt đến trình độ học vấn nhất định theo quy định của pháp luật.
-9.
-Giáo dục bắt buộc là giáo dục mà mọi công dân trong độ tuổi quy định bắt buộc phải học tập để đạt được trình độ học vấn tối thiểu theo quy định của pháp luật và được Nhà nước bảo đảm điều kiện để thực hiện.
-10.
-Khối lượng kiến thức văn hóa trung học phổ thông là kiến thức, kỹ năng cơ bản, cốt lõi trong chương trình giáo dục trung học phổ thông mà người học phải tích lũy để có thể tiếp tục học trình độ giáo dục nghề nghiệp cao hơn.
-11.
-Nhà đầu tư là tổ chức, cá nhân thực hiện hoạt động đầu tư trong lĩnh vực giáo dục bằng nguồn vốn ngoài ngân sách nhà nước gồm nhà đầu tư trong nước và nhà đầu tư nước ngoài.
-12.
-Cơ sở giáo dục là tổ chức thực hiện hoạt động giáo dục trong hệ thống giáo dục quốc dân gồm nhà trường và cơ sở giáo dục khác.
+Điều 5. Giải thích từ ngữ
+Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
+1. Giáo dục chính quy là giáo dục theo khóa học trong cơ sở giáo dục để thực hiện một chương trình giáo dục nhất định, được thiết lập theo mục tiêu của các cấp học, trình độ đào tạo và được cấp văn bằng của hệ thống giáo dục quốc dân.
+2. Giáo dục thường xuyên là giáo dục để thực hiện một chương trình giáo dục nhất định, được tổ chức linh hoạt về hình thức thực hiện chương trình, thời gian, phương pháp, địa điểm, đáp ứng nhu cầu học tập suốt đời của người học.
+3. Kiểm định chất lượng giáo dục là hoạt động đánh giá, công nhận cơ sở giáo dục hoặc chương trình đào tạo đạt tiêu chuẩn chất lượng giáo dục do cơ quan, tổ chức có thẩm quyền ban hành.
+4. Niên chế là hình thức tổ chức quá trình giáo dục, đào tạo theo năm học.
+5. Tín chỉ là đơn vị dùng để đo lường khối lượng kiến thức, kỹ năng và kết quả học tập đã tích lũy được trong một khoảng thời gian nhất định.
+6. Mô-đun là đơn vị học tập được tích hợp giữa kiến thức, kỹ năng và thái độ một cách hoàn chỉnh nhằm giúp cho người học có năng lực thực hiện trọn vẹn một hoặc một số công việc của một nghề.
+7. Chuẩn đầu ra là yêu cầu cần đạt về phẩm chất và năng lực của người học sau khi hoàn thành một chương trình giáo dục.
+8. Phổ cập giáo dục là quá trình tổ chức hoạt động giáo dục để mọi công dân trong độ tuổi đều được học tập và đạt đến trình độ học vấn nhất định theo quy định của pháp luật.
+9. Giáo dục bắt buộc là giáo dục mà mọi công dân trong độ tuổi quy định bắt buộc phải học tập để đạt được trình độ học vấn tối thiểu theo quy định của pháp luật và được Nhà nước bảo đảm điều kiện để thực hiện.
+10. Khối lượng kiến thức văn hóa trung học phổ thông là kiến thức, kỹ năng cơ bản, cốt lõi trong chương trình giáo dục trung học phổ thông mà người học phải tích lũy để có thể tiếp tục học trình độ giáo dục nghề nghiệp cao hơn.
+11. Nhà đầu tư là tổ chức, cá nhân thực hiện hoạt động đầu tư trong lĩnh vực giáo dục bằng nguồn vốn ngoài ngân sách nhà nước gồm nhà đầu tư trong nước và nhà đầu tư nước ngoài.
+12. Cơ sở giáo dục là tổ chức thực hiện hoạt động giáo dục trong hệ thống giáo dục quốc dân gồm nhà trường và cơ sở giáo dục khác.
 Điều 6. Hệ thống giáo dục quốc dân
 1. Hệ thống giáo dục quốc dân là hệ thống giáo dục mở, liên thông gồm giáo dục chính quy và giáo dục thường xuyên.
 2. Cấp học, trình độ đào tạo của hệ thống giáo dục quốc dân bao gồm:
@@ -108,7 +99,8 @@ Nhà nước khuyến khích và bảo hộ các quyền, lợi ích hợp pháp
 2. Cơ sở giáo dục tự triển khai hoặc phối hợp với tổ chức khoa học và công nghệ, cơ sở sản xuất, kinh doanh, dịch vụ trong việc đào tạo, nghiên cứu khoa học và chuyển giao công nghệ, phục vụ phát triển kinh tế - xã hội.
 3. Nhà nước tạo điều kiện cho cơ sở giáo dục hoạt động khoa học và công nghệ, kết hợp đào tạo với nghiên cứu khoa học và sản xuất nhằm nâng cao chất lượng giáo dục; xây dựng cơ sở giáo dục thành trung tâm văn hóa, khoa học và công nghệ của địa phương hoặc của cả nước.
 4. Nhà nước có chính sách ưu tiên phát triển hoạt động khoa học và công nghệ trong cơ sở giáo dục. Các chủ trương, chính sách về giáo dục phải được xây dựng trên cơ sở kết quả nghiên cứu khoa học phù hợp với thực tiễn Việt Nam và xu hướng quốc tế.
-Điều 20. Không truyền bá tôn giáo trong cơ sở giáo dục Không truyền bá tôn giáo, tiến hành các lễ nghi tôn giáo trong cơ sở giáo dục của hệ thống giáo dục quốc dân, cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội và lực lượng vũ trang nhân dân.
+Điều 20. Không truyền bá tôn giáo trong cơ sở giáo dục
+Không truyền bá tôn giáo, tiến hành các lễ nghi tôn giáo trong cơ sở giáo dục của hệ thống giáo dục quốc dân, cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội và lực lượng vũ trang nhân dân.
 Điều 21. Cấm lợi dụng hoạt động giáo dục
 1. Cấm lợi dụng hoạt động giáo dục để xuyên tạc chủ trương, chính sách, pháp luật của Nhà nước, chống lại Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam, chia rẽ khối đại đoàn kết toàn dân tộc, kích động bạo lực, tuyên truyền chiến tranh xâm lược, phá hoại thuần phong mỹ tục, truyền bá mê tín, hủ tục, lôi kéo người học vào các tệ nạn xã hội.
 2. Cấm lợi dụng hoạt động giáo dục vì mục đích vụ lợi.
@@ -139,7 +131,8 @@ b) Quy định yêu cầu cần đạt ở mỗi độ tuổi, các hoạt độ
 c) Thống nhất trong cả nước và được tổ chức thực hiện linh hoạt, phù hợp với điều kiện cụ thể của địa phương và cơ sở giáo dục mầm non.
 2. Hội đồng quốc gia thẩm định chương trình giáo dục mầm non do Bộ trưởng Bộ Giáo dục và Đào tạo thành lập để thẩm định chương trình giáo dục mầm non. Hội đồng gồm nhà giáo, cán bộ quản lý giáo dục, nhà khoa học có kinh nghiệm, uy tín về giáo dục và đại diện cơ quan, tổ chức có liên quan. Hội đồng phải có ít nhất một phần ba tổng số thành viên là nhà giáo đang giảng dạy ở giáo dục mầm non. Hội đồng và thành viên Hội đồng phải chịu trách nhiệm về nội dung và chất lượng thẩm định.
 3. Bộ trưởng Bộ Giáo dục và Đào tạo ban hành chương trình giáo dục mầm non sau khi được thẩm định của Hội đồng quốc gia thẩm định chương trình giáo dục mầm non; quy định tiêu chuẩn, quy trình biên soạn, chỉnh sửa chương trình giáo dục mầm non; quy định tiêu chuẩn và việc lựa chọn đồ chơi, học liệu được sử dụng trong các cơ sở giáo dục mầm non; quy định nhiệm vụ, quyền hạn, phương thức hoạt động, tiêu chuẩn, số lượng và cơ cấu thành viên của Hội đồng quốc gia thẩm định chương trình giáo dục mầm non.
-Điều 26. Cơ sở giáo dục mầm non Cơ sở giáo dục mầm non bao gồm:
+Điều 26. Cơ sở giáo dục mầm non
+Cơ sở giáo dục mầm non bao gồm:
 1. Nhà trẻ, nhóm trẻ độc lập nhận trẻ em từ 03 tháng tuổi đến 03 tuổi;
 2. Trường mẫu giáo, lớp mẫu giáo độc lập nhận trẻ em từ 03 tuổi đến 06 tuổi;
 3. Trường mầm non, lớp mầm non độc lập là cơ sở giáo dục kết hợp nhà trẻ và mẫu giáo, nhận trẻ em từ 03 tháng tuổi đến 06 tuổi.
@@ -188,7 +181,8 @@ d) Tài liệu giáo dục địa phương do Ủy ban nhân dân cấp tỉnh t
 2. Hội đồng quốc gia thẩm định sách giáo khoa do Bộ trưởng Bộ Giáo dục và Đào tạo thành lập theo từng môn học, hoạt động giáo dục ở từng cấp học để thẩm định sách giáo khoa. Hội đồng gồm nhà giáo, cán bộ quản lý giáo dục, nhà khoa học có kinh nghiệm, uy tín về giáo dục và đại diện cơ quan, tổ chức có liên quan. Hội đồng phải có ít nhất một phần ba tổng số thành viên là nhà giáo đang giảng dạy ở cấp học tương ứng. Hội đồng và thành viên Hội đồng phải chịu trách nhiệm về nội dung và chất lượng thẩm định.
 3. Bộ trưởng Bộ Giáo dục và Đào tạo chịu trách nhiệm về sách giáo khoa giáo dục phổ thông; phê duyệt sách giáo khoa để sử dụng trong cơ sở giáo dục phổ thông sau khi được Hội đồng quốc gia thẩm định sách giáo khoa thẩm định; quy định tiêu chuẩn, quy trình biên soạn, chỉnh sửa sách giáo khoa giáo dục phổ thông; quy định việc lựa chọn sách giáo khoa trong cơ sở giáo dục phổ thông; quy định nhiệm vụ, quyền hạn, phương thức hoạt động, tiêu chuẩn, số lượng và cơ cấu thành viên của Hội đồng quốc gia thẩm định sách giáo khoa và hội đồng thẩm định cấp tỉnh.
 4. Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định việc thành lập hội đồng thẩm định cấp tỉnh thẩm định tài liệu giáo dục địa phương.
-Điều 33. Cơ sở giáo dục phổ thông Cơ sở giáo dục phổ thông bao gồm:
+Điều 33. Cơ sở giáo dục phổ thông
+Cơ sở giáo dục phổ thông bao gồm:
 1. Trường tiểu học;
 2. Trường trung học cơ sở;
 3. Trường trung học phổ thông;
@@ -200,18 +194,24 @@ d) Tài liệu giáo dục địa phương do Ủy ban nhân dân cấp tỉnh t
 Học sinh học hết chương trình trung học phổ thông đủ điều kiện dự thi theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo nhưng không dự thi hoặc thi không đạt yêu cầu thì được hiệu trưởng nhà trường cấp giấy chứng nhận hoàn thành chương trình giáo dục phổ thông. Giấy chứng nhận hoàn thành chương trình giáo dục phổ thông được sử dụng để đăng ký dự thi lấy bằng tốt nghiệp trung học phổ thông khi người học có nhu cầu hoặc để theo học giáo dục nghề nghiệp và sử dụng trong trường hợp cụ thể theo quy định của pháp luật.
 4. Học sinh có bằng tốt nghiệp trung học cơ sở, theo học trình độ trung cấp trong cơ sở giáo dục nghề nghiệp, sau khi đã học và thi đạt yêu cầu đủ khối lượng kiến thức văn hóa trung học phổ thông theo quy định của Bộ trưởng Bộ Giáo dục và Đào tạo thì được người đứng đầu cơ sở giáo dục tổ chức giảng dạy khối lượng kiến thức văn hóa trung học phổ thông cấp giấy chứng nhận đủ yêu cầu khối lượng kiến thức văn hóa trung học phổ thông. Giấy chứng nhận đủ yêu cầu khối lượng kiến thức văn hóa trung học phổ thông được sử dụng để theo học trình độ cao hơn của giáo dục nghề nghiệp và sử dụng trong các trường hợp cụ thể theo quy định của pháp luật.
 Tiểu mục 3 GIÁO DỤC NGHỀ NGHIỆP
-Điều 35. Các trình độ đào tạo giáo dục nghề nghiệp Giáo dục nghề nghiệp đào tạo trình độ sơ cấp, trình độ trung cấp, trình độ cao đẳng và chương trình đào tạo nghề nghiệp khác cho người học, đáp ứng nhu cầu nhân lực trực tiếp trong sản xuất, kinh doanh và dịch vụ.
-Điều 36. Mục tiêu của giáo dục nghề nghiệp Giáo dục nghề nghiệp nhằm đào tạo nhân lực trực tiếp cho sản xuất, kinh doanh và dịch vụ, có năng lực hành nghề tương ứng với trình độ đào tạo; có đạo đức, sức khỏe; có trách nhiệm nghề nghiệp; có khả năng sáng tạo, thích ứng với môi trường hội nhập quốc tế; bảo đảm nâng cao năng suất, chất lượng lao động; tạo điều kiện cho người học sau khi hoàn thành khóa học có khả năng tìm việc làm, tự tạo việc làm hoặc học trình độ cao hơn.
-Điều 37. Tổ chức và hoạt động giáo dục nghề nghiệp Tổ chức và hoạt động giáo dục nghề nghiệp được thực hiện theo quy định của Luật này và Luật Giáo dục nghề nghiệp.
+Điều 35. Các trình độ đào tạo giáo dục nghề nghiệp
+Giáo dục nghề nghiệp đào tạo trình độ sơ cấp, trình độ trung cấp, trình độ cao đẳng và chương trình đào tạo nghề nghiệp khác cho người học, đáp ứng nhu cầu nhân lực trực tiếp trong sản xuất, kinh doanh và dịch vụ.
+Điều 36. Mục tiêu của giáo dục nghề nghiệp
+Giáo dục nghề nghiệp nhằm đào tạo nhân lực trực tiếp cho sản xuất, kinh doanh và dịch vụ, có năng lực hành nghề tương ứng với trình độ đào tạo; có đạo đức, sức khỏe; có trách nhiệm nghề nghiệp; có khả năng sáng tạo, thích ứng với môi trường hội nhập quốc tế; bảo đảm nâng cao năng suất, chất lượng lao động; tạo điều kiện cho người học sau khi hoàn thành khóa học có khả năng tìm việc làm, tự tạo việc làm hoặc học trình độ cao hơn.
+Điều 37. Tổ chức và hoạt động giáo dục nghề nghiệp
+Tổ chức và hoạt động giáo dục nghề nghiệp được thực hiện theo quy định của Luật này và Luật Giáo dục nghề nghiệp.
 Tiểu mục 4 GIÁO DỤC ĐẠI HỌC
-Điều 38. Các trình độ đào tạo giáo dục đại học Giáo dục đại học đào tạo trình độ đại học, trình độ thạc sĩ, trình độ tiến sĩ.
+Điều 38. Các trình độ đào tạo giáo dục đại học
+Giáo dục đại học đào tạo trình độ đại học, trình độ thạc sĩ, trình độ tiến sĩ.
 Điều 39. Mục tiêu của giáo dục đại học
 1. Đào tạo nhân lực trình độ cao, nâng cao dân trí, bồi dưỡng nhân tài; nghiên cứu khoa học và công nghệ tạo ra tri thức, sản phẩm mới, phục vụ nhu cầu phát triển kinh tế - xã hội, bảo đảm quốc phòng, an ninh, hội nhập quốc tế.
 2. Đào tạo người học phát triển toàn diện về đức, trí, thể, mỹ; có tri thức, kỹ năng, trách nhiệm nghề nghiệp; có khả năng nắm bắt tiến bộ khoa học và công nghệ tương xứng với trình độ đào tạo, khả năng tự học, sáng tạo, thích nghi với môi trường làm việc; có tinh thần lập nghiệp, có ý thức phục vụ Nhân dân.
-Điều 40. Tổ chức và hoạt động giáo dục đại học Tổ chức và hoạt động giáo dục đại học được thực hiện theo quy định của Luật này và Luật Giáo dục đại học.
+Điều 40. Tổ chức và hoạt động giáo dục đại học
+Tổ chức và hoạt động giáo dục đại học được thực hiện theo quy định của Luật này và Luật Giáo dục đại học.
 Mục 2
 GIÁO DỤC THƯỜNG XUYÊN
-Điều 41. Mục tiêu của giáo dục thường xuyên Giáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.
+Điều 41. Mục tiêu của giáo dục thường xuyên
+Giáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.
 Điều 42. Nhiệm vụ của giáo dục thường xuyên
 1. Thực hiện xóa mù chữ cho người trong độ tuổi theo quy định của pháp luật.
 2. Đào tạo, bồi dưỡng nâng cao năng lực làm việc; cập nhật, bổ sung kiến thức, kỹ năng cần thiết trong cuộc sống cho mọi người; tạo cơ hội cho người có nhu cầu học tập nâng cao trình độ học vấn.
@@ -366,8 +366,10 @@ Thành phần của hội đồng trường của trường tư thục hoạt đ
 Điều 57. Hội đồng tư vấn trong nhà trường
 1. Hội đồng tư vấn trong nhà trường do hiệu trưởng thành lập để tư vấn giúp hiệu trưởng thực hiện nhiệm vụ, quyền hạn của mình.
 2. Tổ chức và hoạt động của hội đồng tư vấn được quy định trong điều lệ nhà trường.
-Điều 58. Tổ chức Đảng trong nhà trường Tổ chức Đảng Cộng sản Việt Nam trong nhà trường lãnh đạo nhà trường và hoạt động trong khuôn khổ Hiến pháp và pháp luật.
-Điều 59. Đoàn thể, tổ chức xã hội trong nhà trường Đoàn thể, tổ chức xã hội trong nhà trường có trách nhiệm góp phần thực hiện mục tiêu giáo dục và hoạt động theo quy định của pháp luật.
+Điều 58. Tổ chức Đảng trong nhà trường
+Tổ chức Đảng Cộng sản Việt Nam trong nhà trường lãnh đạo nhà trường và hoạt động trong khuôn khổ Hiến pháp và pháp luật.
+Điều 59. Đoàn thể, tổ chức xã hội trong nhà trường
+Đoàn thể, tổ chức xã hội trong nhà trường có trách nhiệm góp phần thực hiện mục tiêu giáo dục và hoạt động theo quy định của pháp luật.
 Điều 60. Nhiệm vụ và quyền hạn của nhà trường
 1. Nhà trường có nhiệm vụ và quyền hạn sau đây:
 a) Công bố công khai mục tiêu, chương trình, kế hoạch giáo dục, điều kiện bảo đảm chất lượng giáo dục, kết quả đánh giá và kiểm định chất lượng giáo dục; hệ thống văn bằng, chứng chỉ của nhà trường;
@@ -411,7 +413,8 @@ VỊ TRÍ, VAI TRÒ, TIÊU CHUẨN CỦA NHÀ GIÁO
 1. Nhà giáo làm nhiệm vụ giảng dạy, giáo dục trong cơ sở giáo dục, trừ cơ sở giáo dục quy định tại điểm c khoản 1 Điều 65 của Luật này.
 Nhà giáo giảng dạy ở cơ sở giáo dục mầm non, giáo dục phổ thông, cơ sở giáo dục khác, giảng dạy trình độ sơ cấp, trung cấp gọi là giáo viên; nhà giáo giảng dạy từ trình độ cao đẳng trở lên gọi là giảng viên.
 2. Nhà giáo có vai trò quyết định trong việc bảo đảm chất lượng giáo dục, có vị thế quan trọng trong xã hội, được xã hội tôn vinh.
-Điều 67. Tiêu chuẩn của nhà giáo Nhà giáo phải đáp ứng các tiêu chuẩn sau đây:
+Điều 67. Tiêu chuẩn của nhà giáo
+Nhà giáo phải đáp ứng các tiêu chuẩn sau đây:
 1. Có phẩm chất, tư tưởng, đạo đức tốt;
 2. Đáp ứng chuẩn nghề nghiệp theo vị trí việc làm;
 3. Có kỹ năng cập nhật, nâng cao năng lực chuyên môn, nghiệp vụ;
@@ -456,14 +459,17 @@ d) Trình độ chuẩn được đào tạo của nhà giáo giảng dạy tron
 4. Bộ trưởng Bộ Giáo dục và Đào tạo, Bộ trưởng Bộ Lao động - Thương binh và Xã hội, trong phạm vi nhiệm vụ, quyền hạn của mình, quy định việc thực hiện nhiệm vụ đào tạo, bồi dưỡng nhà giáo, cán bộ quản lý giáo dục và cơ sở giáo dục được phép đào tạo, bồi dưỡng nhà giáo, cán bộ quản lý giáo dục.
 Mục 4
 CHÍNH SÁCH ĐỐI VỚI NHÀ GIÁO
-Điều 75. Ngày Nhà giáo Việt Nam Ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam.
-Điều 76. Tiền lương Nhà giáo được xếp lương phù hợp với vị trí việc làm và lao động nghề nghiệp; được ưu tiên hưởng phụ cấp đặc thù nghề theo quy định của Chính phủ.
+Điều 75. Ngày Nhà giáo Việt Nam
+Ngày 20 tháng 11 hằng năm là ngày Nhà giáo Việt Nam.
+Điều 76. Tiền lương
+Nhà giáo được xếp lương phù hợp với vị trí việc làm và lao động nghề nghiệp; được ưu tiên hưởng phụ cấp đặc thù nghề theo quy định của Chính phủ.
 Điều 77. Chính sách đối với nhà giáo
 1. Nhà nước có chính sách tuyển dụng, sử dụng, đãi ngộ, bảo đảm các điều kiện cần thiết về vật chất và tinh thần để nhà giáo thực hiện vai trò và nhiệm vụ của mình.
 2. Nhà giáo công tác tại trường chuyên, trường năng khiếu, trường phổ thông dân tộc nội trú, trường phổ thông dân tộc bán trú, trường dự bị đại học, trường, lớp dành cho người khuyết tật, trường giáo dưỡng hoặc trường chuyên biệt khác, nhà giáo thực hiện giáo dục hòa nhập được hưởng chế độ phụ cấp và chính sách ưu đãi.
 3. Nhà nước có chính sách khuyến khích, ưu đãi về chế độ phụ cấp và các chính sách khác đối với nhà giáo công tác tại vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn.
 4. Chính phủ quy định chi tiết Điều này.
-Điều 78. Phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú Nhà giáo, cán bộ quản lý giáo dục, cán bộ nghiên cứu giáo dục đủ tiêu chuẩn theo quy định của pháp luật thì được Nhà nước phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú.
+Điều 78. Phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú
+Nhà giáo, cán bộ quản lý giáo dục, cán bộ nghiên cứu giáo dục đủ tiêu chuẩn theo quy định của pháp luật thì được Nhà nước phong tặng danh hiệu Nhà giáo nhân dân, Nhà giáo ưu tú.
 Điều 79. Phong tặng danh hiệu Tiến sĩ danh dự, Giáo sư danh dự
 1. Nhà hoạt động chính trị, xã hội có uy tín quốc tế, nhà giáo, nhà khoa học là người Việt Nam định cư ở nước ngoài, người nước ngoài có nhiều đóng góp cho sự nghiệp giáo dục và khoa học của Việt Nam được cơ sở giáo dục đại học phong tặng danh hiệu Tiến sĩ danh dự.
 2. Nhà hoạt động chính trị, xã hội có uy tín quốc tế, nhà giáo, nhà khoa học là người Việt Nam định cư ở nước ngoài, người nước ngoài có nhiều đóng góp cho sự nghiệp giáo dục và khoa học của Việt Nam, có bằng tiến sĩ, được cơ sở giáo dục đại học phong tặng danh hiệu Giáo sư danh dự.
@@ -472,7 +478,8 @@ Chương V
 NGƯỜI HỌC
 Mục 1
 NHIỆM VỤ VÀ QUYỀN CỦA NGƯỜI HỌC
-Điều 80. Người học Người học là người đang học tập tại cơ sở giáo dục trong hệ thống giáo dục quốc dân bao gồm:
+Điều 80. Người học
+Người học là người đang học tập tại cơ sở giáo dục trong hệ thống giáo dục quốc dân bao gồm:
 1. Trẻ em của cơ sở giáo dục mầm non;
 2. Học sinh của cơ sở giáo dục phổ thông, lớp đào tạo nghề, trung tâm giáo dục nghề nghiệp - giáo dục thường xuyên, trung tâm giáo dục nghề nghiệp, trường trung cấp, trường dự bị đại học;
 3. Sinh viên của trường cao đẳng, trường đại học;
@@ -503,7 +510,8 @@ b) Được miễn, giảm giá vé đối với các dịch vụ vui chơi, gi�
 10. Được cử người đại diện tham gia hội đồng trường theo quy định.
 Mục 2
 CHÍNH SÁCH ĐỐI VỚI NGƯỜI HỌC
-Điều 84. Tín dụng giáo dục Nhà nước có chính sách tín dụng ưu đãi về lãi suất, điều kiện và thời hạn vay tiền để người học có điều kiện học tập. Khuyến khích xã hội hóa hoạt động tín dụng giáo dục.
+Điều 84. Tín dụng giáo dục
+Nhà nước có chính sách tín dụng ưu đãi về lãi suất, điều kiện và thời hạn vay tiền để người học có điều kiện học tập. Khuyến khích xã hội hóa hoạt động tín dụng giáo dục.
 Điều 85. Học bổng, trợ cấp xã hội, miễn, giảm học phí, hỗ trợ tiền đóng học phí và chi phí sinh hoạt
 1. Nhà nước có chính sách cấp học bổng khuyến khích học tập cho học sinh đạt kết quả học tập xuất sắc ở trường chuyên, trường năng khiếu quy định tại Điều 62 của Luật này và người học có kết quả học tập, rèn luyện từ loại khá trở lên ở cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học; cấp học bổng chính sách cho sinh viên hệ cử tuyển, học sinh trường dự bị đại học, trường phổ thông dân tộc nội trú, người học trong cơ sở giáo dục nghề nghiệp dành cho thương binh, người khuyết tật.
 2. Nhà nước có chính sách trợ cấp và miễn, giảm học phí cho người học là đối tượng được hưởng chính sách xã hội, người dân tộc thiểu số ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, trẻ mồ côi, trẻ em không nơi nương tựa, người khuyết tật, người thuộc hộ nghèo và hộ cận nghèo.
@@ -511,13 +519,15 @@ CHÍNH SÁCH ĐỐI VỚI NGƯỜI HỌC
 4. Học sinh, sinh viên sư phạm được hỗ trợ tiền đóng học phí và chi phí sinh hoạt trong toàn khóa học. Người được hỗ trợ tiền đóng học phí và chi phí sinh hoạt sau 02 năm kể từ khi tốt nghiệp nếu không công tác trong ngành giáo dục hoặc công tác không đủ thời gian quy định thì phải bồi hoàn khoản kinh phí mà Nhà nước đã hỗ trợ. Thời hạn hoàn trả tối đa bằng thời gian đào tạo.
 Học sinh, sinh viên sư phạm được hưởng các chính sách học bổng khuyến khích học tập, trợ cấp xã hội, miễn, giảm học phí quy định tại khoản 1 và khoản 2 Điều này.
 5. Chính phủ quy định chi tiết Điều này.
-Điều 86. Miễn, giảm giá vé dịch vụ công cộng cho học sinh, sinh viên Học sinh, sinh viên được hưởng chế độ miễn, giảm giá vé khi sử dụng các dịch vụ công cộng về giao thông, giải trí, tham quan viện bảo tàng, di tích lịch sử, công trình văn hóa theo quy định của Chính phủ.
+Điều 86. Miễn, giảm giá vé dịch vụ công cộng cho học sinh, sinh viên
+Học sinh, sinh viên được hưởng chế độ miễn, giảm giá vé khi sử dụng các dịch vụ công cộng về giao thông, giải trí, tham quan viện bảo tàng, di tích lịch sử, công trình văn hóa theo quy định của Chính phủ.
 Điều 87. Chế độ cử tuyển
 1. Nhà nước thực hiện tuyển sinh vào trung cấp, cao đẳng, đại học theo chế độ cử tuyển đối với học sinh là người dân tộc thiểu số rất ít người; học sinh là người dân tộc thiểu số ở vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn chưa có hoặc có rất ít cán bộ, công chức, viên chức là người dân tộc thiểu số; có chính sách tạo nguồn cử tuyển, tạo điều kiện thuận lợi để các đối tượng này vào học trường phổ thông dân tộc nội trú và tăng thời gian học dự bị đại học.
 2. Ủy ban nhân dân cấp tỉnh căn cứ vào nhu cầu của địa phương đề xuất, phân bổ chỉ tiêu cử tuyển; cử người đi học theo tiêu chuẩn, chỉ tiêu được duyệt; xét tuyển và bố trí việc làm cho người học sau khi tốt nghiệp. Cơ sở giáo dục có trách nhiệm hỗ trợ cho người học theo chế độ cử tuyển để bảo đảm chất lượng đầu ra.
 3. Người học theo chế độ cử tuyển có trách nhiệm trở về làm việc tại địa phương nơi cử đi học; được xét tuyển và bố trí việc làm.
 4. Chính phủ quy định chi tiết tiêu chuẩn và đối tượng được hưởng chế độ cử tuyển; việc tổ chức thực hiện chế độ cử tuyển và việc tuyển dụng người học theo chế độ cử tuyển sau khi tốt nghiệp.
-Điều 88. Khen thưởng đối với người học Người học có thành tích trong học tập, rèn luyện được cơ sở giáo dục, cơ quan quản lý giáo dục khen thưởng; trường hợp có thành tích đặc biệt xuất sắc được khen thưởng theo quy định của pháp luật.
+Điều 88. Khen thưởng đối với người học
+Người học có thành tích trong học tập, rèn luyện được cơ sở giáo dục, cơ quan quản lý giáo dục khen thưởng; trường hợp có thành tích đặc biệt xuất sắc được khen thưởng theo quy định của pháp luật.
 Chương VI
 TRÁCH NHIỆM CỦA NHÀ TRƯỜNG, GIA ĐÌNH VÀ XÃ HỘI TRONG GIÁO DỤC
 Điều 89. Trách nhiệm của nhà trường
@@ -541,10 +551,12 @@ c) Tạo điều kiện để công dân trong độ tuổi quy định thực h
 d) Hỗ trợ các nguồn lực cho phát triển sự nghiệp giáo dục theo khả năng của mình.
 2. Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận có trách nhiệm động viên toàn dân chăm lo cho sự nghiệp giáo dục.
 3. Đoàn Thanh niên Cộng sản Hồ Chí Minh, Đội Thiếu niên Tiền phong Hồ Chí Minh có trách nhiệm phối hợp với nhà trường giáo dục, vận động thanh niên, thiếu niên và nhi đồng gương mẫu trong học tập, rèn luyện và tham gia phát triển sự nghiệp giáo dục.
-Điều 94. Quỹ khuyến học, quỹ bảo trợ giáo dục Nhà nước khuyến khích tổ chức, cá nhân thành lập quỹ khuyến học, quỹ bảo trợ giáo dục. Việc thành lập và hoạt động của quỹ khuyến học, quỹ bảo trợ giáo dục thực hiện theo quy định của pháp luật.
+Điều 94. Quỹ khuyến học, quỹ bảo trợ giáo dục
+Nhà nước khuyến khích tổ chức, cá nhân thành lập quỹ khuyến học, quỹ bảo trợ giáo dục. Việc thành lập và hoạt động của quỹ khuyến học, quỹ bảo trợ giáo dục thực hiện theo quy định của pháp luật.
 Chương VII
 ĐẦU TƯ VÀ TÀI CHÍNH TRONG GIÁO DỤC
-Điều 95. Nguồn tài chính đầu tư cho giáo dục Nguồn tài chính đầu tư cho giáo dục bao gồm:
+Điều 95. Nguồn tài chính đầu tư cho giáo dục
+Nguồn tài chính đầu tư cho giáo dục bao gồm:
 1. Ngân sách nhà nước;
 2. Nguồn vốn đầu tư hợp pháp của tổ chức, cá nhân trong nước và nước ngoài;
 3. Nguồn thu từ dịch vụ giáo dục, đào tạo, khoa học và công nghệ; dịch vụ phục vụ, hỗ trợ hoạt động giáo dục của cơ sở giáo dục; nguồn thu từ hoạt động sản xuất, kinh doanh; lãi tiền gửi ngân hàng và nguồn thu hợp pháp khác theo quy định của pháp luật;
@@ -556,7 +568,8 @@ Chương VII
 2. Ngân sách nhà nước chi cho giáo dục được phân bổ theo nguyên tắc công khai, dân chủ; căn cứ vào quy mô giáo dục, điều kiện phát triển kinh tế - xã hội của từng vùng; bảo đảm ngân sách để thực hiện phổ cập giáo dục, phát triển giáo dục ở vùng dân tộc thiểu số và vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn.
 Nhà nước có trách nhiệm bố trí kinh phí đầy đủ, kịp thời để thực hiện phổ cập giáo dục và phù hợp với tiến độ của năm học.
 3. Cơ quan quản lý giáo dục, cơ sở giáo dục có trách nhiệm quản lý, sử dụng có hiệu quả phần ngân sách giáo dục được giao và nguồn thu khác theo quy định của pháp luật.
-Điều 97. Ưu tiên đầu tư tài chính và đất đai xây dựng trường học Bộ, cơ quan ngang Bộ, Hội đồng nhân dân và Ủy ban nhân dân các cấp có trách nhiệm đưa việc xây dựng trường học, công trình thể dục, thể thao, văn hóa, nghệ thuật phục vụ giáo dục vào quy hoạch, kế hoạch phát triển kinh tế - xã hội của ngành và địa phương; ưu tiên đầu tư tài chính và đất đai cho việc xây dựng trường học và ký túc xá cho học sinh, sinh viên trong kế hoạch phát triển kinh tế - xã hội.
+Điều 97. Ưu tiên đầu tư tài chính và đất đai xây dựng trường học
+Bộ, cơ quan ngang Bộ, Hội đồng nhân dân và Ủy ban nhân dân các cấp có trách nhiệm đưa việc xây dựng trường học, công trình thể dục, thể thao, văn hóa, nghệ thuật phục vụ giáo dục vào quy hoạch, kế hoạch phát triển kinh tế - xã hội của ngành và địa phương; ưu tiên đầu tư tài chính và đất đai cho việc xây dựng trường học và ký túc xá cho học sinh, sinh viên trong kế hoạch phát triển kinh tế - xã hội.
 Điều 98. Khuyến khích đầu tư cho giáo dục
 1. Nhà nước khuyến khích, tạo điều kiện cho tổ chức, cá nhân đầu tư, đóng góp trí tuệ, công sức, tài sản cho giáo dục.
 2. Các khoản đóng góp, tài trợ cho giáo dục của tổ chức, cá nhân được trừ khi xác định thu nhập chịu thuế theo quy định của pháp luật về thuế.
@@ -573,7 +586,8 @@ a) Chính phủ quy định cơ chế thu và quản lý học phí đối với
 b) Hội đồng nhân dân cấp tỉnh quyết định khung học phí hoặc mức học phí cụ thể, các khoản thu dịch vụ phục vụ, hỗ trợ hoạt động giáo dục của nhà trường đối với cơ sở giáo dục công lập theo thẩm quyền quản lý nhà nước về giáo dục trên cơ sở đề nghị của Ủy ban nhân dân cấp tỉnh;
 c) Ủy ban nhân dân cấp tỉnh quy định cơ chế thu và sử dụng mức thu dịch vụ tuyển sinh các cấp học do địa phương quản lý sau khi được Hội đồng nhân dân cấp tỉnh thông qua;
 d) Cơ sở giáo dục dân lập, cơ sở giáo dục tư thục được quyền chủ động xây dựng mức thu học phí và các dịch vụ khác bảo đảm bù đắp chi phí và có tích lũy hợp lý. Thực hiện công khai chi phí của dịch vụ giáo dục, đào tạo và mức thu theo cam kết trong đề án thành lập trường, công khai cho từng khóa học, cấp học, năm học theo quy định của pháp luật.
-Điều 100. Ưu đãi về thuế đối với sách giáo khoa và tài liệu, thiết bị dạy học Việc xuất bản sách giáo khoa, giáo trình, tài liệu dạy học; sản xuất và cung ứng thiết bị dạy học, đồ chơi cho trẻ em trong cơ sở giáo dục mầm non; nhập khẩu sách, báo, tài liệu giảng dạy, học tập, thiết bị dạy học, thiết bị nghiên cứu dùng trong cơ sở giáo dục được Nhà nước ưu đãi về thuế theo quy định của pháp luật về thuế.
+Điều 100. Ưu đãi về thuế đối với sách giáo khoa và tài liệu, thiết bị dạy học
+Việc xuất bản sách giáo khoa, giáo trình, tài liệu dạy học; sản xuất và cung ứng thiết bị dạy học, đồ chơi cho trẻ em trong cơ sở giáo dục mầm non; nhập khẩu sách, báo, tài liệu giảng dạy, học tập, thiết bị dạy học, thiết bị nghiên cứu dùng trong cơ sở giáo dục được Nhà nước ưu đãi về thuế theo quy định của pháp luật về thuế.
 Điều 101. Chế độ tài chính đối với cơ sở giáo dục
 1. Cơ sở giáo dục công lập thực hiện quản lý các khoản thu, chi tài chính, quản lý sử dụng tài sản theo quy định của Luật Ngân sách nhà nước, Luật Quản lý sử dụng tài sản công và quy định khác của pháp luật có liên quan; thực hiện chế độ kế toán, kiểm toán, thuế và công khai tài chính theo quy định của pháp luật.
 2. Cơ sở giáo dục dân lập, cơ sở giáo dục tư thục hoạt động theo nguyên tắc tự chủ về tài chính, thực hiện chế độ kế toán, kiểm toán, thuế, định giá tài sản và công khai tài chính theo quy định của pháp luật. Khoản thu của cơ sở giáo dục dân lập, cơ sở giáo dục tư thục được dùng để chi cho các hoạt động của cơ sở giáo dục, thực hiện nghĩa vụ đối với ngân sách nhà nước, thiết lập quỹ đầu tư phát triển và các quỹ khác của cơ sở giáo dục, phần còn lại được phân chia cho nhà đầu tư theo tỷ lệ vốn góp, trừ cơ sở giáo dục hoạt động không vì lợi nhuận.
@@ -616,7 +630,8 @@ d) Thực hiện chủ trương, chính sách của Nhà nước và chính sác
 đ) Chịu trách nhiệm về kết quả thực hiện chiến lược, quy hoạch, kế hoạch, chính sách phát triển giáo dục tại địa phương.
 Mục 2
 HỢP TÁC QUỐC TẾ VỀ GIÁO DỤC
-Điều 106. Nguyên tắc hợp tác quốc tế về giáo dục Nhà nước mở rộng, phát triển hợp tác quốc tế về giáo dục theo nguyên tắc tôn trọng độc lập, chủ quyền quốc gia, bình đẳng và các bên cùng có lợi.
+Điều 106. Nguyên tắc hợp tác quốc tế về giáo dục
+Nhà nước mở rộng, phát triển hợp tác quốc tế về giáo dục theo nguyên tắc tôn trọng độc lập, chủ quyền quốc gia, bình đẳng và các bên cùng có lợi.
 Điều 107. Hợp tác về giáo dục với nước ngoài
 1. Nhà nước khuyến khích và tạo điều kiện cho cơ sở giáo dục của Việt Nam hợp tác với tổ chức, cá nhân nước ngoài, người Việt Nam định cư ở nước ngoài trong giảng dạy, học tập và nghiên cứu khoa học.
 2. Nhà nước khuyến khích và tạo điều kiện cho công dân Việt Nam ra nước ngoài giảng dạy, học tập, nghiên cứu khoa học và trao đổi học thuật theo hình thức tự túc hoặc bằng kinh phí do tổ chức, cá nhân trong nước cấp hoặc do tổ chức, cá nhân nước ngoài tài trợ.
@@ -672,14 +687,14 @@ Chương IX
 ĐIỀU KHOẢN THI HÀNH
 Điều 113. Sửa đổi, bổ sung một số điều của Luật Giáo dục nghề nghiệp số 74/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 97/2015/QH13 và Luật số 21/2017/QH14
 1. Sửa đổi, bổ sung điểm a và điểm b khoản 3 Điều 32 như sau:
-"a) Người có bằng tốt nghiệp trung học phổ thông hoặc giấy chứng nhận hoàn thành chương trình giáo dục phổ thông hoặc giấy chứng nhận đủ yêu cầu khối lượng kiến thức văn hóa trung học phổ thông, có bằng tốt nghiệp trung cấp loại giỏi trở lên và đăng ký học cùng chuyên ngành hoặc nghề đào tạo;
-b) Người có bằng tốt nghiệp trung học phổ thông hoặc giấy chứng nhận hoàn thành chương trình giáo dục phổ thông hoặc giấy chứng nhận đủ yêu cầu khối lượng kiến thức văn hóa trung học phổ thông, có bằng tốt nghiệp trung cấp loại khá, đã có ít nhất 02 năm làm việc theo chuyên ngành hoặc nghề đã được đào tạo và đăng ký học cùng chuyên ngành hoặc nghề đào tạo;".
+"a) Người có bằng tốt nghiệp trung học phổ thông hoặc giấy chứng nhận hoàn thành chương trình giáo dục phổ thông hoặc giấy chứng nhận đủ yêu cầu khối lượng kiến thức văn hóa trung học phổ thông, có bằng tốt nghiệp trung cấp loại giỏi trở lên và đăng ký học cùng chuyên ngành hoặc nghề đào tạo; b) Người có bằng tốt nghiệp trung học phổ thông hoặc giấy chứng nhận hoàn thành chương trình giáo dục phổ thông hoặc giấy chứng nhận đủ yêu cầu khối lượng kiến thức văn hóa trung học phổ thông, có bằng tốt nghiệp trung cấp loại khá, đã có ít nhất 02 năm làm việc theo chuyên ngành hoặc nghề đã được đào tạo và đăng ký học cùng chuyên ngành hoặc nghề đào tạo;".
 2. Sửa đổi, bổ sung khoản 3 Điều 33 như sau:
 "3. Thời gian đào tạo trình độ cao đẳng theo niên chế được thực hiện từ 02 đến 03 năm học tùy theo chuyên ngành hoặc nghề đào tạo đối với người có bằng tốt nghiệp trung học phổ thông; từ 01 đến 02 năm học tùy theo chuyên ngành hoặc nghề đào tạo đối với người có bằng tốt nghiệp trung cấp cùng ngành, nghề đào tạo và có bằng tốt nghiệp trung học phổ thông hoặc giấy chứng nhận hoàn thành chương trình giáo dục phổ thông hoặc giấy chứng nhận đủ yêu cầu khối lượng kiến thức văn hóa trung học phổ thông. Thời gian đào tạo trình độ cao đẳng theo phương thức tích lũy mô-đun hoặc tín chỉ là thời gian tích lũy đủ số lượng mô-đun hoặc tín chỉ cho từng chương trình đào tạo đối với người có bằng tốt nghiệp trung học phổ thông hoặc giấy chứng nhận hoàn thành chương trình giáo dục phổ thông hoặc giấy chứng nhận đủ yêu cầu khối lượng kiến thức văn hóa trung học phổ thông.".
 Điều 114. Hiệu lực thi hành
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2020.
-2. Luật Giáo dục số 38/2005/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 44/2009/QH12 , Luật số 74/2014/QH13 và Luật số 97/2015/QH13 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại Điều 115 của Luật này.
-Điều 115. Quy định chuyển tiếp Học sinh, sinh viên sư phạm, người theo học khóa đào tạo nghiệp vụ sư phạm được tuyển sinh trước ngày Luật này có hiệu lực thi hành thì tiếp tục được áp dụng theo quy định tại khoản 3 Điều 89 của Luật Giáo dục số 38/2005/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 44/2009/QH12 , Luật số 74/2014/QH13 và Luật số 97/2015/QH13 .
+2. Luật Giáo dục số 38/2005/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 44/2009/QH12, Luật số 74/2014/QH13 và Luật số 97/2015/QH13 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại Điều 115 của Luật này.
+Điều 115. Quy định chuyển tiếp
+Học sinh, sinh viên sư phạm, người theo học khóa đào tạo nghiệp vụ sư phạm được tuyển sinh trước ngày Luật này có hiệu lực thi hành thì tiếp tục được áp dụng theo quy định tại khoản 3 Điều 89 của Luật Giáo dục số 38/2005/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 44/2009/QH12, Luật số 74/2014/QH13 và Luật số 97/2015/QH13.
 Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 7 thông qua ngày 14 tháng 6 năm 2019.
 CHỦ TỊCH QUỐC HỘI
 (Đã ký) Nguyễn Thị Kim Ngân

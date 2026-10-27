@@ -6,16 +6,16 @@ Sinh bằng template trích xuất xác định; không gọi LLM/API. Phạm vi
 
 | Chỉ tiêu | Số lượng |
 |---|---:|
-| Dòng nguồn đã đọc | 1502 |
-| Bản ghi nguồn hợp lệ, duy nhất | 1213 |
-| Bản ghi nguồn bị loại | 289 |
-| Đơn vị quy định đã xét | 5176 |
-| Đơn vị không đủ chất lượng/độ dài | 376 |
-| Tổng mẫu đã sinh | 4800 |
+| Dòng nguồn đã đọc | 1525 |
+| Bản ghi nguồn hợp lệ, duy nhất | 1492 |
+| Bản ghi nguồn bị loại | 33 |
+| Đơn vị quy định đã xét | 5555 |
+| Đơn vị không đủ chất lượng/độ dài | 357 |
+| Tổng mẫu đã sinh | 5198 |
 | Mẫu bị validator loại | 0 |
-| Mẫu trùng bị loại | 14 |
-| Mẫu hợp lệ duy nhất trước giới hạn mục tiêu | 4786 |
-| Mẫu hợp lệ không chọn do giới hạn mục tiêu | 2286 |
+| Mẫu trùng bị loại | 15 |
+| Mẫu hợp lệ duy nhất trước giới hạn mục tiêu | 5183 |
+| Mẫu hợp lệ không chọn do giới hạn mục tiêu | 2683 |
 | Mẫu được chọn | 2500 |
 | Thiếu hụt so với mục tiêu | 0 |
 | Mẫu có căn cứ xác định | 2500 |
@@ -27,47 +27,47 @@ Kiểm định đọc lại JSONL: {"total": 2500, "valid": 2500, "errors": [], 
 
 ## Lý do loại
 
-- Nguồn: `{"amendment_requires_review": 14, "invalid_clause": 1, "no_separate_article_body": 274}`
-- Đơn vị: `{"insufficient_or_long_evidence": 376}`
+- Nguồn: `{"amendment_requires_review": 15, "form_template_not_legal_rule": 18}`
+- Đơn vị: `{"insufficient_or_long_evidence": 357}`
 - Mẫu: `{}`
-- Trùng: `{"duplicate_exact": 10, "duplicate_near": 4}`
+- Trùng: `{"duplicate_exact": 11, "duplicate_near": 4}`
 
 ## Phân bố theo lĩnh vực
 
 | Nhóm | Số mẫu |
 |---|---:|
-| education | 386 |
-| housing | 1254 |
-| labor | 860 |
+| education | 440 |
+| housing | 1210 |
+| labor | 850 |
 
 ## Phân bố theo văn bản (số hiệu)
 
 | Nhóm | Số mẫu |
 |---|---:|
-| 08/2021/TT-BGDĐT | 1 |
-| 10/2016/TT-BGDĐT | 72 |
-| 12/2022/NĐ-CP | 215 |
-| 145/2020/NĐ-CP | 271 |
-| 2699/QĐ-BCT | 1 |
-| 27/2023/QH15 | 477 |
-| 34/2018/QH14 | 3 |
-| 43/2019/QH14 | 221 |
-| 45/2019/QH14 | 372 |
-| 74/2024/NĐ-CP | 2 |
-| 81/2021/NĐ-CP | 86 |
-| 91/2015/QH13 | 776 |
-| 97/2023/NĐ-CP | 3 |
+| 08/2021/TT-BGDĐT | 83 |
+| 10/2016/TT-BGDĐT | 63 |
+| 12/2022/NĐ-CP | 194 |
+| 145/2020/NĐ-CP | 254 |
+| 27/2023/QH15 | 442 |
+| 34/2018/QH14 | 2 |
+| 38/2022/NĐ-CP | 3 |
+| 43/2019/QH14 | 208 |
+| 45/2019/QH14 | 395 |
+| 74/2024/NĐ-CP | 4 |
+| 81/2021/NĐ-CP | 83 |
+| 91/2015/QH13 | 768 |
+| 97/2023/NĐ-CP | 1 |
 
 ## Phân bố theo loại instruction
 
 | Nhóm | Số mẫu |
 |---|---:|
-| conditions | 550 |
-| direct | 738 |
-| exceptions | 307 |
-| practical_checklist | 84 |
-| responsibilities | 407 |
-| rights | 414 |
+| conditions | 575 |
+| direct | 709 |
+| exceptions | 309 |
+| practical_checklist | 85 |
+| responsibilities | 411 |
+| rights | 411 |
 
 ## Cấu hình và truy vết
 
@@ -83,13 +83,13 @@ Kiểm định đọc lại JSONL: {"total": 2500, "valid": 2500, "errors": [], 
   "domain": null,
   "dry_run": false,
   "generation_method": "template",
-  "generator_version": "1.0",
+  "generator_version": "1.1-source-validated",
   "max_evidence_words": 160,
   "near_duplicate_threshold": 0.85,
-  "input_sha256": "aa295500c0e33266e33abd2df35635c0c5ceb13a7da0b112d08cc00fa9fe2379",
-  "metadata_sha256": "fb455aeb2594beacc9e30facafe9879e2dd3944abc69b999b4ce93d9d8a40481",
-  "generator_sha256": "6e2c49049fc91f29882a8c453c3ca0ceca38e65904979f3ba17b22446f1d591b",
-  "dataset_sha256": "a48c07f8b5fc28640323f55d620ef69977bc8eb99950e3edfae17e09a27c5869"
+  "input_sha256": "702aecf73b384192ae006e0cd7e0038b4b5a8509a984b010b85fd59b2f574c52",
+  "metadata_sha256": "16aa11301977e6a0403e51cd11d3dace04d515c19cac6a4a2dd9de7bc442e875",
+  "generator_sha256": "572d9dc80ebd6b2d4cfb1c3e68500107f511af19ad90d5810bf7dcb6d830347e",
+  "dataset_sha256": "7cb21b7738873a95b0235c2e10d980f29f24a2bc704057ddbf384b92cec2e68b"
 }
 ```
 
@@ -106,7 +106,7 @@ Kiểm định đọc lại JSONL: {"total": 2500, "valid": 2500, "errors": [], 
 - Khử trùng nội dung căn cứ trên toàn corpus: token chính xác và Jaccard shingle 5 từ ≥ 0,85; bỏ boilerplate và tên văn bản khi so sánh. Không bảo đảm phát hiện mọi tương đương ngữ nghĩa.
 - Các loại instruction được bật theo dấu hiệu trong nội dung. Dấu hiệu từ vựng không thay thế phân tích ngữ nghĩa pháp lý; cần kiểm duyệt thủ công trước huấn luyện.
 - Không đọc đáp án/câu hỏi benchmark để sinh dữ liệu. Các điều luật có thể trùng nguồn benchmark; chưa tách train/validation/test theo văn bản và chưa đánh giá rò rỉ khi dùng làm benchmark truy hồi.
-- Các tài liệu audit sẵn có ghi nhận nguồn rút gọn/khác kết cấu, đặc biệt TT 08/2021 và bảng giá điện. Khớp corpus không chứng minh nguồn đúng bản công bố chính thức.
+- Corpus mặc định đã được trích xuất lại từ tệp trên cổng chính thức. load_sources bắt buộc kiểm hash artifact/raw và đoạn nguồn có thứ tự; lưu source_artifacts/source_url/source_span. Các biểu mẫu NĐ145 bị loại. Đây là kiểm tra nguồn kỹ thuật, chưa có thẩm định pháp lý độc lập.
 - strict bổ sung đối chiếu tiêu đề Điều và schema/NFC chuẩn. Các kiểm tra căn cứ/không thêm quy phạm áp dụng cả khi không bật strict.
 - Chọn ngẫu nhiên có seed trong các nhóm (lĩnh vực, loại instruction), lần lượt lấy mỗi nhóm để hạn chế một văn bản lớn lấn át. Không nhân bản để bù thiếu.
 - JSONL và báo cáo ghi nguyên tử từng file; dry-run chỉ ghi báo cáo. Không có xác minh chuyên gia hoặc hiệu lực bên ngoài trong pipeline này.
