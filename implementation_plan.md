@@ -254,7 +254,7 @@ legal_chatbot_nckh/
   * *Hành động*: Định nghĩa cấu trúc Schema JSON cho `tests/benchmarks/benchmark_150_questions.json`:
     `{"id": 1, "domain": "lao_dong", "category": "direct|scenario|negative", "question": "...", "ground_truth_answer": "...", "relevant_articles": [...]}`
   * *Tiêu chí hoàn thành*: Schema hoàn chỉnh.
-* [ ] **Task 5.2: Soạn thảo 150 câu hỏi kiểm thử chia theo 3 lĩnh vực (50 Lao động, 50 Giáo dục, 50 Thuê trọ)**
+* [x] **Task 5.2: Soạn thảo 150 câu hỏi kiểm thử chia theo 3 lĩnh vực (50 Lao động, 50 Giáo dục, 50 Thuê trọ)**
   * *Hành động*:
     * 40% câu hỏi tra cứu trực tiếp (Direct Query).
     * 40% câu hỏi tình huống thực tế phức tạp (Scenario-based Multi-hop).

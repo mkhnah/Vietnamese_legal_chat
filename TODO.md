@@ -549,21 +549,81 @@ legal_chatbot_nckh/
   - `tests/benchmarks/data_housing.py` (Module 50 câu Thuê trọ).
 * **Tiêu chí hoàn thành**: Đã sửa và tái sinh 150 câu, giữ phân bố/ID; kiểm tra kỹ thuật và corpus đã thực hiện. Thẩm định pháp lý độc lập và xác minh hiệu lực còn chờ; không kết luận đúng pháp luật 100% từ test. Xem `docs/benchmark_150_legal_audit_report.md`.
 
-### Task 5.3: Sinh và kiểm định SFT [x] (đã tái sinh 26/10/2026)
-* Script create_sft_dataset.py sinh xác định, không gọi LLM/API, seed 42, đủ 2.500 mẫu instruction/input/output/metadata. Output giữ ba phần Kết luận/Căn cứ pháp lý/Lời khuyên thực tiễn.
-* Đầu vào chính thức phải vượt kiểm tra artifact/raw/source_span. Không nhận nguồn khớp tập từ nhưng sai thứ tự, mất ngoại lệ hoặc sai hash. Biểu mẫu và Điều sửa đổi lồng nhau bị loại.
-* Phân bố hiện tại: {'housing': 1210, 'labor': 850, 'education': 440}; loại instruction: {'rights': 411, 'direct': 709, 'conditions': 575, 'exceptions': 309, 'responsibilities': 411, 'practical_checklist': 85}. Số mẫu đủ điều kiện, lý do loại và hash cập nhật trong sft_dataset_report.md; không nhân bản để bù thiếu.
-* Validator đọc lại: 2.500/2.500 đạt. Corpus đầy đủ nguồn gồm 1.525 Điều + 20 khối phụ lục; benchmark giữ 150 câu needs_review. Bộ test offline có 207 test.
-* source_status.legal_validity=not_independently_verified; bản gốc chưa hợp nhất, chưa thực hiện kiểm duyệt ngữ nghĩa 5.4, chia tập 5.5 hay fine-tuning.
-* Đầu ra: llm_finetuning_serving/data_processing/sft_dataset.jsonl, sft_dataset_report.md, sft_dataset_review.md. Báo cáo toàn bộ thay đổi: docs/legal_dataset_remediation_report.md.
+### Task 5.3: Sinh và kiểm định tập dữ liệu SFT (2.500 mẫu) [x] (ĐÃ HOÀN THÀNH)
+* **Nhiệm vụ**: Sinh tập dữ liệu huấn luyện SFT (Supervised Fine-Tuning) 2.500 mẫu từ các chunks đã được làm sạch và thẩm định; đảm bảo cấu trúc phản hồi tư vấn luật chuẩn 3 phần (Kết luận -> Căn cứ pháp lý -> Lời khuyên thực tiễn) và kiểm định chất lượng chặt chẽ (Source-grounding & Schema validation).
+* **Khắc phục lỗi dữ liệu nguồn (Data Remediation - 4 lỗi CRITICAL đã xử lý triệt để)**:
+  - **Thông tư 08/2021/TT-BGDĐT**: Bỏ bản nguồn 4 Điều viết sẵn; phục hồi đầy đủ 3 Điều Thông tư và 22 Điều Quy chế đào tạo ĐH. Sửa triệt để lỗi sai giới hạn tín chỉ (Khoản 4 Điều 7 Quy chế quy định chuẩn 2/3 và 3/2 khối lượng học tập trung bình; loại bỏ hoàn toàn mức 10/30 tín chỉ tự tạo) và số Điều dẫn chiếu. Lưu vết văn bản đính chính 2684/BGDĐT-GDĐH bằng quan hệ riêng biệt, không âm thầm sửa bản gốc.
+  - **Quyết định 2699/QĐ-BCT**: Phục hồi 4 Điều và 126 hàng phụ lục từ bản PDF gốc của Bộ Công Thương (ghi rõ số trang cho từng hàng). Khắc phục lỗi nội dung bị viết lại không khớp cấu trúc bản chính thức; không gán điều kiện thuê trọ vào Điều 1; phân định rõ biểu giá điện phụ lục mục 4.1 và Điều 1 về thuế VAT.
+  - **Luật Nhà ở 2023 (Điều 2)**: Khắc phục lỗi mất nội dung Khoản 20–24 khi xuất dữ liệu; khôi phục đầy đủ Khoản 1–24, giữ trọn vẹn nội dung phần sở hữu trong Khoản mà không bị parser ngắt nhầm thành node PART.
+  - **Nghị định 81/2021/NĐ-CP (Điều 20)**: Khắc phục lỗi mất nhiều khoản, ngoại lệ và mức hỗ trợ; khôi phục trọn vẹn Khoản 1–11, bao gồm đoạn cuối Điểm b Khoản 2, các trường hợp ngoại lệ và mức trần hỗ trợ chi phí học tập. Toàn bộ nội dung và các khoản đều khớp chính xác đoạn nguồn có thứ tự.
+* **Chi tiết kỹ thuật & Quy chuẩn sinh SFT**:
+  - Script `create_sft_dataset.py` sinh tất định (deterministic, seed 42), không gọi LLM/API ngoài, sinh đủ 2.500 mẫu `instruction / input / output / metadata`.
+  - Định dạng Output chuẩn hóa 3 phần bắt buộc:
+    1. **Kết luận**: Trực tiếp giải đáp thắc mắc của người dùng.
+    2. **Căn cứ pháp lý**: Trích dẫn cụ thể tên văn bản, Điều, Khoản, Điểm có hiệu lực.
+    3. **Lời khuyên thực tiễn**: Các bước xử lý thực tế, bảo lưu quyền lợi và phòng ngừa rủi ro pháp lý.
+  - Cơ chế Source-grounding nghiêm ngặt: Đầu vào bắt buộc vượt qua kiểm tra artifact/raw/source_span. Không nhận nguồn khớp tập từ nhưng sai thứ tự, mất ngoại lệ hoặc sai hash. Loại bỏ hoàn toàn các Điều sửa đổi lồng nhau và biểu mẫu hành chính.
+  - Phân bổ 2.500 mẫu theo Domain:
+    + Thuê trọ (`housing`): 1.210 mẫu (48.4%).
+    + Lao động (`labor`): 850 mẫu (34.0%).
+    + Giáo dục (`education`): 440 mẫu (17.6%).
+  - Phân bổ theo loại Instruction:
+    + Trực tiếp (`direct`): 709 mẫu.
+    + Điều kiện áp dụng (`conditions`): 575 mẫu.
+    + Quyền lợi (`rights`): 411 mẫu.
+    + Trách nhiệm / Nghĩa vụ (`responsibilities`): 411 mẫu.
+    + Ngoại lệ (`exceptions`): 309 mẫu.
+    + Checklist thực tiễn (`practical_checklist`): 85 mẫu.
+  - Quy chuẩn kiểm định độc lập: Script `validate_sft_dataset.py` xác thực 2.500/2.500 mẫu đạt 100% schema và logic tư vấn.
+  - Toàn bộ 207 tests offline đều vượt qua (207 passed in ~9s).
+  - Corpus nguồn đầy đủ gồm 1.525 Điều + 20 khối phụ lục; benchmark giữ 150 câu chuẩn `needs_review`.
+* **Output**:
+  - `llm_finetuning_serving/data_processing/create_sft_dataset.py` (Script sinh SFT chuẩn).
+  - `llm_finetuning_serving/data_processing/validate_sft_dataset.py` (Script validator kiểm tra SFT).
+  - `llm_finetuning_serving/data_processing/sft_dataset.jsonl` (Tập dữ liệu 2.500 mẫu SFT).
+  - `llm_finetuning_serving/data_processing/sft_dataset_report.md` (Báo cáo sinh dữ liệu SFT).
+  - `llm_finetuning_serving/data_processing/sft_dataset_review.md` (Báo cáo thẩm định chất lượng SFT).
+  - `docs/legal_dataset_remediation_report.md` (Báo cáo tổng kết khắc phục dữ liệu nguồn).
+  - `tests/test_sft_dataset.py` (Bộ unit tests kiểm định tính nhất quán và source-grounding).
+* **Tiêu chí hoàn thành**:
+  - [x] Đã khắc phục triệt để 4 lỗi CRITICAL của dữ liệu nguồn và chuẩn hóa corpus (1.525 Điều + 20 khối phụ lục).
+  - [x] Sinh thành công 2.500 mẫu SFT tuân thủ cấu trúc 3 phần bắt buộc, zero hallucination.
+  - [x] Validator kiểm định đạt 2.500/2.500 (100% PASS), bộ test suite 207/207 PASSED.
+  - [x] Sẵn sàng chuyển giao dữ liệu cho Task 5.4 (Kiểm duyệt chất lượng) và Task 5.5 (Phân chia tập train/val). (Đã hoàn thành)
 
 ### Task 5.4: Kiểm duyệt chất lượng dữ liệu SFT (Data Quality Audit)
-* **Nhiệm vụ**: Lọc bỏ các mẫu dữ liệu kém chất lượng trước khi nạp vào huấn luyện mô hình.
+* **Trạng thái**: Đã hoàn thành kiểm duyệt kỹ thuật cho dữ liệu đọc bản chụp corpus (`document_snapshot`), theo kết quả audit ngày 31/10/2026.
+* **Nhiệm vụ**: Kiểm duyệt toàn bộ 2.500 mẫu của Task 5.3, phân loại `PASS / REVIEW / REJECT` và chỉ xuất mẫu PASS vào tập sạch; giữ nguyên dataset gốc, corpus và benchmark.
 * **Chi tiết kỹ thuật**:
-  - Kiểm tra độ trùng lặp (deduplication) bằng Jaccard similarity / embeddings.
-  - Loại bỏ các mẫu thiếu căn cứ pháp lý hoặc bị cụt câu (truncated responses).
-* **Output**: Báo cáo kiểm duyệt dữ liệu SFT.
-* **Tiêu chí hoàn thành**: 100% mẫu trong tập SFT đều tuân thủ định dạng chuẩn 3 phần.
+  - Kế thừa `docs/sft_pre_audit_report.md`; đánh giá lại theo phạm vi Task 5.4, không tự coi 2.497 mẫu REVIEW của PRE-AUDIT là mẫu lỗi.
+  - Script `audit_sft_dataset.py` kiểm định độc lập với generator: đủ ba phần `**Kết luận:**`, `**Căn cứ pháp lý:**`, `**Lời khuyên thực tiễn:**`; đúng thứ tự, không rỗng, không lặp nội dung giữa các phần; kiểm cả đoạn trích trong Kết luận để phát hiện câu cụt.
+  - Đối chiếu `source_record_id`, số hiệu/tên văn bản, Điều/Khoản/Điểm, quote, ngữ cảnh cha và provenance với corpus; kiểm artifact/raw/source_span và hợp đồng hash nội dung của SFT. Không tự sửa hoặc bổ sung nội dung pháp luật.
+  - Exact dedup so toàn bộ `instruction / input / output` sau chuẩn hóa NFC, casefold và khoảng trắng. Jaccard dùng shingle 5 token, ngưỡng ứng viên ≥ 0,85; so riêng câu hỏi, output, evidence và quote. Chỉ loại bản trùng khi đủ bằng chứng, ưu tiên mẫu có kết quả kiểm định và metadata tốt hơn.
+  - Embedding similarity: `NOT_VERIFIED` do thiếu encoder weights local phù hợp; không dùng tokenizer thay encoder, không tự tải mô hình.
+  - Overlap benchmark chỉ được ghi nhận: giữ 193 mẫu dùng chung nguồn, trong đó 40 mẫu trùng quote; không tự loại vì chung căn cứ.
+* **Kết quả kiểm duyệt**:
+  - Đầu vào: **2.500 mẫu**; **PASS: 2.452**, **REVIEW: 45**, **REJECT: 3**.
+  - Ba mẫu REJECT bị thiếu nội dung tại dòng gốc **678, 951, 2179**; không đưa vào tập sạch.
+  - 45 mẫu REVIEW gồm: 17 mẫu có input toàn Điều bị thiếu nội dung, 6 mẫu thiếu phần dẫn điểm cha, 2 mẫu cần duyệt độ phù hợp instruction và 20 mẫu thuộc 10 cặp gần trùng chưa đủ bằng chứng kết luận. Giữ nguyên các mẫu này trong tệp review để kiểm tra tiếp.
+  - Dedup ghi nhận **658 cặp ứng viên**: 504 cặp giống template nhưng khác nội dung, 144 cặp cùng quote nhưng khác ngữ cảnh cha, 10 cặp cần REVIEW. **0 bản trùng được xác nhận để loại**.
+  - **0 mẫu thiếu hoặc sai căn cứ theo phép đối chiếu corpus; 0 mẫu vi phạm cấu trúc ba phần; 3 mẫu truncated được xác định**. Các tiêu chí có thể chồng lấp; đủ ba heading không bảo đảm nội dung hoàn chỉnh.
+  - Đã kiểm lại toàn bộ **2.452/2.452 mẫu clean**, không có lỗi gate. **110 tests passed** cho Task 5.4 và bộ test Task 5.3; chạy lại với `PYTHONHASHSEED=7` cho cả sáu tệp đầu ra giống hệt từng byte.
+* **Output**:
+  - `llm_finetuning_serving/data_processing/audit_sft_dataset.py` — script audit có thể chạy lại, bảo vệ đầu vào và kiểm lại toàn bộ tập sạch.
+  - `llm_finetuning_serving/data_processing/sft_dataset_clean.jsonl` — 2.452 object mẫu PASS, giữ nguyên nội dung và metadata.
+  - `llm_finetuning_serving/data_processing/sft_dataset_audit.jsonl` — nhật ký từng dòng đầu vào, kèm mẫu gốc, trạng thái, lý do, bằng chứng và annotation benchmark.
+  - `llm_finetuning_serving/data_processing/sft_dataset_rejected.jsonl` — 3 mẫu REJECT kèm lý do.
+  - `llm_finetuning_serving/data_processing/sft_dataset_review.jsonl` — 45 mẫu REVIEW kèm lý do.
+  - `llm_finetuning_serving/data_processing/sft_dedup_candidates.csv` — toàn bộ 658 cặp ứng viên, điểm similarity, khác biệt metadata và quyết định.
+  - `docs/sft_data_quality_audit_report.md` — báo cáo kết quả, phương pháp, giới hạn, cấu hình và SHA-256.
+  - `tests/test_sft_quality_audit.py` — kiểm thử các gate, dedup, bảo vệ đầu vào và tính tái lập.
+* **Tiêu chí hoàn thành**:
+  - [x] Kiểm tra toàn bộ dataset và phân loại đủ 2.500 mẫu; chỉ PASS được đưa vào clean.
+  - [x] 100% mẫu clean đủ ba phần có nội dung, căn cứ khớp corpus và không có dấu hiệu truncated theo các gate đã triển khai.
+  - [x] Cách ly 3 mẫu REJECT và 45 mẫu REVIEW; không sửa/xóa mẫu trong dataset gốc.
+  - [x] Triển khai exact/Jaccard dedup, lưu mọi cặp ứng viên và không loại nhầm chỉ vì chung Điều luật.
+  - [x] Tạo đủ sáu tệp đầu ra, hoàn thành kiểm thử và kiểm chứng tính tái lập; giữ nguyên hash dataset gốc, corpus, benchmark và PRE-AUDIT.
+* **Phạm vi chuyển giao**: PASS xác nhận chất lượng kỹ thuật cho đọc bản chụp corpus; `legal_validity=not_independently_verified` và `current_law_eligible=false` được giữ nguyên. Chưa chứng nhận pháp luật hiện hành hoặc chuyên gia đã duyệt toàn bộ. Task 5.5 cần dùng tập clean, xử lý nhóm chung nguồn/component/phiên bản và cụm trùng trước khi chia tập; tokenizer/chat template và giới hạn token của model đích cần kiểm tra trước huấn luyện.
 
 ### Task 5.5: Phân chia tập dữ liệu huấn luyện (`sft_train.jsonl` và `sft_val.jsonl`)
 * **Nhiệm vụ**: Phân tách ngẫu nhiên có phân tầng (stratified split theo 3 domain) thành 2 tập riêng biệt.

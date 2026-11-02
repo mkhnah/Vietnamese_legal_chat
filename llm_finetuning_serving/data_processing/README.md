@@ -80,3 +80,47 @@ python -m pytest tests/test_sft_dataset.py tests/test_jsonl_export.py tests/test
 
 Script sinh dữ liệu dùng được với `python3` hiện có. Trong workspace này,
 `python` là môi trường Anaconda đã có pytest; `python3` Homebrew chưa có pytest.
+
+## Task 5.4 — Kiểm duyệt chất lượng và xuất tập sạch
+
+Đọc [PRE-AUDIT](../../docs/sft_pre_audit_report.md) trước khi chạy. Lệnh sau
+kiểm định dataset đã lưu, không gọi generator, không sửa corpus hoặc benchmark:
+
+```sh
+python3 -B llm_finetuning_serving/data_processing/audit_sft_dataset.py --as-of 2026-10-31
+PYTHONDONTWRITEBYTECODE=1 python -m pytest tests/test_sft_quality_audit.py tests/test_sft_dataset.py -q -p no:cacheprovider
+```
+
+Script có gate độc lập về ba phần, nội dung rỗng/lặp, trích dẫn và quote khớp
+Điều/Khoản/Điểm trong corpus, phần dẫn cấp cha và câu cụt bên trong Kết luận.
+Nó không dùng kết quả validator Task 5.3 làm chứng nhận đủ nội dung. Các mẫu
+REVIEW trong PRE-AUDIT được đánh giá theo tiêu chí Task 5.4; không tự loại cả nhóm.
+
+Các đầu ra trong thư mục này:
+
+- `sft_dataset_clean.jsonl`: nguyên object của các mẫu PASS; giữ nội dung và metadata.
+- `sft_dataset_audit.jsonl`: một envelope cho mỗi dòng đầu vào, gồm mẫu gốc,
+  dòng/ID, trạng thái, lý do, bằng chứng, từng kết quả kiểm và annotation benchmark.
+- `sft_dataset_rejected.jsonl`, `sft_dataset_review.jsonl`: các envelope được
+  phân loại tương ứng; mẫu REVIEW không vào clean.
+- `sft_dedup_candidates.csv`: mọi cặp nghi trùng cùng điểm theo từng phép đo,
+  khác biệt metadata và quyết định; không chỉ ghi một vài ví dụ.
+
+Báo cáo ở [docs/sft_data_quality_audit_report.md](../../docs/sft_data_quality_audit_report.md)
+ghi số lượng, phương pháp, giới hạn và SHA-256. Exact dedup so cả
+instruction/input/output. Jaccard shingle 5 từ ≥0,85 tạo ứng viên theo từng góc
+nhìn. Quote gần trùng còn nghi vấn được REVIEW; cùng citation, cùng quote nhưng
+khác phạm vi/chủ thể không tự bị xóa. Bản trùng được chứng minh giữ mẫu có gate
+và metadata tốt hơn. Embedding chỉ dùng encoder local có weights, không tự tải
+mô hình; có thể cung cấp `--embedding-model-path`.
+
+PASS xác nhận tiêu chí kỹ thuật cho đọc **bản chụp corpus**, không xác nhận pháp
+luật hiện hành hay chuyên gia đã duyệt. `legal_validity=not_independently_verified`
+và `current_law_eligible=false` được giữ nguyên. Chưa thực hiện chia tập/huấn luyện;
+Task 5.5 cần xử lý nhóm chung nguồn/phiên bản/cụm trùng trước split. Chung nguồn
+hoặc quote với benchmark chỉ được annotation, không tự ảnh hưởng trạng thái.
+
+`--output-dir` và `--report` cho phép xuất sang nơi khác; đường dẫn alias tới
+input/source/catalog/benchmark/PRE-AUDIT bị chặn trước khi ghi. Đầu ra có thứ tự
+xác định, ngày `--as-of` cố định và được kiểm lại toàn bộ. Chạy lại cùng đầu vào,
+cấu hình và model phải cho cùng bytes. Không ghi thêm thời gian chạy biến thiên.
