@@ -626,12 +626,35 @@ legal_chatbot_nckh/
 * **Phạm vi chuyển giao**: PASS xác nhận chất lượng kỹ thuật cho đọc bản chụp corpus; `legal_validity=not_independently_verified` và `current_law_eligible=false` được giữ nguyên. Chưa chứng nhận pháp luật hiện hành hoặc chuyên gia đã duyệt toàn bộ. Task 5.5 cần dùng tập clean, xử lý nhóm chung nguồn/component/phiên bản và cụm trùng trước khi chia tập; tokenizer/chat template và giới hạn token của model đích cần kiểm tra trước huấn luyện.
 
 ### Task 5.5: Phân chia tập dữ liệu huấn luyện (`sft_train.jsonl` và `sft_val.jsonl`)
-* **Nhiệm vụ**: Phân tách ngẫu nhiên có phân tầng (stratified split theo 3 domain) thành 2 tập riêng biệt.
+* **Trạng thái**: Đã hoàn thành ngày 02/11/2026; phân tầng theo domain và giữ nguyên nhóm nguồn/cụm gần trùng để kiểm soát leakage.
+* **Nhiệm vụ**: Chia toàn bộ **2.452 mẫu PASS** trong `sft_dataset_clean.jsonl` thành Train/Validation gần 88/12; không sử dụng mẫu REVIEW/REJECT, không thêm/bớt mẫu hoặc sửa nội dung và metadata.
 * **Chi tiết kỹ thuật**:
-  - Tập Train: 88% (~2.200 - 2.600 mẫu) -> `sft_train.jsonl`.
-  - Tập Validation: 12% (~300 - 400 mẫu) -> `sft_val.jsonl`.
-* **Output**: 2 file JSONL sẵn sàng trong `llm_finetuning_serving/data_processing/`.
-* **Tiêu chí hoàn thành**: Không có sự rò rỉ dữ liệu (data leakage) giữa tập train và validation.
+  - Xác nhận trường phân tầng là `metadata.domain`, giữ nguyên ba nhãn `labor / education / housing`; seed cố định **42**.
+  - Đối chiếu từng ID và toàn bộ object với phân hoạch PASS trong nhật ký Task 5.4; kiểm hash clean/audit/CSV theo báo cáo Task 5.4 trước khi chia.
+  - Union-find giữ các mẫu cùng `source_record_id` và cùng Điều/component/phiên bản nguồn trong một tập; gom thêm exact duplicate và các cặp Jaccard shingle 5 token ≥ 0,85 ở output/evidence/quote hoặc có bằng chứng từ CSV Task 5.4. Chỉ gom để chia tập, không xóa mẫu khác tình huống/ngữ cảnh.
+  - Dùng group-aware stratified split: xáo thứ tự nhóm theo seed, chọn nguyên nhóm bằng subset-sum và xử lý nhóm đa domain. Làm tròn quota tổng validation, rồi phân bổ theo Hamilton/largest remainder; ưu tiên giữ nhóm và báo cáo sai lệch nếu không khớp quota.
+  - Từ **1.112 nhóm nguồn** thu được **1.084 nhóm cuối**, nhóm lớn nhất **42 mẫu**; giữ cùng tập **135 cặp gần trùng** theo chính sách đã chọn. Cặp chỉ giống citation/template câu hỏi được thống kê riêng, không tự coi là bản sao.
+* **Kết quả phân chia**:
+  - **Train: 2.158 mẫu (88,009788%)**; **Validation: 294 mẫu (11,990212%)**; sử dụng đủ 2.452 mẫu PASS.
+  - `labor`: **731 Train / 99 Validation** trên tổng 830 mẫu.
+  - `education`: **387 Train / 53 Validation** trên tổng 440 mẫu.
+  - `housing`: **1.040 Train / 142 Validation** trên tổng 1.182 mẫu.
+  - Đạt đúng quota nguyên của cả ba domain; sai lệch tỷ lệ 88/12 chỉ do làm tròn. Không bổ sung mẫu để đạt khoảng số lượng cũ.
+  - **0** sample_id, exact duplicate câu hỏi–đáp án, nhóm source_record_id/Điều-phiên bản hoặc cặp gần trùng bắt buộc bị cắt giữa hai tập. Kiểm Jaccard độc lập trên hai tệp đã xuất không phát hiện cặp output/evidence/quote đạt ngưỡng ≥ 0,85 qua hai tập.
+  - **142 tests passed** cho Task 5.5 và regression Task 5.3/5.4; chạy lại seed 42 với `PYTHONHASHSEED=19` tạo Train, Validation và báo cáo giống hệt từng byte.
+* **Output**:
+  - `llm_finetuning_serving/data_processing/split_sft_dataset.py` — script chia tập có kiểm tra PASS, nhóm nguồn, leakage và bảo vệ đầu vào.
+  - `llm_finetuning_serving/data_processing/sft_train.jsonl` — 2.158 mẫu Train.
+  - `llm_finetuning_serving/data_processing/sft_val.jsonl` — 294 mẫu Validation.
+  - `docs/sft_split_report.md` — phân bố domain, phương pháp/ngưỡng, kiểm tra leakage, hash và assignment của toàn bộ nhóm.
+  - `tests/test_sft_split.py` — kiểm thử quota, nhóm nguồn/cụm trùng, bảo toàn schema/metadata, tính tái lập và xử lý trường hợp không thể khớp quota.
+* **Tiêu chí hoàn thành**:
+  - [x] Có đủ hai tệp JSONL UTF-8 hợp lệ, không có dòng rỗng; dùng đúng và đủ toàn bộ 2.452 mẫu PASS.
+  - [x] Phân chia gần 88/12 và phân tầng đúng cả ba domain, không cắt nhóm nguồn hoặc các cặp gần trùng theo chính sách đã công bố.
+  - [x] Bảo toàn schema, metadata, instruction/input/output và bytes nội dung từng dòng JSON gốc.
+  - [x] Có báo cáo phân chia, toàn bộ test liên quan PASS; cùng seed tái lập được kết quả và khác seed có thể chọn nhóm khác.
+  - [x] Kiểm hash trước/sau xác nhận dataset gốc/clean, các file Task 5.4, benchmark và corpus không thay đổi.
+* **Giới hạn**: Các văn bản `law_id` vẫn có thể xuất hiện ở cả hai tập; chống leakage áp dụng ở cấp Điều/component/phiên bản và các cụm nội dung đã kiểm tra, chưa chứng nhận độc lập hoàn toàn về ngữ nghĩa hoặc luật chưa thấy. Giữ nguyên phạm vi bản chụp corpus và trạng thái chưa xác minh pháp luật hiện hành. Chưa fine-tuning, cấu hình LoRA/QLoRA, tải model hoặc triển khai Task 5.6.
 
 ---
 
