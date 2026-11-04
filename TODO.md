@@ -660,14 +660,15 @@ legal_chatbot_nckh/
 
 ## 🟢 GIAI ĐOẠN 6: HYBRID RAG RETRIEVAL ENGINE & VECTOR DATABASE
 
-### Task 6.1: Cấu hình Qdrant Vector Collection (`backend/src/vectorize.py`)
+### Task 6.1: Cấu hình Qdrant Vector Collection (`backend/src/vectorize.py`) [x] (ĐÃ HOÀN THÀNH)
 * **Nhiệm vụ**: Thiết lập Collection trên Qdrant tối ưu cho Dense Vector Search và Payload Filtering.
 * **Chi tiết kỹ thuật**:
   - Tên collection: `legal_scoped_collection`.
   - Vector configuration: `size=1024` (tương thích BGE-M3), `distance=Distance.COSINE`, `on_disk_payload=True`.
   - Thiết lập Payload Indexes cho các trường: `domain` (Keyword), `law_id` (Keyword), `article_number` (Integer).
-* **Output**: Module `vectorize.py` với class `QdrantVectorManager`.
-* **Tiêu chí hoàn thành**: Tạo thành công collection và index trên Qdrant DB.
+* **Output**: Module `vectorize.py` với class `QdrantVectorManager`; tests `tests/test_qdrant_vector_manager.py`; báo cáo `docs/qdrant_collection_report.md`. Tái sử dụng central Settings, hỗ trợ URL/API key, client injection và CLI chỉ đọc.
+* **An toàn & idempotence**: Xác minh vector/index thực tế trước khi tạo bổ sung; schema không tương thích báo lỗi migration. Không xóa collection/index, không ghi points, không ghi đè `.env`.
+* **Tiêu chí hoàn thành**: Đã tạo và kiểm tra trên Qdrant server v1.9.0 bằng SDK v1.9.2: `legal_scoped_collection`, 1024/COSINE, `on_disk_payload=True`, đủ 3 indexes đúng kiểu, status `green`, 0 points. Chạy lần hai không tạo thêm collection/index. 43 unit tests + 1 integration test và 166 regression tests pass (2026-11-04).
 
 ### Task 6.2: Viết script import dữ liệu Embedding (`backend/import_data.py`)
 * **Nhiệm vụ**: Chuyển hóa toàn bộ `legal_chunks.jsonl` thành Vector Dense và nạp vào Qdrant.

@@ -1,0 +1,229 @@
+{
+  "verified_at_utc": "2026-11-04T14:23:24.916180+00:00",
+  "endpoint": "http://localhost:6333",
+  "server": {
+    "title": "qdrant - vector search engine",
+    "version": "1.9.0",
+    "commit": "b99d507496a40b0895fff76eb2fa7a5cfdb701a9"
+  },
+  "qdrant_client_version": "1.9.2",
+  "collection_name": "legal_scoped_collection",
+  "collection_existed_before_ensure": true,
+  "collection_info_before": {
+    "status": "green",
+    "optimizer_status": "ok",
+    "indexed_vectors_count": 0,
+    "points_count": 0,
+    "segments_count": 4,
+    "config": {
+      "params": {
+        "vectors": {
+          "size": 1024,
+          "distance": "Cosine"
+        },
+        "shard_number": 1,
+        "replication_factor": 1,
+        "write_consistency_factor": 1,
+        "on_disk_payload": true
+      },
+      "hnsw_config": {
+        "m": 16,
+        "ef_construct": 100,
+        "full_scan_threshold": 10000,
+        "max_indexing_threads": 0,
+        "on_disk": false
+      },
+      "optimizer_config": {
+        "deleted_threshold": 0.2,
+        "vacuum_min_vector_number": 1000,
+        "default_segment_number": 0,
+        "max_segment_size": null,
+        "memmap_threshold": null,
+        "indexing_threshold": 20000,
+        "flush_interval_sec": 5,
+        "max_optimization_threads": null
+      },
+      "wal_config": {
+        "wal_capacity_mb": 32,
+        "wal_segments_ahead": 0
+      },
+      "quantization_config": null
+    },
+    "payload_schema": {
+      "article_number": {
+        "data_type": "integer",
+        "points": 0
+      },
+      "domain": {
+        "data_type": "keyword",
+        "points": 0
+      },
+      "law_id": {
+        "data_type": "keyword",
+        "points": 0
+      }
+    }
+  },
+  "runs": [
+    {
+      "run": 1,
+      "result": {
+        "created": false,
+        "indexes_created": [],
+        "collection_name": "legal_scoped_collection",
+        "vector_mode": "unnamed",
+        "vector_size": 1024,
+        "distance": "Cosine",
+        "on_disk_payload": true,
+        "points_count": 0,
+        "indexed_vectors_count": 0,
+        "payload_schema": {
+          "article_number": "integer",
+          "domain": "keyword",
+          "law_id": "keyword"
+        },
+        "status": "green",
+        "optimizer_ok": true
+      },
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/collections"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection/exists"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "result": {
+        "created": false,
+        "indexes_created": [],
+        "collection_name": "legal_scoped_collection",
+        "vector_mode": "unnamed",
+        "vector_size": 1024,
+        "distance": "Cosine",
+        "on_disk_payload": true,
+        "points_count": 0,
+        "indexed_vectors_count": 0,
+        "payload_schema": {
+          "article_number": "integer",
+          "domain": "keyword",
+          "law_id": "keyword"
+        },
+        "status": "green",
+        "optimizer_ok": true
+      },
+      "requests": [
+        {
+          "method": "GET",
+          "path": "/collections"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection/exists"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection"
+        },
+        {
+          "method": "GET",
+          "path": "/collections/legal_scoped_collection"
+        }
+      ]
+    }
+  ],
+  "collection_info_after": {
+    "status": "green",
+    "optimizer_status": "ok",
+    "indexed_vectors_count": 0,
+    "points_count": 0,
+    "segments_count": 4,
+    "config": {
+      "params": {
+        "vectors": {
+          "size": 1024,
+          "distance": "Cosine"
+        },
+        "shard_number": 1,
+        "replication_factor": 1,
+        "write_consistency_factor": 1,
+        "on_disk_payload": true
+      },
+      "hnsw_config": {
+        "m": 16,
+        "ef_construct": 100,
+        "full_scan_threshold": 10000,
+        "max_indexing_threads": 0,
+        "on_disk": false
+      },
+      "optimizer_config": {
+        "deleted_threshold": 0.2,
+        "vacuum_min_vector_number": 1000,
+        "default_segment_number": 0,
+        "max_segment_size": null,
+        "memmap_threshold": null,
+        "indexing_threshold": 20000,
+        "flush_interval_sec": 5,
+        "max_optimization_threads": null
+      },
+      "wal_config": {
+        "wal_capacity_mb": 32,
+        "wal_segments_ahead": 0
+      },
+      "quantization_config": null
+    },
+    "payload_schema": {
+      "domain": {
+        "data_type": "keyword",
+        "points": 0
+      },
+      "law_id": {
+        "data_type": "keyword",
+        "points": 0
+      },
+      "article_number": {
+        "data_type": "integer",
+        "points": 0
+      }
+    }
+  },
+  "checks": {
+    "real_http_no_mock": true,
+    "payload_index_types_match": true,
+    "both_ensure_calls_successful": true,
+    "collection_inventory_unchanged": true,
+    "config_and_index_schema_unchanged": true,
+    "points_before": 0,
+    "points_after": 0,
+    "manager_http_request_count": 12,
+    "manager_non_get_request_count": 0
+  }
+}

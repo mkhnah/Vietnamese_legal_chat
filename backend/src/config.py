@@ -5,7 +5,7 @@ Loads environment variables from .env file or OS environment
 
 from typing import List, Optional
 from pydantic_settings import BaseSettings, SettingsConfigDict
-from pydantic import Field
+from pydantic import AliasChoices, Field
 
 
 class Settings(BaseSettings):
@@ -28,11 +28,16 @@ class Settings(BaseSettings):
     BACKEND_CORS_ORIGINS: List[str] = ["http://localhost:3000", "http://localhost:8501"]
 
     # Qdrant Vector Database
+    QDRANT_URL: Optional[str] = None  # Overrides host/REST port when provided
     QDRANT_HOST: str = "localhost"
     QDRANT_PORT: int = 6333
     QDRANT_GRPC_PORT: int = 6334
-    QDRANT_COLLECTION_NAME: str = "vietnamese_legal_chunks"
+    QDRANT_COLLECTION_NAME: str = Field(
+        default="legal_scoped_collection",
+        validation_alias=AliasChoices("QDRANT_COLLECTION", "QDRANT_COLLECTION_NAME"),
+    )
     QDRANT_API_KEY: Optional[str] = None
+    QDRANT_TIMEOUT: int = Field(default=10, gt=0)
 
     # PostgreSQL Database
     POSTGRES_HOST: str = "localhost"
