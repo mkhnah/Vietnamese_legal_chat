@@ -1,0 +1,21 @@
+Use case: ui-mockup.
+Create one finished, high-resolution academic wireframe figure for insertion into a Vietnamese Word report, illustrating the main Android screens of a rice disease recognition application. The supplied activity-flow context has five bottom navigation destinations: HomeActivity (Trang chủ), FieldsActivity (Ruộng lúa), ScanActivity (Quét AI), CommunityActivity (Cộng đồng), ProfileActivity (Cá nhân). Supporting flows include login/register/forgot-password, weather, rice disease library, risk-map alerts, camera/gallery/review-photo AI recognition, field diary, community posts, and account settings.
+
+Produce exactly SIX complete mobile screen wireframes in an orderly 3-column by 2-row grid:
+Top row: (a) Đăng nhập; (b) Trang chủ; (c) Quét AI.
+Bottom row: (d) Ruộng lúa; (e) Cộng đồng; (f) Cá nhân.
+Every screen must be fully visible with consistent size, a clean straight-on Android portrait phone outline, narrow rounded corners, and generous whitespace separating the phones. A balanced portrait-ish canvas around 1800 x 2100 is appropriate; preserve clear readable UI at report figure scale. Place each short (a)–(f) label centered above its respective phone.
+
+Visual language: precise low-fidelity UI wireframes, professional grayscale, pure WHITE background, black typography, fine dark-gray outlines, very light-gray placeholder panels, simple consistent line icons, no decorative colors or realistic photos. Crisp typesetting with correct Vietnamese accents, large enough to read when printed. No brand invented. No perspective, shadows, 3D objects, gradient, watermark, overall title, or figure caption inside the image. This is an actual UI wireframe sheet, with content inside the phone outlines.
+
+Screen details, exact short Vietnamese text:
+(a) Login: centered rice-leaf line icon; heading "Nhận diện bệnh lúa"; field labels "Email" and "Mật khẩu"; large outlined primary button "Đăng nhập"; smaller links "Quên mật khẩu?" and "Đăng ký". Keep form airy and aligned. No bottom navigation on login.
+(b) Home: app bar "Trang chủ" with a small bell icon. Prominent card "Nhận diện bệnh lúa" with camera icon and a button "Quét bằng AI". Two compact cards "Thời tiết" and "Cảnh báo dịch", containing generic outline icons rather than numerical/live claims. A lower row "Thư viện bệnh lúa" with two simple placeholder tiles. Bottom navigation bar.
+(c) Scan: app bar "Quét AI". Large dashed photo placeholder with a simple rice leaf line drawing and camera icon. Short instruction "Chụp hoặc chọn ảnh lá lúa". Two outlined buttons "Chụp ảnh" and "Chọn ảnh". Small link "Lịch sử chẩn đoán". Bottom navigation bar.
+(d) Fields: app bar "Ruộng lúa" and a plus icon. Two spacious cards titled "Ruộng số 1" and "Ruộng số 2", each with a small plot/leaf outline icon and short "Xem chi tiết" action. Lower card/entry "Nhật ký canh tác". Bottom navigation bar.
+(e) Community: app bar "Cộng đồng". Search field "Tìm kiếm bài viết". Two tabs "Bài viết" and "Bài của tôi". Two post-card wireframes using circular avatar outlines and gray text-line placeholders; include simple comment icons but no fabricated real farmer names or claims. An outlined button "Đăng bài". Bottom navigation bar.
+(f) Profile: app bar "Cá nhân". Centered avatar outline and generic label "Người dùng". A vertical list of four rows with simple line icons and chevrons: "Chỉnh sửa hồ sơ", "Thống kê", "Cài đặt", "Đăng xuất". Bottom navigation bar.
+
+For each of the five main screens (b)–(f), use the SAME five-position bottom navigation, with tiny consistent icons and readable labels exactly: "Trang chủ", "Ruộng lúa", "Quét AI", "Cộng đồng", "Cá nhân". Emphasize only that screen's corresponding active tab with a dark line/filled icon. Reserve enough vertical space so labels never collide or wrap awkwardly.
+
+Add only two subtle thin horizontal directional arrows in the WHITE gutters of the TOP row, connecting login → home → scan. Do not draw arbitrary sequential arrows between the other tab destinations. Do not reproduce the developer activity graph. The final image should be a clean, publication-ready main-screen wireframe figure for an Android rice disease app, with all six screens and all Vietnamese text intact.

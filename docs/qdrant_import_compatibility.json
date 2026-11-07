@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "model": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "chunk_id": "education_08_2021_tt_bgd_t_art1",
+  "shape": [
+    1,
+    1024
+  ],
+  "finite": true,
+  "norm": 1.0,
+  "elapsed_seconds": 10.08,
+  "versions": {
+    "torch": "2.4.1",
+    "sentence-transformers": "3.1.1",
+    "transformers": "4.45.2",
+    "numpy": "1.26.4",
+    "qdrant-client": "1.9.2",
+    "httpx": "0.27.2"
+  }
+}

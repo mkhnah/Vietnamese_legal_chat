@@ -1,0 +1,650 @@
+{
+  "verified_at_utc": "2026-11-06T02:57:07.694834+00:00",
+  "status": "PASS",
+  "real_server_no_mock": true,
+  "model": "BAAI/bge-m3",
+  "model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "inference_dtype": "float32",
+  "source_sha256": "20fc818b1515e7eec5c421304dca1180864371a159a134e5f620f3c2bad4a811",
+  "source_chunks": 1815,
+  "full_scroll_points_verified": 1815,
+  "unexpected_or_duplicate_ids": 0,
+  "all_payloads_and_text_match_source": true,
+  "all_vectors_1024_finite_and_normalized": true,
+  "max_abs_vector_difference_from_cache": 2.9802322387695312e-08,
+  "collection_before_rerun": {
+    "collection_name": "legal_scoped_collection",
+    "vector_mode": "unnamed",
+    "vector_size": 1024,
+    "distance": "Cosine",
+    "on_disk_payload": true,
+    "points_count": 1815,
+    "indexed_vectors_count": 0,
+    "payload_schema": {
+      "article_number": "integer",
+      "domain": "keyword",
+      "law_id": "keyword"
+    },
+    "status": "green",
+    "optimizer_ok": true
+  },
+  "collection_after_rerun": {
+    "collection_name": "legal_scoped_collection",
+    "vector_mode": "unnamed",
+    "vector_size": 1024,
+    "distance": "Cosine",
+    "on_disk_payload": true,
+    "points_count": 1815,
+    "indexed_vectors_count": 0,
+    "payload_schema": {
+      "article_number": "integer",
+      "domain": "keyword",
+      "law_id": "keyword"
+    },
+    "status": "green",
+    "optimizer_ok": true
+  },
+  "cached_rerun": {
+    "encoded_this_run": 0,
+    "cache_hits": 1815,
+    "verified_points": 1815,
+    "total_vectors_ready": 1815,
+    "upserted_points": 0,
+    "existing_input_points_before": 1815,
+    "skipped_existing_points": 1815,
+    "successful_batches": 57,
+    "failed_batches": 0,
+    "retry_attempts": 0,
+    "upsert_batches": 0,
+    "points_before": 1815,
+    "sample_checks": [
+      {
+        "point_id": "bb94b60a-895c-555b-b18d-b35509f1621d",
+        "chunk_id": "housing_91_2015_qh13_art151",
+        "law_id": "91/2015/QH13",
+        "domain": "housing",
+        "article_number": 151,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "769f524db4409b1ff693b80644d6e1f5d90098f1aaae2bf8a6bdfbd1e655dbc5"
+      },
+      {
+        "point_id": "affdcaa3-0072-5190-8f36-1a640c3a7858",
+        "chunk_id": "housing_91_2015_qh13_art353",
+        "law_id": "91/2015/QH13",
+        "domain": "housing",
+        "article_number": 353,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "ef7a97c763419ead62c551fa3bc0a28e7d87fa471b43ffd49cfe2564992c7001"
+      },
+      {
+        "point_id": "b0e12364-9e8a-5ead-a56a-295ead75ca19",
+        "chunk_id": "labor_45_2019_qh14_art104",
+        "law_id": "45/2019/QH14",
+        "domain": "labor",
+        "article_number": 104,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "17e567a87fcf78c591e931283459a96c2f0e3ea10cbd1f62119d10a08c1fdb75"
+      },
+      {
+        "point_id": "f98013c5-fe90-5351-b43e-4d458194d7d2",
+        "chunk_id": "labor_45_2019_qh14_art102",
+        "law_id": "45/2019/QH14",
+        "domain": "labor",
+        "article_number": 102,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "ad04d5aa1160e5e61dce202d92859f2cf087a8e1b3ca47f2dfc6441972b47863"
+      },
+      {
+        "point_id": "adcffa9d-dff8-5937-a5b1-8cd92f9b1767",
+        "chunk_id": "housing_27_2023_qh15_art190",
+        "law_id": "27/2023/QH15",
+        "domain": "housing",
+        "article_number": 190,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "54a03bd72f97ea4cfada856f40725fceced253f142e8d6ffddef614ac8a8ea0c"
+      },
+      {
+        "point_id": "b7e56d0c-f11a-5801-b1dd-46e5a0d10777",
+        "chunk_id": "housing_91_2015_qh13_art117",
+        "law_id": "91/2015/QH13",
+        "domain": "housing",
+        "article_number": 117,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "4dcf307b8f04a6aebcfcaad02523c03e137143b2bd7567915b51ed0babd44f58"
+      },
+      {
+        "point_id": "a95850cc-4071-5876-aa2c-2cdba31977b1",
+        "chunk_id": "education_81_2021_n_cp_annex_x_artpl-x",
+        "law_id": "81/2021/NĐ-CP",
+        "domain": "education",
+        "article_number": "PL-X",
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "a4e8f6ad10e27bb881650ed830236b59e3ba7e47c09e781684640aaed90be2fd"
+      },
+      {
+        "point_id": "4dd3de22-8f86-5317-a00e-c545e10cacae",
+        "chunk_id": "labor_145_2020_n_cp_annex_v_art11_part3",
+        "law_id": "145/2020/NĐ-CP",
+        "domain": "labor",
+        "article_number": 11,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "6cfd0883135d98ecbda46b976c81e73381495060f1904e2a2e122058610bc99e"
+      },
+      {
+        "point_id": "e0a3cd72-f8a2-568f-b3f1-608314eb2da3",
+        "chunk_id": "labor_12_2022_n_cp_art44_part1",
+        "law_id": "12/2022/NĐ-CP",
+        "domain": "labor",
+        "article_number": 44,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "c6bec3f1b25c67eca51551825927453e4d862f6f38471f22c0521593c9847df7"
+      }
+    ],
+    "points_after": 1815,
+    "expected_points_after": 1815
+  },
+  "rerun_http_requests": [
+    {
+      "method": "GET",
+      "path": "/collections"
+    },
+    {
+      "method": "GET",
+      "path": "/collections/legal_scoped_collection"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points/count"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points"
+    },
+    {
+      "method": "POST",
+      "path": "/collections/legal_scoped_collection/points/count"
+    },
+    {
+      "method": "GET",
+      "path": "/collections/legal_scoped_collection"
+    }
+  ],
+  "rerun_write_request_count": 0,
+  "torch_loaded_in_cached_rerun_process": false,
+  "sample_checks": [
+    {
+      "point_id": "28724e2e-9795-5d22-8f8d-a827a66ad50e",
+      "chunk_id": "housing_27_2023_qh15_art168",
+      "law_id": "27/2023/QH15",
+      "domain": "housing",
+      "article_number": 168,
+      "payload_field_count": 40,
+      "all_metadata_matches": true,
+      "text_sha256": "66d8543f5e95615d3aaface9d1ddbd6b60bc9a0154fd59389163df77c5ff0e66",
+      "vector_dimension": 1024,
+      "vector_norm": 1.0
+    },
+    {
+      "point_id": "55775237-f576-502d-bafd-faa02f6a6842",
+      "chunk_id": "housing_91_2015_qh13_art25",
+      "law_id": "91/2015/QH13",
+      "domain": "housing",
+      "article_number": 25,
+      "payload_field_count": 40,
+      "all_metadata_matches": true,
+      "text_sha256": "1486f41e00fc1a0c255162b6fc8c3730616689b7e0e66addca522cfb85a53c3b",
+      "vector_dimension": 1024,
+      "vector_norm": 1.0
+    },
+    {
+      "point_id": "5ee2134f-a54a-5a1a-accb-4a570e3d1e10",
+      "chunk_id": "labor_145_2020_n_cp_annex_v_art3",
+      "law_id": "145/2020/NĐ-CP",
+      "domain": "labor",
+      "article_number": 3,
+      "payload_field_count": 41,
+      "all_metadata_matches": true,
+      "text_sha256": "a84e98faee3443387f04f05f2642a217b8a8cb08943222f1f83a8560877dc3bd",
+      "vector_dimension": 1024,
+      "vector_norm": 1.0
+    },
+    {
+      "point_id": "68ff9496-a186-521a-b0d5-b5382d0d836d",
+      "chunk_id": "labor_145_2020_n_cp_annex_i_artpl-i_part1",
+      "law_id": "145/2020/NĐ-CP",
+      "domain": "labor",
+      "article_number": "PL-I",
+      "payload_field_count": 43,
+      "all_metadata_matches": true,
+      "text_sha256": "5934590678258b74b06cf7bf13b58dc97bdbfe853a8808773aafa4062d21e922",
+      "vector_dimension": 1024,
+      "vector_norm": 1.0
+    },
+    {
+      "point_id": "75c2aa01-bac2-596c-aafe-d29efb4a6874",
+      "chunk_id": "labor_12_2022_n_cp_art42_part4",
+      "law_id": "12/2022/NĐ-CP",
+      "domain": "labor",
+      "article_number": 42,
+      "payload_field_count": 40,
+      "all_metadata_matches": true,
+      "text_sha256": "4c2407a14652e78f2ec57469742525bf27485767a7ddbd2eb03d861535a9dbe8",
+      "vector_dimension": 1024,
+      "vector_norm": 1.0
+    },
+    {
+      "point_id": "b3ae4861-e4c9-57fa-94e1-92b6106060f7",
+      "chunk_id": "education_81_2021_n_cp_art10_part4",
+      "law_id": "81/2021/NĐ-CP",
+      "domain": "education",
+      "article_number": 10,
+      "payload_field_count": 40,
+      "all_metadata_matches": true,
+      "text_sha256": "2a65ff73ddeb43e0b6e9452d679d1416439ec4de1d9a9d1a7ac5e46e0fa2f84d",
+      "vector_dimension": 1024,
+      "vector_norm": 1.0
+    },
+    {
+      "point_id": "c4cc118e-1335-5583-b7a1-e18307ce42d7",
+      "chunk_id": "education_10_2016_tt_bgd_t_annex_10_art20",
+      "law_id": "10/2016/TT-BGDĐT",
+      "domain": "education",
+      "article_number": 20,
+      "payload_field_count": 40,
+      "all_metadata_matches": true,
+      "text_sha256": "34e0e4c6823090bc2f4fb1fa388e0c40025c177163dcbca48e836843212bd8f7",
+      "vector_dimension": 1024,
+      "vector_norm": 1.0000001192092896
+    },
+    {
+      "point_id": "d922c9a9-5b16-5cca-9c3d-e0bc2e2acb6f",
+      "chunk_id": "housing_27_2023_qh15_art128",
+      "law_id": "27/2023/QH15",
+      "domain": "housing",
+      "article_number": 128,
+      "payload_field_count": 40,
+      "all_metadata_matches": true,
+      "text_sha256": "3e419aa34ad51f1317b41a74328ec07bf970e914d843780febaa0c8618213a1f",
+      "vector_dimension": 1024,
+      "vector_norm": 0.9999999403953552
+    },
+    {
+      "point_id": "e47329c8-32d3-570b-babb-17330eb21e83",
+      "chunk_id": "education_97_2023_n_cp_art2",
+      "law_id": "97/2023/NĐ-CP",
+      "domain": "education",
+      "article_number": 2,
+      "payload_field_count": 40,
+      "all_metadata_matches": true,
+      "text_sha256": "a1a343258cc298f65dda25ec139e99e7dd7b0378eda4dd9496b642cb16138739",
+      "vector_dimension": 1024,
+      "vector_norm": 0.9999999403953552
+    }
+  ],
+  "runtime_versions": {
+    "qdrant-client": "1.9.2",
+    "sentence-transformers": "5.2.0",
+    "torch": "2.10.0",
+    "transformers": "4.57.3",
+    "numpy": "2.3.5",
+    "httpx": "0.28.1",
+    "portalocker": "2.10.1"
+  },
+  "cli_rerun": {
+    "status": "PASS",
+    "source": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/03_chunks/legal_chunks.jsonl",
+    "model_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "device": "cpu",
+    "batch_size": 32,
+    "inference_dtype": "float32",
+    "source_sha256": "20fc818b1515e7eec5c421304dca1180864371a159a134e5f620f3c2bad4a811",
+    "total_chunks": 1815,
+    "valid_chunks": 1815,
+    "invalid_chunks": 0,
+    "duplicate_chunk_ids": 0,
+    "invalid_records": [],
+    "string_article_numbers": 52,
+    "encoded_this_run": 0,
+    "cache_hits": 1815,
+    "verified_points": 1815,
+    "total_vectors_ready": 1815,
+    "upserted_points": 0,
+    "existing_input_points_before": 1815,
+    "skipped_existing_points": 1815,
+    "successful_batches": 57,
+    "failed_batches": 0,
+    "retry_attempts": 0,
+    "upsert_batches": 0,
+    "points_before": 1815,
+    "sample_checks": [
+      {
+        "point_id": "bb94b60a-895c-555b-b18d-b35509f1621d",
+        "chunk_id": "housing_91_2015_qh13_art151",
+        "law_id": "91/2015/QH13",
+        "domain": "housing",
+        "article_number": 151,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "769f524db4409b1ff693b80644d6e1f5d90098f1aaae2bf8a6bdfbd1e655dbc5"
+      },
+      {
+        "point_id": "affdcaa3-0072-5190-8f36-1a640c3a7858",
+        "chunk_id": "housing_91_2015_qh13_art353",
+        "law_id": "91/2015/QH13",
+        "domain": "housing",
+        "article_number": 353,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "ef7a97c763419ead62c551fa3bc0a28e7d87fa471b43ffd49cfe2564992c7001"
+      },
+      {
+        "point_id": "b0e12364-9e8a-5ead-a56a-295ead75ca19",
+        "chunk_id": "labor_45_2019_qh14_art104",
+        "law_id": "45/2019/QH14",
+        "domain": "labor",
+        "article_number": 104,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "17e567a87fcf78c591e931283459a96c2f0e3ea10cbd1f62119d10a08c1fdb75"
+      },
+      {
+        "point_id": "f98013c5-fe90-5351-b43e-4d458194d7d2",
+        "chunk_id": "labor_45_2019_qh14_art102",
+        "law_id": "45/2019/QH14",
+        "domain": "labor",
+        "article_number": 102,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "ad04d5aa1160e5e61dce202d92859f2cf087a8e1b3ca47f2dfc6441972b47863"
+      },
+      {
+        "point_id": "adcffa9d-dff8-5937-a5b1-8cd92f9b1767",
+        "chunk_id": "housing_27_2023_qh15_art190",
+        "law_id": "27/2023/QH15",
+        "domain": "housing",
+        "article_number": 190,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "54a03bd72f97ea4cfada856f40725fceced253f142e8d6ffddef614ac8a8ea0c"
+      },
+      {
+        "point_id": "b7e56d0c-f11a-5801-b1dd-46e5a0d10777",
+        "chunk_id": "housing_91_2015_qh13_art117",
+        "law_id": "91/2015/QH13",
+        "domain": "housing",
+        "article_number": 117,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "4dcf307b8f04a6aebcfcaad02523c03e137143b2bd7567915b51ed0babd44f58"
+      },
+      {
+        "point_id": "a95850cc-4071-5876-aa2c-2cdba31977b1",
+        "chunk_id": "education_81_2021_n_cp_annex_x_artpl-x",
+        "law_id": "81/2021/NĐ-CP",
+        "domain": "education",
+        "article_number": "PL-X",
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "a4e8f6ad10e27bb881650ed830236b59e3ba7e47c09e781684640aaed90be2fd"
+      },
+      {
+        "point_id": "4dd3de22-8f86-5317-a00e-c545e10cacae",
+        "chunk_id": "labor_145_2020_n_cp_annex_v_art11_part3",
+        "law_id": "145/2020/NĐ-CP",
+        "domain": "labor",
+        "article_number": 11,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "6cfd0883135d98ecbda46b976c81e73381495060f1904e2a2e122058610bc99e"
+      },
+      {
+        "point_id": "e0a3cd72-f8a2-568f-b3f1-608314eb2da3",
+        "chunk_id": "labor_12_2022_n_cp_art44_part1",
+        "law_id": "12/2022/NĐ-CP",
+        "domain": "labor",
+        "article_number": 44,
+        "vector_dimension": 1024,
+        "full_payload_matches": true,
+        "text_sha256": "c6bec3f1b25c67eca51551825927453e4d862f6f38471f22c0521593c9847df7"
+      }
+    ],
+    "points_after": 1815,
+    "expected_points_after": 1815,
+    "corrupt_cache_entries": 0,
+    "finished_at_utc": "2026-11-06T03:02:07.848127+00:00",
+    "elapsed_seconds": 2.549
+  }
+}

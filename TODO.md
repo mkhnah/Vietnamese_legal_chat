@@ -670,14 +670,45 @@ legal_chatbot_nckh/
 * **An toàn & idempotence**: Xác minh vector/index thực tế trước khi tạo bổ sung; schema không tương thích báo lỗi migration. Không xóa collection/index, không ghi points, không ghi đè `.env`.
 * **Tiêu chí hoàn thành**: Đã tạo và kiểm tra trên Qdrant server v1.9.0 bằng SDK v1.9.2: `legal_scoped_collection`, 1024/COSINE, `on_disk_payload=True`, đủ 3 indexes đúng kiểu, status `green`, 0 points. Chạy lần hai không tạo thêm collection/index. 43 unit tests + 1 integration test và 166 regression tests pass (2026-11-04).
 
-### Task 6.2: Viết script import dữ liệu Embedding (`backend/import_data.py`)
-* **Nhiệm vụ**: Chuyển hóa toàn bộ `legal_chunks.jsonl` thành Vector Dense và nạp vào Qdrant.
-* **Chi tiết kỹ thuật**:
-  - Load model `BAAI/bge-m3` qua thư viện `sentence-transformers` (hoặc HuggingFace Transformers).
-  - Encode theo batch (batch_size=32/64) kèm thanh tiến trình `tqdm`.
-  - Upload batch points kèm metadata payload đầy đủ vào Qdrant.
-* **Output**: Script `backend/import_data.py` và script thực thi `backend/import_data.sh`.
-* **Tiêu chí hoàn thành**: 100% chunks trong `legal_chunks.jsonl` được nạp vào Qdrant mà không lỗi.
+### Task 6.2: Viết script import dữ liệu Embedding (`backend/import_data.py`) [x] (ĐÃ HOÀN THÀNH)
+
+* **Nhiệm vụ đã thực hiện**: Encode dữ liệu `data_pipeline/data/03_chunks/legal_chunks.jsonl` bằng BGE-M3 và import vào collection có sẵn `legal_scoped_collection`; nghiệm thu ngày **06/11/2026**.
+* **Đọc và kiểm tra dữ liệu**:
+  - Kiểm tra từng dòng JSONL, các trường định danh/nội dung bắt buộc, JSON không hợp lệ, trường JSON trùng và `chunk_id` trùng; thống kê các dòng không hợp lệ.
+  - Xác nhận cấu trúc nguồn dùng `chunk_text`; truyền nguyên nội dung này vào encoder, giữ toàn bộ metadata gốc và cấu trúc pháp lý lồng nhau trong payload.
+  - Kết quả nguồn: **1.815 chunks hợp lệ, 0 không hợp lệ, 0 `chunk_id` trùng**.
+* **Embedding và tạo point**:
+  - Dùng `sentence-transformers` với đúng model `BAAI/bge-m3`, cố định revision `5617a9f61b028005a4858fdac845db406aefb181`.
+  - Kiểm tra embedding **1024 chiều**, không NaN/Inf, không vector rỗng/zero; chuẩn hóa L2 bằng float32 cho COSINE và chặn việc cắt nội dung âm thầm khi vượt giới hạn model.
+  - Batch size mặc định lấy từ Settings (32), cho phép cấu hình; có `tqdm` và log theo batch. Sắp batch theo độ dài để giảm padding, không sửa nội dung hoặc thứ tự trong file nguồn.
+  - Point ID là **UUIDv5 ổn định từ `chunk_id`**, độc lập với thứ tự dữ liệu/batch size; phát hiện xung đột với point có metadata không cùng `chunk_id` trước khi ghi.
+* **Upload, retry và resume**:
+  - Tái sử dụng **Settings và `QdrantVectorManager`**; chỉ đọc/xác minh schema collection và ba payload index trước import, không tạo lại hoặc thay đổi cấu hình Task 6.1.
+  - Batch upsert với `wait=True`; retry lỗi kết nối/HTTP tạm thời bằng exponential backoff có giới hạn.
+  - Cache SQLite tại `backend/.import_cache/bge_m3.sqlite3`, có checksum và khóa độc quyền; key gồm text, model revision, dtype và normalization. Cache được git ignore.
+  - Lưu embedding trước upload; chỉ checkpoint sau khi Qdrant trả **COMPLETED** và point được đọc lại khớp đầy đủ payload/vector. Khi resume, xác minh server thay vì tin hoàn toàn checkpoint cũ.
+  - Đối soát bằng count chính xác: `points_before + valid_chunks - existing_input_points_before`; không xóa các point ngoài dữ liệu đầu vào.
+* **Kết quả import và kiểm chứng trên server thật**:
+  - Qdrant server **v1.9.0**; lượt nghiệm thu dùng **CPU FP32, batch 16**, encode và xác minh đủ **1.815 vector/point**, **114 batch thành công, 0 thất bại**, thời gian **913,643 giây**.
+  - Trước lượt nghiệm thu đã có **451 point** từ các lượt thử/resume cùng nguồn; count sau import: **451 + 1.815 − 451 = 1.815**.
+  - Quét độc lập toàn bộ collection: **0 ID thiếu/lạ/trùng**; toàn bộ payload/text khớp nguồn, vector đúng 1024 chiều và hợp lệ. Lưu thêm kết quả 8 mẫu ngẫu nhiên và một mẫu phụ lục.
+  - Chạy lại cả importer và CLI với batch 32: **1.815 cache hits, 0 encode mới, 0 upsert**, **57 batch thành công**, count giữ nguyên **1.815 → 1.815**; CLI hoàn tất trong **2,549 giây**.
+  - Dấu vết HTTP của lượt kiểm chứng chạy lại không có thao tác ghi/xóa; không load Torch/model khi cache đầy đủ.
+* **Kiểm thử và điều chỉnh dependencies**:
+  - `tests/test_import_data.py` bao phủ đọc JSONL, thiếu trường/trùng ID, dimension/NaN/Inf/norm, UUID và payload, batch upload, retry, resume, acknowledgement/read-back, cache hỏng/khóa cache, count mismatch, nguồn thay đổi và chống ghi đè nguồn; kiểm tra chạy lại cùng importer và chạy shell/Python từ thư mục khác.
+  - **94 unit tests + 2 integration tests = 96 PASS** cho importer và Task 6.1; **166 regression tests PASS** cho SFT/chunking; tổng **262 PASS**.
+  - Kiểm chứng thêm trên **Python 3.11 / Torch 2.4.1 / sentence-transformers 3.1.1 / Transformers 4.45.2 / NumPy 1.26.4 / HTTPX 0.27.2**: 96 tests PASS và encode một chunk nguồn thật thành vector `(1, 1024)` hợp lệ.
+  - Bổ sung `portalocker` cho khóa cache và nâng minimum `sentence-transformers` lên 3.1.1 để hỗ trợ API sử dụng trong importer; giữ các bounds còn lại.
+* **Output đã tạo**:
+  - `backend/import_data.py`, `backend/import_data.sh` (hỗ trợ chọn interpreter bằng `PYTHON_BIN`), `tests/test_import_data.py`.
+  - `docs/qdrant_import_report.md` và `docs/qdrant_import_report.json`: báo cáo cùng số liệu lượt import.
+  - `docs/qdrant_import_verification.json`: quét toàn bộ point, mẫu kiểm tra, HTTP trace và kết quả CLI chạy lại.
+  - `docs/qdrant_import_compatibility.json`: kết quả embedding thật trên môi trường dependency khai báo.
+* **Bảo vệ dữ liệu và giới hạn đã ghi nhận**:
+  - Đối chiếu SHA-256 xác nhận nguồn JSONL, `.env`, benchmark/SFT artifacts, DOCX và code/config Task 6.1 giữ nguyên; không xóa collection/index/point, không triển khai Task 6.3–6.5.
+  - Giữ nguyên **52 nhãn phụ lục dạng chuỗi** trong `article_number`; Integer index hiện tại không hỗ trợ lọc số cho các nhãn này. Không ép kiểu hoặc tự sửa metadata pháp lý.
+  - Đã xử lý sai lệch làm tròn FP16 bằng chuẩn hóa float32 và thêm regression test. Sau thử nghiệm tài nguyên trên máy 8 GB RAM, bộ vector nghiệm thu cuối dùng hoàn toàn **FP32**; cache phân biệt các precision.
+* **Tiêu chí hoàn thành**: [x] Toàn bộ chunks hợp lệ đã encode/import; [x] vector/payload được xác minh đầy đủ trên Qdrant thật; [x] đối soát count và chạy lại an toàn; [x] kiểm thử liên quan PASS, có báo cáo và dữ liệu gốc không đổi.
 
 ### Task 6.3: Cài đặt BM25 Lexical Index với bộ tách từ tiếng Việt (`backend/src/search.py`)
 * **Nhiệm vụ**: Xây dựng bộ tìm kiếm từ khóa chính xác để tìm kiếm các thuật ngữ pháp lý đặc thù và số hiệu điều luật.

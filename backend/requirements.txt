@@ -18,7 +18,7 @@ numpy>=1.24.0,<2.1.0
 
 # Deep Learning, Embeddings & Reranking
 torch>=2.1.0,<2.5.0
-sentence-transformers>=2.6.0,<3.2.0
+sentence-transformers>=3.1.1,<3.2.0   # model_kwargs and local_files_only in the importer
 transformers>=4.40.0,<4.46.0
 
 # HTTP Clients & Cloud LLM Integrations
@@ -34,4 +34,5 @@ redis>=5.0.2,<5.2.0
 
 # Utilities
 tqdm>=4.66.0
+portalocker>=2.7.0,<3.0.0             # Exclusive lock for resumable embedding cache
 loguru>=0.7.2
