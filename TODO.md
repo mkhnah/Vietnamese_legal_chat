@@ -711,13 +711,27 @@ legal_chatbot_nckh/
 * **Tiêu chí hoàn thành**: [x] Toàn bộ chunks hợp lệ đã encode/import; [x] vector/payload được xác minh đầy đủ trên Qdrant thật; [x] đối soát count và chạy lại an toàn; [x] kiểm thử liên quan PASS, có báo cáo và dữ liệu gốc không đổi.
 
 ### Task 6.3: Cài đặt BM25 Lexical Index với bộ tách từ tiếng Việt (`backend/src/search.py`)
-* **Nhiệm vụ**: Xây dựng bộ tìm kiếm từ khóa chính xác để tìm kiếm các thuật ngữ pháp lý đặc thù và số hiệu điều luật.
-* **Chi tiết kỹ thuật**:
-  - Sử dụng `pyvi.ViTokenizer.tokenize` hoặc `underthesea` để tách từ tiếng Việt (ghép từ phức).
-  - Khởi tạo `BM25Okapi` trên toàn bộ corpus chunks.
-  - Lưu trữ serialized index (Pickle/JSON) để load nhanh khi khởi động backend.
-* **Output**: Hàm `bm25_search(query: str, top_k: int = 15) -> List[SearchResult]`.
-* **Tiêu chí hoàn thành**: Tìm kiếm chính xác các từ khóa như *"Điều 115"*, *"học phí đại học"*, *"tiền đặt cọc"*.
+* **Trạng thái**: ✅ **DONE — nghiệm thu ngày 08/11/2026**.
+* **Dữ liệu và index thực tế**:
+  - Build `BM25Okapi(k1=1.5, b=0.75, epsilon=0.25)` trên **1.815/1.815 chunks hợp lệ**, 0 dòng lỗi, 0 ID trùng; đọc đúng `chunk_text` và giữ toàn bộ metadata nguồn, kể cả 52 nhãn phụ lục dạng chuỗi.
+  - Artifact `backend/data/bm25_index.json.gz`: **1.899.119 bytes**; build 2,948 giây, save 1,139 giây, load/validate 0,673 giây trong process đã import thư viện. Đã thêm `.gitignore`; không commit artifact sinh tự động.
+* **Tokenizer và API đã triển khai**:
+  - Dùng PyVi; giữ dấu, số hiệu, số tiền và từ phủ định; kết hợp compound/âm tiết có kiểm soát TF. Anchor Điều/Khoản/Điểm và metadata chỉ bổ sung một lần; không tự suy diễn quan hệ điểm → khoản từ các mảng ID.
+  - `bm25_search(query: str, top_k: int = 15) -> list[SearchResult]`; kết quả có ID, `chunk_text`, raw BM25 score và bản sao đầy đủ metadata. Corpus không bị sửa; query rỗng/top-k không dương trả `[]`; ties theo `chunk_id`, loại NaN/Inf.
+  - Query chỉ gồm căn cứ được lọc theo văn bản/điều/khoản của chính chunk; query tự nhiên vẫn cho phép cross-reference. Xếp hạng theo raw BM25, không cộng điểm/rerank.
+* **Lưu/load và chống index cũ**:
+  - JSON nén chứa đầy đủ state BM25, tokenized corpus, documents, tokenizer/model-resource fingerprints, params, phiên bản và thời điểm build; load không retokenize/refit.
+  - Kiểm tra SHA-256 nguồn lúc build/save/load/search; chặn artifact lỗi/thiếu/không tương thích; atomic save giữ file cũ nếu lỗi trước replace. Không âm thầm dùng index cũ hoặc rebuild.
+* **Kết quả kiểm chứng**:
+  - Đủ **7 query bắt buộc** trên corpus thật, đối chiếu nội dung và metadata; build/load/API công khai trả kết quả giống nhau.
+  - `Điều 115`: 6 chunks/5 văn bản; `Điều 20`: 12 chunks/9 văn bản; `Khoản 2 Điều 20`: 8 chunks/8 văn bản. Số hiệu giúp phân biệt khi nhiều luật có cùng số điều.
+  - `tiền đặt cọc`: top 1 là **Điều 328, 91/2015/QH13**; `học phí đại học`: top 1 là **Điều 11, 81/2021/NĐ-CP**; `hợp đồng lao động`: top 1 là Điều 22 Bộ luật Lao động; query `45/2019/QH14` trả đúng số hiệu.
+  - **171 tests PASS, 2 SKIPPED**: 77 tests BM25 gồm corpus thật và 94 regression tests Task 6.1–6.2. Hai tests live Qdrant opt-in không bật; không tuyên bố live integration PASS.
+* **Output**: `backend/src/search.py`, `tests/test_bm25_search.py`, artifact đã build, `docs/bm25_search_report.md`, `docs/bm25_search_verification.json`; dependency đã được khai báo nên không thêm thư viện vào requirements.
+* **Bảo toàn và giới hạn**:
+  - Đối chiếu 703 file baseline: chỉ `.gitignore` và Task 6.3 trong `TODO.md` thay đổi; 701 file cũ còn lại giữ nguyên. Không sửa chunks/metadata/code hoặc báo cáo Task 6.1–6.2, không gọi Qdrant hoặc chạy embedding.
+  - Lexical có thể khớp một phần từ; không suy luận hiệu lực hoặc ngữ nghĩa pháp luật. Chưa triển khai Hybrid Search/Reranker của Task 6.4–6.5.
+* **Tiêu chí hoàn thành**: [x] Toàn bộ corpus; [x] tokenizer pháp lý; [x] API và metadata; [x] serialization/load/fingerprint; [x] kiểm thử và query thật PASS; [x] bảo toàn Task 6.1–6.2 và có báo cáo.
 
 ### Task 6.4: Cài đặt thuật toán Hybrid Search (Reciprocal Rank Fusion - RRF)
 * **Nhiệm vụ**: Hợp nhất kết quả tìm kiếm giữa Dense Vector Search và BM25 Lexical Search.

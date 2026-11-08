@@ -1,0 +1,1631 @@
+{
+  "verified_at_utc": "2026-11-08T14:00:14.446947+00:00",
+  "environment": {
+    "python": "3.11.15",
+    "rank-bm25": "0.2.2",
+    "pyvi": "0.1.1",
+    "numpy": "1.26.4",
+    "pytest": "8.4.2",
+    "qdrant-client": "1.9.2",
+    "httpx": "0.27.2"
+  },
+  "source": {
+    "path": "data_pipeline/data/03_chunks/legal_chunks.jsonl",
+    "chunks": 1815,
+    "invalid_chunks": 0,
+    "sha256": "20fc818b1515e7eec5c421304dca1180864371a159a134e5f620f3c2bad4a811"
+  },
+  "index": {
+    "path": "backend/data/bm25_index.json.gz",
+    "format": "gzip JSON, full BM25Okapi state, checksummed",
+    "bytes": 1899119,
+    "sha256": "bcbef22ce1cc61e6a45c67821d891e6f48cf133832b3919ecba78fd67bdbb842",
+    "build_seconds": 2.9475735000000896,
+    "save_seconds": 1.1385629579999659,
+    "build_and_save_seconds": 4.086136458000055,
+    "load_seconds": 0.6733965829998851,
+    "parameters": {
+      "k1": 1.5,
+      "b": 0.75,
+      "epsilon": 0.25
+    },
+    "tokenizer": {
+      "pyvi": "0.1.1",
+      "resources": {
+        "ViTokenizer.py": "ad11cdacf45b5b2801cd97a473f70effb3a36b94779b80c776a11cedaa18e1c1",
+        "models/pyvi3.pkl": "6cdd73aee04b6a4ad7320ca85d27d931a7ef870cfdd41beb148e86bdb8aca134",
+        "models/words.txt": "517743d27e71d43343e4b8e9e89015cdc68d84ebe1d48106449e501d918ece4a"
+      },
+      "version": "legal-pyvi-1"
+    },
+    "metadata_mapping_all_chunks_matches_source": true,
+    "token_count": 635399,
+    "vocabulary_size": 8401,
+    "built_at_utc": "2026-11-08T14:00:10.865453+00:00"
+  },
+  "queries": [
+    {
+      "query": "Điều 115",
+      "result_count_top_15": 6,
+      "warm_search_seconds": 0.010037833999831491,
+      "metadata_matches_source": true,
+      "build_load_public_api_results_identical": true,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "housing_91_2015_qh13_art115",
+          "score": 19.639664200602944,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 115,
+          "article_title": "Quyền tài sản",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "bdc7717509e1eea383ffc2e69f52e672d3a8955acd55c35b1e03c21efc1270e3",
+          "metadata_sha256": "b48283955a904fcd1216f2f9d331ab1548ca6783b04491136735d3875a1287a6"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_145_2020_n_cp_art115",
+          "score": 18.70007732484796,
+          "law_id": "145/2020/NĐ-CP",
+          "domain": "labor",
+          "article_number": 115,
+          "article_title": "Trách nhiệm thi hành",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "f3484b55444cfd85d74f73e4ad1bf7afc562089b5135b6ceda78b9dea9d73255",
+          "metadata_sha256": "609a8d56084e564413b89f0ef2bcc8f042801aef413f37134e2e136eb7f91511"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "education_43_2019_qh14_art115",
+          "score": 18.27060389941297,
+          "law_id": "43/2019/QH14",
+          "domain": "education",
+          "article_number": 115,
+          "article_title": "Quy định chuyển tiếp",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "084dbffa9664bb2d27d0a441860d270a2e1d82e6f2c48c22b50333298ebb0084",
+          "metadata_sha256": "657e9f035184c2f667d0558e3ffe160fbd0cf5e31ac66969a7e3536de1d0a9d0"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_45_2019_qh14_art115",
+          "score": 16.43310011518446,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 115,
+          "article_title": "Nghỉ việc riêng, nghỉ không hưởng lương",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "22ab6ba7b3a286a892d0b61ce690a06d0051a5af6c7f1f2b3c47cb03eee036b5",
+          "metadata_sha256": "516ee5e0da8bb9c86e6ab71b6d2aaf66b3ab6566468f9c5ce0ad6de0ba3f5d86"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "housing_27_2023_qh15_art115_part2",
+          "score": 11.965472108733632,
+          "law_id": "27/2023/QH15",
+          "domain": "housing",
+          "article_number": 115,
+          "article_title": "Vốn để phát triển đối với từng loại nhà ở",
+          "clause_ids": [
+            4,
+            5
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "đ",
+            "e",
+            "g",
+            "a",
+            "b",
+            "c",
+            "d",
+            "đ"
+          ],
+          "chunk_text_sha256": "b2c0b62266ac00beaeb157542a7232c0b7e7a83f08136e2c2c40ef3f14bce189",
+          "metadata_sha256": "90ea1eda335e61bb6a469ec1bb0a4e5e0b9947b192a65a02ee95fa5e283ca7b6"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "housing_27_2023_qh15_art115_part1",
+          "score": 11.700563143182759,
+          "law_id": "27/2023/QH15",
+          "domain": "housing",
+          "article_number": 115,
+          "article_title": "Vốn để phát triển đối với từng loại nhà ở",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "đ",
+            "a",
+            "b",
+            "a",
+            "b",
+            "c",
+            "d",
+            "đ",
+            "e",
+            "g",
+            "h",
+            "i"
+          ],
+          "chunk_text_sha256": "2b27584e673cd6f391926a94bf86fd62a930cff75d3c6f50374c4f85249d918c",
+          "metadata_sha256": "e58ca1bb253979ce51ddae23522c64b50987c539752aae1bb72bf6a771831a06"
+        }
+      ]
+    },
+    {
+      "query": "Điều 20",
+      "result_count_top_15": 12,
+      "warm_search_seconds": 0.009818209000059142,
+      "metadata_matches_source": true,
+      "build_load_public_api_results_identical": true,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "education_43_2019_qh14_art20",
+          "score": 15.066702208956585,
+          "law_id": "43/2019/QH14",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Không truyền bá tôn giáo trong cơ sở giáo dục",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "9c2c5f11c37b71bf028d67f4684573c053f3de4dffaf58840fc294ec6e06c66f",
+          "metadata_sha256": "6c1c6e209d9a2a6e576bc51518f7da4add3ca8f20ba4f7c90f17876f0d04a3f3"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "housing_91_2015_qh13_art20",
+          "score": 15.065901582458093,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 20,
+          "article_title": "Người thành niên",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "31f3b004e57f3121d1da572ec1e44724114534c7b07235f1cb0f307d8e7fe758",
+          "metadata_sha256": "5c9367b1f678ca0e88d6d53d2544b753e808bf083a1bd6fc7469a667f7c50059"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "education_08_2021_tt_bgd_t_annex_13_art20",
+          "score": 12.982809146809164,
+          "law_id": "08/2021/TT-BGDĐT",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Xử lý vi phạm đối với sinh viên",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "f65899f6ae274881fb48c99219232f89520972f1476838419c7cb87844111c4c",
+          "metadata_sha256": "617f82e679cd69b868a33ee7b7387312f7bb5575ef1afc23439ee2cacdceafd3"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_145_2020_n_cp_art20",
+          "score": 12.3375045813027,
+          "law_id": "145/2020/NĐ-CP",
+          "domain": "labor",
+          "article_number": 20,
+          "article_title": "Nộp bổ sung tiền ký quỹ",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "7081d3917619da6409d550a04cd0fbdeaba8ee139d67f0c365e5aecc131c0b3b",
+          "metadata_sha256": "08e76349ceb8ba76e88bf17a0810b8d900de11366985df6aef38651d11fdb204"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_45_2019_qh14_art20",
+          "score": 10.932901323017491,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 20,
+          "article_title": "Loại hợp đồng lao động",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "ad70988ff87e0c7dc8f73cf430c06176c6f86966478dd107c2242379e6fdcc88",
+          "metadata_sha256": "7e0255b763af6c946dcc2921fe480ba47b8a611562ecc9ef16e7983354b30bc9"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "education_81_2021_n_cp_art20_part4",
+          "score": 10.763446499384443,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Cơ chế miễn giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí",
+          "clause_ids": [
+            11
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "390909e5d59e228f3555d773c1b6c87684a05dd12413ac69ed7d2c9faa69f599",
+          "metadata_sha256": "3fd6f10b2526b22ccd69977c7e5740d116030ddf62a0bf1fb68716a382b2cdcb"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "labor_12_2022_n_cp_art20",
+          "score": 10.758772778922644,
+          "law_id": "12/2022/NĐ-CP",
+          "domain": "labor",
+          "article_number": 20,
+          "article_title": "Vi phạm quy định về báo cáo công tác an toàn, vệ sinh lao động",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "fdb2f39741c2356d49c14901b2e387cca91b6b9debe9a3c92a5d45aaef9f1bb1",
+          "metadata_sha256": "5acfc51ed89238980deb77a84e77cee144233fdcbd305704788003b9d0ab8b8c"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "education_81_2021_n_cp_art20_part1",
+          "score": 10.062655462831088,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Cơ chế miễn giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b"
+          ],
+          "chunk_text_sha256": "f89e004d59625029aed49070cf9553d32a07fa8fcd20ebfd155e5754d75a3b3e",
+          "metadata_sha256": "d13b8209f91ab433b6119cd3bc8246eae56f1a6ab8f783d93fe7636ae45c6cfb"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "housing_27_2023_qh15_art20",
+          "score": 9.088748475624318,
+          "law_id": "27/2023/QH15",
+          "domain": "housing",
+          "article_number": 20,
+          "article_title": "Quyền của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "đ"
+          ],
+          "chunk_text_sha256": "955c496a04d369f4d9190afb62123e0b134f519e8fb4aa735d6b983eb69355a1",
+          "metadata_sha256": "e9079bc8d4b7fdd8ef6e0aba425484d14e4c60f670ffc9665aef13235e00c7f2"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "education_10_2016_tt_bgd_t_annex_10_art20",
+          "score": 8.843675184932922,
+          "law_id": "10/2016/TT-BGDĐT",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Lớp sinh viên",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "34e0e4c6823090bc2f4fb1fa388e0c40025c177163dcbca48e836843212bd8f7",
+          "metadata_sha256": "d95e814e90997b2de143da29d57d916e05a701bd8933b3e9fa51fb0a2571b0c5"
+        },
+        {
+          "rank": 11,
+          "chunk_id": "education_81_2021_n_cp_art20_part2",
+          "score": 7.847606343396848,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Cơ chế miễn giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí",
+          "clause_ids": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "73879360879822493f14a0121d27b6186b11a7bcaaf3d13bd36ba5e5d0eabfdf",
+          "metadata_sha256": "109a1d9749d1e2e8431a2afa9dbf7ae2e2553b49f145aa089263a43f3ca699e2"
+        },
+        {
+          "rank": 12,
+          "chunk_id": "education_81_2021_n_cp_art20_part3",
+          "score": 7.681061642841663,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Cơ chế miễn giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí",
+          "clause_ids": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "b2368cf4557265383fa780a67ace9b6798ee7b5d52c86681770b3cf03c527d45",
+          "metadata_sha256": "4f9e8c84a51e9bb2b5075ade7be88b4d9a82f6259a78d0bfa3f0cd2fb3578e37"
+        }
+      ]
+    },
+    {
+      "query": "học phí đại học",
+      "result_count_top_15": 15,
+      "warm_search_seconds": 0.008370292000108748,
+      "metadata_matches_source": true,
+      "build_load_public_api_results_identical": true,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "education_81_2021_n_cp_art11_part6",
+          "score": 20.521267845195815,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 11,
+          "article_title": "Học phí đối với giáo dục đại học",
+          "clause_ids": [
+            10,
+            11,
+            12
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "82965adb6b74000af2268f7d7a5f2bb42817d540cd78ab9d7dee4f4438212640",
+          "metadata_sha256": "48414cb7cc18ac86040f2b829768cb48c5fcae603b8ae1892bdadcce785d2217"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "education_81_2021_n_cp_art11_part5",
+          "score": 20.073983992859993,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 11,
+          "article_title": "Học phí đối với giáo dục đại học",
+          "clause_ids": [
+            8,
+            9
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "508555aa3b178a6beb9b5971836cbee688233ea81458e310edbc670ce8c75c61",
+          "metadata_sha256": "dd20f1c1c649b9fd82c12390a620fbf2ee4bd9ac133fe2bfdb8886a2920d9fca"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "education_34_2018_qh14_art1_part34",
+          "score": 19.73999338643037,
+          "law_id": "34/2018/QH14",
+          "domain": "education",
+          "article_number": 1,
+          "article_title": "Sửa đổi, bổ sung một số điều của Luật Giáo dục đại học",
+          "clause_ids": [
+            33,
+            34
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "a",
+            "b"
+          ],
+          "chunk_text_sha256": "85d32f66af62e49065e8794cb96508f9f9da0a519f03610431b96a74276a3ae1",
+          "metadata_sha256": "ea3769344856edb9c7af81121d2f075a3ba618cbbe893be980ffd45cd4d6fb42"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "education_81_2021_n_cp_art11_part4",
+          "score": 19.593978406965952,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 11,
+          "article_title": "Học phí đối với giáo dục đại học",
+          "clause_ids": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "point_ids": [
+            "d"
+          ],
+          "chunk_text_sha256": "734f7346bd9b3e327584dcd24bc0611200dc1d902244b109fe9fa54082070ef3",
+          "metadata_sha256": "7e063962c5cbaa0fecbbe10919ea783ab88f287e9bb2b031f009d5e54d854958"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "education_81_2021_n_cp_art11_part1",
+          "score": 19.414729667995587,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 11,
+          "article_title": "Học phí đối với giáo dục đại học",
+          "clause_ids": [
+            1
+          ],
+          "point_ids": [
+            "a"
+          ],
+          "chunk_text_sha256": "e397f33ce137839c493f6328f4bc3ccfccec1487a895ecd0c73145b2ce7dcbcd",
+          "metadata_sha256": "98ce99bd80eeddde19c425f9431e565587e23de3af53f290561a778fd724dfd5"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "education_81_2021_n_cp_annex_ix_artpl-ix",
+          "score": 19.334568026682817,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": "PL-IX",
+          "article_title": null,
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "b3501fa5ae2cb80227f8d300ed940bda4f7dc5ba2383b299c495956e6f69de07",
+          "metadata_sha256": "bf1b8b1861ca6813d4f48c7e8529c7529f1bd122d3e49d2bd6bc0be06509b817"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "education_81_2021_n_cp_art8_part2",
+          "score": 19.232707589994515,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 8,
+          "article_title": "Nguyên tắc xác định học phí",
+          "clause_ids": [
+            3,
+            4
+          ],
+          "point_ids": [
+            "b",
+            "c",
+            "a",
+            "b"
+          ],
+          "chunk_text_sha256": "735c87ba513a2ef39dc65ee28748f0310bb3c27ac42f5224dc6873f18e4320a3",
+          "metadata_sha256": "7b43fdef5cfc512b623426afcc1c112d8058920a0d39703f102e3b56be8cf800"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "education_81_2021_n_cp_art19_part1",
+          "score": 19.202429521066072,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 19,
+          "article_title": "Hồ sơ thủ tục thực hiện miễn giảm học phí, hỗ trợ chi phí học tập, hỗ trợ tiền đóng học phí đối với người học tại các cơ sở giáo dục mầm non, giáo dục phổ thông, giáo dục thường xuyên, giáo dục nghề nghiệp và giáo dục đại học",
+          "clause_ids": [
+            1
+          ],
+          "point_ids": [
+            "a"
+          ],
+          "chunk_text_sha256": "576ad43f528053b8dc0085d9ac3500cbbd452f29b18bc6a58c3edc2fa6b82c1c",
+          "metadata_sha256": "11758a7b166a57703459e6aa197baea6d384e63ff9a60210b1b67b1542eb91f7"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "education_81_2021_n_cp_art19_part6",
+          "score": 18.92420624635359,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 19,
+          "article_title": "Hồ sơ thủ tục thực hiện miễn giảm học phí, hỗ trợ chi phí học tập, hỗ trợ tiền đóng học phí đối với người học tại các cơ sở giáo dục mầm non, giáo dục phổ thông, giáo dục thường xuyên, giáo dục nghề nghiệp và giáo dục đại học",
+          "clause_ids": [
+            3
+          ],
+          "point_ids": [
+            "c",
+            "d"
+          ],
+          "chunk_text_sha256": "46e64247818bb8363c43586b4e6ae44e28b40a4c28e0efbe697da0adcd55fb88",
+          "metadata_sha256": "19e01e359228cc540591f12cae5f832467b151cd244e994338d2ddcf66c3dca8"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "education_81_2021_n_cp_art19_part7",
+          "score": 18.917620492951027,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 19,
+          "article_title": "Hồ sơ thủ tục thực hiện miễn giảm học phí, hỗ trợ chi phí học tập, hỗ trợ tiền đóng học phí đối với người học tại các cơ sở giáo dục mầm non, giáo dục phổ thông, giáo dục thường xuyên, giáo dục nghề nghiệp và giáo dục đại học",
+          "clause_ids": [
+            3
+          ],
+          "point_ids": [
+            "đ"
+          ],
+          "chunk_text_sha256": "53eb98732337377f1d1348a793d61a4a11622face05dd3b6238b6b288f9a4a8d",
+          "metadata_sha256": "dfa625481a5a22e16082dde056613aa711966c047fc95c9cbdc3bb252b92131b"
+        },
+        {
+          "rank": 11,
+          "chunk_id": "education_81_2021_n_cp_art29",
+          "score": 18.753801478547768,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 29,
+          "article_title": "Mức trần giá dịch vụ giáo dục đại học",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "đ",
+            "e"
+          ],
+          "chunk_text_sha256": "5f060ac426f92f883997cbd6dddc2f94050a05430c53c11c556cfc6da5f001ec",
+          "metadata_sha256": "131b815e04e297fb99e96ed4eb79bbe2a8a20feb4206d135da4631f1a435a6a2"
+        },
+        {
+          "rank": 12,
+          "chunk_id": "education_81_2021_n_cp_art20_part2",
+          "score": 18.49159472071133,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Cơ chế miễn giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí",
+          "clause_ids": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "73879360879822493f14a0121d27b6186b11a7bcaaf3d13bd36ba5e5d0eabfdf",
+          "metadata_sha256": "109a1d9749d1e2e8431a2afa9dbf7ae2e2553b49f145aa089263a43f3ca699e2"
+        },
+        {
+          "rank": 13,
+          "chunk_id": "education_81_2021_n_cp_art11_part3",
+          "score": 18.487421019278376,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 11,
+          "article_title": "Học phí đối với giáo dục đại học",
+          "clause_ids": [
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "2e3f3ff7312b92d2a718ac2c8aab3a860fc745b3fdb901547fca099a929cc16d",
+          "metadata_sha256": "b6a22f4eaa43156d0a4b71c08a4c96694405ebb4496df3612b96d4c160ebf8e6"
+        },
+        {
+          "rank": 14,
+          "chunk_id": "education_97_2023_n_cp_art1_part4",
+          "score": 18.380754982937727,
+          "law_id": "97/2023/NĐ-CP",
+          "domain": "education",
+          "article_number": 1,
+          "article_title": "Sửa đổi, bổ sung một số điều của Nghị định số 81/2021/NĐ-CP ngày 27 tháng 8 năm 2021 của Chính phủ quy định về cơ chế thu, quản lý học phí đối với cơ sở giáo dục thuộc hệ thống giáo dục quốc dân và chính sách miễn, giảm học phí, hỗ trợ chi phí học tập; giá dịch vụ trong lĩnh vực giáo dục, đào tạo (sau đây gọi tắt là Nghị định số 81/2021/NĐ-CP) như sau:",
+          "clause_ids": [
+            3
+          ],
+          "point_ids": [
+            "a"
+          ],
+          "chunk_text_sha256": "992f34955b8aba24f1a8c61bc00e4b6aa4288975a5025787a6c34c95d3d40d86",
+          "metadata_sha256": "f2a45c1e7e8ab803aef115d01a490f9f9642e4c5e7d82e253776a56b1c5c9c1d"
+        },
+        {
+          "rank": 15,
+          "chunk_id": "education_81_2021_n_cp_art8_part1",
+          "score": 18.318941212711735,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 8,
+          "article_title": "Nguyên tắc xác định học phí",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "a"
+          ],
+          "chunk_text_sha256": "55328a45a150060c6983f57a877694f7df6ed6eca2c963debd555e5d6a01d69e",
+          "metadata_sha256": "81c8b496b7b148388ae549bcc6fd9e14a6ff1c95a52372aaeb9d8472f49d8da2"
+        }
+      ]
+    },
+    {
+      "query": "tiền đặt cọc",
+      "result_count_top_15": 15,
+      "warm_search_seconds": 0.00753145900034724,
+      "metadata_matches_source": true,
+      "build_load_public_api_results_identical": true,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "housing_91_2015_qh13_art328",
+          "score": 5.305214957972721,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 328,
+          "article_title": "Đặt cọc",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "aa1e83ea4cb781adab6dea139ab6f4bbbecba5e673532c9faa3759a261e0e8c1",
+          "metadata_sha256": "e4297a8d57f7f07e1352030f251a4af877ddedafce9b7676a9b9c9050fcb3809"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "housing_91_2015_qh13_art552",
+          "score": 4.66534590255582,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 552,
+          "article_title": "Trả tiền công",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "8a3e4e7ad0993548f54ad496888d8b47b086a90a8e307185b287881131daefbb",
+          "metadata_sha256": "b60a6f8fb4aea89099bdcd8de617182e0c137b707ba591d4e8021603f86473ed"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "housing_91_2015_qh13_art280",
+          "score": 4.595550453054388,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 280,
+          "article_title": "Thực hiện nghĩa vụ trả tiền",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "09997fdf2efa19084fe804fa5786cb60142c3febb56b41f9cd4a544383dcc364",
+          "metadata_sha256": "874ad5326c9ae922a158b6ad2098c516f6c35842f17e0def025349fa5023bfa3"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "housing_91_2015_qh13_art481",
+          "score": 4.462700861911981,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 481,
+          "article_title": "Trả tiền thuê",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "ddc02f9657cd7cdfded887632e55ff146f1cf1af82c4eb55610a8fb9942aba24",
+          "metadata_sha256": "3e072e8456a2d10eda88c98ed5fd19ce19cf570997de6a3537aca468eddecc24"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "housing_91_2015_qh13_art440",
+          "score": 4.4025621649066204,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 440,
+          "article_title": "Nghĩa vụ trả tiền",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "c177060398267ef43ace1512ccb4a7221bc98bcbb2a03253561896ad15927a35",
+          "metadata_sha256": "25e415bf93fd45e48aad2a8f29b36b79db6ca289e15421b26bf0cedf1a96e25b"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "housing_91_2015_qh13_art561",
+          "score": 4.333964902090254,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 561,
+          "article_title": "Trả tiền công",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "c5b589e2f2ab5316bcbb4ebc711ed2ed56fe661e82f17b6acec6838981124fe5",
+          "metadata_sha256": "638b1215af7dbb081ba97693689a9aebff9e30105c48b32c52c452c137ee8b7b"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "housing_91_2015_qh13_art357",
+          "score": 4.320368453883409,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 357,
+          "article_title": "Trách nhiệm do chậm thực hiện nghĩa vụ trả tiền",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "70adda27458e2a281987e15bd0f051bf692070290b620c51fdfca9cd98df8ddd",
+          "metadata_sha256": "1b79b3ecdde954e4bc5c5669f3979cebfb5505e808d98de88084a7a99f47b70f"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "housing_91_2015_qh13_art658",
+          "score": 4.236565902301559,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 658,
+          "article_title": "Thứ tự ưu tiên thanh toán",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "168a0bd4b777a56e6e0692fc7c22baffbfaec2349970be7acaac8e877ee472ed",
+          "metadata_sha256": "97d4e6d5bd6ce1c093bc016ac1ddebef385a1b51a332866d363b8e935375b002"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "housing_91_2015_qh13_art447",
+          "score": 4.095167545299933,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 447,
+          "article_title": "Quyền yêu cầu bảo hành",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "3ebafd197e3f08ee2021f783b3a954b7d081f969b1721148d312722a90438972",
+          "metadata_sha256": "25fa203e551307d864ef9fd748e96ae48e507191a95d78a62b92734f88912c61"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "housing_27_2023_qh15_art89_part3",
+          "score": 4.056985383261866,
+          "law_id": "27/2023/QH15",
+          "domain": "housing",
+          "article_number": 89,
+          "article_title": "Bán, cho thuê mua, cho thuê nhà ở xã hội",
+          "clause_ids": [
+            3,
+            4
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "1ca1c4c8a85b334487ac0ad0420a23d5e6362ecd8c3ffb2987bb9c65762ee2f2",
+          "metadata_sha256": "a1c3ce5c611199af69e94b9a36e95f0ca8d6e0f9c62ebd33b032b5d3cce57036"
+        },
+        {
+          "rank": 11,
+          "chunk_id": "housing_91_2015_qh13_art519",
+          "score": 4.018505522311333,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 519,
+          "article_title": "Trả tiền dịch vụ",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "0f6c05f28fd513d1805088891f03c503d763a0325c4d4a6ec27d42bdc7cbff82",
+          "metadata_sha256": "a9d3a4323a45b3e86ae2bb214adab465f2621392b24865d1dbb28c930f4e197c"
+        },
+        {
+          "rank": 12,
+          "chunk_id": "housing_91_2015_qh13_art554",
+          "score": 4.015233836979869,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 554,
+          "article_title": "Hợp đồng gửi giữ tài sản",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "a748cb651a54288c1b0c6f6840fe0d9f735cccec3a254b5a2fb7118c40057c81",
+          "metadata_sha256": "a750a04e299f2784a1632cf15c40c56f6ccfa553aa20394412150c9170090cac"
+        },
+        {
+          "rank": 13,
+          "chunk_id": "housing_91_2015_qh13_art336",
+          "score": 4.014898623709411,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 336,
+          "article_title": "Phạm vi bảo lãnh",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "aaee3aa659156891d197fbfe1120a8edafb87903eeaac9d75c280c348a4585e4",
+          "metadata_sha256": "a7c8bc596041252c70df03f73970fe3337a10687ccb2c79a14873b8881f5bdf7"
+        },
+        {
+          "rank": 14,
+          "chunk_id": "housing_91_2015_qh13_art488",
+          "score": 3.933888305163859,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 488,
+          "article_title": "Trả tiền thuê khoán và phương thức trả",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "09f67530052ecba7776db0a168dcf9a0be39323ee99943930c005259d8273695",
+          "metadata_sha256": "9565e9985617cf01a68bf6e36bb625d96a1f8a33c583d9f143401988c60d1e92"
+        },
+        {
+          "rank": 15,
+          "chunk_id": "housing_91_2015_qh13_art558",
+          "score": 3.8714720801367415,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 558,
+          "article_title": "Quyền của bên giữ tài sản",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "8e9288a7211d6a09e5cef6afb03d5a1e95ac384bd33284e42d7ff0e8a79e1c9f",
+          "metadata_sha256": "729b2c62f9025129c154c2f90707b8e084b2d12445f6050984399a6bc89801a9"
+        }
+      ]
+    },
+    {
+      "query": "hợp đồng lao động",
+      "result_count_top_15": 15,
+      "warm_search_seconds": 0.008510249999744701,
+      "metadata_matches_source": true,
+      "build_load_public_api_results_identical": true,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_45_2019_qh14_art22",
+          "score": 13.26768151208893,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 22,
+          "article_title": "Phụ lục hợp đồng lao động",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "9ee2bce6946264895554079005e8ceb9c3d7c51966f62d4110f4e9bb27763328",
+          "metadata_sha256": "91c02f28051a590d8ae1d80fe90186e5797a00d7238d01019e004dff6ad831fb"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_45_2019_qh14_art20",
+          "score": 13.118799811015052,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 20,
+          "article_title": "Loại hợp đồng lao động",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "ad70988ff87e0c7dc8f73cf430c06176c6f86966478dd107c2242379e6fdcc88",
+          "metadata_sha256": "7e0255b763af6c946dcc2921fe480ba47b8a611562ecc9ef16e7983354b30bc9"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_45_2019_qh14_art33",
+          "score": 12.955719891570999,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 33,
+          "article_title": "Sửa đổi, bổ sung hợp đồng lao động",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "cd7fd90e801eb62596ae669f05cf387ffed1c97d44f31f8094dc714d4d346642",
+          "metadata_sha256": "8ada31430b8bf2509cd06c959162dc4f002e8363bf6a6b108a3876f37a5ce665"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_45_2019_qh14_art49",
+          "score": 12.951688837969952,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 49,
+          "article_title": "Hợp đồng lao động vô hiệu",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "92f170260703b6bcab6f6e836ef8b9ffee140f41f2a1076c3af14e49574070c2",
+          "metadata_sha256": "57c1295f080839e053eb55ae377cc6e87c4d449593cf5add6caada746b8033f3"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_45_2019_qh14_art28",
+          "score": 12.861489625013794,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 28,
+          "article_title": "Thực hiện công việc theo hợp đồng lao động",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "3419a01a552d70a207e361b9f2c2375a3d17e9246b453644586c3c41612b560e",
+          "metadata_sha256": "eda2629b0cdfcd38812884c50eb495b57e7ad876f9646ba08b18544e494f6e28"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "labor_145_2020_n_cp_art11",
+          "score": 12.844592922892206,
+          "law_id": "145/2020/NĐ-CP",
+          "domain": "labor",
+          "article_number": 11,
+          "article_title": "Xử lý hợp đồng lao động vô hiệu toàn bộ do toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật hoặc công việc đã giao kết trong hợp đồng lao động là công việc mà pháp luật cấm",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "chunk_text_sha256": "a083b68becd12e1a3141a9db228da0098b3f66e8f4fe0084eb1caa57b9591633",
+          "metadata_sha256": "c79c224e1a37ca6b4c8677c24551baa13712b75ac9634a4f146f13946a459bff"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "labor_45_2019_qh14_art27",
+          "score": 12.773118089128793,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 27,
+          "article_title": "Kết thúc thời gian thử việc",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "32cb0608a62e9276bad97003242f92ad30cc408581bdf38f0258932a43f8056e",
+          "metadata_sha256": "52533ffd5b07def7cf21b64e42c2722dc756f140cea89dd78f5b44a7fba7fafd"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "labor_145_2020_n_cp_art10",
+          "score": 12.757872620322331,
+          "law_id": "145/2020/NĐ-CP",
+          "domain": "labor",
+          "article_number": 10,
+          "article_title": "Xử lý hợp đồng lao động vô hiệu toàn bộ do người giao kết không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết hợp đồng lao động",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "aa1053ccb6340f0f3b3ebf80008bb8c9d0fb239e67cd4772d83ac53154132331",
+          "metadata_sha256": "17c4af9ac21b0c7d95eabeca081928e21a6dcec8d53bf1def8e0f48c71dd1cb5"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "labor_45_2019_qh14_art31",
+          "score": 12.73273918905587,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 31,
+          "article_title": "Nhận lại người lao động hết thời hạn tạm hoãn thực hiện hợp đồng lao động",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "b9110ab9f08750d419d4c0c4b6de47c878e5a4d74f8a30aa150a1e8fabcb46b4",
+          "metadata_sha256": "3cb4112def3eafa46230d10d35ab72e7eb60d9df2f825743bc815cc6e9c9c0f4"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "labor_45_2019_qh14_art39",
+          "score": 12.73072269539305,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 39,
+          "article_title": "Đơn phương chấm dứt hợp đồng lao động trái pháp luật",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "e0ca0eee0075432e677d04754d2e8eb5095febc47934edead2bfbbc6d0b80203",
+          "metadata_sha256": "91b3560074c88e1dc979355f87f238d428ac1ce844b5634d04d0efa77b7336fd"
+        },
+        {
+          "rank": 11,
+          "chunk_id": "labor_45_2019_qh14_art14",
+          "score": 12.659963754287178,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 14,
+          "article_title": "Hình thức hợp đồng lao động",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "2690e8ef9e99eb767a8e8f80295c00617d5d9a4085c477bdac5f75b9420d21bb",
+          "metadata_sha256": "a0eea4c061c88ee5ba39be237029d3d69032b92674aebf418982bf9cce77db98"
+        },
+        {
+          "rank": 12,
+          "chunk_id": "labor_45_2019_qh14_art50",
+          "score": 12.611454221250721,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 50,
+          "article_title": "Thẩm quyền tuyên bố hợp đồng lao động vô hiệu",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "f68b4441d73b7f6f4f7e30eb44f2362cbb169371a2d87e1820b80038e07f52e6",
+          "metadata_sha256": "b9066d6296bbf8999a8c95dcac7655a3f86730fb2bcd2d266b876b6f4057a0e2"
+        },
+        {
+          "rank": 13,
+          "chunk_id": "labor_145_2020_n_cp_art9",
+          "score": 12.58350774280404,
+          "law_id": "145/2020/NĐ-CP",
+          "domain": "labor",
+          "article_number": 9,
+          "article_title": "Xử lý hợp đồng lao động vô hiệu từng phần",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "chunk_text_sha256": "e82e1610ee10bca1ec830b1d4db9bf841dbc20879c03d9ffe553c44cefbcd707",
+          "metadata_sha256": "cca2ed876a7de8d3d32636ddce5685cd3b638cda9899d3b39b9a93ac85d98678"
+        },
+        {
+          "rank": 14,
+          "chunk_id": "labor_45_2019_qh14_art41",
+          "score": 12.560822689222285,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 41,
+          "article_title": "Nghĩa vụ của người sử dụng lao động khi đơn phương chấm dứt hợp đồng lao động trái pháp luật",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "53067bd8ae4a6129bc1630e3f69e73fd8ee8951e6ddea8ac0d5ed2a4fb8024f5",
+          "metadata_sha256": "7b0c8641f06459da91ed5e1613f0701803ac0113b39871d09e64a71ed0633551"
+        },
+        {
+          "rank": 15,
+          "chunk_id": "labor_45_2019_qh14_art23",
+          "score": 12.541754502248196,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 23,
+          "article_title": "Hiệu lực của hợp đồng lao động",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "4149c76876b83c2d9522e709bba2113d2c608266629cab91d8de523be0549e12",
+          "metadata_sha256": "556363b67c030d549f2a96294ff8def33aa40b69ca5a32cdddf3e7c30271a326"
+        }
+      ]
+    },
+    {
+      "query": "45/2019/QH14",
+      "result_count_top_15": 15,
+      "warm_search_seconds": 0.007372416999714915,
+      "metadata_matches_source": true,
+      "build_load_public_api_results_identical": true,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "labor_45_2019_qh14_art110",
+          "score": 10.556181350327993,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 110,
+          "article_title": "Nghỉ chuyển ca",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "7a9abb912017a54f3d09675167c3b025d387d31648d69f1689c3b95dd1c36340",
+          "metadata_sha256": "63e8e39da463e95fb72f3cf91a2587f09f12a667512b18739d388225aac64312"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "labor_45_2019_qh14_art106",
+          "score": 10.518458770968525,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 106,
+          "article_title": "Giờ làm việc ban đêm",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "e5192d6205aa57f90d04812aa1e8d90931745d6102245c400feed87075b34502",
+          "metadata_sha256": "d663e54b67e931c1eef54f9aa94456ac2dc12d47b12258b8505d69fd67a9a530"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_45_2019_qh14_art26",
+          "score": 10.388595344209193,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 26,
+          "article_title": "Tiền lương thử việc",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "41d115e815c6d8da420e1e51ee7b2bb54c1b4602bb3ba632d10561a387ffc882",
+          "metadata_sha256": "fb73806d0d141af33dfddb03610539ae69ed0748be50feb8d269975df60ca55d"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_45_2019_qh14_art50",
+          "score": 10.262001421750384,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 50,
+          "article_title": "Thẩm quyền tuyên bố hợp đồng lao động vô hiệu",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "f68b4441d73b7f6f4f7e30eb44f2362cbb169371a2d87e1820b80038e07f52e6",
+          "metadata_sha256": "b9066d6296bbf8999a8c95dcac7655a3f86730fb2bcd2d266b876b6f4057a0e2"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "labor_45_2019_qh14_art23",
+          "score": 10.155999915354528,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 23,
+          "article_title": "Hiệu lực của hợp đồng lao động",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "4149c76876b83c2d9522e709bba2113d2c608266629cab91d8de523be0549e12",
+          "metadata_sha256": "556363b67c030d549f2a96294ff8def33aa40b69ca5a32cdddf3e7c30271a326"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "labor_45_2019_qh14_art124",
+          "score": 10.086578719903036,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 124,
+          "article_title": "Hình thức xử lý kỷ luật lao động",
+          "clause_ids": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "e3226bea6302a589d0947ce97f4a0428b6bc4c0da226e63fc05420ff59668126",
+          "metadata_sha256": "5d2e8ef6435e45298882ea83bc0bfd58120bd1b071d0733c3edec78e982c594c"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "labor_45_2019_qh14_art206",
+          "score": 10.035151959311762,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 206,
+          "article_title": "Trường hợp cấm đóng cửa tạm thời nơi làm việc",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "b39b006d54af233bf1dc393abcf97a409ff8a81e02a57fb1ec97d5ee0200f7f4",
+          "metadata_sha256": "5244ed29050db75c200dba58ea65566d407e1df39eacee2602b6c9787da107af"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "labor_45_2019_qh14_art167",
+          "score": 10.018129702386355,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 167,
+          "article_title": "Người lao động nhận công việc về làm tại nhà",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "011e6873a5192b49f95b7f465e8506b95888ec88b43a4127a544a84670baa8df",
+          "metadata_sha256": "600dae7570c1f2f79aab9d594fcdbb72cdf327b24c989553a22a2f677a402da9"
+        },
+        {
+          "rank": 9,
+          "chunk_id": "labor_45_2019_qh14_art66",
+          "score": 10.001166907793673,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 66,
+          "article_title": "Nguyên tắc thương lượng tập thể",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "9a305ef7da99beaf7b0f092f89b2735ab71f830b3331aa779ba6a70f5d071afc",
+          "metadata_sha256": "5c7b86d3adaa67f4bd8446dc46887f43856f71c6b7ac3327a7fe9c4f7c9c8a7f"
+        },
+        {
+          "rank": 10,
+          "chunk_id": "labor_45_2019_qh14_art103",
+          "score": 9.884065858871702,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 103,
+          "article_title": "Chế độ nâng lương, nâng bậc, phụ cấp, trợ cấp",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "35de31828137c4ad26c778bbf874c27a75e335fb55a96c985da369a8eac0e3f3",
+          "metadata_sha256": "cad7f0e977f17017d523d5a0367f5999a50fa10dd3fa365e419a13b8ade3afdd"
+        },
+        {
+          "rank": 11,
+          "chunk_id": "labor_45_2019_qh14_art117",
+          "score": 9.884065858871702,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 117,
+          "article_title": "Kỷ luật lao động",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "cf83c4ef0748c718955b3797aaa7a3e78a944a3c2d0c4e91834bb3afd63c1c66",
+          "metadata_sha256": "35e18baef99f841659909beece7238b1ac19665e56a240d3bfe392e2739f41b7"
+        },
+        {
+          "rank": 12,
+          "chunk_id": "labor_45_2019_qh14_art200",
+          "score": 9.884065858871702,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 200,
+          "article_title": "Trình tự đình công",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "7166ee78a8f910cad4f73cf75014cead76bfca4e83c0494218209042e17214ab",
+          "metadata_sha256": "a5171bd759d1f17765e3463a909000d7d61ac119df3a2b2aa8c44ceedf4cbfa2"
+        },
+        {
+          "rank": 13,
+          "chunk_id": "labor_45_2019_qh14_art218",
+          "score": 9.884065858871702,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 218,
+          "article_title": "Miễn, giảm thủ tục đối với trường hợp sử dụng dưới 10 lao động",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "1c8033e2a45ce213588456d7bc45a86778b69daf828b518db0ca6ff973b97532",
+          "metadata_sha256": "8c44839f247b47684a27c90e060578d75bceb5c82867f56b3f5bbdee8b5a231d"
+        },
+        {
+          "rank": 14,
+          "chunk_id": "labor_45_2019_qh14_art38",
+          "score": 9.818411326456374,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 38,
+          "article_title": "Hủy bỏ việc đơn phương chấm dứt hợp đồng lao động",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "12c42f1d65613dfcef351a17db1b52471a098fb9068ed8ffa15969eb03a1f123",
+          "metadata_sha256": "dac54b6df749ac1f05354e2dd9e802988eda71bfa9fa0016a2c3efb1885b20cb"
+        },
+        {
+          "rank": 15,
+          "chunk_id": "labor_45_2019_qh14_art87",
+          "score": 9.818411326456374,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 87,
+          "article_title": "Thẩm quyền tuyên bố thỏa ước lao động tập thể vô hiệu",
+          "clause_ids": [],
+          "point_ids": [],
+          "chunk_text_sha256": "9bd2742c361b2a9bb8fd8f743c0c3a2e08427fc943977a84fbb8c4f4e3b05932",
+          "metadata_sha256": "c6e72cc27777be0e42c3e1645e131f448c1bd2ac5311a97eccb14fdd31c51cb2"
+        }
+      ]
+    },
+    {
+      "query": "Khoản 2 Điều 20",
+      "result_count_top_15": 8,
+      "warm_search_seconds": 0.010843166999620735,
+      "metadata_matches_source": true,
+      "build_load_public_api_results_identical": true,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "housing_91_2015_qh13_art20",
+          "score": 26.159036768396334,
+          "law_id": "91/2015/QH13",
+          "domain": "housing",
+          "article_number": 20,
+          "article_title": "Người thành niên",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "31f3b004e57f3121d1da572ec1e44724114534c7b07235f1cb0f307d8e7fe758",
+          "metadata_sha256": "5c9367b1f678ca0e88d6d53d2544b753e808bf083a1bd6fc7469a667f7c50059"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "education_08_2021_tt_bgd_t_annex_13_art20",
+          "score": 23.042956578152598,
+          "law_id": "08/2021/TT-BGDĐT",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Xử lý vi phạm đối với sinh viên",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "f65899f6ae274881fb48c99219232f89520972f1476838419c7cb87844111c4c",
+          "metadata_sha256": "617f82e679cd69b868a33ee7b7387312f7bb5575ef1afc23439ee2cacdceafd3"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "labor_145_2020_n_cp_art20",
+          "score": 22.258746964724796,
+          "law_id": "145/2020/NĐ-CP",
+          "domain": "labor",
+          "article_number": 20,
+          "article_title": "Nộp bổ sung tiền ký quỹ",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "7081d3917619da6409d550a04cd0fbdeaba8ee139d67f0c365e5aecc131c0b3b",
+          "metadata_sha256": "08e76349ceb8ba76e88bf17a0810b8d900de11366985df6aef38651d11fdb204"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "labor_45_2019_qh14_art20",
+          "score": 19.3516982946391,
+          "law_id": "45/2019/QH14",
+          "domain": "labor",
+          "article_number": 20,
+          "article_title": "Loại hợp đồng lao động",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "ad70988ff87e0c7dc8f73cf430c06176c6f86966478dd107c2242379e6fdcc88",
+          "metadata_sha256": "7e0255b763af6c946dcc2921fe480ba47b8a611562ecc9ef16e7983354b30bc9"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "education_81_2021_n_cp_art20_part1",
+          "score": 18.780434292082195,
+          "law_id": "81/2021/NĐ-CP",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Cơ chế miễn giảm học phí, hỗ trợ chi phí học tập và hỗ trợ đóng học phí",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b"
+          ],
+          "chunk_text_sha256": "f89e004d59625029aed49070cf9553d32a07fa8fcd20ebfd155e5754d75a3b3e",
+          "metadata_sha256": "d13b8209f91ab433b6119cd3bc8246eae56f1a6ab8f783d93fe7636ae45c6cfb"
+        },
+        {
+          "rank": 6,
+          "chunk_id": "labor_12_2022_n_cp_art20",
+          "score": 18.26518009992828,
+          "law_id": "12/2022/NĐ-CP",
+          "domain": "labor",
+          "article_number": 20,
+          "article_title": "Vi phạm quy định về báo cáo công tác an toàn, vệ sinh lao động",
+          "clause_ids": [
+            1,
+            2,
+            3
+          ],
+          "point_ids": [],
+          "chunk_text_sha256": "fdb2f39741c2356d49c14901b2e387cca91b6b9debe9a3c92a5d45aaef9f1bb1",
+          "metadata_sha256": "5acfc51ed89238980deb77a84e77cee144233fdcbd305704788003b9d0ab8b8c"
+        },
+        {
+          "rank": 7,
+          "chunk_id": "housing_27_2023_qh15_art20",
+          "score": 15.5582098311685,
+          "law_id": "27/2023/QH15",
+          "domain": "housing",
+          "article_number": 20,
+          "article_title": "Quyền của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "đ"
+          ],
+          "chunk_text_sha256": "955c496a04d369f4d9190afb62123e0b134f519e8fb4aa735d6b983eb69355a1",
+          "metadata_sha256": "e9079bc8d4b7fdd8ef6e0aba425484d14e4c60f670ffc9665aef13235e00c7f2"
+        },
+        {
+          "rank": 8,
+          "chunk_id": "education_10_2016_tt_bgd_t_annex_10_art20",
+          "score": 14.798337896810585,
+          "law_id": "10/2016/TT-BGDĐT",
+          "domain": "education",
+          "article_number": 20,
+          "article_title": "Lớp sinh viên",
+          "clause_ids": [
+            1,
+            2
+          ],
+          "point_ids": [
+            "a",
+            "b",
+            "c"
+          ],
+          "chunk_text_sha256": "34e0e4c6823090bc2f4fb1fa388e0c40025c177163dcbca48e836843212bd8f7",
+          "metadata_sha256": "d95e814e90997b2de143da29d57d916e05a701bd8933b3e9fa51fb0a2571b0c5"
+        }
+      ]
+    }
+  ],
+  "tests": {
+    "command": "/tmp/legal_task63_venv/bin/python -m pytest tests/test_bm25_search.py tests/test_qdrant_vector_manager.py tests/test_import_data.py -q",
+    "passed": 171,
+    "skipped": 2,
+    "seconds": 3.72,
+    "new_bm25_passed": 77,
+    "task_61_62_passed": 94,
+    "skipped_flags": [
+      "RUN_QDRANT_INTEGRATION",
+      "RUN_QDRANT_IMPORT_INTEGRATION"
+    ]
+  },
+  "preservation": {
+    "baseline_files": 703,
+    "missing_baseline_files": [],
+    "qdrant_operations": 0,
+    "embedding_runs": 0,
+    "baseline_changed": [
+      "TODO.md",
+      ".gitignore"
+    ],
+    "unchanged_baseline_files": 701
+  }
+}
