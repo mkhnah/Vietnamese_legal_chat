@@ -734,14 +734,27 @@ legal_chatbot_nckh/
 * **Tiêu chí hoàn thành**: [x] Toàn bộ corpus; [x] tokenizer pháp lý; [x] API và metadata; [x] serialization/load/fingerprint; [x] kiểm thử và query thật PASS; [x] bảo toàn Task 6.1–6.2 và có báo cáo.
 
 ### Task 6.4: Cài đặt thuật toán Hybrid Search (Reciprocal Rank Fusion - RRF)
-* **Nhiệm vụ**: Hợp nhất kết quả tìm kiếm giữa Dense Vector Search và BM25 Lexical Search.
-* **Chi tiết kỹ thuật**:
-  - Lấy Top 20 từ Dense Search ($R_{dense}$) và Top 20 từ BM25 ($R_{bm25}$).
-  - Áp dụng công thức RRF:
-    $$RRF\_Score(d) = \frac{1}{k + rank_{dense}(d)} + \frac{1}{k + rank_{bm25}(d)} \quad (k=60)$$
-  - Sắp xếp giảm dần theo $RRF\_Score$ và trả về Top 15 ứng viên tốt nhất.
-* **Output**: Hàm `hybrid_search(query: str, domain: Optional[str] = None, top_k: int = 15)`.
-* **Tiêu chí hoàn thành**: Khắc phục hiện tượng tìm kiếm sót khi người dùng nhập số điều luật hoặc từ đồng nghĩa.
+* **Trạng thái**: ✅ **DONE — nghiệm thu ngày 10/11/2026**, đã kiểm chứng Hybrid thật bằng Qdrant + BGE-M3 + BM25.
+* **Triển khai trong `backend/src/search.py`**:
+  - `dense_search`, `reciprocal_rank_fusion`, `hybrid_search(query, domain=None, top_k=15)` và `HybridSearchResult` kế thừa contract `SearchResult` cũ.
+  - Dense lấy tối đa 20 qua `QdrantVectorManager`; dùng lại loader/revision BGE-M3, chuẩn hóa vector và point-ID contract Task 6.2. Chỉ encode query, kiểm tra 1024 chiều/finite/norm/CLS pooling; truy vấn exact chỉ đọc, không ensure/create/upsert.
+  - BM25 lấy tối đa 20 từ artifact cũ, bổ sung domain filter **trước scoring/top-k** bằng indices gốc; không đổi tokenizer, IDF, ánh xạ hoặc rebuild index. Bảy query Task 6.3 giữ nguyên IDs/scores khi không có filter.
+  - RRF `k=60`, rank từ 1; chỉ merge bằng `chunk_id`; giữ ứng viên nhánh đơn; duplicate trong nhánh giữ lần đầu và chỉ góp điểm một lần. Trả tối đa 15, hòa điểm theo `chunk_id`.
+  - Giữ toàn bộ metadata nguồn, ranks/raw branch scores/RRF đặt riêng; đối chiếu canonical JSON với row nguồn đã xác minh. Metadata conflict, unknown chunk, stale source hoặc lỗi một nhánh gây exception/log, không trả hybrid thiếu một nhánh như thành công.
+  - Domain dùng đúng giá trị nguồn cho cả Qdrant/BM25; không hardcode alias. Logging dùng query fingerprint, thống kê overlap/merge/nhánh đơn và DEBUG top scores, không ghi query riêng tư/secret/legal text.
+* **Kết quả thực tế**:
+  - Query `hợp đồng lao động`, domain `labor`: **Dense 20 + BM25 20**, overlap **7**, merge **33**, final **15**. Top 1 `labor_45_2019_qh14_art20`, Dense rank 4, BM25 rank 2, RRF **0.031754032258064516**.
+  - Kiểm tra **7 trường hợp**: không domain, từng domain `labor`/`education`/`housing`, query Điều/Khoản, domain không tồn tại. Đối chiếu **299/299 rows** metadata, **203/203 rows** có filter đúng domain, **90/90 final scores** đúng RRF; không duplicate trong mỗi final list.
+  - **226 tests PASS, 2 SKIPPED**: 54 unit Hybrid, 1 integration Hybrid thật, 77 regression BM25, 94 regression Task 6.1–6.2; hai live tests cũ ensure/import không bật. CLI chạy process riêng khớp toàn bộ top 15 của API.
+  - Quét **1.815 ID/payload/vector** trước/sau và sau CLI: hoàn toàn giữ nguyên; metadata khớp nguồn, vector 1024/COSINE, ba payload indexes đúng kiểu. HTTP trace integration chỉ có GET và POST search/scroll/count, không ghi point/schema.
+* **Lỗi môi trường đã xử lý**:
+  - Settings chọn tên collection cũ; adapter dùng lại `COLLECTION` của Task 6.2 là `legal_scoped_collection`, không sửa `.env`/Settings.
+  - Cache BGE-M3 chỉ có tokenizer: đã bổ sung config/trọng số **đúng revision** để encode query; thêm CLS pooling guard chống fallback sai. Không re-embed corpus, không đổi model.
+* **Output**: `backend/src/search.py`, `tests/test_hybrid_search.py`, `docs/hybrid_search_rrf_report.md`, `docs/hybrid_search_rrf_verification.json`; CLI `python -m backend.src.search hybrid 'hợp đồng lao động' --domain labor`.
+* **Bảo toàn và giới hạn**:
+  - Baseline 708 file: chỉ `search.py` và Task 6.4 trong `TODO.md` thay đổi; 706 file cũ còn lại giữ nguyên, gồm nguồn, BM25 artifact, code/config/reports Task 6.1–6.3. Không đổi collection/embedding/chunking hoặc triển khai Task 6.5.
+  - RRF không đảm bảo mọi dense-only result khớp số Điều, không suy luận hiệu lực pháp luật; chưa có số liệu Recall@k/nDCG hoặc reranker. Ghi rõ kết quả và giới hạn trong báo cáo.
+* **Tiêu chí hoàn thành**: [x] Dense/BM25 thật; [x] RRF/rank/merge đúng; [x] domain/metadata nhất quán; [x] empty/duplicate/failure/ties/top-15; [x] unit/integration/regression/CLI PASS; [x] bảo toàn dữ liệu và báo cáo nghiệm thu.
 
 ### Task 6.5: Tích hợp Cross-Encoder Reranker (`backend/src/rerank.py`)
 * **Nhiệm vụ**: Tinh chỉnh và tái xếp hạng độ liên quan ngữ nghĩa chi tiết ở cấp độ cặp câu (Query - Chunk).

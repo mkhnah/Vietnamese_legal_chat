@@ -1,17 +1,19 @@
-"""Independent Vietnamese legal BM25 search.
+"""Vietnamese legal BM25 and read-only Dense/BM25 reciprocal rank fusion.
 
 Build: python -m backend.src.search build
 Query: python -m backend.src.search query 'Khoản 2 Điều 20' --top-k 5
+Hybrid: python -m backend.src.search hybrid 'hợp đồng lao động' --domain labor
 
 The generated gzip/JSON artifact contains the complete BM25 state, not executable
 pickle. Loading never runs PyVi over the corpus. Source changes require an
-explicit rebuild; neither this module nor its CLI accesses Qdrant.
+explicit rebuild. Dense retrieval encodes queries only and never writes Qdrant.
 """
 
 from __future__ import annotations
 
 import argparse
 from collections import Counter
+from collections.abc import Mapping, Sequence
 import copy
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
@@ -39,6 +41,9 @@ DEFAULT_SOURCE = ROOT / "data_pipeline/data/03_chunks/legal_chunks.jsonl"
 DEFAULT_INDEX = ROOT / "backend/data/bm25_index.json.gz"
 SCHEMA_VERSION = 1
 LOGGER = logging.getLogger(__name__)
+BRANCH_TOP_K = 20
+FINAL_TOP_K = 15
+RRF_K = 60
 
 
 class BM25IndexError(ValueError):
@@ -69,6 +74,39 @@ class SearchResult:
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
+
+
+@dataclass(frozen=True)
+class HybridSearchResult(SearchResult):
+    source: str = "hybrid"
+    dense_rank: int | None = None
+    bm25_rank: int | None = None
+    dense_score: float | None = None
+    bm25_score: float | None = None
+
+    @property
+    def rrf_score(self) -> float:
+        return self.score
+
+    def to_dict(self) -> dict[str, Any]:
+        return {**asdict(self), "rrf_score": self.rrf_score}
+
+
+class RetrievalError(RuntimeError):
+    """A failed branch is an error, never an apparently successful empty list."""
+
+
+class MetadataConflictError(RetrievalError):
+    """Retrieved content/metadata does not match the canonical source row."""
+
+
+def _search_arguments(query: str, top_k: int, domain: str | None) -> None:
+    if not isinstance(query, str):
+        raise TypeError("query must be a string")
+    if type(top_k) is not int:
+        raise TypeError("top_k must be an integer")
+    if domain is not None and (not isinstance(domain, str) or not domain.strip()):
+        raise ValueError("domain must be None or a nonempty exact source-domain value")
 
 
 def _normalize(text: str) -> str:
@@ -265,11 +303,8 @@ class BM25SearchEngine:
         if _source_hash(self.source) != self.source_sha256:
             raise StaleIndexError("Source fingerprint changed; run an explicit BM25 build")
 
-    def search(self, query: str, top_k: int = 15) -> list[SearchResult]:
-        if not isinstance(query, str):
-            raise TypeError("query must be a string")
-        if type(top_k) is not int:
-            raise TypeError("top_k must be an integer")
+    def search(self, query: str, top_k: int = 15, *, domain: str | None = None) -> list[SearchResult]:
+        _search_arguments(query, top_k, domain)
         if not query.strip() or top_k <= 0:
             return []
         self.assert_current()
@@ -285,9 +320,18 @@ class BM25SearchEngine:
         for pattern in (ARTICLE, CLAUSE, POINT):
             residue = pattern.sub(" ", residue)
         pure_reference = bool(refs or codes) and not re.search(r"\w", residue)
-        scores = self._bm25.get_scores(tokens)
+        # Scope before scoring/top-k, using unchanged global IDF and document
+        # positions. Never truncate global top-k and then filter its results.
+        indices = [i for i, doc in enumerate(self._documents) if domain is None or doc["domain"] == domain]
+        if not indices:
+            return []
+        if domain is None:
+            scores = self._bm25.get_scores(tokens)
+        else:
+            scores = dict(zip(indices, self._bm25.get_batch_scores(tokens, indices)))
         candidates = []
-        for index, (doc, frequencies) in enumerate(zip(self._documents, self._bm25.doc_freqs)):
+        for index in indices:
+            doc, frequencies = self._documents[index], self._bm25.doc_freqs[index]
             if not any(token in frequencies for token in tokens):
                 continue
             if codes and not codes.intersection(frequencies):
@@ -427,24 +471,246 @@ def _validate_state(tokens: Any, state: dict[str, Any], count: int, params: dict
 _default_engine: BM25SearchEngine | None = None
 
 
-def bm25_search(query: str, top_k: int = 15) -> list[SearchResult]:
-    """Load the default artifact lazily; errors never trigger a silent rebuild."""
+def _get_bm25_engine() -> BM25SearchEngine:
     global _default_engine
-    if not isinstance(query, str):
-        raise TypeError("query must be a string")
-    if type(top_k) is not int:
-        raise TypeError("top_k must be an integer")
-    if not query.strip() or top_k <= 0:
-        return []
     if _default_engine is None:
         _default_engine = BM25SearchEngine.load_index()
-    return _default_engine.search(query, top_k)
+    return _default_engine
+
+
+def bm25_search(query: str, top_k: int = 15, *, domain: str | None = None) -> list[SearchResult]:
+    """Reuse the Task 6.3 artifact/tokenizer, with optional pre-ranking scope."""
+    _search_arguments(query, top_k, domain)
+    if not query.strip() or top_k <= 0:
+        return []
+    return _get_bm25_engine().search(query, top_k, domain=domain)
+
+
+class DenseSearchEngine:
+    """Query-only adapter using Task 6.1 manager and Task 6.2 model contract.
+
+    Defaults to the existing Task 6.2 collection, even if a legacy .env selects
+    another name. Loading is local-only by default; no corpus encode/import,
+    ensure_collection, collection/index creation or point mutation is called.
+    Injected managers/models remain owned by the caller.
+    """
+
+    def __init__(self, manager=None, encoder=None, *, local_files_only: bool = True):
+        self._manager = manager
+        self._owns_manager = manager is None
+        self._encoder = encoder
+        self.local_files_only = local_files_only
+
+    def _resources(self):
+        from backend.import_data import COLLECTION, DIMENSION, MODEL_NAME, MODEL_REVISION, load_model
+        from backend.src.config import settings
+        from backend.src.vectorize import QdrantVectorManager
+
+        if settings.EMBEDDING_MODEL_NAME != MODEL_NAME:
+            raise RetrievalError("Dense search requires the unchanged BAAI/bge-m3 model")
+        if self._manager is None:
+            self._manager = QdrantVectorManager(collection_name=COLLECTION)
+        if self._manager.collection_name != COLLECTION:
+            raise RetrievalError("Dense search must use the existing Task 6.2 collection")
+        info = self._manager.get_collection_info()
+        if info["vector_size"] != DIMENSION or info["distance"] != "Cosine":
+            raise RetrievalError("Dense collection must have the existing 1024/COSINE schema")
+        if self._encoder is None:
+            encoder = load_model(revision=MODEL_REVISION, device=settings.EMBEDDING_DEVICE,
+                model_cache=None, local_files_only=self.local_files_only, inference_dtype="float32")
+            # A partial HF cache can make SentenceTransformer silently construct
+            # a mean-pooling fallback. The pinned BGE-M3 uses CLS pooling only.
+            pools = [layer for layer in getattr(encoder, "_modules", {}).values()
+                     if hasattr(layer, "pooling_mode_cls_token")]
+            if (len(pools) != 1 or pools[0].pooling_mode_cls_token is not True
+                    or any(value for key, value in vars(pools[0]).items()
+                           if key.startswith("pooling_mode_") and key != "pooling_mode_cls_token")):
+                raise RetrievalError("Incomplete/incompatible BGE-M3 pooling configuration; restore the pinned model cache")
+            self._encoder = encoder
+        return self._manager, self._encoder, info
+
+    def search(self, query: str, top_k: int = BRANCH_TOP_K, *, domain: str | None = None) -> list[SearchResult]:
+        _search_arguments(query, top_k, domain)
+        if not query.strip() or top_k <= 0:
+            return []
+        try:
+            from backend.import_data import normalized_vectors, point_id
+            from qdrant_client import models
+
+            manager, encoder, info = self._resources()
+            if domain is not None and info["payload_schema"].get("domain") != "keyword":
+                raise RetrievalError("Dense domain filter requires the existing keyword payload index")
+            lengths = encoder.tokenizer([query], truncation=False, padding=False, return_length=True)["length"]
+            if any(length > encoder.max_seq_length for length in lengths):
+                raise RetrievalError("Query exceeds BGE-M3 sequence limit; refusing silent truncation")
+            vector = normalized_vectors(encoder.encode([query], batch_size=1,
+                normalize_embeddings=True, convert_to_numpy=True, show_progress_bar=False,
+                precision="float32", prompt=""), 1)[0]
+            query_filter = None if domain is None else models.Filter(must=[
+                models.FieldCondition(key="domain", match=models.MatchValue(value=domain))])
+            records = manager._call("search existing legal chunks", lambda: manager.client.search(
+                collection_name=manager.collection_name, query_vector=vector.tolist(),
+                query_filter=query_filter, search_params=models.SearchParams(exact=True),
+                limit=top_k, with_payload=True, with_vectors=False))
+            results = []
+            for record in records:
+                payload = record.payload
+                if (not isinstance(payload, dict) or not isinstance(payload.get("chunk_id"), str)
+                        or not payload["chunk_id"].strip() or not isinstance(payload.get("chunk_text"), str)
+                        or not payload["chunk_text"].strip() or not math.isfinite(record.score)):
+                    raise RetrievalError("Dense result has invalid identity, text or score")
+                if str(record.id) != point_id(payload["chunk_id"]):
+                    raise MetadataConflictError("Dense point ID disagrees with payload chunk_id")
+                if domain is not None and payload.get("domain") != domain:
+                    raise MetadataConflictError("Dense result violates the requested domain filter")
+                results.append(SearchResult(payload["chunk_id"], payload["chunk_text"], float(record.score),
+                                            copy.deepcopy(payload), source="dense"))
+            return sorted(results, key=lambda row: (-row.score, row.chunk_id))[:top_k]
+        except Exception as exc:
+            LOGGER.error("Dense retrieval failed: %s", type(exc).__name__)
+            if isinstance(exc, RetrievalError):
+                raise
+            raise RetrievalError(f"Dense retrieval failed ({type(exc).__name__}); check Qdrant and local BGE-M3 cache") from None
+
+    def close(self) -> None:
+        if self._owns_manager and self._manager is not None:
+            self._manager.close()
+            self._manager = None
+
+    def __enter__(self) -> DenseSearchEngine:
+        return self
+
+    def __exit__(self, *_: Any) -> None:
+        self.close()
+
+
+def reciprocal_rank_fusion(dense_results: Sequence[SearchResult], bm25_results: Sequence[SearchResult], *,
+                          canonical_documents: Mapping[str, dict[str, Any]],
+                          top_k: int = FINAL_TOP_K) -> list[HybridSearchResult]:
+    """RRF k=60, one-based original ranks, merge exclusively by chunk_id.
+
+    Duplicate IDs in a branch retain the first rank/score and contribute once;
+    later distinct documents keep their original list positions. Every duplicate
+    is still checked against canonical metadata. Conflicts fail, never overwrite.
+    """
+    if type(top_k) is not int:
+        raise TypeError("top_k must be an integer")
+    if top_k <= 0:
+        return []
+    ranks: dict[str, dict[str, Any]] = {}
+    branch_sets = []
+    for branch, rows in (("dense", dense_results), ("bm25", bm25_results)):
+        seen = set()
+        duplicates = 0
+        for rank, row in enumerate(rows, 1):
+            if not isinstance(row, SearchResult) or not isinstance(row.chunk_id, str) or not row.chunk_id.strip():
+                raise RetrievalError(f"Invalid {branch} result identity")
+            doc = canonical_documents.get(row.chunk_id)
+            if doc is None:
+                raise MetadataConflictError(f"Unknown {branch} chunk_id; verify collection/source consistency")
+            try:
+                metadata_matches = _canonical(row.metadata) == _canonical(doc)
+            except (TypeError, ValueError):
+                metadata_matches = False
+            if (doc.get("chunk_id") != row.chunk_id or not metadata_matches
+                    or row.chunk_text != doc.get("chunk_text")):
+                LOGGER.error("Metadata conflict branch=%s chunk_id=%s", branch, row.chunk_id)
+                raise MetadataConflictError(f"Source metadata conflict in {branch}: {row.chunk_id}")
+            if isinstance(row.score, bool) or not isinstance(row.score, (int, float)) or not math.isfinite(row.score):
+                raise RetrievalError(f"Invalid {branch} score: {row.chunk_id}")
+            if row.chunk_id in seen:
+                duplicates += 1
+                continue
+            seen.add(row.chunk_id)
+            entry = ranks.setdefault(row.chunk_id, {})
+            entry[f"{branch}_rank"] = rank
+            entry[f"{branch}_score"] = row.score
+        if duplicates:
+            LOGGER.warning("Duplicate chunk_id in %s: %s; retained first original rank", branch, duplicates)
+        branch_sets.append(seen)
+    results = []
+    for chunk_id, entry in ranks.items():
+        doc = canonical_documents[chunk_id]
+        score = sum(1.0 / (RRF_K + entry[key]) for key in ("dense_rank", "bm25_rank") if key in entry)
+        results.append(HybridSearchResult(chunk_id, doc["chunk_text"], score, copy.deepcopy(doc), **entry))
+    results.sort(key=lambda row: (-row.rrf_score, row.chunk_id))
+    final = results[:min(top_k, FINAL_TOP_K)]
+    dense_ids, bm25_ids = branch_sets
+    LOGGER.info("RRF dense=%s bm25=%s merged=%s both=%s dense_only=%s bm25_only=%s top=%s",
+                len(dense_results), len(bm25_results), len(results), len(dense_ids & bm25_ids),
+                len(dense_ids - bm25_ids), len(bm25_ids - dense_ids), len(final))
+    LOGGER.debug("RRF top scores=%s", [(row.chunk_id, row.rrf_score) for row in final])
+    return final
+
+
+class HybridSearchEngine:
+    def __init__(self, bm25_engine: BM25SearchEngine, dense_engine: DenseSearchEngine):
+        self.bm25_engine, self.dense_engine = bm25_engine, dense_engine
+        # Already checked against every source row by the Task 6.3 loader.
+        self._canonical = {doc["chunk_id"]: doc for doc in bm25_engine.documents}
+        self._domains = {doc["domain"] for doc in self._canonical.values()}
+
+    def search(self, query: str, domain: str | None = None, top_k: int = FINAL_TOP_K) -> list[HybridSearchResult]:
+        _search_arguments(query, top_k, domain)
+        if not query.strip() or top_k <= 0:
+            return []
+        # Track queries without logging names, legal situations or credentials.
+        LOGGER.info("Hybrid query_sha256=%s chars=%s domain=%s", hashlib.sha256(query.encode()).hexdigest()[:16],
+                    len(query), domain if domain in self._domains else ("<unknown>" if domain else None))
+        try:
+            self.bm25_engine.assert_current()
+        except Exception as exc:
+            LOGGER.error("BM25 source validation failed: %s", type(exc).__name__)
+            raise RetrievalError(f"BM25 source validation failed ({type(exc).__name__}); verify the existing artifact/source") from None
+        branches = []
+        for name, engine in (("dense", self.dense_engine), ("bm25", self.bm25_engine)):
+            try:
+                rows = engine.search(query, BRANCH_TOP_K, domain=domain)
+            except Exception as exc:
+                LOGGER.error("Hybrid branch=%s failed: %s", name, type(exc).__name__)
+                if isinstance(exc, RetrievalError):
+                    raise
+                raise RetrievalError(f"Hybrid {name} branch failed ({type(exc).__name__}); no partial result returned") from None
+            if len(rows) > BRANCH_TOP_K:
+                raise RetrievalError(f"{name} branch exceeded its top-20 contract")
+            if domain is not None and any(row.metadata.get("domain") != domain for row in rows):
+                raise MetadataConflictError(f"{name} branch returned a different domain")
+            branches.append(rows)
+        return reciprocal_rank_fusion(*branches, canonical_documents=self._canonical, top_k=top_k)
+
+
+_default_dense_engine: DenseSearchEngine | None = None
+_default_hybrid_engine: HybridSearchEngine | None = None
+
+
+def _get_dense_engine() -> DenseSearchEngine:
+    global _default_dense_engine
+    if _default_dense_engine is None:
+        _default_dense_engine = DenseSearchEngine()
+    return _default_dense_engine
+
+
+def dense_search(query: str, top_k: int = BRANCH_TOP_K, *, domain: str | None = None) -> list[SearchResult]:
+    _search_arguments(query, top_k, domain)
+    if not query.strip() or top_k <= 0:
+        return []
+    return _get_dense_engine().search(query, top_k, domain=domain)
+
+
+def hybrid_search(query: str, domain: str | None = None, top_k: int = FINAL_TOP_K) -> list[HybridSearchResult]:
+    global _default_hybrid_engine
+    _search_arguments(query, top_k, domain)
+    if not query.strip() or top_k <= 0:
+        return []
+    if _default_hybrid_engine is None:
+        _default_hybrid_engine = HybridSearchEngine(_get_bm25_engine(), _get_dense_engine())
+    return _default_hybrid_engine.search(query, domain, top_k)
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    for command in ("build", "query"):
+    for command in ("build", "query", "hybrid"):
         subparser = commands.add_parser(command)
         subparser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
         subparser.add_argument("--index", type=Path, default=DEFAULT_INDEX)
@@ -456,6 +722,7 @@ def main() -> int:
         else:
             subparser.add_argument("query")
             subparser.add_argument("--top-k", type=int, default=15)
+            subparser.add_argument("--domain", help="Exact domain value from source metadata (no aliases)")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     started = time.perf_counter()
@@ -469,8 +736,13 @@ def main() -> int:
                               "build_and_save_seconds": time.perf_counter() - started}, ensure_ascii=False))
         else:
             engine = BM25SearchEngine.load_index(args.index, source=args.source)
-            print(json.dumps([row.to_dict() for row in engine.search(args.query, args.top_k)], ensure_ascii=False, indent=2))
-    except (BM25IndexError, OSError) as exc:
+            if args.command == "hybrid":
+                with DenseSearchEngine() as dense:
+                    results = HybridSearchEngine(engine, dense).search(args.query, args.domain, args.top_k)
+            else:
+                results = engine.search(args.query, args.top_k, domain=args.domain)
+            print(json.dumps([row.to_dict() for row in results], ensure_ascii=False, indent=2))
+    except (BM25IndexError, RetrievalError, OSError, ValueError, TypeError) as exc:
         LOGGER.error("%s", exc)
         return 1
     return 0
