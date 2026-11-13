@@ -734,36 +734,66 @@ legal_chatbot_nckh/
 * **Tiêu chí hoàn thành**: [x] Toàn bộ corpus; [x] tokenizer pháp lý; [x] API và metadata; [x] serialization/load/fingerprint; [x] kiểm thử và query thật PASS; [x] bảo toàn Task 6.1–6.2 và có báo cáo.
 
 ### Task 6.4: Cài đặt thuật toán Hybrid Search (Reciprocal Rank Fusion - RRF)
-* **Trạng thái**: ✅ **DONE — nghiệm thu ngày 10/11/2026**, đã kiểm chứng Hybrid thật bằng Qdrant + BGE-M3 + BM25.
-* **Triển khai trong `backend/src/search.py`**:
-  - `dense_search`, `reciprocal_rank_fusion`, `hybrid_search(query, domain=None, top_k=15)` và `HybridSearchResult` kế thừa contract `SearchResult` cũ.
-  - Dense lấy tối đa 20 qua `QdrantVectorManager`; dùng lại loader/revision BGE-M3, chuẩn hóa vector và point-ID contract Task 6.2. Chỉ encode query, kiểm tra 1024 chiều/finite/norm/CLS pooling; truy vấn exact chỉ đọc, không ensure/create/upsert.
-  - BM25 lấy tối đa 20 từ artifact cũ, bổ sung domain filter **trước scoring/top-k** bằng indices gốc; không đổi tokenizer, IDF, ánh xạ hoặc rebuild index. Bảy query Task 6.3 giữ nguyên IDs/scores khi không có filter.
-  - RRF `k=60`, rank từ 1; chỉ merge bằng `chunk_id`; giữ ứng viên nhánh đơn; duplicate trong nhánh giữ lần đầu và chỉ góp điểm một lần. Trả tối đa 15, hòa điểm theo `chunk_id`.
-  - Giữ toàn bộ metadata nguồn, ranks/raw branch scores/RRF đặt riêng; đối chiếu canonical JSON với row nguồn đã xác minh. Metadata conflict, unknown chunk, stale source hoặc lỗi một nhánh gây exception/log, không trả hybrid thiếu một nhánh như thành công.
-  - Domain dùng đúng giá trị nguồn cho cả Qdrant/BM25; không hardcode alias. Logging dùng query fingerprint, thống kê overlap/merge/nhánh đơn và DEBUG top scores, không ghi query riêng tư/secret/legal text.
-* **Kết quả thực tế**:
-  - Query `hợp đồng lao động`, domain `labor`: **Dense 20 + BM25 20**, overlap **7**, merge **33**, final **15**. Top 1 `labor_45_2019_qh14_art20`, Dense rank 4, BM25 rank 2, RRF **0.031754032258064516**.
-  - Kiểm tra **7 trường hợp**: không domain, từng domain `labor`/`education`/`housing`, query Điều/Khoản, domain không tồn tại. Đối chiếu **299/299 rows** metadata, **203/203 rows** có filter đúng domain, **90/90 final scores** đúng RRF; không duplicate trong mỗi final list.
-  - **226 tests PASS, 2 SKIPPED**: 54 unit Hybrid, 1 integration Hybrid thật, 77 regression BM25, 94 regression Task 6.1–6.2; hai live tests cũ ensure/import không bật. CLI chạy process riêng khớp toàn bộ top 15 của API.
-  - Quét **1.815 ID/payload/vector** trước/sau và sau CLI: hoàn toàn giữ nguyên; metadata khớp nguồn, vector 1024/COSINE, ba payload indexes đúng kiểu. HTTP trace integration chỉ có GET và POST search/scroll/count, không ghi point/schema.
-* **Lỗi môi trường đã xử lý**:
-  - Settings chọn tên collection cũ; adapter dùng lại `COLLECTION` của Task 6.2 là `legal_scoped_collection`, không sửa `.env`/Settings.
-  - Cache BGE-M3 chỉ có tokenizer: đã bổ sung config/trọng số **đúng revision** để encode query; thêm CLS pooling guard chống fallback sai. Không re-embed corpus, không đổi model.
-* **Output**: `backend/src/search.py`, `tests/test_hybrid_search.py`, `docs/hybrid_search_rrf_report.md`, `docs/hybrid_search_rrf_verification.json`; CLI `python -m backend.src.search hybrid 'hợp đồng lao động' --domain labor`.
+* **Trạng thái**: ✅ **DONE — nghiệm thu ngày 10/11/2026**. Viết lại bản tổng kết ngày **11/11/2026**; số liệu bên dưới thuộc lượt kiểm chứng ngày 10/11, không phải một lượt chạy test mới.
+* **Mục tiêu đã thực hiện**: Kết hợp tìm kiếm theo nghĩa bằng BGE-M3/Qdrant và tìm kiếm từ khóa BM25, hợp nhất thứ hạng để trả tối đa 15 chunks pháp luật.
+* **Các chức năng đã làm trong `backend/src/search.py`**:
+  - **Dense Search**: thêm `dense_search()` lấy tối đa 20 kết quả từ collection có sẵn `legal_scoped_collection`. Tái sử dụng `QdrantVectorManager` và loader/model revision Task 6.2; chỉ chuyển **câu hỏi** thành vector 1024 chiều, chuẩn hóa và kiểm tra NaN/Inf/giới hạn độ dài. Truy vấn exact chỉ đọc dữ liệu.
+  - **BM25**: dùng lại index Task 6.3 để lấy tối đa 20 kết quả. Thêm lọc domain trước scoring/top-k, giữ nguyên tokenizer, IDF và ánh xạ document → chunk; cả bảy query cũ giữ nguyên IDs/scores khi không lọc domain.
+  - **RRF**: thêm `reciprocal_rank_fusion()`, merge duy nhất bằng `chunk_id`, rank bắt đầu từ 1, `k=60`. Công thức là tổng `1/(60 + rank)` của các nhánh có chứa chunk. Ví dụ rank Dense 2 và BM25 5: `1/62 + 1/65 = 0.0315136476426799`.
+  - **Hybrid API/CLI**: thêm `hybrid_search(query, domain=None, top_k=15)` và `HybridSearchResult` kế thừa `SearchResult`; kết quả có nội dung, metadata gốc, rank/score từng nhánh và RRF score. Trả tối đa 15, hòa điểm theo `chunk_id`.
+  - **Domain**: áp dụng cùng bộ lọc cho Qdrant và BM25, dùng đúng giá trị nguồn `labor`, `education`, `housing`. Không hardcode alias; domain không tồn tại cho kết quả rỗng ở cả hai nhánh.
+  - **Trùng lặp và metadata**: mỗi ID chỉ đóng góp một lần trong mỗi nhánh, giữ rank xuất hiện đầu; chunk chỉ có một nhánh vẫn tham gia fusion. Đối chiếu đầy đủ metadata với nguồn chuẩn; metadata xung đột hoặc chunk không thuộc nguồn gây lỗi thay vì tự ghi đè.
+  - **Lỗi và logging**: xử lý query rỗng, top-k không dương, source cũ và lỗi truy xuất; lỗi một nhánh được báo rõ, không trả kết quả thiếu nhánh như thể hybrid thành công. Log query fingerprint, số lượng/overlap/top scores; không log toàn bộ query riêng tư hoặc secret.
+* **Môi trường và file khoảng 2 GB đã tải**:
+  - Đã tạo môi trường Python riêng `/tmp/legal_task64_venv` để kiểm thử: Python 3.11.15, Torch 2.4.1, sentence-transformers 3.1.1, Transformers 4.45.2, NumPy 1.26.4 và các thư viện retrieval đã khai báo. Không sửa requirements của dự án.
+  - Cache BGE-M3 lúc bắt đầu chỉ có tokenizer, thiếu cấu hình và trọng số. Đã tải bổ sung **trọng số mô hình `BAAI/bge-m3`** đúng revision `5617a9f61b028005a4858fdac845db406aefb181`, dùng để tạo vector cho câu hỏi.
+  - File `pytorch_model.bin` có **2.271.145.830 bytes ≈ 2,27 GB (2,12 GiB)**. Đây là kích thước riêng file trọng số trên ổ đĩa; thư viện/config/tokenizer chiếm thêm dung lượng. Con số này không phải số RAM đo được khi chạy.
+  - File nằm trong cache ngoài repository: `~/.cache/huggingface/hub/models--BAAI--bge-m3/snapshots/5617a9f61b028005a4858fdac845db406aefb181/pytorch_model.bin` (snapshot liên kết tới blob cache). Không commit trọng số vào Git. Khi cache còn đầy đủ, các lần chạy sau tái sử dụng model local, không cần tải lại file này; xóa cache sẽ cần khôi phục trước khi Dense/Hybrid mặc định chạy offline.
+  - Dữ liệu pháp luật đã có vector trong Qdrant từ Task 6.2. Task 6.4 tải model để đưa **câu hỏi mới vào cùng không gian vector**, không huấn luyện/fine-tune hoặc encode lại 1.815 chunks. Thêm kiểm tra CLS pooling để chặn fallback sai khi cache thiếu file.
+  - Phát hiện Settings chọn tên collection cũ; adapter dùng lại hằng `COLLECTION` Task 6.2 là `legal_scoped_collection`, giữ nguyên `.env` và Settings.
+* **Kết quả kiểm thử và chạy thật ngày 10/11/2026**:
+  - **226 PASS, 2 SKIPPED**: 54 unit tests Hybrid/RRF, 1 integration Hybrid với **Qdrant thật + BGE-M3 thật**, 77 regression BM25 và 94 regression Task 6.1–6.2. Hai live tests cũ ensure/import không bật; không tính là PASS.
+  - Chạy **7 trường hợp**: không domain, các domain thực tế, query Điều/Khoản và domain không tồn tại. Kiểm tra **299/299 rows** giữ metadata, **203/203 rows** có filter đúng domain, **90/90 final scores** đúng RRF; không ID trùng trong mỗi danh sách cuối.
+  - Ví dụ `hợp đồng lao động`, domain `labor`: **Dense 20 + BM25 20 → 7 chunks chung → 33 ứng viên → 15 kết quả**. Top 1 `labor_45_2019_qh14_art20`, Dense rank 4, BM25 rank 2, RRF `0.031754032258064516`.
+  - CLI chạy process riêng khớp toàn bộ top 15 của API. Đã quét **1.815 ID/payload/vector** trước/sau integration và sau CLI: giữ nguyên hoàn toàn; vector 1024/COSINE, ba payload indexes đúng kiểu. HTTP trace chỉ có GET và POST search/scroll/count.
+* **Các file đã tạo/chỉnh sửa trong Task 6.4**:
+  - Chỉnh sửa `backend/src/search.py` và phần Task 6.4 trong `TODO.md`.
+  - Tạo `tests/test_hybrid_search.py`, `docs/hybrid_search_rrf_report.md`, `docs/hybrid_search_rrf_verification.json`.
+  - Chạy thử từ repository root với Python đã cài dependency: `python -m backend.src.search hybrid 'hợp đồng lao động' --domain labor`.
 * **Bảo toàn và giới hạn**:
-  - Baseline 708 file: chỉ `search.py` và Task 6.4 trong `TODO.md` thay đổi; 706 file cũ còn lại giữ nguyên, gồm nguồn, BM25 artifact, code/config/reports Task 6.1–6.3. Không đổi collection/embedding/chunking hoặc triển khai Task 6.5.
-  - RRF không đảm bảo mọi dense-only result khớp số Điều, không suy luận hiệu lực pháp luật; chưa có số liệu Recall@k/nDCG hoặc reranker. Ghi rõ kết quả và giới hạn trong báo cáo.
+  - Lượt nghiệm thu đối chiếu 708 file baseline: chỉ `search.py` và Task 6.4 trong `TODO.md` thay đổi; 706 file cũ còn lại giữ nguyên. Không rebuild BM25, không sửa dataset/tokenizer/chunking/chunk_id, không ghi/xóa points hoặc collection Qdrant.
+  - RRF có thể giữ dense-only result thuộc Điều khác query; chưa đo Recall@k/nDCG và chưa triển khai reranker Task 6.5. Không kết luận chất lượng pháp lý chỉ từ số lượng kết quả; chi tiết trong báo cáo nghiệm thu.
 * **Tiêu chí hoàn thành**: [x] Dense/BM25 thật; [x] RRF/rank/merge đúng; [x] domain/metadata nhất quán; [x] empty/duplicate/failure/ties/top-15; [x] unit/integration/regression/CLI PASS; [x] bảo toàn dữ liệu và báo cáo nghiệm thu.
 
 ### Task 6.5: Tích hợp Cross-Encoder Reranker (`backend/src/rerank.py`)
-* **Nhiệm vụ**: Tinh chỉnh và tái xếp hạng độ liên quan ngữ nghĩa chi tiết ở cấp độ cặp câu (Query - Chunk).
-* **Chi tiết kỹ thuật**:
-  - Load model `BAAI/bge-reranker-large` (hoặc `bge-reranker-base`).
-  - Đầu vào: Danh sách 15 cặp `(query, chunk_text)`.
-  - Đầu ra: Danh sách Top 3 - Top 5 chunks có điểm liên quan (cross-entropy score) cao nhất.
-* **Output**: Module `backend/src/rerank.py` với class `LegalReranker`.
-* **Tiêu chí hoàn thành**: Thời gian rerank $\le 100ms$ trên GPU/CPU, đưa chunk liên quan trực tiếp lên vị trí Top-1.
+* **Trạng thái ngày 11/11/2026**: **Đã triển khai và kiểm chứng chức năng; CHƯA DONE toàn bộ vì mục tiêu ≤100 ms/15 cặp chưa đạt**. Không fine-tune model.
+* **Module/API đã triển khai**:
+  - `LegalReranker(model_name="BAAI/bge-reranker-base", device=None, batch_size=8)` nhận trực tiếp tối đa 15 `HybridSearchResult`, chấm cặp `(query, chunk_text)` và trả tối đa 5 kết quả (`top_k=3` để lấy 3).
+  - `RerankedSearchResult` kế thừa schema hiện có, giữ nguyên ID/text/metadata, RRF score và ranks/raw scores từng nhánh. Thêm `rerank_score`, `rerank_rank`, `rrf_rank` và thông tin truncation. `rerank_score` là **raw logit**, không phải xác suất; không softmax hoặc ghi đè RRF.
+  - Load model một lần cho mỗi instance, dùng lại cache; float32, eval/inference mode, không gradients, hỗ trợ batch và CPU/CUDA/MPS theo thiết bị thực tế. Lỗi model/device/memory được báo rõ, không tự đổi model hoặc trả kết quả một phần.
+  - Xử lý query/candidates rỗng, top-k, thiếu ID/text, trùng ID, metadata conflict, NaN/Inf. Trùng hoàn toàn giữ lần đầu và chấm một lần; ties theo thứ hạng RRF cũ rồi `chunk_id`. Query/secret không được ghi nguyên văn vào log.
+* **Model/cache và truncation**:
+  - Model base thật: revision **`2cfc18c9415c912f9d8155881c133215df768a70`**. Đã tải thêm **1.112.206.140 bytes ≈1,11 GB** trọng số safetensors cùng config/tokenizer vào Hugging Face cache ngoài repository; không upload dữ liệu/model, không encode lại corpus.
+  - Giới hạn chuẩn **512 token/cặp**. Giữ query, chỉ cắt đuôi document phục vụ inference; log và lưu số token trước/sau cho từng cặp. Có chế độ `truncation_policy="error"` để từ chối mọi cặp bị cắt. Text/metadata trả về vẫn nguyên bản.
+  - Trong 9 query có **34/135 cặp bị cắt**, cặp dài nhất 798 token. Top 1 query học phí cũng bị cắt; chưa loại trừ rủi ro mất căn cứ ở đuôi.
+  - API hỗ trợ chọn large tường minh và đã pin revision; chưa tải/chạy large trên máy 8 GiB dùng chung RAM/GPU. Không có số liệu so sánh large; đây là thử nghiệm tùy chọn.
+* **Kiểm chứng truy xuất/pháp lý thực tế**:
+  - Lấy **15 candidates/query** từ Hybrid thật cho 7 query bắt buộc, thêm 2 query có số hiệu; dùng domain `labor`, `education`, `housing`.
+  - Chạy base trên **CPU và MPS Apple M2**: 135 cặp/thiết bị, cùng thứ tự top 5 ở 9/9 query; **90/90 output rows** giữ metadata/text/RRF. Raw logits khác tối đa khoảng `2.24e-05` giữa thiết bị.
+  - Với 5 query có anchor Điều/Khoản/số hiệu: top 1 khớp anchor từ **3/5 lên 5/5**, gồm 2 cải thiện khi bổ sung số hiệu. Đây là kiểm tra anchor của các ví dụ, không phải accuracy pháp lý hoặc Recall@k.
+  - Có suy giảm ở danh sách: query `Khoản 2 Điều 20` đưa một chunk phụ lục không khớp Điều lên hạng 2, trên Điều 20 Bộ luật Lao động ở hạng 3; Điều 20 Nghị định 145 rơi khỏi top 5. Không hardcode đáp án hoặc sửa điểm để che lỗi.
+* **Benchmark thực tế — chưa đạt mục tiêu**:
+  - Máy **Apple M2, RAM 8 GiB**, không CUDA. Đo tuần tự CPU/MPS, float32, đủ 15 candidates, max_length 512, batch 1/4/8; mỗi cấu hình 1 warm-up + 5 lượt đo. Tách load/preparation/inference/sort/total.
+  - Load từ cache: CPU **1,196 s**, MPS **6,546 s**. Không tính load vào warm rerank latency.
+  - Tốt nhất **MPS batch 1**: mean **755,90 ms**, p50 **756,65 ms**, p95 **762,85 ms**. CPU batch 1: mean **1.910,04 ms**, p50 **1.880,49 ms**, p95 **1.984,28 ms**. Batch 4/8 cũng chưa đạt; bảng và samples đầy đủ trong báo cáo/JSON.
+  - Không giảm số candidates hoặc max_length để ép số đo; chưa thể nghiệm thu ≤100 ms trên thiết bị này. Chưa đo chất lượng trên benchmark pháp luật có nhãn quy mô lớn.
+* **Tests và bảo toàn**:
+  - **280 PASS, 2 SKIPPED**: 53 unit reranker + 1 integration reranker model thật, 55 tests Hybrid gồm live integration, 77 regression BM25 và 94 regression Task 6.1–6.2. Hai live tests cũ ensure/import không bật; không tính là PASS.
+  - CLI `Hybrid → rerank` chạy thật, top 5 khớp benchmark; quét **1.815 ID/payload/vector** trước/sau capture và CLI giữ nguyên. Nguồn/index hashes khớp Task 6.4.
+  - Snapshot 711 file: chỉ sửa thêm Task 6.5 trong TODO, 710 file cũ khác giữ nguyên. Bảo toàn cả phần Task 6.4 người dùng vừa yêu cầu viết lại, code/config/data Task 6.1–6.4, `.env`, RRF/domain/tokenizer và BM25 artifact. Không generation, re-embed hoặc rebuild.
+* **Output**: `backend/src/rerank.py`, `backend/benchmark_reranker.py`, `tests/test_legal_reranker.py`, `docs/legal_reranker_report.md`, `docs/legal_reranker_verification.json`. Dependencies đã đủ nên không sửa requirements.
+* **Chạy thử**: `python -m backend.src.rerank 'hợp đồng lao động' --domain labor --device mps --batch-size 1` (dùng `cpu` khi không có MPS; cache model phải đầy đủ).
+* **Tiêu chí nghiệm thu**: [x] Model thật và API; [x] giữ metadata/RRF; [x] batch/empty/duplicate/ties/errors; [x] query pháp lý/top-5 và benchmark thực tế; [x] unit/integration/regression/CLI PASS; [x] bảo toàn dữ liệu/báo cáo; [ ] **≤100 ms/15 cặp**. Không tuyên bố luôn đưa căn cứ đúng lên top 1 từ raw score.
 
 ---
 
