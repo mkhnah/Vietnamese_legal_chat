@@ -1,0 +1,39 @@
+{
+  "policy_name": "task72_exclude_overlength_2048_first_trial_v1",
+  "approval": {
+    "approved": true,
+    "authority": "explicit_user_request",
+    "source": "Task 7.2 APPROVE OVERLENGTH POLICY & GOOGLE COLAB GPU DRY RUN",
+    "date": "2026-11-17",
+    "scope": [
+      "overlength_exclusion_first_trial",
+      "GPU_dry_run"
+    ],
+    "smoke_training_approved": false,
+    "full_training_approved": false
+  },
+  "model": "unsloth/Qwen2.5-3B-Instruct-bnb-4bit",
+  "revision": "2672b588848527e456d320c11926c794539f47d5",
+  "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "max_seq_length": 2048,
+  "target_gpu": "Tesla T4",
+  "source_sha256": {
+    "train": "c35a5b1a9b0bcb5f2de7d5e6fc77a7f9a2a96826233378afccd16bc58208f070",
+    "val": "1df4a3a149deb185242bc3222b0afc5ce144be4a8f918c2d60f25f443146bd6c"
+  },
+  "expected_counts": {
+    "train": {
+      "total": 2158,
+      "selected": 2042,
+      "excluded": 116
+    },
+    "val": {
+      "total": 294,
+      "selected": 286,
+      "excluded": 8
+    }
+  },
+  "expected_selected_total": 2328,
+  "expected_excluded_total": 124,
+  "truncate": false
+}

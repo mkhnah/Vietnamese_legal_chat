@@ -8,6 +8,43 @@ import unicodedata
 
 import pytest
 
+
+def test_task72_audit_reproducible_nonmutating_with_split_overlap(tmp_path):
+    from llm_finetuning_serving.finetune.dataset_audit import audit, dump, sha
+    train, val = tmp_path/"train.jsonl", tmp_path/"val.jsonl"
+    content = json.dumps({"prompt": "Câu hỏi kiểm thử", "completion": "Câu trả lời kiểm thử"}, ensure_ascii=False)+"\n"
+    train.write_text(content); val.write_text(content)
+    before = [sha(train), sha(val)]
+    a = audit(train, val, source=None, benchmark=None)
+    b = audit(train, val, source=None, benchmark=None)
+    assert dump(a[:3]) == dump(b[:3])
+    assert a[0]["cross_split_pair_counts"]["exact_conversation"] == 1
+    assert a[0]["grounding_counts"] == {"REVIEW": 2}
+    assert before == [sha(train), sha(val)]
+
+
+def test_task72_mixed_schema_is_not_silently_merged(tmp_path):
+    from llm_finetuning_serving.finetune.dataset_audit import audit
+    train, val = tmp_path/"train.jsonl", tmp_path/"val.jsonl"
+    train.write_text(json.dumps({"prompt": "Hỏi", "completion": "Đáp"})+"\n")
+    val.write_text(json.dumps({"instruction": "Hỏi", "input": "", "output": "Đáp"})+"\n")
+    summary = audit(train, val, source=None, benchmark=None)[0]
+    assert summary["structural_errors"] == [{"error": "mixed_schemas_require_explicit_separate_normalization"}]
+
+
+def test_task72_reuses_citation_source_check_not_just_schema(tmp_path, record):
+    from llm_finetuning_serving.finetune.dataset_audit import audit
+    sample, sources = sample_for(record)
+    sample["output"] = sample["output"].replace("Điều 7", "Điều 999")
+    source, train, val = [tmp_path/n for n in ("source.jsonl", "train.jsonl", "val.jsonl")]
+    source.write_text(json.dumps(next(iter(sources.values())), ensure_ascii=False)+"\n")
+    for p in (train, val):
+        p.write_text(json.dumps(sample, ensure_ascii=False)+"\n")
+    summary, records, *_ = audit(train, val, source=source, benchmark=None)
+    assert not summary["structural_errors"]
+    assert summary["grounding_counts"] == {"REJECT": 2}
+    assert "citation_answer_reference_mismatch" in records[0]["grounding"]["reasons"]
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from llm_finetuning_serving.data_processing import create_sft_dataset as sft

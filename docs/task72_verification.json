@@ -1,0 +1,322 @@
+{
+  "task": "7.2",
+  "as_of": "2026-11-17",
+  "status": [
+    "AUDIT COMPLETE",
+    "DATASET BLOCKED"
+  ],
+  "pipeline_implemented": true,
+  "pipeline_ready_on_GPU": false,
+  "ready_for_full_training": false,
+  "training_completed": false,
+  "dataset": {
+    "exists": true,
+    "train": 2158,
+    "validation": 294,
+    "test_set_found": false,
+    "schema": {
+      "instruction_input_output": 2452
+    },
+    "structural_errors": [],
+    "missing_answer_samples": 0,
+    "missing_citation_samples": 0,
+    "over_2048": 124,
+    "answer_loss_if_truncated": {
+      "whole": 100,
+      "partial": 24,
+      "actual_truncation": false
+    },
+    "technical_human_review": 124,
+    "legal_human_review": 2452,
+    "legal_validity": "UNVERIFIED",
+    "pair_counts": {
+      "near_answer": 11,
+      "near_law_passage": 128,
+      "near_question": 471,
+      "same_source_record": 3323
+    },
+    "cross_split_pair_counts": {
+      "near_question": 40
+    },
+    "cross_split_question_dispositions": {
+      "VERIFIED_TEMPLATE_DIFFERENT_SOURCE_UNIT": 40
+    },
+    "benchmark_answer_leakage_candidates": [],
+    "benchmark_source_overlap_not_deleted": {
+      "same_quote": 40,
+      "same_source": 193,
+      "same_unit": 51
+    },
+    "input_sha256": {
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl": "702aecf73b384192ae006e0cd7e0038b4b5a8509a984b010b85fd59b2f574c52",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json": "4cf3bc680e636fd54106639f5f9d736e956d9267522eebf2d7ef393b88456c2e",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/law_metadata.json": "16aa11301977e6a0403e51cd11d3dace04d515c19cac6a4a2dd9de7bc442e875",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/llm_finetuning_serving/data_processing/sft_train.jsonl": "c35a5b1a9b0bcb5f2de7d5e6fc77a7f9a2a96826233378afccd16bc58208f070",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/llm_finetuning_serving/data_processing/sft_val.jsonl": "1df4a3a149deb185242bc3222b0afc5ce144be4a8f918c2d60f25f443146bd6c",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/benchmarks/benchmark_150_questions.json": "f4a1aab2b96419eb8bca2a6a3b7f02eb61ff003c45aee61dd3958c7f8ea2444e"
+    },
+    "source_lineage_errors": {}
+  },
+  "tokenizer": {
+    "model": "unsloth/Qwen2.5-3B-Instruct-bnb-4bit",
+    "revision": "2672b588848527e456d320c11926c794539f47d5",
+    "template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "eos_id": 151645,
+    "pad_id": 151654,
+    "all_samples_label_roundtrip_verified": 2452,
+    "token_errors": 0
+  },
+  "execution": {
+    "acknowledge_snapshot": false,
+    "blockers": [
+      "overlength_policy_requires_explicit_review",
+      "CUDA_required_for_QLoRA_dry_run_and_training"
+    ],
+    "config": {
+      "batch_size": 2,
+      "bias": "none",
+      "epochs": 3,
+      "gradient_accumulation_steps": 4,
+      "learning_rate": 0.0002,
+      "lora_alpha": 32,
+      "lora_dropout": 0.0,
+      "max_seq_length": 2048,
+      "model": "unsloth/Qwen2.5-3B-Instruct-bnb-4bit",
+      "optimizer": "adamw_8bit",
+      "r": 16,
+      "revision": "2672b588848527e456d320c11926c794539f47d5",
+      "scheduler": "cosine",
+      "seed": 42
+    },
+    "dataset_counts": {
+      "train": {
+        "answer_chars": {
+          "count": 2158,
+          "max": 1463,
+          "mean": 902.3141797961075,
+          "p50": 875,
+          "p90": 1156,
+          "p95": 1234,
+          "p99": 1351
+        },
+        "answer_lost_if_truncated": 116,
+        "citations": 2158,
+        "conversation_chars": {
+          "count": 2158,
+          "max": 18186,
+          "mean": 3235.5412418906394,
+          "p50": 2486,
+          "p90": 5568,
+          "p95": 7318,
+          "p99": 13939
+        },
+        "domains": {
+          "education": 387,
+          "housing": 1040,
+          "labor": 731
+        },
+        "invalid": 0,
+        "over_2048": 116,
+        "tokens": {
+          "count": 2158,
+          "max": 5306,
+          "mean": 997.1316033364226,
+          "p50": 781,
+          "p90": 1681,
+          "p95": 2129,
+          "p99": 3866
+        },
+        "total_lines": 2158,
+        "valid": 2158
+      },
+      "val": {
+        "answer_chars": {
+          "count": 294,
+          "max": 1445,
+          "mean": 902.0238095238095,
+          "p50": 872,
+          "p90": 1161,
+          "p95": 1258,
+          "p99": 1397
+        },
+        "answer_lost_if_truncated": 8,
+        "citations": 294,
+        "conversation_chars": {
+          "count": 294,
+          "max": 8252,
+          "mean": 2963.265306122449,
+          "p50": 2379,
+          "p90": 5433,
+          "p95": 5772,
+          "p99": 8043
+        },
+        "domains": {
+          "education": 53,
+          "housing": 142,
+          "labor": 99
+        },
+        "invalid": 0,
+        "over_2048": 8,
+        "tokens": {
+          "count": 294,
+          "max": 2486,
+          "mean": 919.2925170068028,
+          "p50": 750,
+          "p90": 1604,
+          "p95": 1714,
+          "p99": 2431
+        },
+        "total_lines": 294,
+        "valid": 294
+      }
+    },
+    "dry_run": "NOT_PASSED",
+    "exclude_overlength": false,
+    "excluded_overlength": [],
+    "gpu_before": {
+      "cuda_available": false,
+      "reason": "CUDA_unavailable",
+      "torch": "2.4.1"
+    },
+    "input_sha256": {
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl": "702aecf73b384192ae006e0cd7e0038b4b5a8509a984b010b85fd59b2f574c52",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json": "4cf3bc680e636fd54106639f5f9d736e956d9267522eebf2d7ef393b88456c2e",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/data/law_metadata.json": "16aa11301977e6a0403e51cd11d3dace04d515c19cac6a4a2dd9de7bc442e875",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/llm_finetuning_serving/data_processing/sft_train.jsonl": "c35a5b1a9b0bcb5f2de7d5e6fc77a7f9a2a96826233378afccd16bc58208f070",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/llm_finetuning_serving/data_processing/sft_val.jsonl": "1df4a3a149deb185242bc3222b0afc5ce144be4a8f918c2d60f25f443146bd6c",
+      "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/benchmarks/benchmark_150_questions.json": "f4a1aab2b96419eb8bca2a6a3b7f02eb61ff003c45aee61dd3958c7f8ea2444e"
+    },
+    "lora_injection": "NOT_RUN",
+    "memory_estimate": {
+      "activation_workspace_GiB_range": [
+        4,
+        8
+      ],
+      "adapter_grad_optimizer_GiB_estimate": 0.33527612686157227,
+      "estimated_total_GiB_range": [
+        5.935276126861572,
+        10.935276126861572
+      ],
+      "inference_peak_1_95_GiB_is_training_measurement": false,
+      "method": "planning_envelope_only_not_measured",
+      "quantized_base_GiB_range": [
+        1.6,
+        2.6
+      ],
+      "requires_gpu_smoke_test": true
+    },
+    "mode": "dry_run",
+    "selected_counts": {},
+    "smoke_test": "NOT_RUN",
+    "status": "DATASET BLOCKED",
+    "training_called": false,
+    "versions": {
+      "bitsandbytes": "NOT_INSTALLED",
+      "datasets": "NOT_INSTALLED",
+      "peft": "NOT_INSTALLED",
+      "torch": "2.4.1",
+      "transformers": "4.45.2",
+      "trl": "NOT_INSTALLED",
+      "unsloth": "NOT_INSTALLED"
+    }
+  },
+  "gpu_smoke_test": {
+    "status": "NOT_RUN",
+    "user_approval_received": false,
+    "optimizer_steps": 0,
+    "peak_training_VRAM_GiB": null
+  },
+  "full_training": {
+    "status": "NOT_RUN",
+    "epochs_completed": 0,
+    "adapter_created": false,
+    "user_approval_received": false
+  },
+  "task71": {
+    "notebook_found": false,
+    "source": "user_provided_prior_Colab_results_not_rerun",
+    "inference_peak_GiB": 1.95,
+    "is_training_measurement": false
+  },
+  "tests": {
+    "sft_cpu_and_offline_real_tokenizer": {
+      "tests": 192,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0
+    },
+    "sft_command": "TASK72_TOKENIZER_PATH=/tmp/task72_qwen_tokenizer TOKENIZERS_PARALLELISM=false /tmp/legal_task72_venv/bin/python -m pytest tests/test_sft_dataset.py tests/test_sft_quality_audit.py tests/test_sft_split.py tests/test_sft_preprocessing.py tests/test_sft_training_config.py -q",
+    "task61_to_65_regression": {
+      "passed": 391,
+      "skipped": 6,
+      "failed": 0,
+      "torch": "2.4.1",
+      "transformers": "4.45.2",
+      "sentence_transformers": "3.1.1",
+      "files": [
+        "test_qdrant_vector_manager.py",
+        "test_import_data.py",
+        "test_bm25_search.py",
+        "test_hybrid_search.py",
+        "test_legal_reranker.py",
+        "test_reranker_windows.py",
+        "test_legal_citation.py",
+        "test_reranker_citation.py",
+        "test_reranker_benchmark.py"
+      ],
+      "skip_reason": "opt-in live Qdrant/import/cache/models/real candidates unavailable; no new real integration claim"
+    },
+    "mocked_GPU_is_real_GPU_evidence": false,
+    "git_diff_check": "PASS",
+    "python_compile": "PASS"
+  },
+  "reproducibility": {
+    "full_audit_two_runs_same_sha256": true,
+    "per_artifact": {
+      "docs/task72_audit/summary.json": true,
+      "docs/task72_audit/records.jsonl": true,
+      "docs/task72_audit/pairs.jsonl": true,
+      "docs/task72_audit/review.jsonl": true
+    }
+  },
+  "preservation": {
+    "snapshot_file_count": 698,
+    "snapshot_bytes": 355896841,
+    "initial_git_status": " M TODO.md\n",
+    "existing_changed_files": [
+      "tests/test_sft_dataset.py"
+    ],
+    "all_other_snapshot_files_unchanged": true,
+    "task6_backend_and_tests_unchanged": true,
+    "corpus_and_BM25_unchanged": true,
+    "qdrant_writes": false,
+    "qdrant_live_reverification_this_task": false,
+    "original_SFT_files_unchanged": true,
+    "TODO_existing_edits_preserved_target_task72_updated": true
+  },
+  "git_status_at_verification": " M .gitignore\n M TODO.md\n M tests/test_sft_dataset.py\n?? docs/task72_audit/\n?? docs/task72_dataset_audit_report.md\n?? docs/task72_training_readiness.md\n?? docs/task72_verification.json\n?? llm_finetuning_serving/finetune/data_preprocessing.py\n?? llm_finetuning_serving/finetune/dataset_audit.py\n?? llm_finetuning_serving/finetune/requirements-audit.txt\n?? llm_finetuning_serving/finetune/train_llama.py\n?? llm_finetuning_serving/finetune/training_config.py\n?? notebooks/Task_7_2_QLoRA_Finetuning.ipynb\n?? tests/test_sft_preprocessing.py\n?? tests/test_sft_training_config.py\n",
+  "artifact_sha256": {
+    "docs/task72_audit/before_snapshot.json": "ecdfe318beb44adb3b3aafb320d9cadbe22bb2703d7ba05f818499040b355366",
+    "docs/task72_audit/local_dry_run.json": "7b413ecea60381033f49ff341aca6a604596d8dd8e63d622f26694ce12c548cc",
+    "docs/task72_audit/local_hardware.json": "b20a6a0402ad2fa00ebc91712a52107ebf17ced38b1c5aa3bef0451a1fe5d909",
+    "docs/task72_audit/pairs.jsonl": "70f71fe470a14512aaa4241b48f6779f468a4a77f687ecce6acd5c90c605e11b",
+    "docs/task72_audit/records.jsonl": "352486a16c070b670b3402f556b172a0176737a17151444440038a4f67c03020",
+    "docs/task72_audit/review.jsonl": "7f5e76fcb392782f0d4725f4cc14e41037c57c823fd449b3e80bb642572222ac",
+    "docs/task72_audit/summary.json": "68d75fac589b88a55e6996cdf9134d4ca6b853b81629842186662e9fe609223c",
+    "docs/task72_audit/tokenizer_manifest.json": "da4ac1c6ce4e8612b6338d5b0610fb2657ae8131ac8f0cfacc66a5cc8f988e4e",
+    "docs/task72_dataset_audit_report.md": "8609534cfe80ed9e0a0d8df77ecf14400e6b232092856a0b1990ca50946336f3",
+    "docs/task72_training_readiness.md": "18c6489293ec79217dacddce06f240ccfc3b557a9c8e84f6fe94302b9d935620",
+    "llm_finetuning_serving/finetune/__init__.py": "2e6e8535c07b710474048e652f85f1a8843ee8666ed92d5fee525c38ff7413ad",
+    "llm_finetuning_serving/finetune/data_preprocessing.py": "3fe6146e8ed7fa078cd118fa902b6391d6bbd8a4d7769b8aa2e1dd415dc289c7",
+    "llm_finetuning_serving/finetune/dataset_audit.py": "44df6fa8a554399f9c346d2261f2a89ecc16104ad242f91d0da559ab0ad8eea7",
+    "llm_finetuning_serving/finetune/train_llama.py": "55d9b7e63ffb064eb851ec2c5b5e6a9998e2e647a44c30ff4fc1cfd281cc659a",
+    "llm_finetuning_serving/finetune/training_config.py": "cf1cda7108952dcae77434ab96a14f67aedef19807067b3f5c875abf0d3761bc",
+    "notebooks/Task_7_2_QLoRA_Finetuning.ipynb": "3645f697d1fcd93a0727231b98e8f11f0c65d22591ceb58b5f041da6aebd54f0",
+    "TODO.md": "f7a0794e6945f45fde1e4d571b3cc38d8b04a6e181224c9f18fa89ccc9fcee55",
+    ".gitignore": "2e0d8cc72713c051385f16ca03fc0c18ec2ee176cd13213737cb8f0ee90ae994",
+    "tests/test_sft_dataset.py": "0af067ada81d3b0fa273dbb890c1a1752806359678e81664a8f48327c9deb0fd",
+    "tests/test_sft_preprocessing.py": "d237aa68aa34a419705bcd23e0267ccc410f0fe9d57c91358a34883c18bd1436",
+    "tests/test_sft_training_config.py": "f6f9581ff10de77c2211f80cf5801c47b67fe6283239f5636b3cc3e6b8a6983c",
+    "llm_finetuning_serving/finetune/requirements-audit.txt": "9e1cea6b7df8c230f038489b690b34206250cfda4255e1bfafe03267c588c605"
+  }
+}

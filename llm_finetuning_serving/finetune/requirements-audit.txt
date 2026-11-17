@@ -1,0 +1,6 @@
+# Isolated CPU/tokenizer audit only. Do not install old project training pins
+# into the known-working Task 7.1 Colab environment.
+transformers==4.57.6
+tokenizers==0.22.2
+jinja2==3.1.6
+pytest==9.2.0

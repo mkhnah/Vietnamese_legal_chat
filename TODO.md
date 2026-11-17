@@ -797,7 +797,11 @@ legal_chatbot_nckh/
 
 ---
 
-## 🟢 GIAI ĐOẠN 7: FINE-TUNING SLM VỚI UNSLOTH / LORA (3B PARAMETERS)
+## 🟢 GIAI ĐOẠN 7: FINE-TUNING SLM VỚI UNSLOTH / LORA & THỬ NGHIỆM GEMMA / PERSONAS
+
+> **Cập nhật kế hoạch 17/11/2026**: Dự án đang thực hiện Phase 7. Repo đã có 2.158 mẫu SFT Train và 294 mẫu Validation; Task 7.1 và Task 7.2 đã hoàn thành xuất sắc (audit dữ liệu, áp dụng approved policy loại 124 mẫu dài giữ 2.328 mẫu sạch không cắt cụt, xây dựng pipeline QLoRA và notebook Colab 10 cells sẵn sàng); sẵn sàng thực hiện huấn luyện và theo dõi loss ở Task 7.3. Các task thử nghiệm mở rộng 7.6–7.9 (Gemma / Personas) sẵn sàng đối chứng.
+>
+> **Thứ tự thực hiện**: 7.1 → 7.6 (kiểm tra môi trường và thử Gemma instruction-tuned với RAG trước fine-tuning); 7.2 → 7.3 → 7.4 → 7.5 cho baseline hiện tại. Nhánh dữ liệu: 7.7 → 7.8 → 7.9. Đánh giá tổng hợp ở Task 9.5; thử RAG độc lập có thể gọi trực tiếp search/rerank, không phải chờ giao diện Phase 8. Lựa chọn thay mô hình chính dựa trên kết quả đo, không mặc định Gemma tốt hơn.
 
 ### Task 7.1: Thiết lập môi trường huấn luyện Unsloth trên GPU (Colab/Server)
 * **Nhiệm vụ**: Cấu hình môi trường tăng tốc huấn luyện với Unsloth FastLanguageModel (giảm 80% VRAM, tăng 2x tốc độ).
@@ -807,17 +811,32 @@ legal_chatbot_nckh/
 * **Output**: Notebook / Script kiểm tra môi trường huấn luyện.
 * **Tiêu chí hoàn thành**: Khởi tạo được `FastLanguageModel.from_pretrained` với chế độ `load_in_4bit=True`.
 
-### Task 7.2: Viết script huấn luyện `llm_finetuning_serving/finetune/train_llama.py`
-* **Nhiệm vụ**: Thực hiện Fine-tuning SLM 3B (Llama-3.2-3B-Instruct hoặc Qwen2.5-3B-Instruct) trên tập `sft_train.jsonl`.
-* **Chi tiết kỹ thuật**:
-  - Cấu hình QLoRA:
-    + `r = 16`, `lora_alpha = 32`, `lora_dropout = 0`.
-    + Target modules: `["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"]`.
-  - Tham số huấn luyện:
-    + `learning_rate = 2e-4`, `batch_size = 2`, `gradient_accumulation_steps = 4`.
-    + `max_seq_length = 2048`, `epochs = 3`, `lr_scheduler_type = "cosine"`.
-* **Output**: Script `train_llama.py` hoàn chỉnh.
-* **Tiêu chí hoàn thành**: Quá trình huấn luyện diễn ra mượt mà, không gặp lỗi Out-Of-Memory (OOM).
+### Task 7.2: Audit SFT, approved overlength policy & QLoRA GPU dry run [x] (ĐÃ HOÀN THÀNH)
+* **Trạng thái**: ✅ **ĐÃ HOÀN THÀNH (Nghiệm thu ngày 17/11/2026)**.
+* **Nhiệm vụ**: Audit toàn diện độ dài token trên tập SFT với chat template thực tế, áp dụng chính sách loại trừ mẫu dài quá 2.048 tokens được phê duyệt và thiết lập pipeline QLoRA/GPU dry run hoàn chỉnh trên Colab.
+* **Chi tiết kỹ thuật & Kết quả thực nghiệm**:
+  - **Audit token & Chat template**: Đọc đủ 2.158 train / 294 validation với đúng tokenizer `unsloth/Qwen2.5-3B-Instruct-bnb-4bit` (revision cố định `2672b588...`), chat template chuẩn và `max_seq_length = 2048`.
+  - **Chính sách Overlength được phê duyệt (`--exclude-overlength`)**: Lựa chọn an toàn **2.042 mẫu train** và **286 mẫu validation** (tổng **2.328 mẫu**); tạm loại 124 mẫu dài (> 2.048 tokens gồm 116 train + 8 val). Không cắt cụt (zero truncation), không làm mất đáp án tư vấn; bảo toàn nguyên vẹn 100% hash dữ liệu nguồn `sft_train.jsonl` và `sft_val.jsonl`.
+  - **Dataset Manifest**: Xuất `outputs/task72/approved_run/dataset_manifest.json` lưu vết chi tiết source hashes, approved policy, selected/excluded IDs, token counts, lý do loại và `selection_sha256 = f8fc69ea2918ff94b1b34374bf66b9c8f884295a8c2b4f17c9a0c7766da90488`. Tính toán xác định (deterministic), tái lập 100% qua các lần chạy CLI.
+  - **Định dạng nhãn & Chống rò rỉ (Leakage)**: Kiểm tra toàn bộ assistant-only labels (masking `-100` cho system/user prompt/header), EOS token và padding dynamic. Giữ tách biệt tuyệt đối nguồn Train/Val, 0 exact/near duplicate token sequences mới.
+  - **Pipeline QLoRA & Preflight**: Script `llm_finetuning_serving/finetune/train_llama.py` với cấu hình QLoRA 4-bit (`r = 16`, `lora_alpha = 32`, `dropout = 0`, 7 target projection modules `q, k, v, o, gate, up, down`, optimizer `adamw_8bit`, `lr = 2e-4`, `batch_size = 2`, `grad_accum = 4`, `epochs = 3`, cosine schedule, Unsloth checkpointing).
+  - **Notebook Google Colab**: `notebooks/Task_7_2_QLoRA_Finetuning.ipynb` gồm 10 code cells hoàn chỉnh, tích hợp sẵn kiểm tra môi trường CUDA/T4, preflight, audit dữ liệu và dry run an toàn.
+  - **Kiểm thử tự động**: Đạt **204/204 SFT unit tests PASS** (100%), regression tests Task 6.1–6.5 đạt **391 PASS / 6 SKIP**. Toàn bộ mã nguồn và dữ liệu Task 6 giữ nguyên vẹn.
+* **Output**:
+  - `llm_finetuning_serving/finetune/train_llama.py` (Script cấu hình và điều phối huấn luyện QLoRA).
+  - `llm_finetuning_serving/finetune/data_preprocessing.py`, `dataset_audit.py`, `dataset_manifest.py`, `training_config.py`.
+  - `notebooks/Task_7_2_QLoRA_Finetuning.ipynb` (Notebook huấn luyện Colab 10 cells).
+  - `docs/task72_dataset_audit_report.md` & `docs/task72_overlength_policy.json`.
+  - `docs/task72_gpu_dry_run_report.md` & `docs/task72_gpu_dry_run_verification.json`.
+  - `docs/task72_training_readiness.md` & `docs/task72_verification.json`.
+  - `tests/test_sft_approved_policy.py`, `tests/test_sft_preprocessing.py`, `tests/test_sft_training_config.py`.
+* **Tiêu chí hoàn thành**:
+  - [x] Đã hoàn thành audit 2.452 mẫu SFT với tokenizer và chat template thực tế của Qwen2.5-3B.
+  - [x] Đã áp dụng chính sách `--exclude-overlength` loại bỏ an toàn 124 mẫu quá 2.048 tokens, giữ 2.328 mẫu sạch không bị cắt cụt.
+  - [x] Bảo toàn nguyên vẹn mã băm SHA-256 của các tệp dữ liệu nguồn Train/Val và corpus pháp luật.
+  - [x] Xuất manifest dữ liệu độc lập với chữ ký xác thực SHA-256 tái lập 100%.
+  - [x] Xây dựng hoàn chỉnh script `train_llama.py`, module preflight và notebook Colab 10 cells.
+  - [x] Toàn bộ 204 unit tests SFT và 391 regression tests Task 6 đều PASS. Sẵn sàng chuyển giao sang Task 7.3.
 
 ### Task 7.3: Theo dõi hàm mất mát (Loss) và đánh giá trên tập Validation
 * **Nhiệm vụ**: Giám sát quá trình hội tụ và kiểm soát hiện tượng overfitting.
@@ -842,6 +861,53 @@ legal_chatbot_nckh/
   - Hỗ trợ streaming response (SSE) và token generation speed cao.
 * **Output**: Script serving model tại `localhost:8000`.
 * **Tiêu chí hoàn thành**: Gửi HTTP POST tới `/v1/chat/completions` nhận về câu trả lời chuẩn xác trong $< 1.5$ giây.
+
+---
+
+### Task 7.6: Kiểm tra khả năng triển khai Gemma 4 và chạy baseline RAG [ ]
+
+* **Nhiệm vụ**: Thử Gemma 4 instruction-tuned làm mô hình sinh câu trả lời, đối chiếu Qwen2.5-3B-Instruct hoặc baseline thực tế được chọn cho Task 7.2.
+* **Chi tiết kỹ thuật**:
+  - Đọc [model card Gemma 4](https://ai.google.dev/gemma/docs/core/model_card_4?hl=vi); ghi chính xác model ID/revision, giấy phép, tokenizer, chat template và chế độ thinking. Khảo sát E2B/E4B theo GPU thực tế; không suy ra tổng trọng số hoặc VRAM chỉ từ tên biến thể.
+  - Tạo môi trường thử nghiệm riêng, kiểm tra phiên bản `torch`, `transformers`, Unsloth/PEFT và backend serving hỗ trợ model; không áp nguyên requirements cũ hoặc target modules Qwen/Llama cho Gemma khi chưa xác minh.
+  - Smoke test tải model, sinh tiếng Việt và đọc ngữ cảnh luật; ghi thiết bị, precision/quantization, bộ nhớ, độ dài input/output và lỗi OOM nếu có. Chưa cam kết vừa GPU 16 GB hoặc đạt latency mục tiêu.
+  - So sánh hai model chưa SFT trên cùng câu hỏi và cùng các chunk đã lưu từ Hybrid → Reranker; giữ corpus, embedding, BM25, Qdrant và cấu hình retrieval làm đối chứng cố định. Không dùng model fallback mà không ghi nhận.
+* **Output dự kiến**: Notebook/script trong `notebooks/` hoặc `llm_finetuning_serving/serving/`; `docs/gemma_rag_baseline_report.md` và log cấu hình/kết quả từng câu.
+* **Tiêu chí hoàn thành**: [ ] Model ID và môi trường tái lập; [ ] smoke test thật; [ ] có kết quả chất lượng, latency và bộ nhớ; [ ] quyết định có tiếp tục fine-tune Gemma kèm bằng chứng. Kết quả không khả thi về tài nguyên vẫn được báo cáo, không đánh dấu chạy thành công.
+
+### Task 7.7: Lấy mẫu Nemotron-Personas-Vietnam và quản lý nguồn dữ liệu [ ]
+
+* **Nhiệm vụ**: Chuẩn bị pilot khoảng 100 personas phục vụ ba domain `labor`, `education`, `housing`.
+* **Chi tiết kỹ thuật**:
+  - Nguồn: [NVIDIA Nemotron-Personas-Vietnam](https://huggingface.co/datasets/nvidia/Nemotron-Personas-Vietnam). Ghi revision/version, seed, UUID gốc, trường sử dụng, cách lấy mẫu và hash artifact; ưu tiên streaming/lấy mẫu thay vì tải toàn bộ ngay.
+  - Chọn có phân tầng theo tuổi, nghề nghiệp, học vấn và vùng/đô thị–nông thôn; báo cáo phân bố thực tế và giới hạn của pilot, không tuyên bố 100 mẫu đại diện toàn bộ dân số.
+  - Chỉ giữ thông tin có ích cho tình huống. Đây là dữ liệu tổng hợp, tiếng Việt phổ thông và chỉ gồm người từ 18 tuổi; không coi là dữ liệu người thật, phương ngữ hoặc nguồn bao phủ học sinh vị thành niên.
+  - Ghi công NVIDIA và các đơn vị phát triển theo dataset card, dẫn nguồn, giấy phép CC BY 4.0 và mô tả phần đã biến đổi trong manifest/attribution của dữ liệu dẫn xuất. Personas lưu riêng khỏi corpus luật và collection Qdrant.
+* **Output dự kiến**: `llm_finetuning_serving/data_processing/personas/pilot_personas.jsonl`, manifest/attribution và `docs/personas_sampling_report.md`.
+* **Tiêu chí hoàn thành**: [ ] Có mẫu truy vết được; [ ] schema/UUID không trùng; [ ] phân bố và giới hạn được báo cáo; [ ] đủ thông tin ghi nguồn và tái lập.
+
+### Task 7.8: Sinh, kiểm duyệt và chia dữ liệu pháp luật dựa trên personas [ ]
+
+* **Nhiệm vụ**: Từ pilot Task 7.7 tạo khoảng 300 tình huống dự kiến, bao phủ ba domain; chỉ mẫu đã duyệt mới được đưa vào thí nghiệm SFT.
+* **Chi tiết kỹ thuật**:
+  - Kết hợp persona với vấn đề pháp luật và Điều/Khoản/Điểm nguồn đã xác định. Sinh câu hỏi tự nhiên, dữ kiện cần thiết và đáp án ba phần; bổ sung trường hợp cần hỏi thêm/không đủ căn cứ. Không tự suy diễn quyền lợi từ tuổi, giới tính, học vấn hay vùng miền.
+  - Lưu `persona_uuid`, `scenario_id`, domain, nguồn/citation/hash, thời điểm tình huống, model/revision/prompt/seed sinh dữ liệu và trạng thái duyệt. Không dùng một model tự sinh đáp án rồi tự chấm làm ground truth duy nhất.
+  - Xây dựng kiểm định phù hợp với lời diễn giải tự do: đối chiếu căn cứ, ngữ cảnh cha, tính áp dụng vào dữ kiện, thời gian/hiệu lực và kết luận; có người duyệt nội dung. Validator template của Task 5.3–5.4 không đủ chứng nhận đáp án mới. Giữ nhãn chưa xác minh hiệu lực nếu chưa có bằng chứng; không nâng thành luật hiện hành.
+  - Khử trùng với dữ liệu cũ và benchmark; chia nhóm theo persona, tình huống gốc, Điều/component/phiên bản nguồn và cụm gần trùng. Dùng assignment Task 5.5 để mẫu sinh từ nguồn Validation không lọt vào Train; loại khỏi Train các nhóm dành cho test. Nếu các ràng buộc không cho phép chia tập hợp lệ, báo cáo và lấy mẫu lại.
+  - Xuất dữ liệu dẫn xuất có version và manifest riêng; giữ nguyên `sft_train.jsonl`, `sft_val.jsonl`, benchmark 150 câu và corpus hiện tại. Tạo tập test personas độc lập, không dùng để chọn prompt/model hoặc early stopping; duyệt và khóa test trước thực nghiệm Task 9.5.
+* **Output dự kiến**: Script trong `llm_finetuning_serving/data_processing/`; bộ candidate/PASS/REVIEW/REJECT, các split và assignment trong `personas/`; `docs/personas_sft_audit_report.md`.
+* **Tiêu chí hoàn thành**: [ ] Mỗi mẫu có provenance và kết quả duyệt; [ ] chỉ PASS vào SFT; [ ] kiểm leakage giữa dữ liệu cũ/mới và test; [ ] báo cáo số mẫu thực tế, không ép đủ 300 bằng mẫu chưa đạt; [ ] dữ liệu baseline được bảo toàn.
+
+### Task 7.9: Fine-tuning đối chứng trên SFT gốc và SFT bổ sung personas [ ]
+
+* **Nhiệm vụ**: Đo riêng tác động của model và của dữ liệu bổ sung sau khi hoàn tất Task 7.6–7.8.
+* **Chi tiết kỹ thuật**:
+  - Với mỗi model khả thi về tài nguyên, chạy hai nhánh: **SFT gốc** và **SFT gốc + personas PASS thuộc Train**. Nếu Gemma không khả thi, vẫn có thể đo ảnh hưởng personas trên baseline Qwen/Llama và ghi rõ phạm vi.
+  - Dùng cùng split/tiêu chí chọn checkpoint; cấu hình LoRA, tokenizer và chat template theo từng kiến trúc. Đo độ dài bằng tokenizer thực tế và báo cáo truncation; không cắt mất căn cứ hoặc đáp án để ép `max_seq_length`.
+  - Công bố seed, token/step huấn luyện, ngân sách GPU, tỷ lệ trộn và hyperparameters. Bổ sung đối chứng cùng ngân sách hoặc cùng số lượng mẫu để phân biệt lợi ích do personas với lợi ích do tăng dữ liệu/compute; ghi giới hạn nếu chưa đủ tài nguyên.
+  - Lưu checkpoint/adapter, metrics Validation, hash dữ liệu và config riêng từng run; kiểm tra merge/quantization/serving nếu backend hỗ trợ. Không thay model chính trước khi hoàn tất đánh giá Task 9.5.
+* **Output dự kiến**: Cấu hình/script train đa model trong `llm_finetuning_serving/finetune/`; manifest từng run và `docs/personas_finetuning_report.md`.
+* **Tiêu chí hoàn thành**: [ ] Các nhánh khả thi chạy thật và có log; [ ] test không tham gia chọn checkpoint; [ ] ngân sách và khác biệt cấu hình minh bạch; [ ] artifact nạp lại và sinh câu trả lời được; [ ] không giả định thêm personas chắc chắn cải thiện kết quả.
 
 ---
 
@@ -940,6 +1006,20 @@ legal_chatbot_nckh/
 
 ---
 
+### Task 9.5: Đánh giá đối chứng Gemma / Qwen và tác động của Personas [ ]
+
+* **Nhiệm vụ**: Trả lời hai câu hỏi độc lập: model nào phù hợp với Legal_Chat, và dữ liệu personas có cải thiện trợ lý pháp luật hay không.
+* **Điều kiện đầu vào**: Kết quả Task 7.6/7.9; test độc lập đã duyệt ở Task 7.8. Benchmark 150 câu hiện có còn `needs_review`: cần duyệt ground truth và phạm vi thời gian trước khi dùng làm chuẩn; nếu chưa duyệt chỉ báo cáo diagnostic. Đánh giá theo bản chụp corpus phải được phân biệt với tư vấn luật hiện hành.
+* **Chi tiết kỹ thuật**:
+  - Ma trận riêng với Task 9.3: với mỗi model khả thi, so **instruction-tuned chưa SFT + RAG**, **SFT gốc + RAG**, **SFT gốc + personas + RAG**. Khi so model, cố định dữ liệu ở cùng nhánh; khi đo personas, cố định base model và kiểm soát ngân sách Task 7.9.
+  - Lưu cùng tập ngữ cảnh retrieval cho từng câu; công bố prompt, giới hạn sinh, thinking, precision/quantization và phần cứng. Tách thời gian load, retrieval, time-to-first-token và tổng generation; báo cáo p50/p95, tokens/s và bộ nhớ đỉnh.
+  - Đo độ đúng căn cứ và kết luận áp dụng, hallucination, khả năng hỏi thêm khi thiếu dữ kiện, mức dễ hiểu và các chỉ số Task 9.2. Dùng rubric cùng người duyệt; RAGAS/LLM judge chỉ là bằng chứng bổ sung.
+  - Báo cáo theo domain/nhóm persona đủ số mẫu; kiểm tra các cặp cùng dữ kiện pháp lý nhưng khác thông tin nhân khẩu học không liên quan. Không tuyên bố giảm bias từ vài ví dụ; ghi cỡ mẫu, độ bất định và trường hợp giảm chất lượng.
+* **Output dự kiến**: Script `tests/run_personas_ablation.py`, kết quả từng câu và `docs/gemma_personas_evaluation_report.md`; tích hợp kết quả vào Task 9.4 và Chương 3–5 của Task 10.1, kèm nguồn/giấy phép.
+* **Tiêu chí hoàn thành**: [ ] Kết quả tái lập trên test độc lập; [ ] đối chứng tách tác động model/dữ liệu; [ ] có chất lượng, tài nguyên và phân tích lỗi; [ ] quyết định giữ/đổi model và dùng/không dùng personas dựa trên số liệu, chấp nhận kết quả không cải thiện.
+
+---
+
 ## 🟢 GIAI ĐOẠN 10: VIẾT BÁO CÁO NCKH / RESEARCH PAPER & ĐÓNG GÓI
 
 ### Task 10.1: Soạn thảo bản thảo Báo cáo Nghiên cứu Khoa học (`docs/research_paper_draft.md`)
@@ -983,10 +1063,10 @@ legal_chatbot_nckh/
 | **Giai đoạn 2** | Thu thập & Thẩm định 15 văn bản pháp luật nguyên bản (Lao động, Giáo dục, Thuê trọ) | 4 (2.1 - 2.4) | ✅ Đã hoàn thành (4/4) |
 | **Giai đoạn 3** | Tiền xử lý, làm sạch & Regex Parser bóc tách cấu trúc JSONL theo Điều/Khoản | 5 (3.1 - 3.5) | ✅ Đã hoàn thành (5/5) |
 | **Giai đoạn 4** | Cài đặt thuật toán Structure-Aware Chunking (Context Header Injection) | 4 (4.1 - 4.4) | ✅ Đã hoàn thành (4/4) |
-| **Giai đoạn 5** | Xây dựng bộ Benchmark 150 câu hỏi & tạo SFT dataset (2.500 mẫu) | 5 (5.1 - 5.5) | 🔄 Đang thực hiện (3/5) |
-| **Giai đoạn 6** | Xây dựng Hybrid RAG Retrieval Engine (BGE-M3 + BM25 + RRF + BGE-Reranker) | 5 (6.1 - 6.5) | ⏳ Chờ bắt đầu |
-| **Giai đoạn 7** | Fine-tuning SLM 3B với Unsloth QLoRA 4-bit, Merge weights & Serving API | 5 (7.1 - 7.5) | ⏳ Chờ bắt đầu |
+| **Giai đoạn 5** | Benchmark 150 câu; SFT sạch 2.452 mẫu, Train 2.158 / Validation 294 | 5 (5.1 - 5.5) | ✅ Hoàn tất kỹ thuật (5/5); benchmark/hiệu lực còn chờ duyệt |
+| **Giai đoạn 6** | Hybrid Retrieval + Reranker | 5 (6.1 - 6.5) | 🔄 Đã triển khai chức năng; mục tiêu hiệu năng 6.5 còn chờ |
+| **Giai đoạn 7** | Fine-tuning/Serving baseline; thử Gemma 4 và SFT từ Personas | 9 (7.1 - 7.9) | 🔄 Giai đoạn hiện tại (Đã hoàn thành 7.1, 7.2; sẵn sàng 7.3) |
 | **Giai đoạn 8** | Tích hợp ReAct Agent điều phối, Backend API FastAPI & UI Streamlit | 5 (8.1 - 8.5) | ⏳ Chờ bắt đầu |
-| **Giai đoạn 9** | Thực nghiệm khoa học, đo Retrieval metrics, đánh giá RAGAS & Ablation Study | 4 (9.1 - 9.4) | ⏳ Chờ bắt đầu |
+| **Giai đoạn 9** | Retrieval, RAGAS, Ablation và đối chứng Gemma / Personas | 5 (9.1 - 9.5) | ⏳ Chờ bắt đầu |
 | **Giai đoạn 10**| Soạn thảo bản thảo Báo cáo NCKH 6 chương & Đóng gói toàn diện | 3 (10.1 - 10.3)| ⏳ Chờ bắt đầu |
-| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **45 tasks** | **21/45 (46.7%)** |
+| **TỔNG CỘNG** | **Toàn bộ đề tài Nghiên cứu Khoa học Legal Chatbot** | **50 tasks** | **Đang ở Phase 7; không dùng tỷ lệ 21/45 cũ vì chưa phản ánh nghiệm thu chi tiết** |

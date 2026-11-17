@@ -1,0 +1,161 @@
+{
+  "task": "7.2-approved-overlength-and-GPU-dry-run",
+  "created_at_UTC": "2026-11-17T04:47:10.800604+00:00",
+  "status": "GPU EXECUTION PENDING",
+  "baseline_reference": {
+    "path": "docs/task72_verification.json",
+    "sha256": "f66214bcc3843adbe8a9a924dcd60a0ac8137a3cb0b1f93146a7a3424194264a",
+    "not_new_GPU_evidence": true
+  },
+  "approval": {
+    "approved": true,
+    "authority": "explicit_user_request",
+    "source": "Task 7.2 APPROVE OVERLENGTH POLICY & GOOGLE COLAB GPU DRY RUN",
+    "date": "2026-11-17",
+    "scope": [
+      "overlength_exclusion_first_trial",
+      "GPU_dry_run"
+    ],
+    "smoke_training_approved": false,
+    "full_training_approved": false
+  },
+  "new_data_selection": {
+    "counts": {
+      "train": {
+        "excluded": 116,
+        "selected": 2042,
+        "total": 2158
+      },
+      "val": {
+        "excluded": 8,
+        "selected": 286,
+        "total": 294
+      }
+    },
+    "totals": {
+      "excluded": 124,
+      "selected": 2328,
+      "total": 2452
+    },
+    "max_selected_tokens": {
+      "train": 2048,
+      "val": 1757
+    },
+    "selection_sha256": "f8fc69ea2918ff94b1b34374bf66b9c8f884295a8c2b4f17c9a0c7766da90488",
+    "manifest_path": "outputs/task72/approved_run/dataset_manifest.json",
+    "source_hashes_preserved": {
+      "train": true,
+      "val": true
+    },
+    "selected_source_line_hashes_and_ids_match": true,
+    "no_truncation": true,
+    "all_selected_assistant_labels_EOS_and_padding_checked": true,
+    "selected_sample_id_overlap": 0,
+    "selected_source_record_overlap": 0,
+    "selected_normalized_triple_duplicates": 0,
+    "two_real_CPU_CLI_runs_same_selection_fingerprint": true,
+    "full_audit_cross_split_pairs_scope": "source_superset; exclusion adds no pairs; near question template candidates are not answer leakage",
+    "tokenizer": {
+      "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+      "name": "unsloth/Qwen2.5-3B-Instruct-bnb-4bit",
+      "revision": "2672b588848527e456d320c11926c794539f47d5"
+    },
+    "legal_validity": "UNVERIFIED"
+  },
+  "execution": {
+    "kind": "actual_local_CPU_preflight_not_Colab_GPU",
+    "path": "outputs/task72/approved_run/dry_run/execution.json",
+    "exit_code": 2,
+    "cuda_available": false,
+    "status": "GPU EXECUTION PENDING",
+    "blockers": [
+      "CUDA_required_for_QLoRA_dry_run_and_training"
+    ],
+    "versions": {
+      "accelerate": "NOT_INSTALLED",
+      "bitsandbytes": "NOT_INSTALLED",
+      "datasets": "NOT_INSTALLED",
+      "peft": "NOT_INSTALLED",
+      "torch": "2.4.1",
+      "transformers": "4.45.2",
+      "triton": "NOT_INSTALLED",
+      "trl": "NOT_INSTALLED",
+      "unsloth": "NOT_INSTALLED",
+      "xformers": "NOT_INSTALLED"
+    },
+    "lora_injection_on_real_CUDA": "NOT_RUN",
+    "model_4bit_on_CUDA": "NOT_RUN",
+    "optimizer_on_CUDA": "NOT_RUN",
+    "dataloader_on_CUDA": "NOT_RUN",
+    "model_loaded_4bit": false,
+    "GPU_extension_compatibility": "NOT_TESTED_ON_COLAB",
+    "GPU_memory_GiB": null,
+    "peak_training_VRAM_GiB": null,
+    "training_called": false,
+    "forward_called": false,
+    "backward_called": false,
+    "optimizer_steps": 0,
+    "smoke_run": false,
+    "full_training_run": false
+  },
+  "tests": {
+    "SFT_CPU": {
+      "tests": 204,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 0,
+      "passed": 204
+    },
+    "Task61_to_65_regression": {
+      "tests": 397,
+      "errors": 0,
+      "failures": 0,
+      "skipped": 6,
+      "passed": 391
+    },
+    "real_GPU_tests_run": 0,
+    "regression_skip_reason": "6 opt-in real-service/model/cache/candidate integration tests; not counted as PASS",
+    "new_tests_file": "tests/test_sft_approved_policy.py",
+    "old_tests_unchanged_since_this_request": true,
+    "notebook_code_cells": 10,
+    "notebook_code_compiles": true,
+    "git_diff_check": "PASS"
+  },
+  "preservation": {
+    "snapshot_file_count": 718,
+    "changed_preexisting_files": [
+      "TODO.md",
+      "docs/task72_training_readiness.md",
+      "llm_finetuning_serving/finetune/train_llama.py",
+      "notebooks/Task_7_2_QLoRA_Finetuning.ipynb"
+    ],
+    "backend_corpus_benchmark_BM25_old_tests_original_SFT_unchanged": true,
+    "qdrant_writes": false,
+    "model_weights_downloaded_this_request": false,
+    "initial_git_status": " M .gitignore\n M TODO.md\n M tests/test_sft_dataset.py\n?? docs/task72_audit/\n?? docs/task72_dataset_audit_report.md\n?? docs/task72_training_readiness.md\n?? docs/task72_verification.json\n?? llm_finetuning_serving/finetune/data_preprocessing.py\n?? llm_finetuning_serving/finetune/dataset_audit.py\n?? llm_finetuning_serving/finetune/requirements-audit.txt\n?? llm_finetuning_serving/finetune/train_llama.py\n?? llm_finetuning_serving/finetune/training_config.py\n?? notebooks/Task_7_2_QLoRA_Finetuning.ipynb\n?? tests/test_sft_preprocessing.py\n?? tests/test_sft_training_config.py\n",
+    "no_git_reset_clean_commit_push": true
+  },
+  "ready_to_request_smoke_approval": false,
+  "pending": [
+    "Provide updated code and authorized dataset/corpus artifacts in Colab T4 runtime",
+    "Run 10 notebook cells; no automatic package upgrades",
+    "Inspect actual GPU dry-run execution.json and memory at each stage",
+    "Stop and wait for separate smoke approval"
+  ],
+  "required_Colab_command": "python -m llm_finetuning_serving.finetune.train_llama --dry-run --exclude-overlength --output-dir outputs/task72/approved_run",
+  "artifact_sha256": {
+    "outputs/task72/approved_run/dataset_manifest.json": "1e2dd057deaf6af256258d93693dc8cf0e9fec29e750fe95f3d5e153b1047e89",
+    "outputs/task72/approved_run/dry_run/execution.json": "e5116f2b3b3fc2b2863541eb33e57327e6f526d765b79576f81b2bc0bd3a7ba6",
+    "outputs/task72/approved_run/sft_cpu_tests.xml": "1977118ea828229b547302e9afe659790fd376fd6fb42dd354f474217f5f338b",
+    "outputs/task72/approved_run/task6_regression_tests.xml": "264a452b476df2bbb5fcd627269f668055e762204f09d0f896fead562d02a0bc",
+    "outputs/task72/approved_run/pre_change_snapshot.json": "b40762b4c647003834bf2a2302ff4af29c4f8e3179a6cff56cb3f8a5bab1644f",
+    "docs/task72_overlength_policy.json": "c02349965fde6f044b06114f0fa017fb5eb11699e02b2486d1e828e14197372b",
+    "docs/task72_gpu_dry_run_report.md": "326da7b08fc1300b22026a1e4365fb6cbce3cb5277656a362d972305bf9df654",
+    "docs/task72_training_readiness.md": "5cf6c64b044daedea58d9cf2cbd15fc3e155ae8dd4de107cc2859579b31c6faa",
+    "llm_finetuning_serving/finetune/dataset_manifest.py": "84ce3728bbb65fb07288dfac6255f2ad981443ee6cef2238fdfa452a4d1b1bea",
+    "llm_finetuning_serving/finetune/train_llama.py": "3d8788dca97a88b8af25726b2cf058b32ee381e03dafb61ccfaca1cc5e6f1b23",
+    "tests/test_sft_approved_policy.py": "4fd91d88fb4ae9ad68b443d644e87c18efd98078338ba1978c912d7fdc0d9fd4",
+    "notebooks/Task_7_2_QLoRA_Finetuning.ipynb": "51bda0d61208131fb983905358d559e960b6f74b91ba642fa2cbd29962156755",
+    "TODO.md": "35b6ce4b1fbd6e575dbca6f894a477bebac8da94b0dc71d18e8cfb9f29cea15d"
+  }
+}

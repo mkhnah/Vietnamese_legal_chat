@@ -38,6 +38,7 @@ backend/data/bm25_index*.json.gz
 .coverage
 htmlcov/
 wandb/
+outputs/task72/
 
 # IDE
 .vscode/
