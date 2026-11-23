@@ -1,0 +1,23 @@
+{
+  "approval_scope": "snapshot_document_identity_and_observed_corpus_only",
+  "cross_cutting_limitations": [
+    "current_legal_validity_not_independently_verified_for_all_15_documents",
+    "legal_topics_not_assigned; collection_domain_is_not_a_per_article_legal_topic",
+    "project_scope_is_legacy_label_only; exact_article_selection_requires_later_review",
+    "APPROVED_is_limited_to_snapshot_document_identity_and_observed_corpus",
+    "external_Adapter_checkpoints_and_Qwen_tokenizer_remain_unverified"
+  ],
+  "documents": [
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "document_number": "2699/QĐ-BCT",
+      "eligible_for_approved_consumers": false,
+      "reasons": [
+        "archived_portal_identity_detail_missing",
+        "official_title_inherited_from_v1; raw/source artifacts exist but independent title corroboration remains pending"
+      ],
+      "review_status": "NEEDS_REVIEW"
+    }
+  ],
+  "metadata_schema_version": "2.0"
+}

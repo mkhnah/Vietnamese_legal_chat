@@ -1,0 +1,3106 @@
+{
+  "schema_version": "task625-pre-task-snapshot-1",
+  "git_commit": "1887754097a041b5755a90029dd6e86e242a5baf",
+  "git_status_before": "",
+  "inventoried_at_utc": "2026-11-23T12:45:04.151752+00:00",
+  "files": {
+    ".gitignore": {
+      "size_bytes": 656,
+      "sha256": "2e0d8cc72713c051385f16ca03fc0c18ec2ee176cd13213737cb8f0ee90ae994"
+    },
+    "README.md": {
+      "size_bytes": 37520,
+      "sha256": "4cb3dee6ac741e45d0b223e7d6fdf65365264450286f8aa4b03b224602748200"
+    },
+    "TODO.md": {
+      "size_bytes": 128678,
+      "sha256": "24909404454a9d69a80a726399c3b9f93881a9a854c416f41e1f93e104ae0b3b"
+    },
+    "implementation_plan.md": {
+      "size_bytes": 38692,
+      "sha256": "2237e6824e8c4765a3fd490cc112674e282650c21df6090cf38306093b79a08b"
+    },
+    "backend/benchmark_reranker.py": {
+      "size_bytes": 37279,
+      "sha256": "9dcd69c825af90c1b6e72828c18aeb6dda550febddc58eb3d60820c36d7c8e10"
+    },
+    "backend/import_data.py": {
+      "size_bytes": 29173,
+      "sha256": "e3b76fa1b3958cdd5c956675c4ba66036d21db37bcde59ef752e54aaebcf668c"
+    },
+    "backend/import_data.sh": {
+      "size_bytes": 254,
+      "sha256": "4af1bf75b9ce0578eef7a7b2cf9d91a5f158315c9b649c195f6f49e2a197c342"
+    },
+    "backend/requirements.txt": {
+      "size_bytes": 1302,
+      "sha256": "afc6c27bbf2ff73909662b443240f665ad7cd78057aca2cdd1635f85a908a416"
+    },
+    "backend/.import_cache/bge_m3.sqlite3": {
+      "size_bytes": 11243520,
+      "sha256": "4d00fa2f92f77725f18ee3c5c092d3ba6fb2a7f04ef5aea38cedfee73af4ee11"
+    },
+    "backend/.import_cache/bge_m3.sqlite3.lock": {
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "backend/data/bm25_index.json.gz": {
+      "size_bytes": 1899119,
+      "sha256": "bcbef22ce1cc61e6a45c67821d891e6f48cf133832b3919ecba78fd67bdbb842"
+    },
+    "backend/src/__init__.py": {
+      "size_bytes": 33,
+      "sha256": "151cba9c8c98baefae1cfd0464b47126f54f01ed6a944b1148463b407b4959e3"
+    },
+    "backend/src/config.py": {
+      "size_bytes": 2951,
+      "sha256": "25de9324c0f4449853019c7af1437e3567ad9b5ee4a4f64a9ce5c6df2397c154"
+    },
+    "backend/src/legal_citation.py": {
+      "size_bytes": 11034,
+      "sha256": "35abb0cec16466075589fb810d3dc712013985f580c1e2934f48589e8b57f5da"
+    },
+    "backend/src/rerank.py": {
+      "size_bytes": 32285,
+      "sha256": "17ac08aee909c0568720e52b7e3bf37f787b56911b2256a0f2e5d2dafe6f05e2"
+    },
+    "backend/src/rerank_windows.py": {
+      "size_bytes": 10004,
+      "sha256": "6faa60a27290cffbab94dfa976779cd8264b6f84f3a23ad8dbc825cc21a4b324"
+    },
+    "backend/src/search.py": {
+      "size_bytes": 36653,
+      "sha256": "dbb7be654d9d607d1c88417440a551efb1ba1778ede0d2a9c2c37bb04de4cbd3"
+    },
+    "backend/src/splitter.py": {
+      "size_bytes": 1318,
+      "sha256": "9033b953cc8b410f4839bd18e7303e34c1e92a3c9a19e254360eb4a2419d85e1"
+    },
+    "backend/src/vectorize.py": {
+      "size_bytes": 14131,
+      "sha256": "b63e397d825451b5c8efa8551a59ee2cccb39e92f94a12825ab981451212bd92"
+    },
+    "data_pipeline/requirements.txt": {
+      "size_bytes": 776,
+      "sha256": "529541eba3d23c6e8da7ba6724881742614466cf48d9380928662e7392a0332d"
+    },
+    "data_pipeline/data/law_metadata.json": {
+      "size_bytes": 39954,
+      "sha256": "16aa11301977e6a0403e51cd11d3dace04d515c19cac6a4a2dd9de7bc442e875"
+    },
+    "data_pipeline/data/01_raw/manifest.csv": {
+      "size_bytes": 6747,
+      "sha256": "7afcfbd6485eda6a7fb93a74b516ca310f17578953d530f4b1c0cc2c866ac87a"
+    },
+    "data_pipeline/data/01_raw/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt": {
+      "size_bytes": 56115,
+      "sha256": "f516d7d0760139d2c439d37b247b3cd81b72353208e4126beefdb4ff1a24edb6"
+    },
+    "data_pipeline/data/01_raw/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt": {
+      "size_bytes": 49691,
+      "sha256": "35d198bfe6c73d200e027086de970f5f35b12becac68cd7e6620c4e5cbc0e70e"
+    },
+    "data_pipeline/data/01_raw/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt": {
+      "size_bytes": 105488,
+      "sha256": "fa561b4552b5b23b9000ad3be8ba6d49594e58904f0a8941be40f1bde84a55cf"
+    },
+    "data_pipeline/data/01_raw/education/43_2019_QH14_Luat_Giao_Duc.txt": {
+      "size_bytes": 136750,
+      "sha256": "e7710f26d80610a228393b1acef5b9f338e0d91aebf452db7afd06af7448b142"
+    },
+    "data_pipeline/data/01_raw/education/81_2021_ND_CP_Hoc_Phi.txt": {
+      "size_bytes": 128368,
+      "sha256": "3615778e391ea6197e43cb96ab6c44b06ac29f160b8562de416ec6b362f35596"
+    },
+    "data_pipeline/data/01_raw/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt": {
+      "size_bytes": 15672,
+      "sha256": "21096726cf85a70e36d68eef77b4e16f6f3a0e7497a73b16eeec84ab8d5f9bbf"
+    },
+    "data_pipeline/data/01_raw/giao_duc/.gitkeep": {
+      "size_bytes": 53,
+      "sha256": "256019e97a0abf2e3d2426b993eda701bae78ba6aa5176c032faf18e220d932c"
+    },
+    "data_pipeline/data/01_raw/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt": {
+      "size_bytes": 8775,
+      "sha256": "4e57b9e327239195858786d1897d4cf9e9a0e633ee8583074cea014712837312"
+    },
+    "data_pipeline/data/01_raw/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt": {
+      "size_bytes": 9653,
+      "sha256": "122555a3ef6f90421e773e483ed5a4b09884ed25a28b2001599ae331004b078f"
+    },
+    "data_pipeline/data/01_raw/housing/27_2023_QH15_Luat_Nha_O.txt": {
+      "size_bytes": 441632,
+      "sha256": "b5ed38b76d0a4db7c779b1507738349f281fe5d56ae8c30026a8a2116754120f"
+    },
+    "data_pipeline/data/01_raw/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt": {
+      "size_bytes": 499433,
+      "sha256": "a5d12f0539d3b129f6e998baccf0fa61850d209cf54591c4a0ef6434d4fa0745"
+    },
+    "data_pipeline/data/01_raw/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt": {
+      "size_bytes": 239331,
+      "sha256": "7ae3a2acd48d314e6869bd084aff626d202d5be37db1ccebeeeb1fa586d2a063"
+    },
+    "data_pipeline/data/01_raw/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt": {
+      "size_bytes": 321118,
+      "sha256": "739ab87b323363a39eecca95c79fbcdddaa1637dfafb8ac9ff716b25d5eee259"
+    },
+    "data_pipeline/data/01_raw/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt": {
+      "size_bytes": 16348,
+      "sha256": "e409e802aefde05cb64177b322ccc8aff058c23fb3837c3c1d90f519183f261b"
+    },
+    "data_pipeline/data/01_raw/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt": {
+      "size_bytes": 255321,
+      "sha256": "c521e2a1ef0131eac93f300146254bd7fa793e90676fd1ee27d0880c349a9510"
+    },
+    "data_pipeline/data/01_raw/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt": {
+      "size_bytes": 18415,
+      "sha256": "e8a1bddee4853e482d40d55c5e5226d97468f3d934f7c82813aad95257cd9a95"
+    },
+    "data_pipeline/data/01_raw/lao_dong/.gitkeep": {
+      "size_bytes": 49,
+      "sha256": "c5ef378b76ec38c20722a7ecc0d3fe9a5e7019931b841177dcb27cf02dc72c23"
+    },
+    "data_pipeline/data/01_raw/thue_tro/.gitkeep": {
+      "size_bytes": 58,
+      "sha256": "add720eaccc0a73fc8335dd3dde919110cbd99ded83a417578d6b86c0845c512"
+    },
+    "data_pipeline/data/02_clean/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt": {
+      "size_bytes": 56115,
+      "sha256": "40565f36e10b11b2123b256f1da05e84182217789d14202f64d3c0807e0db88f"
+    },
+    "data_pipeline/data/02_clean/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt": {
+      "size_bytes": 49691,
+      "sha256": "481dc1ac4ef96f571a91917027c88322a7df69ae325b50bec36fdc03ba48310b"
+    },
+    "data_pipeline/data/02_clean/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt": {
+      "size_bytes": 105462,
+      "sha256": "9f02f872492c3aefbdf4f90ea5ab5a46809fccda0838ce45a28f67d10eefcbde"
+    },
+    "data_pipeline/data/02_clean/education/43_2019_QH14_Luat_Giao_Duc.txt": {
+      "size_bytes": 136728,
+      "sha256": "875d1288b3cf5c7a785ce5ed77a2c12770d26564b68869f1c0888bed9beae7a3"
+    },
+    "data_pipeline/data/02_clean/education/81_2021_ND_CP_Hoc_Phi.txt": {
+      "size_bytes": 128368,
+      "sha256": "cdd1dfbe2762c876fb67dc2f49f9863d7aeea797cb7b448ea9126fb3ad4fdd8a"
+    },
+    "data_pipeline/data/02_clean/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt": {
+      "size_bytes": 15672,
+      "sha256": "3b3a846304523a4f52b4a755f02651ff4c32492eaf3da47c5902b5b286c4b5e5"
+    },
+    "data_pipeline/data/02_clean/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt": {
+      "size_bytes": 8775,
+      "sha256": "2c3842e966fdbbd5734ad278093c46d8391f7354fd8952e738fd0e8ae1c8ec51"
+    },
+    "data_pipeline/data/02_clean/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt": {
+      "size_bytes": 9653,
+      "sha256": "fb2153c82a3782372ac2bd5ffbd07d16ac23849b5fd7916f89f5737b97491ab6"
+    },
+    "data_pipeline/data/02_clean/housing/27_2023_QH15_Luat_Nha_O.txt": {
+      "size_bytes": 441632,
+      "sha256": "53037da3e1eeddbbe4b27af3542335c1caac0c552d3e6104e5920ad0f0670516"
+    },
+    "data_pipeline/data/02_clean/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt": {
+      "size_bytes": 499433,
+      "sha256": "15f0103f83234ed6180ae9deb408dd830f4c4844addb7793770882f8260cacb8"
+    },
+    "data_pipeline/data/02_clean/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt": {
+      "size_bytes": 239331,
+      "sha256": "86de649a4f79b81469c37461863ba965fb3109dc659a7583633c4c2d3bf2b69b"
+    },
+    "data_pipeline/data/02_clean/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt": {
+      "size_bytes": 321118,
+      "sha256": "ec15c9bae2bc889844f9a5c232775bccec809f6ac1fd3119ae58bbc55f1f9148"
+    },
+    "data_pipeline/data/02_clean/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt": {
+      "size_bytes": 16348,
+      "sha256": "3573ad9001e97da3021516c661302b1585990f4e181cf5c4f0335b695a636748"
+    },
+    "data_pipeline/data/02_clean/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt": {
+      "size_bytes": 255321,
+      "sha256": "c521e2a1ef0131eac93f300146254bd7fa793e90676fd1ee27d0880c349a9510"
+    },
+    "data_pipeline/data/02_clean/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt": {
+      "size_bytes": 18415,
+      "sha256": "a17f481cfcba641468be30273145f593f37f1adb9ebcbffc5fde74401eb9baee"
+    },
+    "data_pipeline/data/02_cleaned/.gitkeep": {
+      "size_bytes": 38,
+      "sha256": "195ddaf7cfe235a06368521564fe9166f6b8bd07746391fa699b9fee5271080c"
+    },
+    "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl": {
+      "size_bytes": 8861621,
+      "sha256": "702aecf73b384192ae006e0cd7e0038b4b5a8509a984b010b85fd59b2f574c52"
+    },
+    "data_pipeline/data/02_cleaned/parsed_legal_supplements.jsonl": {
+      "size_bytes": 500998,
+      "sha256": "62d071a6cfbda83075a87b10b6fa4250df56fe6b5831961034fc5f4a209b15b1"
+    },
+    "data_pipeline/data/02_cleaned/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt": {
+      "size_bytes": 54497,
+      "sha256": "54f81b13ffb7bbe5583b1610b8dbdc96608ceb38e6fc5425fd72984ff3f457d8"
+    },
+    "data_pipeline/data/02_cleaned/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt": {
+      "size_bytes": 47263,
+      "sha256": "5a59ff9f7c40c6b45dfb051c4bc8cafeb8e77744c8a96b88fa8fbc64910cd1ee"
+    },
+    "data_pipeline/data/02_cleaned/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt": {
+      "size_bytes": 104775,
+      "sha256": "361856c99a474909eceff0ebe348d68d2cba88eb17402608b50b831456a0a7d8"
+    },
+    "data_pipeline/data/02_cleaned/education/43_2019_QH14_Luat_Giao_Duc.txt": {
+      "size_bytes": 136406,
+      "sha256": "70ff4242dbe6c5bc4acacaa8b447e4d844760ff704f5304d815bf0b328eec7da"
+    },
+    "data_pipeline/data/02_cleaned/education/81_2021_ND_CP_Hoc_Phi.txt": {
+      "size_bytes": 126326,
+      "sha256": "e06dbce1c8a4e9f35fe606e0544b2648463443ec27dc52fb0efbe25d9f529c45"
+    },
+    "data_pipeline/data/02_cleaned/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt": {
+      "size_bytes": 13844,
+      "sha256": "cb45d379928930ae80c09d480095ee6de8acba6a6100dacc9a835e515cb7a095"
+    },
+    "data_pipeline/data/02_cleaned/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt": {
+      "size_bytes": 7083,
+      "sha256": "a9d89421eb5f5cf90845211af6838836ff97c1e187f890727ca7ffc8df7ca574"
+    },
+    "data_pipeline/data/02_cleaned/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt": {
+      "size_bytes": 6357,
+      "sha256": "ed5906bbeedcf3713967945d7a02996d5ddd32adaeee18b056447e244a8c760c"
+    },
+    "data_pipeline/data/02_cleaned/housing/27_2023_QH15_Luat_Nha_O.txt": {
+      "size_bytes": 441277,
+      "sha256": "ac37ff85e0fa58a9dc8dbf9c66cde31895cd249418bbe79fec123417abc4f618"
+    },
+    "data_pipeline/data/02_cleaned/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt": {
+      "size_bytes": 499077,
+      "sha256": "6751390faa99404f3e4c6234443183c9d5010c5df4b22046930ad3377d3bc5b0"
+    },
+    "data_pipeline/data/02_cleaned/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt": {
+      "size_bytes": 236686,
+      "sha256": "8314968edb11fe3a4c479c032401fbf32f4ce44750ba7c9d9c13c7f75b2586ea"
+    },
+    "data_pipeline/data/02_cleaned/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt": {
+      "size_bytes": 318524,
+      "sha256": "2907f88d61691c4496404879449b39212e97adb384c02dff52f0b26fa5ea7c42"
+    },
+    "data_pipeline/data/02_cleaned/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt": {
+      "size_bytes": 15420,
+      "sha256": "5328859962d8cf2809d618c265b946d1fd664aaaf6eaf13f8546d90c2b458aba"
+    },
+    "data_pipeline/data/02_cleaned/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt": {
+      "size_bytes": 254728,
+      "sha256": "49b9b239710d260e0781b37b64ff8bdb3b74c1a13db2584f6ceb4a8be646c857"
+    },
+    "data_pipeline/data/02_cleaned/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt": {
+      "size_bytes": 16550,
+      "sha256": "c9225b79dce3eab3ab1a4f103b1702f1af2b08b716544f51afca777228cb8b79"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.json": {
+      "size_bytes": 450652,
+      "sha256": "f6f2d6645f61aca4786d6c1427abec9ce6412e618ad8b49a21fba4bc6c73b4f8"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/education/10_2016_TT_BGDDT_Quy_Che_HSSV.json": {
+      "size_bytes": 376136,
+      "sha256": "78d91fe88f3cec79e16be11776f22c001606c21daed5436ed923301fdd77c118"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.json": {
+      "size_bytes": 609041,
+      "sha256": "760984a031d44b7ba1f42a8f7118582fc4b455e43ef97c95b017e1c2bebeec3f"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/education/43_2019_QH14_Luat_Giao_Duc.json": {
+      "size_bytes": 1065430,
+      "sha256": "78e2bb88873525e3e2058e46517eda65b69727ae9eb30234c6504229cd2d900a"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/education/81_2021_ND_CP_Hoc_Phi.json": {
+      "size_bytes": 737115,
+      "sha256": "fb229ebb6013236413111fcffdfdca94dd05eb6e5221bc9edfd6308adf6c2f16"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.json": {
+      "size_bytes": 100657,
+      "sha256": "9b82acf4a72f1daf1d9f91d57cf9f2fccec66308bdb9233f4646f0f6b7501591"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.json": {
+      "size_bytes": 32553,
+      "sha256": "8a2b631106ead287269b09b93c04f7c4f1364f024e56facd5b95b36abb7fbff2"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.json": {
+      "size_bytes": 10953,
+      "sha256": "86612dd471031878d83e7619e2347a4aae6ac8e6be229e062f37b20707d19456"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/housing/27_2023_QH15_Luat_Nha_O.json": {
+      "size_bytes": 3269024,
+      "sha256": "7ecb7169aeca915db2f6be873ef3a02753fa975cdabc610e290d7aa00da75a1f"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.json": {
+      "size_bytes": 4667465,
+      "sha256": "c67c66f5da055950b74214a38521cf7886da97427aa160b9c916f987add959a0"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.json": {
+      "size_bytes": 2009024,
+      "sha256": "4377af45be32448fe8a8fbdb1544b6d74e154849d58f0b7c8f4c583636a4cd46"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/labor/145_2020_ND_CP_Huong_Dan_BLLD.json": {
+      "size_bytes": 2243058,
+      "sha256": "98a19220d2c8e3ca1b48ada555869b58b26d59fc5dc1d4ee4bb9e8653f97c94c"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.json": {
+      "size_bytes": 56871,
+      "sha256": "b8ac78dd3028dfe0a1497aa79e1eb45eefa4c1ef322acf5fb4fd6a7738081a4a"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/labor/45_2019_QH14_Bo_Luat_Lao_Dong.json": {
+      "size_bytes": 2018047,
+      "sha256": "506d4d65c0499f2c5350a5f199d1f2b22f5a3905a983b57c57d1bd74f2a318ef"
+    },
+    "data_pipeline/data/02_cleaned/parsed_trees/labor/74_2024_ND_CP_Luong_Toi_Thieu.json": {
+      "size_bytes": 59287,
+      "sha256": "b6d2cf7fb7cf12739197e413ee0e599c26d70c08955548a549161c4dc796915e"
+    },
+    "data_pipeline/data/03_chunks/.gitkeep": {
+      "size_bytes": 38,
+      "sha256": "255179e25aa016c6c1e524e700fb0aae72814474ad770fd5a481b70112d49a3c"
+    },
+    "data_pipeline/data/03_chunks/legal_chunks.jsonl": {
+      "size_bytes": 9295789,
+      "sha256": "20fc818b1515e7eec5c421304dca1180864371a159a134e5f620f3c2bad4a811"
+    },
+    "data_pipeline/data/audit/article_screening.log": {
+      "size_bytes": 3807,
+      "sha256": "56e550811182a51fd27c983319dd0cb9be1aa5f63e6f74b64a3e1dca15f15d12"
+    },
+    "data_pipeline/data/audit/article_screening_summary.json": {
+      "size_bytes": 3807,
+      "sha256": "56e550811182a51fd27c983319dd0cb9be1aa5f63e6f74b64a3e1dca15f15d12"
+    },
+    "data_pipeline/data/audit/article_source_comparisons.csv": {
+      "size_bytes": 592522,
+      "sha256": "0c883085030f952a4517900c889774c3f63b169ad57dd92055c2a6c8e85f7d9a"
+    },
+    "data_pipeline/data/audit/article_source_differences.json": {
+      "size_bytes": 3975954,
+      "sha256": "b67e6631944a59dd1a67fa6d8f54896e7f321e86c9b2ac3ec285e87b92b8cace"
+    },
+    "data_pipeline/data/audit/attachment_download_manifest.json": {
+      "size_bytes": 12295,
+      "sha256": "d45a791296d18a23566a66d8c9aa5d01758f168326b5d0ec60d198dd3a613316"
+    },
+    "data_pipeline/data/audit/corpus_hashes_before.json": {
+      "size_bytes": 10073,
+      "sha256": "4f8b8f98bfb49b9bacc27320f354b89f79abf84dd3c4500cf2b4840088394867"
+    },
+    "data_pipeline/data/audit/existing_tests.log": {
+      "size_bytes": 272,
+      "sha256": "9f77b5c8af3c9f29911c7048a01743ff9d7e44b962486b9c8885fa3d2e23a6ee"
+    },
+    "data_pipeline/data/audit/existing_tests_final.log": {
+      "size_bytes": 272,
+      "sha256": "cf48778caec32a6df149b62d8312249ff5c2bb7a7bc49cd138afe45d887d5813"
+    },
+    "data_pipeline/data/audit/legal_dataset_audit_findings.csv": {
+      "size_bytes": 36976,
+      "sha256": "32ed4e6a4f28f7621b5c3c2781b4e6faf9315b6fb9a86f6879cbf7454e7152aa"
+    },
+    "data_pipeline/data/audit/legal_dataset_audit_findings.json": {
+      "size_bytes": 48936,
+      "sha256": "b3d644168931b6c5d48fff328cbd396718ac2ba86e12be0755363d8cd64685de"
+    },
+    "data_pipeline/data/audit/legal_dataset_audit_manifest.json": {
+      "size_bytes": 52950,
+      "sha256": "f1c9d232762e577a5c2b8a989b616768871cec85db170db3f19d7a623340002e"
+    },
+    "data_pipeline/data/audit/lineage_checks.json": {
+      "size_bytes": 587020,
+      "sha256": "0565224fe508cd39aaf868aee98381317630ddb8160818229432e3718e85d62b"
+    },
+    "data_pipeline/data/audit/pdf_extraction_manifest.json": {
+      "size_bytes": 9375,
+      "sha256": "d9f8cf7d019e32a8dfb703d3f8c9dc4e3532075e188630be65f8a1ffae134aeb"
+    },
+    "data_pipeline/data/audit/raw_to_clean_differences.json": {
+      "size_bytes": 3906,
+      "sha256": "c334ca534ee25905e3227c32c744c51734a8ed8513ce228585a435d3dc555e90"
+    },
+    "data_pipeline/data/audit/search_status_evidence.json": {
+      "size_bytes": 29136,
+      "sha256": "de697ee963e59152d340c8fd5f6d3323ed19a04725adf222518388edea7da3e3"
+    },
+    "data_pipeline/data/audit/source_download_manifest.json": {
+      "size_bytes": 27924,
+      "sha256": "a93b6ffcc420afe04669a057141809a3deaac5806ce2d5cce39f0faa579837eb"
+    },
+    "data_pipeline/data/audit/status_attachment_manifest.json": {
+      "size_bytes": 5307,
+      "sha256": "f15a800a17fd68747ff5ae349bef6518c43e8d65cab53535b8ecde7787eb30a9"
+    },
+    "data_pipeline/data/audit/status_download_manifest.json": {
+      "size_bytes": 12515,
+      "sha256": "38e11f7eba0d679bec6e40fb915e47865b0011f42a4ed791ec99de83dd0269ac"
+    },
+    "data_pipeline/data/audit/supplemental_source_manifest.json": {
+      "size_bytes": 896,
+      "sha256": "521f8bc70e2f93ecc070046d5164ce1a6ed0a61fa7316cd948d9bdbe5a111980"
+    },
+    "data_pipeline/data/audit/remediation_20261026/147704_body_content.html": {
+      "size_bytes": 4479,
+      "sha256": "ad1bcebf483ed6c944dd2d44ae8196b53a872ca16a6933b9e066dbef432918c3"
+    },
+    "data_pipeline/data/audit/remediation_20261026/147704_content.html": {
+      "size_bytes": 6583,
+      "sha256": "fcf15583ec6d51b3a16e184b741c9d98457b9117ab33ee07f2c262f847663302"
+    },
+    "data_pipeline/data/audit/remediation_20261026/QD_2699_QD_BCT_candidate_clean.txt": {
+      "size_bytes": 6240,
+      "sha256": "d0ba28e6a501940c5db07f1d5af433d33c935ac96e24168b64f5b24b1311e1bf"
+    },
+    "data_pipeline/data/audit/remediation_20261026/TT_08_2021_TT_BGDDT_candidate_clean.txt": {
+      "size_bytes": 54511,
+      "sha256": "e75642dfbcb082638a384d9c8004cb4aa435ff40a0d7675d0ca41ce50cedf625"
+    },
+    "data_pipeline/data/audit/remediation_20261026/TT_10_2016_TT_BGDDT_candidate_clean.txt": {
+      "size_bytes": 40787,
+      "sha256": "6b8b1f7c4d6245d03966bbd8fbf9c640ab3212cfbfe5dd2fdede4dda9cf2ca83"
+    },
+    "data_pipeline/data/audit/remediation_20261026/artifact_selection_review.json": {
+      "size_bytes": 25572,
+      "sha256": "17d0e1d932e59b69f31a361e913f63642fc00b117c498bc3ddb03e1759f4c6cb"
+    },
+    "data_pipeline/data/audit/remediation_20261026/baseline_before_fixes.tar.gz": {
+      "size_bytes": 5620908,
+      "sha256": "8a585c7be0ac297fcd346edb2cf32ef8d4b72be9e9137c9b2a63cc890f3041b9"
+    },
+    "data_pipeline/data/audit/remediation_20261026/baseline_hashes.json": {
+      "size_bytes": 19712,
+      "sha256": "d7ae74352d8cbd12844b30d5cd09eb300a9bcb807e78837d1e0a4d642e05a672"
+    },
+    "data_pipeline/data/audit/remediation_20261026/before_after_hashes.json": {
+      "size_bytes": 43136,
+      "sha256": "99d88eb2d015213ff221a466cc40d4ded13901d3b829af9a290d69b1318239e9"
+    },
+    "data_pipeline/data/audit/remediation_20261026/benchmark_audit.log": {
+      "size_bytes": 3092,
+      "sha256": "abf3455326009ea8306fea841ea674f341d30be81cc7519eabf878dd6e12d58a"
+    },
+    "data_pipeline/data/audit/remediation_20261026/benchmark_check.log": {
+      "size_bytes": 3092,
+      "sha256": "abf3455326009ea8306fea841ea674f341d30be81cc7519eabf878dd6e12d58a"
+    },
+    "data_pipeline/data/audit/remediation_20261026/benchmark_generate.log": {
+      "size_bytes": 2138,
+      "sha256": "cbc6a23a64282e8bf4252f0d2ff04d9a53086fe14b2cec15898d8ec263ea26ac"
+    },
+    "data_pipeline/data/audit/remediation_20261026/benchmark_refresh.log": {
+      "size_bytes": 79,
+      "sha256": "6994f7b329fd2c747e98e1dcd4e165578facf48443383a6b267ca32d99738a02"
+    },
+    "data_pipeline/data/audit/remediation_20261026/benchmark_source_changes.json": {
+      "size_bytes": 1000086,
+      "sha256": "41b635b5c3948caded4cd731d43346188eaabdd8a6b93343be99d6075d269afc"
+    },
+    "data_pipeline/data/audit/remediation_20261026/chunks.log": {
+      "size_bytes": 781,
+      "sha256": "01e949f101bee7286a0d18526d7aa530ad764e6121425b468d27daf61b5a5851"
+    },
+    "data_pipeline/data/audit/remediation_20261026/detail.rsc": {
+      "size_bytes": 68531,
+      "sha256": "d7dfeab53d6ba7cb204db807e42b94c4254395dff8fb57a276a266a0c10d3492"
+    },
+    "data_pipeline/data/audit/remediation_20261026/download.log": {
+      "size_bytes": 977,
+      "sha256": "0e2b8700b1382c8a6b1f7a922fc7fb63e8d009ef83eb9d0f6ba6b48f50256962"
+    },
+    "data_pipeline/data/audit/remediation_20261026/files.rsc": {
+      "size_bytes": 61229,
+      "sha256": "ba580dff5fcfb378d974282be0738e8403b554e84e5a3d4497d5068c4fbdf92a"
+    },
+    "data_pipeline/data/audit/remediation_20261026/files_parts.rsc": {
+      "size_bytes": 60350,
+      "sha256": "f5e7b05149e32f7a6c4ff197e9aa44b2b5a27782fd723a0cfe4944ac0bf647c9"
+    },
+    "data_pipeline/data/audit/remediation_20261026/finding_resolutions.json": {
+      "size_bytes": 12577,
+      "sha256": "3febb2e71e8d22ba28f9ba0c9cf49553adb8890cb5625bbb60e2d3f95fdaec31"
+    },
+    "data_pipeline/data/audit/remediation_20261026/metadata_validation.log": {
+      "size_bytes": 1997,
+      "sha256": "01907d4c91466610085a1b518fe35c65d7aa803cc9bcbedde19cb7d848f2acd6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/noise_removals.json": {
+      "size_bytes": 60658,
+      "sha256": "f726892b17f8fd1ab8aca001b8cc1e27ac881329c741d34623fc7479a79496b2"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_search_probe.rsc": {
+      "size_bytes": 76650,
+      "sha256": "bdee6a3b240f94347410af1563bb6214df74fbe5daa3699b9a58991fb5c3e12c"
+    },
+    "data_pipeline/data/audit/remediation_20261026/raw_integrity.log": {
+      "size_bytes": 2284,
+      "sha256": "241db5f9e39c53c73b8ef3a60c1f60b2332aecba005b465a268afa936d9fb784"
+    },
+    "data_pipeline/data/audit/remediation_20261026/rebuild.log": {
+      "size_bytes": 10263,
+      "sha256": "7ebc1024681b1aebd4bd8a2d8eda97e04b28b154f1c59a7e46abfde97cc5a68d"
+    },
+    "data_pipeline/data/audit/remediation_20261026/remediation_manifest.json": {
+      "size_bytes": 7809,
+      "sha256": "d4df6e22634db298c662e8cd70421333b338b3603871e82b6268d3f31d4ff3c8"
+    },
+    "data_pipeline/data/audit/remediation_20261026/search_probe_0.rsc": {
+      "size_bytes": 62751,
+      "sha256": "c272b8cd149c41bb75069e01410fb046a65e6e36a8b35080fad94550a56511fd"
+    },
+    "data_pipeline/data/audit/remediation_20261026/search_probe_1.rsc": {
+      "size_bytes": 68,
+      "sha256": "69d1c55e006fe5f53f05584e23412f7a6b1c16b6814ec8e0337d2c13f6335442"
+    },
+    "data_pipeline/data/audit/remediation_20261026/search_probe_2.rsc": {
+      "size_bytes": 68,
+      "sha256": "69d1c55e006fe5f53f05584e23412f7a6b1c16b6814ec8e0337d2c13f6335442"
+    },
+    "data_pipeline/data/audit/remediation_20261026/sft_generation.log": {
+      "size_bytes": 303,
+      "sha256": "34628be6c81d05b06d6bc05f5daadbeac655b8fec57c8f1ee3336277d8ec3df4"
+    },
+    "data_pipeline/data/audit/remediation_20261026/sft_validation.log": {
+      "size_bytes": 62,
+      "sha256": "05058bc3f8e09c3582225fc88735bdd56c19a9502e7a5827fe44316d9a928b9a"
+    },
+    "data_pipeline/data/audit/remediation_20261026/source_extraction_manifest.json": {
+      "size_bytes": 199234,
+      "sha256": "4cf3bc680e636fd54106639f5f9d736e956d9267522eebf2d7ef393b88456c2e"
+    },
+    "data_pipeline/data/audit/remediation_20261026/staging.log": {
+      "size_bytes": 795,
+      "sha256": "819e1e433f0d7b001f53e94bcb9f2e6166f975fbfbe2d5bfd67cd5c39526bcc2"
+    },
+    "data_pipeline/data/audit/remediation_20261026/tests_final.log": {
+      "size_bytes": 260,
+      "sha256": "0922dd7193e54d6a85e2dc3a7e79bf91f5ca74d96bd6ba5d0e98eabd46c71e54"
+    },
+    "data_pipeline/data/audit/remediation_20261026/tests_first.log": {
+      "size_bytes": 25148,
+      "sha256": "668b49725ff17fa055b8c4e0fac2fcd5471da904e05bba0c002885649279ea6f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/tests_second.log": {
+      "size_bytes": 260,
+      "sha256": "509ba5bcd015267d56a256ffd3bf86d1ef944ca4df668c0eebe3e765a5fd1e00"
+    },
+    "data_pipeline/data/audit/remediation_20261026/token_analysis.log": {
+      "size_bytes": 2518,
+      "sha256": "8c44c3cf4ea538f2903757c2aa57efac6fb8d0d181271544cf498fc066fc1df6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/tt08_details.json": {
+      "size_bytes": 3062,
+      "sha256": "1b029187f1ddf4a5a568331e15f7bb6997a25f1e8acf5bb3c8e94988978bb410"
+    },
+    "data_pipeline/data/audit/remediation_20261026/tt08_vbpl_full.pdf": {
+      "size_bytes": 470074,
+      "sha256": "897169d108a247657f0f978d3251577ab5c15a66c5ea6b18a66ec171e8ed9695"
+    },
+    "data_pipeline/data/audit/remediation_20261026/tt08_vbpl_full.txt": {
+      "size_bytes": 58323,
+      "sha256": "b6afbead720651787d4449021562bb7c3cbf3a98a6f5a23049c0805cd58105eb"
+    },
+    "data_pipeline/data/audit/remediation_20261026/validation.json": {
+      "size_bytes": 1145,
+      "sha256": "e6e6a0a72d2403631ce06fc5efedcd5ac5137c97ab9dabd2b041b58acbf4decf"
+    },
+    "data_pipeline/data/audit/remediation_20261026/validation.log": {
+      "size_bytes": 1059,
+      "sha256": "628ff6925ca10a015fd6b9cca05253317e0d2d6a1ceaf896062813ff38a1970e"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt": {
+      "size_bytes": 56115,
+      "sha256": "f516d7d0760139d2c439d37b247b3cd81b72353208e4126beefdb4ff1a24edb6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt": {
+      "size_bytes": 49691,
+      "sha256": "35d198bfe6c73d200e027086de970f5f35b12becac68cd7e6620c4e5cbc0e70e"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt": {
+      "size_bytes": 105488,
+      "sha256": "fa561b4552b5b23b9000ad3be8ba6d49594e58904f0a8941be40f1bde84a55cf"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/education/43_2019_QH14_Luat_Giao_Duc.txt": {
+      "size_bytes": 136750,
+      "sha256": "e7710f26d80610a228393b1acef5b9f338e0d91aebf452db7afd06af7448b142"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/education/81_2021_ND_CP_Hoc_Phi.txt": {
+      "size_bytes": 128368,
+      "sha256": "3615778e391ea6197e43cb96ab6c44b06ac29f160b8562de416ec6b362f35596"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt": {
+      "size_bytes": 15672,
+      "sha256": "21096726cf85a70e36d68eef77b4e16f6f3a0e7497a73b16eeec84ab8d5f9bbf"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt": {
+      "size_bytes": 8775,
+      "sha256": "4e57b9e327239195858786d1897d4cf9e9a0e633ee8583074cea014712837312"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt": {
+      "size_bytes": 9653,
+      "sha256": "122555a3ef6f90421e773e483ed5a4b09884ed25a28b2001599ae331004b078f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/housing/27_2023_QH15_Luat_Nha_O.txt": {
+      "size_bytes": 441632,
+      "sha256": "b5ed38b76d0a4db7c779b1507738349f281fe5d56ae8c30026a8a2116754120f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt": {
+      "size_bytes": 499433,
+      "sha256": "a5d12f0539d3b129f6e998baccf0fa61850d209cf54591c4a0ef6434d4fa0745"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt": {
+      "size_bytes": 239331,
+      "sha256": "7ae3a2acd48d314e6869bd084aff626d202d5be37db1ccebeeeb1fa586d2a063"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt": {
+      "size_bytes": 321118,
+      "sha256": "739ab87b323363a39eecca95c79fbcdddaa1637dfafb8ac9ff716b25d5eee259"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt": {
+      "size_bytes": 16348,
+      "sha256": "e409e802aefde05cb64177b322ccc8aff058c23fb3837c3c1d90f519183f261b"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt": {
+      "size_bytes": 255321,
+      "sha256": "c521e2a1ef0131eac93f300146254bd7fa793e90676fd1ee27d0880c349a9510"
+    },
+    "data_pipeline/data/audit/remediation_20261026/candidate_raw/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt": {
+      "size_bytes": 18415,
+      "sha256": "e8a1bddee4853e482d40d55c5e5226d97468f3d934f7c82813aad95257cd9a95"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/manifest.json": {
+      "size_bytes": 45961,
+      "sha256": "748dd59a782aed68b244f61cc0985ef0a1452913ed62ee615a4cc6e6a192d5c2"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/qd2699_search.json": {
+      "size_bytes": 4678,
+      "sha256": "422df6bc08b8f0022708ea11594450a958c8c70ebaae7105c258492c4ab6eafc"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/00_2.doc": {
+      "size_bytes": 1059328,
+      "sha256": "045a5a4cbd8322f3e82a4193d3ce23ad051c169fd7fef7322897c1122380bc23"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/00_2.word.txt": {
+      "size_bytes": 500288,
+      "sha256": "e6cec4f9e0977c274eea4338791f3daa54c52d382bb507ee136b4b55eb3e35ab"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/01_meta.xml": {
+      "size_bytes": 3245,
+      "sha256": "59df7764dc71f815cf107eebee8107862250ba2b0b84d36dd8b238d22f98644f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/02_5.html": {
+      "size_bytes": 880157,
+      "sha256": "f78e913a3a636842bd9581036764fbbb52e2903e55eae84e8a12d2904caa4efb"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/03_meta.html": {
+      "size_bytes": 891943,
+      "sha256": "a8370bda70e772898ccf37ed3337935b143462813f0be1b5880f82b9cda0aa8c"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/04_1.fitz.txt": {
+      "size_bytes": 281610,
+      "sha256": "b9b4964c420295d69848007eb4ddb4c8c74c774af67153b8e1d1de7ba8bde000"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/04_1.pdf": {
+      "size_bytes": 1324726,
+      "sha256": "e8a97fb2f060f944a7d87716176de06e9fbd1d8049006797fea8185f253b5a6e"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/05_1.fitz.txt": {
+      "size_bytes": 235528,
+      "sha256": "292deef1b9eaed7bbc0e4465ec96a63947e9007823dacdea77c4ece6e964cffa"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/05_1.pdf": {
+      "size_bytes": 863227,
+      "sha256": "05e02a81f61ac6b110e5835a37acf6bc8ba5fd9d8e984cf9b6b023a9e960da5b"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/detail.json": {
+      "size_bytes": 2379,
+      "sha256": "889730f959e941fa30b3511c6c2b644472117fa48372ee3f17975433e7a7554c"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLDS_91_2015_QH13/manifest.json": {
+      "size_bytes": 3455,
+      "sha256": "03455ea16a0ae2b8bf2a00b75a8024596ddc527b2913f9d0ef95b9a9d00af5d6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/00_meta.xml": {
+      "size_bytes": 9346,
+      "sha256": "b44668adc0691f329d522b3ac06d4885908a8167f57d09dc64be155f4d180b7f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/01_5.html": {
+      "size_bytes": 413572,
+      "sha256": "14c2045a247eba799598fd6b1d3868f89eba8311a7f410a0bd95233d3c6a4d07"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/02_meta.html": {
+      "size_bytes": 413572,
+      "sha256": "14c2045a247eba799598fd6b1d3868f89eba8311a7f410a0bd95233d3c6a4d07"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/03_1.fitz.txt": {
+      "size_bytes": 82,
+      "sha256": "da2ab6fe0224651536f34a72eac48766ac024f75fe92b0552afbf9d52be87f03"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/03_1.pdf": {
+      "size_bytes": 5517999,
+      "sha256": "cf6d8438e636d9baad89e9e1f70cd31d351f18e372170eeaa31814876b8bb1a4"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/detail.json": {
+      "size_bytes": 2399,
+      "sha256": "faf0ee7f1180d50377567557b5af5d1778409631dbcccd49156699264ef4e914"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/BLLD_45_2019_QH14/manifest.json": {
+      "size_bytes": 2410,
+      "sha256": "376c9b2f91f0db4616e71c2c5d5e2c7e09fc9313135d9aa42508136ea305ab76"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/00_meta.xml": {
+      "size_bytes": 22221,
+      "sha256": "4bd385aa4b16d16ecc263115c43370f91c7064f48f34d15cc8066f2b0e5200e7"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/01_3.html": {
+      "size_bytes": 1038465,
+      "sha256": "189c64e834e2eaf0ddedda1b499c8ad7c9007f33c679d70dc5bec2b365aeb6a0"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/02_5.html": {
+      "size_bytes": 684263,
+      "sha256": "3730dc0ac93d195d5aa6f8e8e26909875d75a9708b594c11358048179b76d49e"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/03_meta.html": {
+      "size_bytes": 685407,
+      "sha256": "2b3a1e4a0dd0ab8cab34a085d0cf73c9960a3a4d310a68d4d40c38c97085e246"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/04_meta.html": {
+      "size_bytes": 685461,
+      "sha256": "3235ae33e19c94eb98f97f1258c87c0975c5e8a22a2508f1914cb110bbaf2469"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/05_2.doc": {
+      "size_bytes": 1284608,
+      "sha256": "a55634fc9c11280c8ca1ad29c78d97a109ade4eaf6cb1e791747acb8194caeaf"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/05_2.word.txt": {
+      "size_bytes": 270938,
+      "sha256": "8f1a0d225c753dac96bc00de128d9739b4e86077366b440993e92039dce91441"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/06_2.doc": {
+      "size_bytes": 1284608,
+      "sha256": "a55634fc9c11280c8ca1ad29c78d97a109ade4eaf6cb1e791747acb8194caeaf"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/06_2.word.txt": {
+      "size_bytes": 270938,
+      "sha256": "8f1a0d225c753dac96bc00de128d9739b4e86077366b440993e92039dce91441"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/07_2.doc": {
+      "size_bytes": 1116160,
+      "sha256": "91d4d58219230c185a4c8271cc8c1bdde61e3a9247177bf2862e1f115a60ba33"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/07_2.word.txt": {
+      "size_bytes": 171780,
+      "sha256": "a71d78910e5851375ae9bf436e760b9795bc768a1a56e1cc747a812172436771"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/08_2.doc": {
+      "size_bytes": 1116160,
+      "sha256": "91d4d58219230c185a4c8271cc8c1bdde61e3a9247177bf2862e1f115a60ba33"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/08_2.word.txt": {
+      "size_bytes": 171780,
+      "sha256": "a71d78910e5851375ae9bf436e760b9795bc768a1a56e1cc747a812172436771"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/detail.json": {
+      "size_bytes": 2659,
+      "sha256": "77c542eec6ad0fccc6d69e9e40ed56d0f1d9926487ffe5332cc9c42cae1690a6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_27_2023_QH15/manifest.json": {
+      "size_bytes": 5217,
+      "sha256": "f8f7432082bb86616165a159bb12dd3f9f5962fbdbb96420fce21e4c8ef9b07c"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/00_meta.xml": {
+      "size_bytes": 10932,
+      "sha256": "662fd15397ed7a2a4f71be9d28996ee98c467051b51667a2effdafa0acbf3610"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/01_3.html": {
+      "size_bytes": 109388,
+      "sha256": "14f1f8813386d78313a3b6106f1cdf99094a6c3df14c9f7d9c9693912e4f8d2d"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/02_5.html": {
+      "size_bytes": 142341,
+      "sha256": "1b7e47ab39731be5dc02b04ec979002948cff55c7b6d99d523ddfc6336a2e5fc"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/03_6.html": {
+      "size_bytes": 110598,
+      "sha256": "d9b755777896bee31f180d77353eb0a330e8ff8728a401772923c7465cb63aed"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/detail.json": {
+      "size_bytes": 2858,
+      "sha256": "8076ec8c61d02887a11761f77555d4a652f637af3bba334a71bef5cdeaa13878"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_34_2018_QH14/manifest.json": {
+      "size_bytes": 2377,
+      "sha256": "52e510012e55fc95489aaae484a120d2191928cdeab62e2010abe7b2f89c67ae"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/00_meta.xml": {
+      "size_bytes": 10009,
+      "sha256": "e8003463e5f6dfcc523199f07b83e5c9f8c653a2067455747eb08f19e841e12f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/01_3.html": {
+      "size_bytes": 218737,
+      "sha256": "de3902e1ebc33f6eeefd28209d2d08b649a5696f7c8687a71206509c3f8e4880"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/02_5.html": {
+      "size_bytes": 256424,
+      "sha256": "cf0bd4171ac07278d1e1fa8b8828c3a4b1286652f484ef23eb317949696744b8"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/03_meta.html": {
+      "size_bytes": 256625,
+      "sha256": "32757e587bdf0ddcd4e70d08151567c9e60a7d355f2d545e938451fc8c1aabb0"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/04_6.html": {
+      "size_bytes": 147871,
+      "sha256": "d8c451ac35f91fcfb7902476c26de47411f2cbd84b4bc8a2458fc579c69f2068"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/05_1.fitz.txt": {
+      "size_bytes": 214,
+      "sha256": "a37906cbaa933cdfd537847bd899f2b871a45b442ac56d7b15c238ff14998dfe"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/05_1.pdf": {
+      "size_bytes": 2798225,
+      "sha256": "4e8c21c3901219bfbb36772ff6a448a08bbcd2537db00a2f3280d7b84f62e756"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/detail.json": {
+      "size_bytes": 2771,
+      "sha256": "aaf4ca1a8521ad37bfe1d813894d972a480c7dbaf073df517d4da7fda82b9ccf"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/LUAT_43_2019_QH14/manifest.json": {
+      "size_bytes": 3469,
+      "sha256": "f80ddf2c920a3778c818d23c7fa3c7f0549399664cbe84a103fe237a6c0e493b"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/00_meta.xml": {
+      "size_bytes": 8616,
+      "sha256": "c351c1c977690801c13767f4690f62ce36692cc0a5db0a8673f8e8c3ef7aef31"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/01_3.html": {
+      "size_bytes": 362790,
+      "sha256": "e9c51d1cb88d5a24d87e7d763eff9fbddad664d0cbf5b6efdafdfed2e7283dff"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/02_5.html": {
+      "size_bytes": 380970,
+      "sha256": "fdfae423310b757b8b496d30ccf641ae43382869f87442e0ed0cdd780894f033"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/03_6.html": {
+      "size_bytes": 340432,
+      "sha256": "87542d958b3d193653ad2789cab454135d438a113d4a7f7b72aed8a2e547c7e6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/04_1.fitz.txt": {
+      "size_bytes": 4896,
+      "sha256": "4024bfab11c78b55c655de5a0becb050ebbb7327c3d062d9340bc0d04f69ec78"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/04_1.pdf": {
+      "size_bytes": 10448630,
+      "sha256": "c3589ac97a73ee79f76907fc713165ee8b083d089cc1bed80867839fb608f5c4"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/05_2.doc": {
+      "size_bytes": 694272,
+      "sha256": "01f6d7d840418673886e04c8752a7876102a806c25fe5b544023bed3b0c11a10"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/05_2.word.txt": {
+      "size_bytes": 239359,
+      "sha256": "c25048bacaf086027839dd30a4ffeabd17a8b26efdfc90a35a665bf785aca4a6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/detail.json": {
+      "size_bytes": 2954,
+      "sha256": "eacd0777af16c6719594ab0dbc468dceaa86f684056b16ffda219889b63e3886"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_12_2022_ND_CP/manifest.json": {
+      "size_bytes": 3517,
+      "sha256": "6059fca7599dff26d48e366d4c9c924d52b9896c52c5bbef7ebe4bfb47523293"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/00_meta.xml": {
+      "size_bytes": 31669,
+      "sha256": "1afd2818cc603cbd194929eb3ea26e3d10fab04cb2f18b01c319a63933081822"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/01_3.html": {
+      "size_bytes": 535154,
+      "sha256": "10222a2f96ac16ad2610c4774d16d11f2f26eadf7a44f08356fbd7f2bfe3fd81"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/02_5.html": {
+      "size_bytes": 749144,
+      "sha256": "2c40a3e01c008aea6b23fbd802db440d14da377feefbb603b630cb9bfdc162bb"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/03_meta.html": {
+      "size_bytes": 758310,
+      "sha256": "6183e7222e6d33ba031cf1f7118ccbc5ad36a2caa082e9b1cefe4dc970156196"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/04_1.fitz.txt": {
+      "size_bytes": 121,
+      "sha256": "3d5583a718b1b968195b4e71f6d0ffa55468c3430c41591fa87d4dac99476911"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/04_1.pdf": {
+      "size_bytes": 12194854,
+      "sha256": "9def8ed628fb0e4fb48482e00c902cddaa0514e776da4c93647d07b93b57c8b4"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/05_2.doc": {
+      "size_bytes": 1478656,
+      "sha256": "ca743f29c3fbd313adb8b6851edbb50660891a1e42e452638e41b83f683aaba6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/05_2.word.txt": {
+      "size_bytes": 310113,
+      "sha256": "a7278c6fd38caefbb0e9de5c8e78b07c840c080c425ecb2d023d14c9f29e72cb"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/detail.json": {
+      "size_bytes": 3226,
+      "sha256": "23a39007eba83e773cee59e431e0a5ecd526e1b59732850f6b20b5fb14857c55"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_145_2020_ND_CP/manifest.json": {
+      "size_bytes": 3715,
+      "sha256": "61515b3db40adae8f0209c9ac36b943b0b3a2772b0d964f85e5e96a5641124c4"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/00_meta.xml": {
+      "size_bytes": 14896,
+      "sha256": "9da231dddc40afb7f507103ef5b2f061125c3a8d4a9973a2bfa4c0ba8f4ba748"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/01_3.html": {
+      "size_bytes": 34935,
+      "sha256": "77b2f4a782c85ef0e22ab0bcbd0eee1ca4f85535132b84279e0ca6bd324f490c"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/02_5.html": {
+      "size_bytes": 38040,
+      "sha256": "2b162dbeecbded938a21538983aee69c4d06861c9eeca8b36abeb8910dad469e"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/03_1.fitz.txt": {
+      "size_bytes": 54,
+      "sha256": "878b473ce13109bdc11d654d21d6ab257321b09f1b1a008df712035f5b3dd54c"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/03_1.pdf": {
+      "size_bytes": 2734243,
+      "sha256": "6ab4d55b182fa52eae497ea661e252869a897b496d0e085f98f4cc68b7c716ab"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/detail.json": {
+      "size_bytes": 3035,
+      "sha256": "9aaf2d25561cdb2d715608c4a2964e6f9e244d7608db94a0aa37c6a27c2da639"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_38_2022_ND_CP/manifest.json": {
+      "size_bytes": 2406,
+      "sha256": "db4c5dd407e54ba58e6d98e8ed14f1fbe6cc39ffb2187d2c6479423ab1b68cb0"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/00_meta.xml": {
+      "size_bytes": 17359,
+      "sha256": "9d2995a5798bd8442516e794dda8e678eff2648b7b4eb429ec27bbaaaef14807"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/01_3.html": {
+      "size_bytes": 14078,
+      "sha256": "35748b89b442fb7f740a81b4d6ff81bd8742d464564120dc385cf0c2756e3755"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/02_5.html": {
+      "size_bytes": 23052,
+      "sha256": "5bb819bc9941c49c3aafabf461bc7d20e02503210d8b77fd2dd8d61f0effd7ef"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/03_2.converted.docx": {
+      "size_bytes": 9337,
+      "sha256": "dc320b05a344cce9f74b3a24de4b78f135aabf3007dfa1dc5d0d889426bc03f0"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/03_2.doc": {
+      "size_bytes": 59904,
+      "sha256": "9625eab9ba8431da5a31e374738938a2df404172a8571e4f9075e21faed5fc62"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/03_2.word.txt": {
+      "size_bytes": 18515,
+      "sha256": "9a6c0f85a04a40e3c6620290525a7e626092c4e56d0c39cd3f9fe117cc005fd9"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/04_1.fitz.txt": {
+      "size_bytes": 8,
+      "sha256": "79488488398f5f5aed236dd6e9f914599370d04dfe70fda61b8c83bf739b1088"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/04_1.pdf": {
+      "size_bytes": 1767995,
+      "sha256": "ac1d767b26a3c7ced51d2e9d568f69c6ddd5fa760f777560cc86b42679fbed37"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/05_1.fitz.txt": {
+      "size_bytes": 5,
+      "sha256": "7c370d9536d7d0d6a0f7cd7f9826692acd93e4fb05ba46f7b630b879740343d3"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/05_1.pdf": {
+      "size_bytes": 1501232,
+      "sha256": "80f924cdefcbaf5ac601053ce1d1554d6f9a20ab563bba2f2e2eb691cc274efa"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/detail.json": {
+      "size_bytes": 2897,
+      "sha256": "a5d7d250d9ffb90a6b3223b0f5f63298cb63c9300a4b4a10d7079dec4376204b"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_74_2024_ND_CP/manifest.json": {
+      "size_bytes": 3510,
+      "sha256": "135a3eb1713ab908eb2f15d880b422e8a59d20d57aab028e6f853882c648f186"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/00_meta.xml": {
+      "size_bytes": 21569,
+      "sha256": "645a5e785d8d46a6e300917f1fe86a5874c25a99b14544deede8d6c885826918"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/01_3.html": {
+      "size_bytes": 156994,
+      "sha256": "e8a7bf4dbd41e476b25129035bcf4a2858036a8fcf84290643f168ee7e187c6b"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/02_5.html": {
+      "size_bytes": 162284,
+      "sha256": "a214981bb57e8626d27ffffd5fe10dc76e1d1ae56e671239391064ad84e4d3ce"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/03_6.html": {
+      "size_bytes": 137047,
+      "sha256": "c3bc9c2a1e6e4f87f7bc1b09ace9baaf04132caa60cd7c9014221e5728cad293"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/04_2.converted.docx": {
+      "size_bytes": 32687,
+      "sha256": "b6fc4d233393b37faa8ea3e188ea0f4b67e735584bdae4b5e10da632afcd28f6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/04_2.doc": {
+      "size_bytes": 748544,
+      "sha256": "75cf51e61ee5fde18ee3bce5ced83839ff6b49f77a78ae4977f6a97c998bc5af"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/04_2.word.txt": {
+      "size_bytes": 129231,
+      "sha256": "ca9eef2da9e77e8d91c68d2bd2b88b656b3df0757d4e602b0353cf17c4e00e4f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/05_1.fitz.txt": {
+      "size_bytes": 136582,
+      "sha256": "fb238881b0982be607b197526e110fc46c374af088a882e66ee4d415c37ee5db"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/05_1.pdf": {
+      "size_bytes": 638659,
+      "sha256": "3a8e7c8a1244ab3d20641646c9c011c1ccfe77abb4698ad6858f81203a36d198"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/detail.json": {
+      "size_bytes": 3037,
+      "sha256": "7c49fbb0da8b0f2ba3b2f81484bf360579190921ac37c404cb6528b2fc8ebf69"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_81_2021_ND_CP/manifest.json": {
+      "size_bytes": 3448,
+      "sha256": "0acb3b2dcfd34c9a8caaf098eee4f5707a6b64577d47dda532a195b5e2d8a0ce"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/00_meta.xml": {
+      "size_bytes": 9546,
+      "sha256": "214608f6c55195e08178fc61f206bb88a46c47ac4ab064c92627b29e394e2e3f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/01_3.html": {
+      "size_bytes": 29431,
+      "sha256": "b8b7756c275eb9d1a1e2a63d3279d9bc3dd04e83c20f37758ac17a8b94d171a1"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/02_5.html": {
+      "size_bytes": 32207,
+      "sha256": "29765c51e2d72dd8e0e909e57fcefd1352587ad49443b8f5f23b58aa9103022b"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/03_6.html": {
+      "size_bytes": 33557,
+      "sha256": "e1f0a0d8577082cb21e1bf657f27437a828da85bf32d2a9c2101a76e374a8cb3"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/detail.json": {
+      "size_bytes": 3156,
+      "sha256": "5508d61346143289a19be6ec428a89c18f2b7361dd3694dbd9b8628521587d73"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/ND_97_2023_ND_CP/manifest.json": {
+      "size_bytes": 2370,
+      "sha256": "961060e63c649142ab54d7184199dda81ef1a3bd13b8b3ecf36c8fd86e6bba16"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/1.html": {
+      "size_bytes": 81824,
+      "sha256": "5497e75aa7ff4d82bec7f007e5b288e6bd0ef9def45cecd5914db9467b3940e0"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/2.html": {
+      "size_bytes": 61733,
+      "sha256": "512590e1d5f18a909f23f5dd9e353e6c20adcf26e4c68b3b376b7bbb30c82f6f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/alternative_1.fitz.txt": {
+      "size_bytes": 8595,
+      "sha256": "ce3dba79ae42a176b7283c99012a6e3cc1d1e5b8ce68b6e994c13d749fbb5272"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/alternative_1.pdf": {
+      "size_bytes": 2348421,
+      "sha256": "08dea286d3493583c01236e8e84b6efd5bc56a29f5e2b0149b9069427503591f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/alternative_2.fitz.txt": {
+      "size_bytes": 150,
+      "sha256": "e548caf90af1bc84b7aeee3725475cefa6205d8883ea01c5e557bde0b473ba27"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/alternative_2.pdf": {
+      "size_bytes": 1803657,
+      "sha256": "bc926ecc94c23cf54ec48f642176b55c738b534fc3efba8ebe6132027d483cd0"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/alternatives.json": {
+      "size_bytes": 1394,
+      "sha256": "dc8f8ea567ff9ad1eb7a557daba1838abaa55918065ac4554dca7b3fb8fd659e"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/gov_table_reprint.html": {
+      "size_bytes": 512748,
+      "sha256": "707f8e32c768ee45269ef705a4c55964e4503ebe59bcdff2bedabb6eab3f0790"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/pdf_alternatives.json": {
+      "size_bytes": 642,
+      "sha256": "4c3f20f2e777ccfe050b726f54ba3f5872c44b81999d55cadc82ebfe609dd896"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/verified_transcription.json": {
+      "size_bytes": 25255,
+      "sha256": "4fcb21c57d503a0611d0ce32179cd4278a4d669130378fb714e6e6434f2ad5de"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/review/page1.png": {
+      "size_bytes": 1382514,
+      "sha256": "fe22c2271dfb561fc18f5d4c18c9d6145b1a1306fc32eb1b1eaea608e79cd599"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/review/page2.png": {
+      "size_bytes": 1215481,
+      "sha256": "89987f641de4337e8a99516f14d64ac2ee3c17d188be9786e5b47926476f8773"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/review/page3.png": {
+      "size_bytes": 1339436,
+      "sha256": "9a34a923d9eab4c8c3b12c9651ed0d4f5bd44c22436b61522668c4ad58b00442"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/review/page4.png": {
+      "size_bytes": 1426756,
+      "sha256": "b3016429abf81601ca44cc02b81b42bd1ba9f84ab341e2ca61144fa73d164899"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/review/page5.png": {
+      "size_bytes": 1450952,
+      "sha256": "3f60a8e37ad0f99947a0c0a89d16ac47d772a25aa30c1e870f731a53e3c943a1"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/review/page6.png": {
+      "size_bytes": 1429354,
+      "sha256": "0c5333d7951c4d78004647f02286870f5db1585ab8fef0f877e03fff8dd7594f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/review/page7.png": {
+      "size_bytes": 1053361,
+      "sha256": "4cd101bb6f3dd317d6e52f9968bdf69bf9e74adb43eb535d50d8e624fd6b7b71"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/QD_2699_QD_BCT/review/page8.png": {
+      "size_bytes": 813961,
+      "sha256": "13c4d9b5057886c23426c56ff45237ede0323cea278088e59f223304079ab10b"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/00_meta.xml": {
+      "size_bytes": 8963,
+      "sha256": "5eec308885dd058e7dffec32f2ddbc210048588ecfd3b2d3e378c9acdfd64dd6"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/01_3.html": {
+      "size_bytes": 4479,
+      "sha256": "ad1bcebf483ed6c944dd2d44ae8196b53a872ca16a6933b9e066dbef432918c3"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/02_5.html": {
+      "size_bytes": 6583,
+      "sha256": "fcf15583ec6d51b3a16e184b741c9d98457b9117ab33ee07f2c262f847663302"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/03_1.fitz.txt": {
+      "size_bytes": 57607,
+      "sha256": "556ff735bcb806986440ba616cee3c88a6fafdb23e4c9649d689c69cf6683047"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/03_1.pdf": {
+      "size_bytes": 470074,
+      "sha256": "897169d108a247657f0f978d3251577ab5c15a66c5ea6b18a66ec171e8ed9695"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/detail.json": {
+      "size_bytes": 3062,
+      "sha256": "1b029187f1ddf4a5a568331e15f7bb6997a25f1e8acf5bb3c8e94988978bb410"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/manifest.json": {
+      "size_bytes": 2412,
+      "sha256": "5aab713060f7b205c7a21efc9e142061483677ffda4f84e246389b84397afbf2"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_08_2021_TT_BGDDT/related.json": {
+      "size_bytes": 191,
+      "sha256": "c1a465bbe055f5f9808056b743f34ca0343ad9979887fd4142f5947d2eee9437"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/00_meta.xml": {
+      "size_bytes": 7250,
+      "sha256": "ed23f66e86670dda5a84d32c5c538abcd9f3dfcaca02e8e5bf48da163878027b"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/01_3.html": {
+      "size_bytes": 61693,
+      "sha256": "b4709ad1d450206a35e1afd15809edb7f2119b41a0aef14314101c34657b5dc8"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/02_5.html": {
+      "size_bytes": 92377,
+      "sha256": "1cc59d5d02f308c5c26865bc9eb20bb8f9e4b3639da506c1a06cf112ef59f0d8"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/03_meta.html": {
+      "size_bytes": 71610,
+      "sha256": "db64363c6c68b84d777f244d59cccfa7b7cf8711d82f017b18ba954196a11366"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/04_1.fitz.txt": {
+      "size_bytes": 1709,
+      "sha256": "f7fad7b4ed11675d1ccf5525fc3120faa304a462260912565093dce5331bbd16"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/04_1.pdf": {
+      "size_bytes": 5007785,
+      "sha256": "a69361dd9609a60b94a86000116d7730c0e5aee78dae728944235f78c968d0a7"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/congbao_download_page.html": {
+      "size_bytes": 162597,
+      "sha256": "fd14fca44a5a973a0af52fffe39595ad3146ee6a57073d235743083da2b65fab"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/congbao_full.fitz.txt": {
+      "size_bytes": 51545,
+      "sha256": "a82670f7c2121c052e9789610a336c9e7723d8fd90a251609064ef7b7ecb8cda"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/congbao_full.pdf": {
+      "size_bytes": 455212,
+      "sha256": "3c1c25f87ace30de491627536c04e7ce8f678ee3ef1b8ab5f2abeedec81161cd"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/congbao_manifest.json": {
+      "size_bytes": 370,
+      "sha256": "905aa3449dfceba5fece6adc8972e6b77a450d75b822b8a12b2ccca18181b533"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/congbao_pdf_manifest.json": {
+      "size_bytes": 441,
+      "sha256": "b065fb0efd53e45fb2c9a59d42ecb5e6cd6a7526fd3b101cd7ce8275c019bafb"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/detail.json": {
+      "size_bytes": 2819,
+      "sha256": "6923efae0ff4ecbf0c941bd4e8ed2c94034c5a414aeae9de3c8988b1ac064086"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/manifest.json": {
+      "size_bytes": 2963,
+      "sha256": "4da4a8c59d5f637eac1c1e2d96225a556ccf186a17ac806941264d08b943ec30"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_10_2016_TT_BGDDT/related.json": {
+      "size_bytes": 197,
+      "sha256": "0cf48d083e58550606aeaf187b4382276ea0b35e5f2fb00e05c07891aa874110"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/00_meta.xml": {
+      "size_bytes": 9843,
+      "sha256": "d7b5c810af84cb20fb7019fb298ddece22d164114edcb58a124a41395906d24f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/01_3.html": {
+      "size_bytes": 10809,
+      "sha256": "1ded4d5a07d805f4d61ad9ced6c73d3c311904afa36c1765eaf7131e4f551b9d"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/02_5.html": {
+      "size_bytes": 15306,
+      "sha256": "ac26d6b3e3856d7d12da749bf2e407f332d668b25c1744d9838e3716b639cc6e"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/03_2.docx": {
+      "size_bytes": 61258,
+      "sha256": "4fe27811b0784f1f2556aee711f00fe85ee68e7dd3ac7b10a92c78e2519fc524"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/04_1.fitz.txt": {
+      "size_bytes": 173,
+      "sha256": "ed5fa72a6ab13c8250cadc77b47f44bef17c218bd4fa45b8e73ae6955644c5f1"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/04_1.pdf": {
+      "size_bytes": 253769,
+      "sha256": "ce81f4261b8d43ef637e06e65b47b5a2ed7b805df9ef316cdad8347640111e68"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/detail.json": {
+      "size_bytes": 2932,
+      "sha256": "c46499b1273e5ba433a9d944cd746d0a22461a4e96fd57934d05b64ef9bf2d50"
+    },
+    "data_pipeline/data/audit/remediation_20261026/official/TT_25_2018_TT_BCT/manifest.json": {
+      "size_bytes": 2951,
+      "sha256": "2c47a4b03eeafa2bd4110b707004a6948728d1c2d9f661be9a57e9923ad246dc"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/0.js": {
+      "size_bytes": 172837,
+      "sha256": "260f6db8c6b44c3ec564c290f1b4150ceaefe4268d117450610c963efbe532cc"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/1.js": {
+      "size_bytes": 124759,
+      "sha256": "88e2657190bbeb031de5f08b7ed743f471ae545e77580cf579ed23dc2e5beaca"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/10.js": {
+      "size_bytes": 59560,
+      "sha256": "741af596ebde2ef5a6ee115319778944ad92365c3348ebbaaf29623dcce50777"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/11.js": {
+      "size_bytes": 30901,
+      "sha256": "35d2c107d3cc28ffd1df4d5a5969414f7c0fed9c54de001a5f594c9c225d7245"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/12.js": {
+      "size_bytes": 14044,
+      "sha256": "cf99884319126ab568b6444d7e9ed758fe8b967df8b6929101b435f3764b9d8e"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/13.js": {
+      "size_bytes": 329399,
+      "sha256": "ea5c8c78507e38f26db61479d352e5dc6c9f7615775e84392f1941297368309b"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/14.js": {
+      "size_bytes": 61323,
+      "sha256": "4f6c0b1a5afab58156a6322129a17a522830c941f7ca921d9b9ab92438806a0c"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/15.js": {
+      "size_bytes": 1239634,
+      "sha256": "85d387575efdb8be0d1caada424b8e0426c9c21a1ddeb562271afe377529c76d"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/16.js": {
+      "size_bytes": 131570,
+      "sha256": "a4b9bf113f89c570526f1f1ed673c1b1b8611099ff368eb93f0540d43bc74776"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/17.js": {
+      "size_bytes": 122575,
+      "sha256": "00564967f32d31fc60e3027c5e55e21c812006f3762c485db781a44d204eb4d8"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/18.js": {
+      "size_bytes": 456932,
+      "sha256": "83beb4c9b680a331be7cfdb03c1a1f647c565cc3a46454efd83f2f7369db4058"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/19.js": {
+      "size_bytes": 11975,
+      "sha256": "649c450fe991e56fb75b173d4fd85f80a91305913fd4014708e3db4e2dea4d90"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/2.js": {
+      "size_bytes": 474,
+      "sha256": "44739b20ea0ed82f6a5fa63d5146ac0a5067adf7e8406d42e29152028fae1b80"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/20.js": {
+      "size_bytes": 27695,
+      "sha256": "e8e99f2c866e70134f32a4b3c13b8d15395c36d95be7141165c96c1d8053b5bc"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/21.js": {
+      "size_bytes": 13838,
+      "sha256": "247ae0c4c97fc47ba300302d66a5dbf693f096dcfb2a93dc8bf646b164e8e55a"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/22.js": {
+      "size_bytes": 58759,
+      "sha256": "9fb3e87fa869a6e7a50d46d7a6cdc6224c6b0f527a5df41959c52b0d156751d9"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/23.js": {
+      "size_bytes": 36928,
+      "sha256": "1364f655b193816607a19e32aacd684dee6411d762b62f085269e7b6aa1503d9"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/24.js": {
+      "size_bytes": 44360,
+      "sha256": "c788c5bd80ff34ab2accff74e9e213b53847a7450a7562ec896e42b4e4bd87ef"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/25.js": {
+      "size_bytes": 61110,
+      "sha256": "9d5cd3b0b469c8b18241fa75ca48dd1ed109e3e9a3980007961cacc1b5a3c84c"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/26.js": {
+      "size_bytes": 31563,
+      "sha256": "e3b50d31b420a455c80db79e0457992b5ee5720ebb03070bd17f61310c63ae0c"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/27.js": {
+      "size_bytes": 7603,
+      "sha256": "2f1c008f43f8fb364b78771f89db79ac3249cc30291033b46a2b1ff33ef6f327"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/28.js": {
+      "size_bytes": 6319,
+      "sha256": "23f3d8cdd40a5178a0b577bf8a945fa573db0fbcdc8cde95ef9558fa758da4da"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/29.js": {
+      "size_bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/3.js": {
+      "size_bytes": 39955,
+      "sha256": "ce2de41ab4eca13a3c9e76b8d9f1aaec03f617541781d8cb5a289231b6c51b30"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/30.js": {
+      "size_bytes": 3996,
+      "sha256": "28b464436a18feb7aa24b3f87f838c46822608ff73f216a5d77781dde20d71a2"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/4.js": {
+      "size_bytes": 4071,
+      "sha256": "e61a3d445abc065f95be7004942a279c9587ebef27a2fb92802ec99a3d86d05a"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/5.js": {
+      "size_bytes": 32346,
+      "sha256": "c820d8b930d789b66a8ac6ac74a0460dddfe8b5d8c8cc14f57458a1f01cfb1b8"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/6.js": {
+      "size_bytes": 117783,
+      "sha256": "41ced55cf8c12aca657d7e5f7fa7a07880a49ea689381a1903b2eb49243b4d34"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/7.js": {
+      "size_bytes": 144885,
+      "sha256": "14378cd33a86696b1390d7ac74aaf9b4c9921756d3aa86a6c7f2c85a937bed9f"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/8.js": {
+      "size_bytes": 43899,
+      "sha256": "43b49832806952b6e75757950cbb4735ae305a20b833fbab32c7348801a587db"
+    },
+    "data_pipeline/data/audit/remediation_20261026/portal_js/9.js": {
+      "size_bytes": 127804,
+      "sha256": "c172fff1115fefee207837dad67f0007a997121a241e4cb36cdf46a61f630d1c"
+    },
+    "data_pipeline/data/audit/review_pages/LUAT_27_2023_QH15_attachment_1_page3.png": {
+      "size_bytes": 189964,
+      "sha256": "b5d422ff47385527eda287de5aef5b956eb363f40f0adeba970eab0b88ff1c9c"
+    },
+    "data_pipeline/data/audit/review_pages/LUAT_27_2023_QH15_attachment_1_page4.png": {
+      "size_bytes": 239968,
+      "sha256": "cc5fc1b1fd32927ef5be70f1917b4e515a5430fa4a0e9f910828036af15bb6fe"
+    },
+    "data_pipeline/data/audit/review_pages/ND_74_2024_ND_CP_attachment_1_page1.png": {
+      "size_bytes": 267064,
+      "sha256": "b3e2f2622a65847cdd2e5113f93bdbe97c534dc56480d0f4139735243c1c9763"
+    },
+    "data_pipeline/data/audit/review_pages/ND_74_2024_ND_CP_attachment_1_page2.png": {
+      "size_bytes": 312924,
+      "sha256": "3a23a6814f386ffa259ef66c9c83ea4f8e2832ff1f90a2795c7883f34ad0a31f"
+    },
+    "data_pipeline/data/audit/review_pages/ND_74_2024_ND_CP_attachment_1_page3.png": {
+      "size_bytes": 380860,
+      "sha256": "b5cce254e67fb3f7adfa682644cfd3428252fd24e96a07359f13a81b61a0b51e"
+    },
+    "data_pipeline/data/audit/review_pages/ND_74_2024_ND_CP_attachment_1_page4.png": {
+      "size_bytes": 198562,
+      "sha256": "c0f0bbd859e9107301940a87e92ec8b22b895ee4dd629bf2eeaa043ad150a10e"
+    },
+    "data_pipeline/data/audit/review_pages/ND_74_2024_ND_CP_attachment_1_page5.png": {
+      "size_bytes": 276271,
+      "sha256": "a324b800936da62c2f244639729a0b459988724d1786eb18d9516c418cfa20c6"
+    },
+    "data_pipeline/data/audit/review_pages/ND_81_2021_ND_CP_attachment_1_page12.png": {
+      "size_bytes": 346865,
+      "sha256": "08a9df1c272ae7bcb0b59326e3151b4d1d2049870f797b0e9fa03e1a5b9aa2fb"
+    },
+    "data_pipeline/data/audit/review_pages/ND_81_2021_ND_CP_attachment_1_page25.png": {
+      "size_bytes": 331848,
+      "sha256": "7e3d9e2f2bc84c8999ba4b36c7cc76866bae33310354bfdce74239b61c349e2a"
+    },
+    "data_pipeline/data/audit/review_pages/ND_81_2021_ND_CP_attachment_1_page26.png": {
+      "size_bytes": 319852,
+      "sha256": "76571bbed01efc8e8dab057ef1cf0a8d00a43957dbb4f350d84b9d18bd3a6a57"
+    },
+    "data_pipeline/data/audit/review_pages/QD_2699_QD_BCT_attachment_1_page1.png": {
+      "size_bytes": 1382514,
+      "sha256": "fe22c2271dfb561fc18f5d4c18c9d6145b1a1306fc32eb1b1eaea608e79cd599"
+    },
+    "data_pipeline/data/audit/review_pages/QD_2699_QD_BCT_attachment_1_page2.png": {
+      "size_bytes": 1215481,
+      "sha256": "89987f641de4337e8a99516f14d64ac2ee3c17d188be9786e5b47926476f8773"
+    },
+    "data_pipeline/data/audit/review_pages/QD_2699_QD_BCT_attachment_1_page4.png": {
+      "size_bytes": 1426756,
+      "sha256": "b3016429abf81601ca44cc02b81b42bd1ba9f84ab341e2ca61144fa73d164899"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page1.png": {
+      "size_bytes": 351985,
+      "sha256": "ac07b20f97c0f3dc1e8be4ab40f931ec21b049b1d42472a07e510491cde6259c"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page10.png": {
+      "size_bytes": 213174,
+      "sha256": "fec4b34627dd4657ef227a7964e1eb6fd9ff3bca3e55d1cdfe6672499505bc33"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page11.png": {
+      "size_bytes": 278425,
+      "sha256": "e52bf4e152d399f5bcbfcbf3204e8bacf0b46c09690a5d59d91f83652fd8cbc4"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page12.png": {
+      "size_bytes": 259720,
+      "sha256": "485b0b75deb690f787a6f58481e7581196cabf090b0af71faee1c2e786cfb72f"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page13.png": {
+      "size_bytes": 204938,
+      "sha256": "ed4dc05d11fadca52834fe8f8d96a4f45d085d33f6a7aef6c8f15e695c83ddaa"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page14.png": {
+      "size_bytes": 237981,
+      "sha256": "8cc2cb170473184dd309ab0a3488f2cb8c03db1f60e1718b3a2022cb6f52a577"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page2.png": {
+      "size_bytes": 179626,
+      "sha256": "06fe2e96b8f4929538ffb4353128e5df12da3c55de88a1d41df3dcb47f2cb17f"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page22.png": {
+      "size_bytes": 118588,
+      "sha256": "48d413055cd9999499f3654bed96cc0d1026a734217a92a5b906855a07bf895b"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page8.png": {
+      "size_bytes": 314329,
+      "sha256": "fd6fc14c55c87db17622416fe8e6cca50b2ffc599cd85f8ed45ea314774743b1"
+    },
+    "data_pipeline/data/audit/review_pages/TT_08_2021_TT_BGDDT_attachment_1_page9.png": {
+      "size_bytes": 299795,
+      "sha256": "ad88bbd98328413cebf6c5c7973a03591eabd39d8aa0df0af6b459f45ecd6311"
+    },
+    "data_pipeline/data/audit/review_pages/TT_10_2016_TT_BGDDT_attachment_1_page17.png": {
+      "size_bytes": 160358,
+      "sha256": "2b614d921d0e245ed936917aefe7271ee0d0d9ab4e7e29457043930d6b4e5f6b"
+    },
+    "data_pipeline/data/audit/review_pages/status_125_2025_pdf_1_page25.png": {
+      "size_bytes": 368894,
+      "sha256": "6b14189ff2c2df428982e50368688d92fca6b04b465d7bdbef15414b170c9b1c"
+    },
+    "data_pipeline/data/audit/review_pages/status_238_2025_pdf_1_page28.png": {
+      "size_bytes": 315950,
+      "sha256": "5a5100632831f8920bd9f259c3b39f610defd6cc05b6883d6f83f4ac3c93476e"
+    },
+    "data_pipeline/data/audit/review_pages/status_283_2026_pdf_1_page100.png": {
+      "size_bytes": 125383,
+      "sha256": "31352561f8499933245c9190dc18015c6f0e7e6f49d072475c3807cbec6a696c"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_1.ocr.log": {
+      "size_bytes": 1965,
+      "sha256": "0cced6245bb6e032bb3da203b194a971e6577373848a71b9f9dd1004cb00c342"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_1.ocr.txt": {
+      "size_bytes": 268779,
+      "sha256": "f8f01fd91695824b06eb14844b2213ab6a25f4987effeb7c903e3a4c2d6f5e3c"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_1.pdf": {
+      "size_bytes": 6675593,
+      "sha256": "d2f9e486faa8aa205dff952c813251acb82475a614b388d2a52449a05dd37205"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_1.txt": {
+      "size_bytes": 1682,
+      "sha256": "53a49a099ca6db52bb38330164e9530cd59ffe7fee93be81333ff2332bf5daa5"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_2.ocr.log": {
+      "size_bytes": 1629,
+      "sha256": "2f7717111557c8270366c4e174b8c4c8be243e36db3fcce67e8d3a283c095474"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_2.ocr.txt": {
+      "size_bytes": 222553,
+      "sha256": "26e029ac75e0e29158b19f9513ad14fd753d4dc388431933012a7791d8b26f2f"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_2.pdf": {
+      "size_bytes": 5498558,
+      "sha256": "dd2c45f8dee4e0d7b0416786b236e9588092863edcef64db07ef2b74954bba50"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_attachment_2.txt": {
+      "size_bytes": 1394,
+      "sha256": "1053f30c52f0aeb1cebdc14d134649e0bb1a5f6e46ae80a314704a8e46ddbac4"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "20423424fd55ad31d24643ab983d37eef481f70ed562f9d7a9ab1a4fd0ef098b"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_official.html": {
+      "size_bytes": 83488,
+      "sha256": "754e2f049546b2204c3614ed8af736fea48f79de7c2b48ceef627cd3fd687282"
+    },
+    "data_pipeline/data/audit/sources/BLDS_91_2015_QH13_official.txt": {
+      "size_bytes": 5018,
+      "sha256": "554ac1899723a8eada5eb24d04f87e96e2794421b39122ddd8ab20e57b34daed"
+    },
+    "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_attachment_1.ocr.log": {
+      "size_bytes": 1734,
+      "sha256": "18c722114ab3ff2903154bdc784a0cd6ce9628fe39670c9e0d14328171537891"
+    },
+    "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_attachment_1.ocr.txt": {
+      "size_bytes": 251143,
+      "sha256": "fdc23bb7757e08bfe61f2e6a99c19fd169ee8d3ded6369eec3b11f2b45b83c6f"
+    },
+    "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_attachment_1.pdf": {
+      "size_bytes": 5232503,
+      "sha256": "a0c0fcc3b9e040bcdcab70191f0ab95952183be94a6f5bc6424e8d3e85697139"
+    },
+    "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_attachment_1.txt": {
+      "size_bytes": 1484,
+      "sha256": "c645afed7b4c7df8437f3adca87619bdf1cbeac495425a12127eb258c46e76da"
+    },
+    "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "49fe6cc71d101f0a31e9caf225477285681ac36e6357ac3a210beecb78b73a33"
+    },
+    "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_official.html": {
+      "size_bytes": 82564,
+      "sha256": "2a4e4bb23bb7b9837352fd870fe555c87861b4e9b5ba7dd94aa6705e92cd51df"
+    },
+    "data_pipeline/data/audit/sources/BLLD_45_2019_QH14_official.txt": {
+      "size_bytes": 5021,
+      "sha256": "c196bafc8dde75e2599dd044eb06b1acc7aac62d284df12603db0020f379663f"
+    },
+    "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_1.pdf": {
+      "size_bytes": 1369519,
+      "sha256": "c647b16e5570e74ade61f6fc23128f8d878a81d979753f95160579cb5a3fb907"
+    },
+    "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_1.txt": {
+      "size_bytes": 284359,
+      "sha256": "03be167a06dbc905af3b52a0a643ae7ee5ae67c7dcf85f011169d919fef791db"
+    },
+    "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_2.pdf": {
+      "size_bytes": 770141,
+      "sha256": "04e0f3730aa2e1f3fc9c5e7e0c40485a88e5fac18b3a00b9b89e923591f520eb"
+    },
+    "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_attachment_2.txt": {
+      "size_bytes": 180644,
+      "sha256": "4422aebdaad1cbaaeb3e0b0b20612a4c3ed58ac43f70454290395e08c24ef4ba"
+    },
+    "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "5b7f9f2168b4c438c3f85221dc17fc12deafff261dafd355fdf0b29fc146079d"
+    },
+    "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_official.html": {
+      "size_bytes": 83401,
+      "sha256": "415237d82490210860496647f589a640812731ab6cee2aa96f741a7d3d4b28e1"
+    },
+    "data_pipeline/data/audit/sources/LUAT_27_2023_QH15_official.txt": {
+      "size_bytes": 5006,
+      "sha256": "f21fb95016aa4bf548ab8425ebe231be6c9d9ad31a6c7e5a22a8badcb798bbe1"
+    },
+    "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_attachment_1.pdf": {
+      "size_bytes": 940868,
+      "sha256": "7d7920d72ec7e64c61a67090fa80e3861b818b7b71c17237f20d7768516cb421"
+    },
+    "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_attachment_1.txt": {
+      "size_bytes": 111080,
+      "sha256": "15d11e63b7435dfa8d3ab11ded41aa5cdd6cf8aa2223200c7a9aa3616d3b5115"
+    },
+    "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "068318a186742356dc541383f708fb6bbcdcd7ba6c43dcd36e42be19a58ff313"
+    },
+    "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_official.html": {
+      "size_bytes": 83250,
+      "sha256": "c45c0630366d18263a73666c1fe0b7e8fccae17c95ed11023cb9dd070f6a83d0"
+    },
+    "data_pipeline/data/audit/sources/LUAT_34_2018_QH14_official.txt": {
+      "size_bytes": 5217,
+      "sha256": "3bf0d1de3f6400a7f8113486845267e1207e29e28d448c3ecbaffa0334fd0e81"
+    },
+    "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_attachment_1.ocr.log": {
+      "size_bytes": 936,
+      "sha256": "0170e511808dc8e51b428c4d4d254dd6c840977041e49bcce66a43a58bf968cb"
+    },
+    "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_attachment_1.ocr.txt": {
+      "size_bytes": 132572,
+      "sha256": "4dedd1df252dbbc4966010c69d2d16b60ac95155f16d64c5e004e33ab11e2a13"
+    },
+    "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_attachment_1.pdf": {
+      "size_bytes": 2798225,
+      "sha256": "4e8c21c3901219bfbb36772ff6a448a08bbcd2537db00a2f3280d7b84f62e756"
+    },
+    "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_attachment_1.txt": {
+      "size_bytes": 800,
+      "sha256": "b7baaf1ad63a359dfaf513c1fee835f13a470e31b3df9161bfa0cf1101458ea8"
+    },
+    "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "8aeadfcec0e1747d1eccfddbd72f6947627f5001a6bec8126b7aaf11e68b221f"
+    },
+    "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_official.html": {
+      "size_bytes": 82504,
+      "sha256": "9c37c7108924663f336963adba731706716498379ccfed5f551766efb3f3eaa0"
+    },
+    "data_pipeline/data/audit/sources/LUAT_43_2019_QH14_official.txt": {
+      "size_bytes": 5006,
+      "sha256": "5d522b3567e9f1a93c435a9a91d4d5be4ef87c896fda1d4d6e354370711e4f18"
+    },
+    "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_attachment_1.ocr.log": {
+      "size_bytes": 1734,
+      "sha256": "d16ab35eac1f2938e05bdd82b597223ff4ef45854d00997643020c8dfbc3c62d"
+    },
+    "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_attachment_1.ocr.txt": {
+      "size_bytes": 235412,
+      "sha256": "4540ff58e90aed768b93c20ef2d52ed702bce45132293431d4b7c640cca33c62"
+    },
+    "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_attachment_1.pdf": {
+      "size_bytes": 4766689,
+      "sha256": "6773588aae73522a26ddb1d5e5f4551912008e0ac62fcc0117be3e95e79c7ae1"
+    },
+    "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_attachment_1.txt": {
+      "size_bytes": 1484,
+      "sha256": "c645afed7b4c7df8437f3adca87619bdf1cbeac495425a12127eb258c46e76da"
+    },
+    "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "61f6e2219fddbc6c5793e2a75551d49ff7b0aa634dc628fecebaf5ffe9e7b3bd"
+    },
+    "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_official.html": {
+      "size_bytes": 84425,
+      "sha256": "0fafdcdae3901eb0fe319e826e2cf794ae55cd2cb601484e13eacee6c5295851"
+    },
+    "data_pipeline/data/audit/sources/ND_12_2022_ND_CP_official.txt": {
+      "size_bytes": 5542,
+      "sha256": "b5a66f25639b183dba6f170cec6a34a2a13051ae9fe12c9e93c3a0160518dfa3"
+    },
+    "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_attachment_1.ocr.log": {
+      "size_bytes": 2696,
+      "sha256": "15cb7e50b2eb30188e9017dfa12904373e152857fab17b8c11615125a69d4641"
+    },
+    "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_attachment_1.ocr.txt": {
+      "size_bytes": 300553,
+      "sha256": "4ad3d63e68b170ed817cb7379c911a3d2f07c4fcff55a4b15ce543fa0c273a3c"
+    },
+    "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_attachment_1.pdf": {
+      "size_bytes": 6176759,
+      "sha256": "a72a1ff295cc06fbddd335d57257688f5118826968cd8b62d58f50fc1554b230"
+    },
+    "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_attachment_1.txt": {
+      "size_bytes": 2209,
+      "sha256": "fb2acd218df11df135a0a1c611af272de44fefeccdb5a2d688e1d1f6dc8b5a38"
+    },
+    "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "1ad40366eff4d5a322c036cd193ba8f9210746d5cd3524ffe21c3c403ba7de97"
+    },
+    "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_official.html": {
+      "size_bytes": 84110,
+      "sha256": "453316cde56521867a6b8c446b061623fe2cc8d69f43d9c16e32878fa2b4a830"
+    },
+    "data_pipeline/data/audit/sources/ND_145_2020_ND_CP_official.txt": {
+      "size_bytes": 5456,
+      "sha256": "266f1c12727a271f97583e6fc16bc4ca814ec258ad52e0d2a13e150e7b221771"
+    },
+    "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_attachment_1.ocr.log": {
+      "size_bytes": 152,
+      "sha256": "f294e2cd48456443101f92e3403fdbcef06b6a0e47e1e1590c64eb65e886e48a"
+    },
+    "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_attachment_1.ocr.txt": {
+      "size_bytes": 17156,
+      "sha256": "386ee7dedc988a7677ad85a5370435c9bdbcd5e37ba62d811921afd2e6d01685"
+    },
+    "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_attachment_1.pdf": {
+      "size_bytes": 458768,
+      "sha256": "092677375bf6b34e861c9ee5fd55e8fb8de1a11a9aa8ecc01967b5c1f3684341"
+    },
+    "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_attachment_1.txt": {
+      "size_bytes": 135,
+      "sha256": "695feb88846f87a1376cc51e931d5af300dcfc3f70cab34881353bc4493b65d9"
+    },
+    "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "7a1b1744777a2474fed8eb79fa5af86f0fee463eb0ed465f41e6cc7de58d9568"
+    },
+    "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_official.html": {
+      "size_bytes": 83635,
+      "sha256": "d3a8507d331de08b86e9565fecf67974b2c86a26ee94de09a3803fc02335a3d2"
+    },
+    "data_pipeline/data/audit/sources/ND_38_2022_ND_CP_official.txt": {
+      "size_bytes": 5325,
+      "sha256": "2211a0d35d50226139aacceecb0f3531df25e44ccb64fb92a2434cae85e42962"
+    },
+    "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_attachment_1.ocr.log": {
+      "size_bytes": 171,
+      "sha256": "dc118496a16a783400a8f81ee8dc1b53ac9916f6bb7ed20463dd93f1e46a48fd"
+    },
+    "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_attachment_1.ocr.txt": {
+      "size_bytes": 18516,
+      "sha256": "a3e8d7a8bad82ce28c76e5cea644cadb8f5a552189d47573d63ca825080c95c5"
+    },
+    "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_attachment_1.pdf": {
+      "size_bytes": 396544,
+      "sha256": "416134481b357b75ad2fbd1365e631d525007801483deaf1e19fdf63f3b344fb"
+    },
+    "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_attachment_1.txt": {
+      "size_bytes": 152,
+      "sha256": "f83a77ff687a9a738af266da830bc577eea8cb4b0be55dbf7ef0c1f63460ea51"
+    },
+    "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "b08f3155103aa906faddee8ca2fac1050b3f31f67aeaa66f6ca4436b217530bd"
+    },
+    "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_official.html": {
+      "size_bytes": 83633,
+      "sha256": "21f3468c62d60b46e27df3e1e4ccd469623d38f251812c52aa19fce7138e2b39"
+    },
+    "data_pipeline/data/audit/sources/ND_74_2024_ND_CP_official.txt": {
+      "size_bytes": 5323,
+      "sha256": "ea1ef08b3c7aa2530dd229ab92b21fa43a2b5fb5a120e1fd185b2a72385c0cc7"
+    },
+    "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_attachment_1.ocr.log": {
+      "size_bytes": 999,
+      "sha256": "fd072b4153dfc7679c4316924ec72cc70ba036201278cfadf85f5f9c4b38ce37"
+    },
+    "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_attachment_1.ocr.txt": {
+      "size_bytes": 125246,
+      "sha256": "27f663f1fe6d234b37ae117b2e8cf708d5adeb595f7d731ad3c5da0f03ca7a27"
+    },
+    "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_attachment_1.pdf": {
+      "size_bytes": 2662654,
+      "sha256": "29aa3fe123b84bb074abc6d8c3512d9534fef620b22fbbe6680a2eca3d5d6f31"
+    },
+    "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_attachment_1.txt": {
+      "size_bytes": 854,
+      "sha256": "e7380c34a3d6226c0f197ab1c635829e6bdd5d98718249f4cc26522c07611eb7"
+    },
+    "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "a7adcdfe00f3d7251b3b72ba27c3c7969a666807165b990b93063d7f0ed64db9"
+    },
+    "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_official.html": {
+      "size_bytes": 85259,
+      "sha256": "b7cdb3d6732c84a89a6a0aa6558c6be74def6c747359fccb2aba8bf58dad36e5"
+    },
+    "data_pipeline/data/audit/sources/ND_81_2021_ND_CP_official.txt": {
+      "size_bytes": 5780,
+      "sha256": "a38fc1448baeb22145d038d4cd5a5ef973fecce02149eff838b469d684e80782"
+    },
+    "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_attachment_1.ocr.log": {
+      "size_bytes": 133,
+      "sha256": "0ffed89bd1ff50f2e59505708a85549951518d62ab74e32f91f3651bb06fbd70"
+    },
+    "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_attachment_1.ocr.txt": {
+      "size_bytes": 16832,
+      "sha256": "d45b12383920e56523a071e5a1da8892aa61394d08da9af74832ffe5e82910a9"
+    },
+    "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_attachment_1.pdf": {
+      "size_bytes": 376724,
+      "sha256": "38baf8cdf2bc665712ee16710c94ef575c6bfda3d531027be18befe815537eae"
+    },
+    "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_attachment_1.txt": {
+      "size_bytes": 118,
+      "sha256": "d31fea5ebb041e06bf35fc0a63699e08e028687885698f3055e06f0b12422c7f"
+    },
+    "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "288e1e53a78da5e785d491489e6ee06bf847bc562d9c75baf54ee8c6b5bff14e"
+    },
+    "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_official.html": {
+      "size_bytes": 84993,
+      "sha256": "6480838f90d641fb7ce3f21ee4178459c7c12ab9498e003acadb022a171df481"
+    },
+    "data_pipeline/data/audit/sources/ND_97_2023_ND_CP_official.txt": {
+      "size_bytes": 6178,
+      "sha256": "b6f9ec62ef3f09d047c6f756cf408c4b73e7e19d35c9b0484f9091162225d691"
+    },
+    "data_pipeline/data/audit/sources/QD_2699_QD_BCT_attachment_1.ocr.log": {
+      "size_bytes": 151,
+      "sha256": "b43eea39e0458ad784e48e38a9b4172893e16373719e4e2966aafd630a814b8c"
+    },
+    "data_pipeline/data/audit/sources/QD_2699_QD_BCT_attachment_1.ocr.txt": {
+      "size_bytes": 10464,
+      "sha256": "29b7b924aaeb8497f0cef17c888cd50886d8d1978e6b08e9fa335765d3f82bd1"
+    },
+    "data_pipeline/data/audit/sources/QD_2699_QD_BCT_attachment_1.pdf": {
+      "size_bytes": 2567718,
+      "sha256": "88b40145eb1ca5d9f200b94c0c1b5579c5a960a885d682f9a825906be74af0db"
+    },
+    "data_pipeline/data/audit/sources/QD_2699_QD_BCT_attachment_1.txt": {
+      "size_bytes": 135,
+      "sha256": "695feb88846f87a1376cc51e931d5af300dcfc3f70cab34881353bc4493b65d9"
+    },
+    "data_pipeline/data/audit/sources/QD_2699_QD_BCT_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "ef863d0444b0d4fd15cd0e1c0a6ed419af984047f5df1de3a3e038c636afd3ba"
+    },
+    "data_pipeline/data/audit/sources/QD_2699_QD_BCT_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/QD_2699_QD_BCT_official.html": {
+      "size_bytes": 83929,
+      "sha256": "2877402e77ee1a8b7d2340c7599a1ddf95ca3d96eabefe7abc62ce8e85cd8f06"
+    },
+    "data_pipeline/data/audit/sources/QD_2699_QD_BCT_official.txt": {
+      "size_bytes": 8107,
+      "sha256": "4fa0f100e672c2e36a84a1948cd1d501d1aedf610eb8a5a27455351893fb51ad"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_1.ocr.log": {
+      "size_bytes": 453,
+      "sha256": "8905dc51087ae6e2dcb5ebf9a9252892168a6055209d526a32a3d6bb7c5304ba"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_1.ocr.txt": {
+      "size_bytes": 56394,
+      "sha256": "93708b00c3729e8c0451f3425a845953026a12d8c94919a9c5d9e380e9352d90"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_1.pdf": {
+      "size_bytes": 1098257,
+      "sha256": "86666e5aad39da111a6de960f4f71ecbd1a42383397db60fca268363c90133ad"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_1.txt": {
+      "size_bytes": 386,
+      "sha256": "726ed9f17183d84729669f09111f022c377a553230ff2089b133571ad8802515"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_2.pdf": {
+      "size_bytes": 743093,
+      "sha256": "a94a98f93812b4aedb72ff069b9f2861b1208d6bc51c868da2ed3bf765a46f97"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_attachment_2.txt": {
+      "size_bytes": 2295,
+      "sha256": "4de46b34a4c447e6f6b08ae75f0efd6a772d79de8740c491ed3d5929c4313948"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "3c1cffd183720ee9ff5d24f9ca13bd69efed4991eff822a033c2cfb645fd583e"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_official.html": {
+      "size_bytes": 84286,
+      "sha256": "b5204004cb24e1c0f57a1e92b1b4f32224bceda3fb7b01be64bff794321c1766"
+    },
+    "data_pipeline/data/audit/sources/TT_08_2021_TT_BGDDT_official.txt": {
+      "size_bytes": 5238,
+      "sha256": "5316683eadc675e4e2c925eb80c3726899be035e1cfa13aab46195c3cc642217"
+    },
+    "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_attachment_1.ocr.log": {
+      "size_bytes": 391,
+      "sha256": "182b0ea739c5d6054b5cc03f1a4582026ad9985a9c509917f9ecdb1898ab557b"
+    },
+    "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_attachment_1.ocr.txt": {
+      "size_bytes": 48899,
+      "sha256": "f1dd12824b144be75024e53a1d7f4192b9d80b8d19abb2699bc7fa0b8caf057f"
+    },
+    "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_attachment_1.pdf": {
+      "size_bytes": 830188,
+      "sha256": "5df632a445e305cdb0a7c5ecd39fb45459733b928c46939d2b55de18bd57052f"
+    },
+    "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_attachment_1.txt": {
+      "size_bytes": 332,
+      "sha256": "8aa744408a60fcdc397330b98347803ead81b4a5527251cfb02aa4687c6a7025"
+    },
+    "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "e0f1fa03f0bfdfc7be9ad6b740080d3965f9d1286f3bc9c6d74f9dae3e2fdca1"
+    },
+    "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_official.html": {
+      "size_bytes": 83797,
+      "sha256": "6eadd5b2fd78e3c5fcffd9b266a6337ba16d618826772fd5583d851058b99a7b"
+    },
+    "data_pipeline/data/audit/sources/TT_10_2016_TT_BGDDT_official.txt": {
+      "size_bytes": 5369,
+      "sha256": "848b57a6a8e0dcfbdeaf28517d923a3af1783d9c0f88fabe6d1c55d1232da415"
+    },
+    "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_attachment_1.ocr.log": {
+      "size_bytes": 76,
+      "sha256": "c2936838b8f7699c8fad2439e9349472269697cd7ec15a61c20c2ce9341a069e"
+    },
+    "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_attachment_1.ocr.txt": {
+      "size_bytes": 9698,
+      "sha256": "b52fc79b6b413dce26edd8160c5c5c8efb933a7c40d5bd2f5083403bf40f16a1"
+    },
+    "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_attachment_1.pdf": {
+      "size_bytes": 253769,
+      "sha256": "ce81f4261b8d43ef637e06e65b47b5a2ed7b805df9ef316cdad8347640111e68"
+    },
+    "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_attachment_1.txt": {
+      "size_bytes": 67,
+      "sha256": "faebf8cf97ee0e0ef044c8e59e58970be1d0c9d24b7b680fbaeea6354a9115a1"
+    },
+    "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_metadata.html": {
+      "size_bytes": 80062,
+      "sha256": "1073d623c26d99bcd11087f90d6a93f32c0f330b44e0ca4ff1477c9c96002053"
+    },
+    "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_metadata.txt": {
+      "size_bytes": 366,
+      "sha256": "a7fb5f3f391a9be29877d78ddc4081ba51ce2f17cd9659cef8173ed680161e9b"
+    },
+    "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_official.html": {
+      "size_bytes": 84573,
+      "sha256": "9f7b4a990b5e15d8893a7790e6ed1661a59a0796f5ef20b84970dad06425c031"
+    },
+    "data_pipeline/data/audit/sources/TT_25_2018_TT_BCT_official.txt": {
+      "size_bytes": 5579,
+      "sha256": "3936784450e5c2ae96f5e15764d871c0f466b108b5ed9fe907f9c3550f9bc536"
+    },
+    "data_pipeline/data/audit/sources/status_123_2025.html": {
+      "size_bytes": 83102,
+      "sha256": "f20b9bb1840b4c0e3f279512ee6f57447e0f27961ed0b65ca1217ce8e474adbf"
+    },
+    "data_pipeline/data/audit/sources/status_123_2025.txt": {
+      "size_bytes": 5174,
+      "sha256": "a50035ed3add43f048c20ec23f2de4a430668ea9edefb12c7600183e0469d1b9"
+    },
+    "data_pipeline/data/audit/sources/status_123_2025_pdf_1.ocr.log": {
+      "size_bytes": 368,
+      "sha256": "a5fb6b2cc88ec5f20a00c04f1b055adf4d8695faf89414c733cdfcd2b2f6917a"
+    },
+    "data_pipeline/data/audit/sources/status_123_2025_pdf_1.ocr.txt": {
+      "size_bytes": 50893,
+      "sha256": "356bbb7db0f04e47cdddc9a0305539f24ea37aa59a4ebdf098c877e690abe414"
+    },
+    "data_pipeline/data/audit/sources/status_123_2025_pdf_1.pdf": {
+      "size_bytes": 5109504,
+      "sha256": "137a369d9a89bced92e6c2c9a1ac8cb5a108705af6db575fe529562cd2a49087"
+    },
+    "data_pipeline/data/audit/sources/status_123_2025_pdf_1.txt": {
+      "size_bytes": 314,
+      "sha256": "9198427f1c7cc43c8a4dc3adcc29ab93c24f6f01adee8244618123f50006ec61"
+    },
+    "data_pipeline/data/audit/sources/status_125_2025.html": {
+      "size_bytes": 82651,
+      "sha256": "a32465b5f7c6fb9f8cb6acccf1189528873b80d26495c16a1a8d1d91da2b0e81"
+    },
+    "data_pipeline/data/audit/sources/status_125_2025.txt": {
+      "size_bytes": 5045,
+      "sha256": "657d932ea0e916c1eb6bc419401d0d67673e8cd1a5f2caa12538150aacedec1f"
+    },
+    "data_pipeline/data/audit/sources/status_125_2025_pdf_1.ocr.log": {
+      "size_bytes": 516,
+      "sha256": "44385292876f74288daff554477f00b8378db1089730ab620b44232c45884522"
+    },
+    "data_pipeline/data/audit/sources/status_125_2025_pdf_1.ocr.txt": {
+      "size_bytes": 80015,
+      "sha256": "b43df459a7916788e0733af08260e675a560b3c31bbaac0c9d05f4e2d86b8179"
+    },
+    "data_pipeline/data/audit/sources/status_125_2025_pdf_1.pdf": {
+      "size_bytes": 8199186,
+      "sha256": "93f27af404a8553b5191b15f48bc9094ea6f0768560807644dfe998a0ea49cc4"
+    },
+    "data_pipeline/data/audit/sources/status_125_2025_pdf_1.txt": {
+      "size_bytes": 440,
+      "sha256": "b69da2c34d2f129d616fe8a2efa38864d0d7786868ba4167fb132887753519ad"
+    },
+    "data_pipeline/data/audit/sources/status_1279_2025.html": {
+      "size_bytes": 82836,
+      "sha256": "e847a1af72e4999c18eb6ae980f03131fd4767602ce44319dfc581a35c8e4956"
+    },
+    "data_pipeline/data/audit/sources/status_1279_2025.txt": {
+      "size_bytes": 5098,
+      "sha256": "1e0b8952ec8c8cef892a8f0f86b0401e258add652eac3129ace56cda5bacfa1e"
+    },
+    "data_pipeline/data/audit/sources/status_1279_2025_pdf_1.ocr.log": {
+      "size_bytes": 133,
+      "sha256": "0ad227a181d3d035210853ba69dc1316b9a3572c4e0d456d4be72c5dde89b85c"
+    },
+    "data_pipeline/data/audit/sources/status_1279_2025_pdf_1.ocr.txt": {
+      "size_bytes": 9555,
+      "sha256": "49a8696a8ba861e8c5184431e636400b020e4350ff713dbbe1a67ca5fda94ab4"
+    },
+    "data_pipeline/data/audit/sources/status_1279_2025_pdf_1.pdf": {
+      "size_bytes": 295903,
+      "sha256": "d6d643413f9f067b79d5c46a6078352461a0fdfd758819c82cbe9b1a277da104"
+    },
+    "data_pipeline/data/audit/sources/status_1279_2025_pdf_1.txt": {
+      "size_bytes": 118,
+      "sha256": "d31fea5ebb041e06bf35fc0a63699e08e028687885698f3055e06f0b12422c7f"
+    },
+    "data_pipeline/data/audit/sources/status_238_2025.html": {
+      "size_bytes": 84300,
+      "sha256": "198a834dfb9879c77891f8ca9b0ed09e9693236f46c13bb4159712fe5af3d66a"
+    },
+    "data_pipeline/data/audit/sources/status_238_2025.txt": {
+      "size_bytes": 5510,
+      "sha256": "ac269ca6327428d802acb53b6be0bf1b060bc119d59d9f35d8f6334f58f415e2"
+    },
+    "data_pipeline/data/audit/sources/status_238_2025_pdf_1.ocr.log": {
+      "size_bytes": 727,
+      "sha256": "9a712ee7f83bc12edcfa473734443717afe4eeb2523ebeffd99648228aa8d09d"
+    },
+    "data_pipeline/data/audit/sources/status_238_2025_pdf_1.ocr.txt": {
+      "size_bytes": 101281,
+      "sha256": "46f54c8c176086297f5a28afc089aea0fe553635b7beeccdb83a153b0267d32a"
+    },
+    "data_pipeline/data/audit/sources/status_238_2025_pdf_1.pdf": {
+      "size_bytes": 1625263,
+      "sha256": "b9bb871fa524482a1f61d48ba953c0ae5f776326df34292298cf7ce0d2bf5c46"
+    },
+    "data_pipeline/data/audit/sources/status_238_2025_pdf_1.txt": {
+      "size_bytes": 620,
+      "sha256": "cfb071359d4cf35049d1414913e27889e65b4f0575e7244d4d47f48757988bcf"
+    },
+    "data_pipeline/data/audit/sources/status_283_2026.html": {
+      "size_bytes": 84436,
+      "sha256": "3b85e2ec51083918eef4691b98b98e823757dbb0437f1b0bc6341a7a421bc019"
+    },
+    "data_pipeline/data/audit/sources/status_283_2026.txt": {
+      "size_bytes": 5551,
+      "sha256": "a2dfb7294d337c8cd84f7a129c00cc031d9f42afc535a1044ceaa45eefaaec41"
+    },
+    "data_pipeline/data/audit/sources/status_283_2026_pdf_1.ocr.log": {
+      "size_bytes": 2192,
+      "sha256": "5020f16100f9d282829b5fb838099d43135029c1bc5643d018eeda45baffefdd"
+    },
+    "data_pipeline/data/audit/sources/status_283_2026_pdf_1.ocr.txt": {
+      "size_bytes": 281791,
+      "sha256": "315ec9bcf62b9a1e3cd7bce3893c468e0315565490b669c3ff7e3ac510834732"
+    },
+    "data_pipeline/data/audit/sources/status_283_2026_pdf_1.pdf": {
+      "size_bytes": 4373852,
+      "sha256": "b99a15a503d63e5da9ba3125a9f23a3970933eb2ffc8830fa7d579f5962b0e58"
+    },
+    "data_pipeline/data/audit/sources/status_283_2026_pdf_1.txt": {
+      "size_bytes": 1791,
+      "sha256": "330c661b0cc3d8836be01685c7d1351966faf5d7ffb1349e2bc3253768cd130f"
+    },
+    "data_pipeline/data/audit/sources/status_283_full.html": {
+      "size_bytes": 615032,
+      "sha256": "fa69fcd0310a249888269d74ce6d86d7e2686d71e453946ed8c48377dbbdfaeb"
+    },
+    "data_pipeline/data/audit/sources/status_283_full.txt": {
+      "size_bytes": 15251,
+      "sha256": "f3148b0f9dd6cfc32209605259104b657a641f27464a16941791f1d74e7571fa"
+    },
+    "data_pipeline/data/audit/sources/status_293_2025.html": {
+      "size_bytes": 83668,
+      "sha256": "3d444d33372c47069526588c35ac291dba4bd5bfa1dd8d69fab9acaaaf9d1ff1"
+    },
+    "data_pipeline/data/audit/sources/status_293_2025.txt": {
+      "size_bytes": 5331,
+      "sha256": "3f1eaed921da509d659da53927a8056598911e113290a77dd322594d9b083341"
+    },
+    "data_pipeline/data/audit/sources/status_293_2025_pdf_1.ocr.log": {
+      "size_bytes": 285,
+      "sha256": "307a7d0134aec63b57ec3e73f81b3ec1a306e38ca67912af232eac45d2baf1bb"
+    },
+    "data_pipeline/data/audit/sources/status_293_2025_pdf_1.ocr.txt": {
+      "size_bytes": 36404,
+      "sha256": "171017fd8365e906cbfd7e6b34991189444474f0a45e61d4b33527c084ef2c1b"
+    },
+    "data_pipeline/data/audit/sources/status_293_2025_pdf_1.pdf": {
+      "size_bytes": 711910,
+      "sha256": "80d2943b04403338a18af20c488b4f215a98b023046ba3775f99b6e2cda93169"
+    },
+    "data_pipeline/data/audit/sources/status_293_2025_pdf_1.txt": {
+      "size_bytes": 242,
+      "sha256": "4e04fa79fe7b552275a3d3724d1294fd9fdd572839aa43e34aee2d6cf4395f6d"
+    },
+    "data_pipeline/data/audit/sources/status_43_2024.html": {
+      "size_bytes": 83201,
+      "sha256": "651aae1b9c605ce38da62300af2d02780ebade347519b121485e4b9e32102b41"
+    },
+    "data_pipeline/data/audit/sources/status_43_2024.txt": {
+      "size_bytes": 5675,
+      "sha256": "08e147ed44f3c9aefcf530e96e958181f8ff59cfb476b3c19c23ab978e03f89e"
+    },
+    "data_pipeline/data/audit/sources/status_43_2024_pdf_1.ocr.log": {
+      "size_bytes": 38,
+      "sha256": "2113e656bb9c3fb79a9cae809ae9058c41210e0d0e135b41ad153c541c83b9c2"
+    },
+    "data_pipeline/data/audit/sources/status_43_2024_pdf_1.ocr.txt": {
+      "size_bytes": 4862,
+      "sha256": "26b785a766639b0de22e30f5cb67072fafc09a6de1bcadaefbf7d8f5d36540d6"
+    },
+    "data_pipeline/data/audit/sources/status_43_2024_pdf_1.pdf": {
+      "size_bytes": 323968,
+      "sha256": "859d1f08a3a9fd5555ffc4396226cb2c86a4c48c6f577331cdd476071d2e00f4"
+    },
+    "data_pipeline/data/audit/sources/status_43_2024_pdf_1.txt": {
+      "size_bytes": 4986,
+      "sha256": "44063eddfb5462fedcc66861f49a96ee89c39a47c71020d8e63f8dd583935078"
+    },
+    "data_pipeline/data/audit/sources/status_60_2025.html": {
+      "size_bytes": 82916,
+      "sha256": "db6af6b21540d56d364cfde1d9444a221173d1fff6d84212eed277997e163148"
+    },
+    "data_pipeline/data/audit/sources/status_60_2025.txt": {
+      "size_bytes": 5128,
+      "sha256": "576fcef9ea8e36346532cce5a50d8d05150f9f97299fcdea98544e6cf2be980c"
+    },
+    "data_pipeline/data/audit/sources/status_60_2025_pdf_1.ocr.txt": {
+      "size_bytes": 80344,
+      "sha256": "deeee5a140150d63e2f0aa662781d854e27a4c5e0c4cb1cc5f41726feba85f5e"
+    },
+    "data_pipeline/data/audit/sources/status_60_2025_pdf_1.pdf": {
+      "size_bytes": 5315203,
+      "sha256": "daa5cb0a638877b1df86645de5753013dd520973869a5ebbf9ba392f0b727b94"
+    },
+    "data_pipeline/data/audit/sources/status_60_2025_pdf_1.txt": {
+      "size_bytes": 62644,
+      "sha256": "7e444e8acfa736f25d08b75bfb980b1b6c15b9321bfdbab42fe369013a76c263"
+    },
+    "data_pipeline/data/audit/sources/status_tuition_full.html": {
+      "size_bytes": 548409,
+      "sha256": "5e0a73da7999b0a7b7b304c3802264692fc21a3a19385567c496e9ccf55e3150"
+    },
+    "data_pipeline/data/audit/sources/status_tuition_full.txt": {
+      "size_bytes": 8395,
+      "sha256": "24233225151a168cd7a18c1330ead305880175aeb6b75bfa70247edad9705766"
+    },
+    "data_pipeline/data/audit/sources/status_wage_full.html": {
+      "size_bytes": 572704,
+      "sha256": "80e058ba0cb212e545cbbc27adfbc3f7030c3d5e376f2df6d667f9ad9b9ff015"
+    },
+    "data_pipeline/data/audit/sources/status_wage_full.txt": {
+      "size_bytes": 48471,
+      "sha256": "0c46be1c468cbc3b2e164228ba6315e6aaebe07dec0b477042f097a66b50be72"
+    },
+    "data_pipeline/data/audit/sources/wage74_fulltext.html": {
+      "size_bytes": 539078,
+      "sha256": "8952f677e22080415b106d46f6dc8c03046342c7c24476b013fcd66e89adc19b"
+    },
+    "data_pipeline/data/audit/sources/wage74_fulltext.txt": {
+      "size_bytes": 23479,
+      "sha256": "3657d42502a0164994bc0b565c3649e889c4d2bc23501d76e243f4a7a2a2ceaa"
+    },
+    "data_pipeline/data/tokenizer/BAAI_bge-m3/config.json": {
+      "size_bytes": 687,
+      "sha256": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa"
+    },
+    "data_pipeline/data/tokenizer/BAAI_bge-m3/manifest.json": {
+      "size_bytes": 590,
+      "sha256": "cc91be2d4dd2e560f50d62c25c818238e0be12798ee17f2a1cf36bd68c9c27e3"
+    },
+    "data_pipeline/data/tokenizer/BAAI_bge-m3/special_tokens_map.json": {
+      "size_bytes": 964,
+      "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835"
+    },
+    "data_pipeline/data/tokenizer/BAAI_bge-m3/tokenizer.json": {
+      "size_bytes": 17098108,
+      "sha256": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08"
+    },
+    "data_pipeline/data/tokenizer/BAAI_bge-m3/tokenizer_config.json": {
+      "size_bytes": 444,
+      "sha256": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4"
+    },
+    "data_pipeline/data/validation/expected_articles.json": {
+      "size_bytes": 268964,
+      "sha256": "a75653a89abe8685b4613c3c489a00ef40b9a5f34ac18303647bfe3473c750c7"
+    },
+    "data_pipeline/src/__init__.py": {
+      "size_bytes": 91,
+      "sha256": "a1b0078f996b4b30fe306a0b0f4ad9624ace71c80381708c97a77100a43ac240"
+    },
+    "data_pipeline/src/analyze_chunk_token_distribution.py": {
+      "size_bytes": 29293,
+      "sha256": "be9a3d596fe717605c103899ecaed856ff607e458cb254fd232edee91b1e52b4"
+    },
+    "data_pipeline/utils/__init__.py": {
+      "size_bytes": 45,
+      "sha256": "25e526fffd60deb01473653f8437bc856e8d72f404929d72db004ef30e65b32d"
+    },
+    "data_pipeline/utils/audit_dataset_lineage.py": {
+      "size_bytes": 7108,
+      "sha256": "1a6bd26936cb0d663ca14299776fdd8710ffd2bc7509aae782cfe61f29730b80"
+    },
+    "data_pipeline/utils/audit_extract_pdfs.py": {
+      "size_bytes": 1592,
+      "sha256": "08aab1127f3e358f5793038fe8f6340c5b741945dcb29f1416360a38014bdaf0"
+    },
+    "data_pipeline/utils/audit_official_articles.py": {
+      "size_bytes": 6873,
+      "sha256": "908a9649ee9346d02728ad4afa7420425f2c46218ab2e7c6888c03c692264cec"
+    },
+    "data_pipeline/utils/audit_pdf_ocr.swift": {
+      "size_bytes": 2080,
+      "sha256": "c8c35274bc2f12adbee2d87b9720e1d37b785257fee24765381a046aba0e535c"
+    },
+    "data_pipeline/utils/audit_source_downloads.py": {
+      "size_bytes": 5122,
+      "sha256": "0d426ed3f485be6ff6ad90eaa276875db6c3f45893d4fd911c8478f0ec8ad5d2"
+    },
+    "data_pipeline/utils/audit_statutory_trees.py": {
+      "size_bytes": 14505,
+      "sha256": "0c7e6ae40f1ab77d0cb23d133e1a2dc4477dc029ba53bdc3ac6362d4c162fe05"
+    },
+    "data_pipeline/utils/benchmark_legal_audit.py": {
+      "size_bytes": 7578,
+      "sha256": "01ffc1f118ba3e44f04fdbca3a4e0843f08777cdfd158ea0d1a690b39a5976a9"
+    },
+    "data_pipeline/utils/benchmark_schema_validator.py": {
+      "size_bytes": 14961,
+      "sha256": "8b1fb148bd6e40c3eb55e26c246f24a1e3cd8a4cc08250ef42df001e6c9bcf61"
+    },
+    "data_pipeline/utils/clean_and_parse_laws.py": {
+      "size_bytes": 47229,
+      "sha256": "a259b3e470ba3186acd68b8f0146831b8417cf05c35c7d536b9782bb87461a02"
+    },
+    "data_pipeline/utils/clean_and_preprocess.py": {
+      "size_bytes": 15612,
+      "sha256": "76eaee3bdb7f4acacdfdc35aab6d526cc4c1e02b98ca56db200bd1fdf114b908"
+    },
+    "data_pipeline/utils/clean_legal_noise.py": {
+      "size_bytes": 23240,
+      "sha256": "c50645b8b23de9f2a22549a5bd3dc2adde540359981b8ec7effd5534469c6471"
+    },
+    "data_pipeline/utils/collect_scoped_laws.py": {
+      "size_bytes": 39896,
+      "sha256": "30962fe778b3fe38db0304db371117d0a3d0482d00b1beec1cece433a0ec8a3d"
+    },
+    "data_pipeline/utils/export_chunks.py": {
+      "size_bytes": 18900,
+      "sha256": "50560f7523320c7696a0a39e0e143fe1d815fe1f877d44dcbe1974da4435b906"
+    },
+    "data_pipeline/utils/export_jsonl.py": {
+      "size_bytes": 22067,
+      "sha256": "95913804153dc32c05909e5fe2847207fabe91abd7a7a5f61da67ce66e260ae0"
+    },
+    "data_pipeline/utils/fetch_official_corpus.py": {
+      "size_bytes": 5215,
+      "sha256": "56c71f36a6e36fa1afdd7bcfebdefb34a5dd1dfb7f515bd8d33edb559b5e804d"
+    },
+    "data_pipeline/utils/generate_corpus_manifest.py": {
+      "size_bytes": 7859,
+      "sha256": "813a14e2117d0d75316c15f997eb1b803f1ea617e7e5eceb5a1b31de11eb6f18"
+    },
+    "data_pipeline/utils/rebuild_verified_corpus.py": {
+      "size_bytes": 15591,
+      "sha256": "583898c610adffc5d111d80536e919214eecd22cbc0a2d3ab0780f52a1bba2ef"
+    },
+    "data_pipeline/utils/refresh_benchmark_sources.py": {
+      "size_bytes": 6457,
+      "sha256": "829de0cccdd01ca451878b45a9c708ba2a1fb08daf2c6f718a10706ee0942518"
+    },
+    "data_pipeline/utils/remediate_corpus.py": {
+      "size_bytes": 10734,
+      "sha256": "a6746a5e5892340f0059bd40e22d0def4ad7ab8aa9db37a186f76676c5fac6f5"
+    },
+    "data_pipeline/utils/structure_aware_chunker.py": {
+      "size_bytes": 42092,
+      "sha256": "cfe032640f47c8c76a2deca9c4d53c65d461033520f883b4987451fce55878aa"
+    },
+    "data_pipeline/utils/transcribe_qd2699.py": {
+      "size_bytes": 11345,
+      "sha256": "04d9b8c10110f41eef3db93b8e283bf2572da1a572a72b3ac92796560e466e32"
+    },
+    "data_pipeline/utils/upgrade_fulltext_corpus.py": {
+      "size_bytes": 3603,
+      "sha256": "6e973f5fba3403777f8bb59e4c69ed85138d6b06d2f86986e9633a446365b919"
+    },
+    "data_pipeline/utils/validate_coverage.py": {
+      "size_bytes": 17625,
+      "sha256": "aebeeb928a0c9f640fed3aec92c512dc8e55a4bb282d985727933c508cea1622"
+    },
+    "data_pipeline/utils/validate_official_corpus.py": {
+      "size_bytes": 8978,
+      "sha256": "9fb6a4da315e6ccc9ca8e3a3d9abd2e595aa4657e9165a0c4111a075637f6792"
+    },
+    "data_pipeline/utils/verified_chunking.py": {
+      "size_bytes": 3959,
+      "sha256": "2a329a915e1eeac53f8a36f05381c476b582da494aa1c969e578419b4c0686f0"
+    },
+    "data_pipeline/utils/write_legal_source_audit.py": {
+      "size_bytes": 54870,
+      "sha256": "ac8c1ec9d30a2223ec795420e94d8c562a0485c775d0efb12a70ffff3eceaf9d"
+    },
+    "data_pipeline/utils/write_remediation_report.py": {
+      "size_bytes": 12654,
+      "sha256": "73b2ac8030725b6fb56d4d14fbca76d3c5e449dd9b7b34db7fd2b14084813283"
+    },
+    "database/.gitkeep": {
+      "size_bytes": 38,
+      "sha256": "a42a99869e950cab06212bc47bb72bc8d1334319f95c654ce679830e1620ccc9"
+    },
+    "database/docker-compose.yml": {
+      "size_bytes": 2832,
+      "sha256": "89a27b5a5a750d69c9143b573dfe5e4bdafa5b0e77078c8fc715aae2797546e6"
+    },
+    "database/init.sql": {
+      "size_bytes": 10530,
+      "sha256": "381793ca9eb7af7bfe252603bec87c30f7c6f8ed812e93902d8d3a57c27f0f62"
+    },
+    "docs/benchmark_150_legal_audit.json": {
+      "size_bytes": 951508,
+      "sha256": "a91e21c2f785002276d86ce1a7567987c32ec5c0a5be2ec5a659fa8e262a5b32"
+    },
+    "docs/benchmark_150_legal_audit_report.md": {
+      "size_bytes": 13520,
+      "sha256": "49cc96d87ab05289643815214ee09c60a426a3e9e8c474a45acac6847d451c86"
+    },
+    "docs/benchmark_150_validation.log": {
+      "size_bytes": 2138,
+      "sha256": "cbc6a23a64282e8bf4252f0d2ff04d9a53086fe14b2cec15898d8ec263ea26ac"
+    },
+    "docs/benchmark_schema_design.md": {
+      "size_bytes": 18087,
+      "sha256": "47383218127586a7b4b4a8fd335138998d8c2783e9219cda8804aa0b0b584e7a"
+    },
+    "docs/bm25_search_report.md": {
+      "size_bytes": 13654,
+      "sha256": "4378b00befd5e8ef6cdf0d4dcb164556e56a2ac48696b21fafdde406ef1b557c"
+    },
+    "docs/bm25_search_verification.json": {
+      "size_bytes": 59543,
+      "sha256": "5cf681eb2a8cbef38f74f72d2a533ab6529381e4defe228f456a8224ca580d5c"
+    },
+    "docs/chunk_export_report.md": {
+      "size_bytes": 3326,
+      "sha256": "b144c1ca10cb749e6c4c7e9e311a1efd3d0470ab5edaddeb20dd8c33d19a52c5"
+    },
+    "docs/chunk_token_distribution_report.md": {
+      "size_bytes": 8879,
+      "sha256": "4517c28ac05f1fce28cd22234ee1c12cef7bc71b64774320d370eedc49dab24f"
+    },
+    "docs/chunk_token_statistics.csv": {
+      "size_bytes": 169355,
+      "sha256": "04958f00a41e1158c8c3f350592b08a3be96b3a33b48907b08342a2de80a5bb0"
+    },
+    "docs/chunking_validation_report.md": {
+      "size_bytes": 1580,
+      "sha256": "b67a5724d33b53ceb1745caf1f8126594777b73921b309e14ad319e0412bbe45"
+    },
+    "docs/corpus_manifest_report.md": {
+      "size_bytes": 702,
+      "sha256": "63bdd829f634f1b1bb946aeaec937e3cb6d70da42fd8293ef3cbdb8e78964e16"
+    },
+    "docs/coverage_report.md": {
+      "size_bytes": 12855,
+      "sha256": "71e5a23f9c4c6e8acdafe3c90b3a809c85f426b4683e0b3be74663233b16740d"
+    },
+    "docs/hybrid_search_rrf_report.md": {
+      "size_bytes": 17504,
+      "sha256": "939182455f014a4f5fc8af6553ad98caa8e5072ea677251c8c834118b87013b5"
+    },
+    "docs/hybrid_search_rrf_verification.json": {
+      "size_bytes": 71594,
+      "sha256": "f25d3fc7fa4b09acaed6e4231fbc0e884675d8a0c5aaab7e0b37d29463b1b9fd"
+    },
+    "docs/jsonl_export_audit_report.md": {
+      "size_bytes": 5227,
+      "sha256": "117a3de20ab112e7a488047660e21077f638a59ace2f2524bdf8196a574ef26c"
+    },
+    "docs/law_metadata_catalog.md": {
+      "size_bytes": 5887,
+      "sha256": "767493b46598a1621ff534e0af100c2e8ca77db892e88778ead685b96cd9d97c"
+    },
+    "docs/legal_dataset_remediation_report.md": {
+      "size_bytes": 10807,
+      "sha256": "e7aa6bcebd10a24dbb502bc9e907ebf6cdb0bb5e8b0ec44546d1ec5bc7009145"
+    },
+    "docs/legal_dataset_source_audit.md": {
+      "size_bytes": 67451,
+      "sha256": "3a7cd31f9aac5a245edee6c353a5b9335e6348c7d6da77ab7d7014c25072015e"
+    },
+    "docs/legal_reranker_report.md": {
+      "size_bytes": 26538,
+      "sha256": "1dcf27eee5b4fd4a6a427ade7ce62ede9109a5b9821c60424d92a036e6c878e5"
+    },
+    "docs/legal_reranker_truncation_fix_report.md": {
+      "size_bytes": 26287,
+      "sha256": "eb0777db6018e29223964f5bf1d93d7e41baec30f84022092c3d973bead8eba3"
+    },
+    "docs/legal_reranker_truncation_fix_verification.json": {
+      "size_bytes": 4692305,
+      "sha256": "0f0a7332f26b9ba2c7012a1d9968c3013917d3dc03d6c2e10a78b7b53e6e9bd6"
+    },
+    "docs/legal_reranker_verification.json": {
+      "size_bytes": 501717,
+      "sha256": "e03966a80497e6fa60c767f78e7cb62e689a681bcd90d138b242658a2842abf1"
+    },
+    "docs/noise_cleaning_audit_report.md": {
+      "size_bytes": 33833,
+      "sha256": "98b5c68fd9f21044a83b88ce83f31b7db2a66b63b3e2965b86b8b4d2b6fa814b"
+    },
+    "docs/preprocessing_quality_report.md": {
+      "size_bytes": 5990,
+      "sha256": "c6dd1628591748c01e8ba972e818bcc49e5320a18d13e46876798528faf34c8a"
+    },
+    "docs/qdrant_collection_report.md": {
+      "size_bytes": 13233,
+      "sha256": "8b186014ab12923a9b14668f2755a5ac0d09848515bb6d0d367f9ee63dfe69b5"
+    },
+    "docs/qdrant_import_compatibility.json": {
+      "size_bytes": 437,
+      "sha256": "1ad889e9d062c6852b53f963652b5623154f6528a21bbdfe262cb5e2974cca00"
+    },
+    "docs/qdrant_import_report.json": {
+      "size_bytes": 4334,
+      "sha256": "3f36af9f53dc5d0bbeae16cb2c4e24cfcdc255cf6c2e9a81adeae05b556e21b7"
+    },
+    "docs/qdrant_import_report.md": {
+      "size_bytes": 11022,
+      "sha256": "7e8585e2ac8a8c8ea88cc9878cdee139c7ef7163cefc10487e650f72354b74a7"
+    },
+    "docs/qdrant_import_verification.json": {
+      "size_bytes": 20206,
+      "sha256": "c7fac415cd8ac2f6c9998d90a0aab224f78a88cb4df30026847b98b319c82200"
+    },
+    "docs/qdrant_live_verification.json": {
+      "size_bytes": 5802,
+      "sha256": "16d0121d49b6d423d1ef6727490c6525ce15454a7b025a8f684b51d864a62623"
+    },
+    "docs/sft_data_quality_audit_report.md": {
+      "size_bytes": 12998,
+      "sha256": "1a9a5a506a3b83626cd81ffb021d487c6a9de6e567ec3f6bfddbbaf00978b9b6"
+    },
+    "docs/sft_pre_audit_report.md": {
+      "size_bytes": 210236,
+      "sha256": "ef13452319fade19ea519b2a40a60a6643f3e20f4379e747ce52b0002e5a2b47"
+    },
+    "docs/sft_split_report.md": {
+      "size_bytes": 219330,
+      "sha256": "33ac8c1afb5d66117f0b8f0ed82cdf45d200ef624bc3cc584c0915d00cfac862"
+    },
+    "docs/statutory_parsing_audit_report.md": {
+      "size_bytes": 9529,
+      "sha256": "20d2affd74d42f6bc2dc18e861e2549a15d953c727c445a50da199cffc48eb8d"
+    },
+    "docs/statutory_tree_verification_report.md": {
+      "size_bytes": 6396,
+      "sha256": "47f012bcc81c9589f276bcfcadf841fa41b636269cc3c758031616d9d7d416f9"
+    },
+    "docs/task65_final_ranking_report.md": {
+      "size_bytes": 32812,
+      "sha256": "bce21a6ba3abd58c62a7de01306e8f6016c999fe5341320b34ddcb2073a2036a"
+    },
+    "docs/task65_final_verification.json": {
+      "size_bytes": 7986089,
+      "sha256": "48a4f62677459cb635363c3697125859e1239c42916b874a9381ef6e208cd3fb"
+    },
+    "docs/task72_dataset_audit_report.md": {
+      "size_bytes": 10855,
+      "sha256": "8609534cfe80ed9e0a0d8df77ecf14400e6b232092856a0b1990ca50946336f3"
+    },
+    "docs/task72_gpu_dry_run_report.md": {
+      "size_bytes": 12099,
+      "sha256": "326da7b08fc1300b22026a1e4365fb6cbce3cb5277656a362d972305bf9df654"
+    },
+    "docs/task72_gpu_dry_run_verification.json": {
+      "size_bytes": 6992,
+      "sha256": "a76c0125842152795418d3faf229d5fcda5ae6eb1746d5a762713fabdf59d401"
+    },
+    "docs/task72_overlength_policy.json": {
+      "size_bytes": 1148,
+      "sha256": "c02349965fde6f044b06114f0fa017fb5eb11699e02b2486d1e828e14197372b"
+    },
+    "docs/task72_training_readiness.md": {
+      "size_bytes": 8987,
+      "sha256": "5cf6c64b044daedea58d9cf2cbd15fc3e155ae8dd4de107cc2859579b31c6faa"
+    },
+    "docs/task72_verification.json": {
+      "size_bytes": 13026,
+      "sha256": "f66214bcc3843adbe8a9a924dcd60a0ac8137a3cb0b1f93146a7a3424194264a"
+    },
+    "docs/test_run_task4_4.log": {
+      "size_bytes": 8893,
+      "sha256": "0f3929e29b08c2a7b7f142a2f93d3ebc31d2ac4978d88e4b5bcba7edd0f0a353"
+    },
+    "docs/figures/.gitkeep": {
+      "size_bytes": 37,
+      "sha256": "aa24f0ccb6065d9a638430ab6ac213058a650aa1647f4be04b243005f42c4c7d"
+    },
+    "docs/images/chunk_token_histogram.png": {
+      "size_bytes": 324978,
+      "sha256": "e499189bf2868e6ba31da1f05bd9062ee524545af09c379fdf169bda55433192"
+    },
+    "docs/task72_audit/before_snapshot.json": {
+      "size_bytes": 129631,
+      "sha256": "ecdfe318beb44adb3b3aafb320d9cadbe22bb2703d7ba05f818499040b355366"
+    },
+    "docs/task72_audit/local_dry_run.json": {
+      "size_bytes": 3562,
+      "sha256": "7b413ecea60381033f49ff341aca6a604596d8dd8e63d622f26694ce12c548cc"
+    },
+    "docs/task72_audit/local_hardware.json": {
+      "size_bytes": 131,
+      "sha256": "b20a6a0402ad2fa00ebc91712a52107ebf17ced38b1c5aa3bef0451a1fe5d909"
+    },
+    "docs/task72_audit/pairs.jsonl": {
+      "size_bytes": 445783,
+      "sha256": "70f71fe470a14512aaa4241b48f6779f468a4a77f687ecce6acd5c90c605e11b"
+    },
+    "docs/task72_audit/records.jsonl": {
+      "size_bytes": 2993690,
+      "sha256": "352486a16c070b670b3402f556b172a0176737a17151444440038a4f67c03020"
+    },
+    "docs/task72_audit/review.jsonl": {
+      "size_bytes": 149940,
+      "sha256": "7f5e76fcb392782f0d4725f4cc14e41037c57c823fd449b3e80bb642572222ac"
+    },
+    "docs/task72_audit/summary.json": {
+      "size_bytes": 6791,
+      "sha256": "68d75fac589b88a55e6996cdf9134d4ca6b853b81629842186662e9fe609223c"
+    },
+    "docs/task72_audit/tokenizer_manifest.json": {
+      "size_bytes": 820,
+      "sha256": "da4ac1c6ce4e8612b6338d5b0610fb2657ae8131ac8f0cfacc66a5cc8f988e4e"
+    },
+    "embed_serving/scripts/__init__.py": {
+      "size_bytes": 39,
+      "sha256": "e10316d4042bbc95ed5036db08ed0cd6b9225016452843f1109444a36f786ab8"
+    },
+    "frontend/__init__.py": {
+      "size_bytes": 34,
+      "sha256": "4f76519fdb3c2b1ad32e88107fa9fe2e7ec4285c943800dfc1714fc02874617c"
+    },
+    "frontend/requirements.txt": {
+      "size_bytes": 352,
+      "sha256": "a6c8554965ff70b7910d7276dccff53ba395756fec1aebd76ffd6c953cf6feef"
+    },
+    "llm_finetuning_serving/requirements.txt": {
+      "size_bytes": 639,
+      "sha256": "6e6c92eba3e13a71503a498c8ead8ff038d886e4f91a27fe7ac85cb45541184c"
+    },
+    "llm_finetuning_serving/data_processing/README.md": {
+      "size_bytes": 9072,
+      "sha256": "5d6031ce1ba8dce20b6aa5fd5f763de7a91724e710789b00702b82eaf40a5747"
+    },
+    "llm_finetuning_serving/data_processing/__init__.py": {
+      "size_bytes": 45,
+      "sha256": "baeee16453bc420093c20dddd66567b7c63d1b86b0b954736b1e6128ca28b94f"
+    },
+    "llm_finetuning_serving/data_processing/audit_sft_dataset.py": {
+      "size_bytes": 51271,
+      "sha256": "86338a808a3bd738af83f0dda3955cedca5065f36516dbbc3a987cbb538cf136"
+    },
+    "llm_finetuning_serving/data_processing/create_sft_dataset.py": {
+      "size_bytes": 34256,
+      "sha256": "572d9dc80ebd6b2d4cfb1c3e68500107f511af19ad90d5810bf7dcb6d830347e"
+    },
+    "llm_finetuning_serving/data_processing/sft_dataset.jsonl": {
+      "size_bytes": 17550439,
+      "sha256": "7cb21b7738873a95b0235c2e10d980f29f24a2bc704057ddbf384b92cec2e68b"
+    },
+    "llm_finetuning_serving/data_processing/sft_dataset_audit.jsonl": {
+      "size_bytes": 18906442,
+      "sha256": "de2ae4bf860cfb720e1255f5c68e3d485e2616afd2fd15fa100982f104ec5566"
+    },
+    "llm_finetuning_serving/data_processing/sft_dataset_clean.jsonl": {
+      "size_bytes": 16813999,
+      "sha256": "405537fc7b9535743cba1e9010b2373345d7c42b9bba8566efa258ad22ded3d5"
+    },
+    "llm_finetuning_serving/data_processing/sft_dataset_rejected.jsonl": {
+      "size_bytes": 33261,
+      "sha256": "4ecf0bdb181a5da51e1fe7075c557ceaa59852c6c7ec5ac948323701f46a1d35"
+    },
+    "llm_finetuning_serving/data_processing/sft_dataset_report.md": {
+      "size_bytes": 6809,
+      "sha256": "43b7664c4ac291e42a097c1dd3f8caba9a117325f925b801677de83efcba3680"
+    },
+    "llm_finetuning_serving/data_processing/sft_dataset_review.jsonl": {
+      "size_bytes": 473038,
+      "sha256": "535a55c76bbf29ab82dfa65a3ef90204977d9e1aaf372dba122e07fe601dd0a6"
+    },
+    "llm_finetuning_serving/data_processing/sft_dataset_review.md": {
+      "size_bytes": 3542,
+      "sha256": "613e54d22b91132af6526fc2c2e8140a780e9f292887a0a01bccae67c6ad0856"
+    },
+    "llm_finetuning_serving/data_processing/sft_dedup_candidates.csv": {
+      "size_bytes": 112793,
+      "sha256": "6fbc796fb707708fd8e869c96f57f98c15b5cd451e344932d9088caf6e50893f"
+    },
+    "llm_finetuning_serving/data_processing/sft_train.jsonl": {
+      "size_bytes": 14894153,
+      "sha256": "c35a5b1a9b0bcb5f2de7d5e6fc77a7f9a2a96826233378afccd16bc58208f070"
+    },
+    "llm_finetuning_serving/data_processing/sft_val.jsonl": {
+      "size_bytes": 1919846,
+      "sha256": "1df4a3a149deb185242bc3222b0afc5ce144be4a8f918c2d60f25f443146bd6c"
+    },
+    "llm_finetuning_serving/data_processing/split_sft_dataset.py": {
+      "size_bytes": 36858,
+      "sha256": "717d7167e69c159df921efa3a9d16360742ab86a9f28421e15635207ba3cc873"
+    },
+    "llm_finetuning_serving/data_processing/validate_sft_dataset.py": {
+      "size_bytes": 1297,
+      "sha256": "94285c3bf8938f15569d22ddf82926cfd31ba33341471149177fe9da95b57752"
+    },
+    "llm_finetuning_serving/finetune/__init__.py": {
+      "size_bytes": 38,
+      "sha256": "2e6e8535c07b710474048e652f85f1a8843ee8666ed92d5fee525c38ff7413ad"
+    },
+    "llm_finetuning_serving/finetune/data_preprocessing.py": {
+      "size_bytes": 7543,
+      "sha256": "3fe6146e8ed7fa078cd118fa902b6391d6bbd8a4d7769b8aa2e1dd415dc289c7"
+    },
+    "llm_finetuning_serving/finetune/dataset_audit.py": {
+      "size_bytes": 17850,
+      "sha256": "44df6fa8a554399f9c346d2261f2a89ecc16104ad242f91d0da559ab0ad8eea7"
+    },
+    "llm_finetuning_serving/finetune/dataset_manifest.py": {
+      "size_bytes": 8007,
+      "sha256": "84ce3728bbb65fb07288dfac6255f2ad981443ee6cef2238fdfa452a4d1b1bea"
+    },
+    "llm_finetuning_serving/finetune/requirements-audit.txt": {
+      "size_bytes": 199,
+      "sha256": "9e1cea6b7df8c230f038489b690b34206250cfda4255e1bfafe03267c588c605"
+    },
+    "llm_finetuning_serving/finetune/train_llama.py": {
+      "size_bytes": 26676,
+      "sha256": "3d8788dca97a88b8af25726b2cf058b32ee381e03dafb61ccfaca1cc5e6f1b23"
+    },
+    "llm_finetuning_serving/finetune/training_config.py": {
+      "size_bytes": 3909,
+      "sha256": "cf1cda7108952dcae77434ab96a14f67aedef19807067b3f5c875abf0d3761bc"
+    },
+    "llm_finetuning_serving/serving/__init__.py": {
+      "size_bytes": 37,
+      "sha256": "5cc42e4d593bc900dce84608c8bae6024d0fbcc4f268dfb3a61a9ad7c088ee53"
+    },
+    "notebooks/Task_7_2_QLoRA_Finetuning.ipynb": {
+      "size_bytes": 17373,
+      "sha256": "51bda0d61208131fb983905358d559e960b6f74b91ba642fa2cbd29962156755"
+    },
+    "notebooks/task65_reranker_gpu_benchmark.ipynb": {
+      "size_bytes": 13896,
+      "sha256": "92f82191a45878f0c0b63ba422889ebfce8543092b85d8ed7d9ade749b652385"
+    },
+    "notebooks/fixtures/task65_reranker_bundle.zip": {
+      "size_bytes": 259596,
+      "sha256": "9f31393523c69a3a11136210a993d316abcadbb2110dc6e1ead36f2137463303"
+    },
+    "outputs/Nguyen_Minh_Khanh_Thuyet_minh_Hybrid_RAG_da_chinh_sua.docx": {
+      "size_bytes": 206666,
+      "sha256": "954f58ff1dafaa5ef21589073d5c8e4e85f20474baadf383dd6b5b160f084d50"
+    },
+    "outputs/android_rice_wireframe/hinh_1_1_wireframe_android_benh_lua.png": {
+      "size_bytes": 1340716,
+      "sha256": "ebdf9b8183150d25f799623d1c9fbfeb1dc2ebc910e3230b80b8eaedd4edf5cc"
+    },
+    "outputs/android_rice_wireframe/prompt.txt": {
+      "size_bytes": 4413,
+      "sha256": "d37332240681b9e0eb9707b23614582fe4738bd2e8ff6aef9d43e009f5abc3e5"
+    },
+    "outputs/task72/approved_run/dataset_manifest.json": {
+      "size_bytes": 839491,
+      "sha256": "1e2dd057deaf6af256258d93693dc8cf0e9fec29e750fe95f3d5e153b1047e89"
+    },
+    "outputs/task72/approved_run/pre_change_snapshot.json": {
+      "size_bytes": 151304,
+      "sha256": "b40762b4c647003834bf2a2302ff4af29c4f8e3179a6cff56cb3f8a5bab1644f"
+    },
+    "outputs/task72/approved_run/sft_cpu_tests.xml": {
+      "size_bytes": 25274,
+      "sha256": "1977118ea828229b547302e9afe659790fd376fd6fb42dd354f474217f5f338b"
+    },
+    "outputs/task72/approved_run/task6_regression_tests.xml": {
+      "size_bytes": 49839,
+      "sha256": "264a452b476df2bbb5fcd627269f668055e762204f09d0f896fead562d02a0bc"
+    },
+    "outputs/task72/approved_run/dry_run/execution.json": {
+      "size_bytes": 19695,
+      "sha256": "e5116f2b3b3fc2b2863541eb33e57327e6f526d765b79576f81b2bc0bd3a7ba6"
+    },
+    "outputs/task72/approved_run/dry_run/run_manifest.json": {
+      "size_bytes": 19816,
+      "sha256": "e682f6117c23221dd29c0082837e1e6cabd2cfe647fbca2fd9b1c2b0789025f1"
+    },
+    "outputs/task72/approved_run/dry_run/audit/pairs.jsonl": {
+      "size_bytes": 445783,
+      "sha256": "70f71fe470a14512aaa4241b48f6779f468a4a77f687ecce6acd5c90c605e11b"
+    },
+    "outputs/task72/approved_run/dry_run/audit/records.jsonl": {
+      "size_bytes": 2993690,
+      "sha256": "352486a16c070b670b3402f556b172a0176737a17151444440038a4f67c03020"
+    },
+    "outputs/task72/approved_run/dry_run/audit/review.jsonl": {
+      "size_bytes": 149940,
+      "sha256": "7f5e76fcb392782f0d4725f4cc14e41037c57c823fd449b3e80bb642572222ac"
+    },
+    "outputs/task72/approved_run/dry_run/audit/summary.json": {
+      "size_bytes": 6791,
+      "sha256": "68d75fac589b88a55e6996cdf9134d4ca6b853b81629842186662e9fe609223c"
+    },
+    "outputs/task72/approved_run/dry_run_initial_cpu_check/execution.json": {
+      "size_bytes": 19550,
+      "sha256": "ab3b438b143b37da04840360323d230cae4c54ef7590289ab281a82237be9bbf"
+    },
+    "outputs/task72/approved_run/dry_run_initial_cpu_check/run_manifest.json": {
+      "size_bytes": 19816,
+      "sha256": "e682f6117c23221dd29c0082837e1e6cabd2cfe647fbca2fd9b1c2b0789025f1"
+    },
+    "outputs/task72/approved_run/dry_run_initial_cpu_check/audit/pairs.jsonl": {
+      "size_bytes": 445783,
+      "sha256": "70f71fe470a14512aaa4241b48f6779f468a4a77f687ecce6acd5c90c605e11b"
+    },
+    "outputs/task72/approved_run/dry_run_initial_cpu_check/audit/records.jsonl": {
+      "size_bytes": 2993690,
+      "sha256": "352486a16c070b670b3402f556b172a0176737a17151444440038a4f67c03020"
+    },
+    "outputs/task72/approved_run/dry_run_initial_cpu_check/audit/review.jsonl": {
+      "size_bytes": 149940,
+      "sha256": "7f5e76fcb392782f0d4725f4cc14e41037c57c823fd449b3e80bb642572222ac"
+    },
+    "outputs/task72/approved_run/dry_run_initial_cpu_check/audit/summary.json": {
+      "size_bytes": 6791,
+      "sha256": "68d75fac589b88a55e6996cdf9134d4ca6b853b81629842186662e9fe609223c"
+    },
+    "outputs/task72/local_preflight/dry_run/execution.json": {
+      "size_bytes": 3555,
+      "sha256": "4f9244fa3bd604572549449861fbb84c8b4f9146791e928a148383caa74d5fe2"
+    },
+    "outputs/task72/local_preflight/dry_run/run_manifest.json": {
+      "size_bytes": 4783,
+      "sha256": "fc4f9f42e4fee8a5438d89d83e099da726654399e86b5fd6e066d0ebfa9c7445"
+    },
+    "outputs/task72/local_preflight/dry_run/audit/pairs.jsonl": {
+      "size_bytes": 445783,
+      "sha256": "70f71fe470a14512aaa4241b48f6779f468a4a77f687ecce6acd5c90c605e11b"
+    },
+    "outputs/task72/local_preflight/dry_run/audit/records.jsonl": {
+      "size_bytes": 2993690,
+      "sha256": "352486a16c070b670b3402f556b172a0176737a17151444440038a4f67c03020"
+    },
+    "outputs/task72/local_preflight/dry_run/audit/review.jsonl": {
+      "size_bytes": 149940,
+      "sha256": "7f5e76fcb392782f0d4725f4cc14e41037c57c823fd449b3e80bb642572222ac"
+    },
+    "outputs/task72/local_preflight/dry_run/audit/summary.json": {
+      "size_bytes": 6791,
+      "sha256": "68d75fac589b88a55e6996cdf9134d4ca6b853b81629842186662e9fe609223c"
+    },
+    "outputs/task72/local_preflight_final/dry_run/execution.json": {
+      "size_bytes": 3562,
+      "sha256": "7b413ecea60381033f49ff341aca6a604596d8dd8e63d622f26694ce12c548cc"
+    },
+    "outputs/task72/local_preflight_final/dry_run/run_manifest.json": {
+      "size_bytes": 4783,
+      "sha256": "fc4f9f42e4fee8a5438d89d83e099da726654399e86b5fd6e066d0ebfa9c7445"
+    },
+    "outputs/task72/local_preflight_final/dry_run/audit/pairs.jsonl": {
+      "size_bytes": 445783,
+      "sha256": "70f71fe470a14512aaa4241b48f6779f468a4a77f687ecce6acd5c90c605e11b"
+    },
+    "outputs/task72/local_preflight_final/dry_run/audit/records.jsonl": {
+      "size_bytes": 2993690,
+      "sha256": "352486a16c070b670b3402f556b172a0176737a17151444440038a4f67c03020"
+    },
+    "outputs/task72/local_preflight_final/dry_run/audit/review.jsonl": {
+      "size_bytes": 149940,
+      "sha256": "7f5e76fcb392782f0d4725f4cc14e41037c57c823fd449b3e80bb642572222ac"
+    },
+    "outputs/task72/local_preflight_final/dry_run/audit/summary.json": {
+      "size_bytes": 6791,
+      "sha256": "68d75fac589b88a55e6996cdf9134d4ca6b853b81629842186662e9fe609223c"
+    },
+    "scratch/vn_law.sqlite": {
+      "size_bytes": 1183744,
+      "sha256": "6bb9c82e09b13240bff943ae2e70c499f7b61ee34739ec4d1371f1eaf8c649c2"
+    },
+    "scratch/crawled_raw_html/106917.txt": {
+      "size_bytes": 43381,
+      "sha256": "056ebc84115d643efddac5e727cfa05b0faa921af4b2070198291d1ed89ff7c1"
+    },
+    "scratch/crawled_raw_html/132200.txt": {
+      "size_bytes": 8792,
+      "sha256": "18e5079576692c17af4e1276dd36be3e8fa6d5b24c40cdcfef88404ee8f675c6"
+    },
+    "scratch/crawled_raw_html/136042.txt": {
+      "size_bytes": 136752,
+      "sha256": "e1b01cc84a64b0106ecaf8aec66ac0c141d3be27796060cc61af8d4b9aade768"
+    },
+    "scratch/crawled_raw_html/137459.txt": {
+      "size_bytes": 105492,
+      "sha256": "dc496f995d8a144a3e61dc80025a67351f2f4bb1b56da0c1d10d2975421afe12"
+    },
+    "scratch/crawled_raw_html/139264.txt": {
+      "size_bytes": 255329,
+      "sha256": "c687d8bd56988a63a1297ab8a783684545f6d5391c323eb645a729efa78b9bab"
+    },
+    "scratch/crawled_raw_html/147704.txt": {
+      "size_bytes": 3602,
+      "sha256": "5e92ba70bfbb36a9453ed7314a575ac6b5cf3938144183e4b6b6e7014bb50d25"
+    },
+    "scratch/crawled_raw_html/149789.txt": {
+      "size_bytes": 113647,
+      "sha256": "1379f00a44a2019a17018da0c7341aff7026eddce79aafec645792b34e473840"
+    },
+    "scratch/crawled_raw_html/152668.txt": {
+      "size_bytes": 320852,
+      "sha256": "bd55f558a21141f1748b3a914f9cfe67d45b936966a824dc6e666637a9f43464"
+    },
+    "scratch/crawled_raw_html/153913.txt": {
+      "size_bytes": 239330,
+      "sha256": "c9d6087b87e872228b29472557131ae841ecbadd7ccb5d654977477b29e3e64c"
+    },
+    "scratch/crawled_raw_html/154245.txt": {
+      "size_bytes": 16438,
+      "sha256": "91089f6a68f5323701ffc29ed4da4ce8b7daff6b93a50052fd00885f7399fa20"
+    },
+    "scratch/crawled_raw_html/167499.txt": {
+      "size_bytes": 15564,
+      "sha256": "93caf47f8f47e30cc9c94a380c15d1118832027a5b43dab7e10cf38996cd48d4"
+    },
+    "scratch/crawled_raw_html/168670.txt": {
+      "size_bytes": 9332,
+      "sha256": "dcf822bafb3392c5b3aa81e17538a0e52b220232102fb1c13a5cedd105fdd57a"
+    },
+    "scratch/crawled_raw_html/169032.txt": {
+      "size_bytes": 439763,
+      "sha256": "fce754efeeefb504417c5d41eb2938ca5f8ac12fd88c1a21ce28e8f584008e79"
+    },
+    "scratch/crawled_raw_html/95942.txt": {
+      "size_bytes": 499433,
+      "sha256": "86ffd3a0944ceb50c4405ed691a6d341d59688e3de31769724e9f0ebb97e4183"
+    },
+    "tests/__init__.py": {
+      "size_bytes": 16,
+      "sha256": "5a4ef7228eb6275e41b652d5233c660120d669a26440b7af4b804b2b92c30108"
+    },
+    "tests/requirements.txt": {
+      "size_bytes": 340,
+      "sha256": "ef5f0c507b9c2ecc58dd2c5ab474bd6de4f1a6a8ed54e527eeced8d3399bc055"
+    },
+    "tests/test_benchmark_schema.py": {
+      "size_bytes": 23232,
+      "sha256": "f2127a358743eeffbfb8000a771e56b45c00e9c448fb702f4d2e83eb937475f2"
+    },
+    "tests/test_bm25_search.py": {
+      "size_bytes": 17418,
+      "sha256": "dd4135ca5352fc4ac2eb4ea0d53f5abad9e2e4cf5262907e9f4e02e1ce732cf4"
+    },
+    "tests/test_chunk_token_distribution.py": {
+      "size_bytes": 7940,
+      "sha256": "554f6666abf2ee7ebb8761783a6285be85bc78969d15f12604a3973edc5ec31e"
+    },
+    "tests/test_context_header_injection.py": {
+      "size_bytes": 15770,
+      "sha256": "a79c7d64c20928a174fceb5879685bffb7b8b6d524ee2d6225035bdb5e000d9d"
+    },
+    "tests/test_coverage_validation.py": {
+      "size_bytes": 3967,
+      "sha256": "9f5468b2b2b637fecfcdbd7046f1d3347372b77b688f1495f26ec3fc94010694"
+    },
+    "tests/test_database_health.py": {
+      "size_bytes": 10182,
+      "sha256": "1a4c327efb279ffa684a9b975ea98ddbec4765e42ce18cbfc642e85dd7f2d2a1"
+    },
+    "tests/test_export_chunks.py": {
+      "size_bytes": 8054,
+      "sha256": "9170a26a5a1fc0db528c95417be21caa29b2c2cb192b9fa06b8d7bb10a7777f4"
+    },
+    "tests/test_hybrid_search.py": {
+      "size_bytes": 22549,
+      "sha256": "beead3cea1689db446145c2d6fde6d86dc22a8720709826b2a21ed44654f5b61"
+    },
+    "tests/test_import_data.py": {
+      "size_bytes": 20189,
+      "sha256": "423efda633ec6d45a1d46a25f737e6630f8897f2ffdffa38c44a27e6ef20655b"
+    },
+    "tests/test_jsonl_export.py": {
+      "size_bytes": 10020,
+      "sha256": "9c8cd18441207dc5cbdd1e93d0afdfa00ad8a2263466bb574e690c82c5df29cc"
+    },
+    "tests/test_law_metadata.py": {
+      "size_bytes": 3340,
+      "sha256": "c12c73978d474bbb9ad4db80689af079ca898e65fc8ae2b783851aac36c072d6"
+    },
+    "tests/test_legal_citation.py": {
+      "size_bytes": 5489,
+      "sha256": "b7b54a2189e1845ff50fdcb7478e4924fa22bc7fe8b6848ef4727550ca1276cd"
+    },
+    "tests/test_legal_reranker.py": {
+      "size_bytes": 15115,
+      "sha256": "cc892be58da36fb7a3f7b56ab4109526aa337a2a169723f85e909c2e334ff9dd"
+    },
+    "tests/test_llm_connection.py": {
+      "size_bytes": 4119,
+      "sha256": "385482cd9c8ff4fdd3d912029c747b9ba05745dbe074e2358483bde84830aa73"
+    },
+    "tests/test_noise_cleaning.py": {
+      "size_bytes": 9268,
+      "sha256": "d5faa0cf26f8851c7c77d05dc561e8cd00538707ead68a987f9873dcca99041c"
+    },
+    "tests/test_official_source_regressions.py": {
+      "size_bytes": 5375,
+      "sha256": "2234a1eb6c344bfd60dc34889a87237ccc8af5b2404d3832dbf58cc2ff765365"
+    },
+    "tests/test_preprocessing_quality.py": {
+      "size_bytes": 5934,
+      "sha256": "61d3ad4ba413466aa9f2002dd9ec6366c1a87f6bd3133b02bd47cc74284e85e6"
+    },
+    "tests/test_qdrant_vector_manager.py": {
+      "size_bytes": 15522,
+      "sha256": "ba413871038ec5a354f512890b619c51f5dcbc365ba78c926bec5033a78a0e1c"
+    },
+    "tests/test_raw_data_integrity.py": {
+      "size_bytes": 3305,
+      "sha256": "4ff01e1705421fc9026793e9afc7579bb1f45fb362f71477c4490c88327ab2da"
+    },
+    "tests/test_reranker_benchmark.py": {
+      "size_bytes": 4003,
+      "sha256": "5d9c4a044f2f721917e7e21f46d327b1e2561e67f273fc03839bf86b37dfe02d"
+    },
+    "tests/test_reranker_citation.py": {
+      "size_bytes": 7487,
+      "sha256": "3f4bed0cdafd07143276ed91e3e238c1d790a915e758856d2127aa6f7099cba6"
+    },
+    "tests/test_reranker_windows.py": {
+      "size_bytes": 16973,
+      "sha256": "881e2ddba487a9580929fba76c7d59afde263efa221994286adf6732da8d41ea"
+    },
+    "tests/test_sft_approved_policy.py": {
+      "size_bytes": 7977,
+      "sha256": "4fd91d88fb4ae9ad68b443d644e87c18efd98078338ba1978c912d7fdc0d9fd4"
+    },
+    "tests/test_sft_dataset.py": {
+      "size_bytes": 20218,
+      "sha256": "0af067ada81d3b0fa273dbb890c1a1752806359678e81664a8f48327c9deb0fd"
+    },
+    "tests/test_sft_preprocessing.py": {
+      "size_bytes": 7645,
+      "sha256": "d237aa68aa34a419705bcd23e0267ccc410f0fe9d57c91358a34883c18bd1436"
+    },
+    "tests/test_sft_quality_audit.py": {
+      "size_bytes": 17192,
+      "sha256": "7085060fc9c666fa68742a92c2a13d972bf21ad3470c6c46d9cb649899dd6f4d"
+    },
+    "tests/test_sft_split.py": {
+      "size_bytes": 17341,
+      "sha256": "87b6dd78134e494eb5a7bdfc2e858dce76411225287f0cfbd5c2e6b840928d4b"
+    },
+    "tests/test_sft_training_config.py": {
+      "size_bytes": 7330,
+      "sha256": "f6f9581ff10de77c2211f80cf5801c47b67fe6283239f5636b3cc3e6b8a6983c"
+    },
+    "tests/test_statutory_anatomy.py": {
+      "size_bytes": 3598,
+      "sha256": "244dc300ac72ed166bb4ba31bec4dbc3b43561cc6ce6c0e61d44f911c3485d50"
+    },
+    "tests/test_statutory_parser.py": {
+      "size_bytes": 13150,
+      "sha256": "b6ffd85e9e494e57bac6d239559523c8291e7d3ef4a3951aaa42011d3414c1c2"
+    },
+    "tests/test_statutory_tree_integrity.py": {
+      "size_bytes": 2889,
+      "sha256": "fa59ddf54cb569b0680d9261801cb429dfef6b5caaea999426f3598292a70ac7"
+    },
+    "tests/test_sub_article_splitter.py": {
+      "size_bytes": 14512,
+      "sha256": "fe3634d817cef69490dbbaa1807b36d7d0f883870e12f926220683c6600dac17"
+    },
+    "tests/benchmarks/.gitkeep": {
+      "size_bytes": 23,
+      "sha256": "2074275cd004c4e035730dee2846657e7063686a04675051e997806f92a00869"
+    },
+    "tests/benchmarks/__init__.py": {
+      "size_bytes": 27,
+      "sha256": "ad5ae0a154c2a302a675de5476e2d1f289043f570ab4f3edac8b18b9ab26da09"
+    },
+    "tests/benchmarks/audit_benchmark_150.py": {
+      "size_bytes": 6975,
+      "sha256": "7aee4d05f664fbcdddf7510769edc3aca2e5738cb2d50fffc27717360c1fdefe"
+    },
+    "tests/benchmarks/benchmark_150_questions.json": {
+      "size_bytes": 526170,
+      "sha256": "f4a1aab2b96419eb8bca2a6a3b7f02eb61ff003c45aee61dd3958c7f8ea2444e"
+    },
+    "tests/benchmarks/benchmark_150_questions.sample.json": {
+      "size_bytes": 3408,
+      "sha256": "e1501ed2f182f1e60137e39e03b85458f6e922afedb127b7f8b99e7719de055b"
+    },
+    "tests/benchmarks/benchmark_question.schema.json": {
+      "size_bytes": 5423,
+      "sha256": "fe66aed77f69d2118e9d0e14555292b94099c23d9da0a88b873f013f7451b4f3"
+    },
+    "tests/benchmarks/data_education.py": {
+      "size_bytes": 211944,
+      "sha256": "296c0735fd7500b39c935fcbf152e3e4fb762d7b1bacd5584253cd8521ba90b9"
+    },
+    "tests/benchmarks/data_housing.py": {
+      "size_bytes": 262980,
+      "sha256": "8f6e46069c37a603c7361dbd7468f4902e46f755d00395da5d8979fcedfbed80"
+    },
+    "tests/benchmarks/data_labor.py": {
+      "size_bytes": 222861,
+      "sha256": "c738d205fb4a90891fbbed2fd6687f6539e0172708eec26c290c58e3eb13b081"
+    },
+    "tests/benchmarks/generate_benchmark_150.py": {
+      "size_bytes": 9045,
+      "sha256": "ef139fc9a33e81f4f2e484f89bfa85a513c5fe0dabefae688f3d7d732201fa5a"
+    },
+    "tests/benchmarks/legal_review.json": {
+      "size_bytes": 877931,
+      "sha256": "07ea49907be8dc49343275238f236236731f39124703c7df80f323d9bb5f4019"
+    }
+  },
+  "symlinks": [],
+  "exclusions": [
+    "Git internals",
+    "virtual environments",
+    "dependency directories",
+    "runtime caches/bytecode",
+    "IDE metadata",
+    ".DS_Store",
+    ".env* and *.env (secrets not read)"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "task625-completion-verification-1",
+  "checked_at_utc": "2026-11-23T12:54:03.633678+00:00",
+  "git_commit_before": "1887754097a041b5755a90029dd6e86e242a5baf",
+  "git_commit_after": "1887754097a041b5755a90029dd6e86e242a5baf",
+  "git_status_before": "",
+  "git_working_tree_after": {
+    "tracked_diff": [],
+    "staged_diff": [],
+    "new_untracked_files": [
+      "docs/task73_remediation/v1_baseline/audit624c_reference.json",
+      "docs/task73_remediation/v1_baseline/baseline_inventory.md",
+      "docs/task73_remediation/v1_baseline/baseline_manifest.json",
+      "docs/task73_remediation/v1_baseline/external_artifacts_pending.md",
+      "docs/task73_remediation/v1_baseline/pre_task_snapshot.json",
+      "docs/task73_remediation/v1_baseline/task625_report.md",
+      "docs/task73_remediation/v1_baseline/test_results.txt",
+      "docs/task73_remediation/v1_baseline/verification.json",
+      "llm_finetuning_serving/tools/verify_v1_baseline.py",
+      "tests/test_v1_baseline.py"
+    ]
+  },
+  "preexisting_files": {
+    "count": 772,
+    "preserved": 772,
+    "modified": [],
+    "deleted": []
+  },
+  "protected_local_artifacts": {
+    "artifact_count": 673,
+    "checked_outputs": [],
+    "exit_code": 0,
+    "external_artifacts_pending": 3,
+    "external_integrity_verified": false,
+    "files_hashed": 673,
+    "local_integrity_verified": true,
+    "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+    "overall_integrity_verified": false,
+    "schema_valid": true,
+    "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+    "violations": []
+  },
+  "repeatability": {
+    "cli_result_identical": true,
+    "two_cli_runs_exit_codes": [
+      0,
+      0
+    ]
+  },
+  "safe_output_preflight": {
+    "artifact_count": 673,
+    "checked_outputs": [
+      {
+        "path": "data_pipeline/data/v2/law_metadata.json",
+        "safe": true
+      }
+    ],
+    "exit_code": 0,
+    "external_artifacts_pending": 3,
+    "external_integrity_verified": false,
+    "files_hashed": 673,
+    "local_integrity_verified": true,
+    "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+    "overall_integrity_verified": false,
+    "schema_valid": true,
+    "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+    "violations": []
+  },
+  "tests": {
+    "command": "python3 -B -m unittest discover -s tests -p 'test_v1_baseline.py' -v",
+    "passed": 35,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "log": "docs/task73_remediation/v1_baseline/test_results.txt",
+    "log_sha256": "e06475370281e8c9a1c5aae782b3baa266f1d7a0a6c564ce5084b5b4ecd9480a"
+  },
+  "new_artifact_hashes_excluding_self": {
+    "docs/task73_remediation/v1_baseline/audit624c_reference.json": "8b827fb7da55f164e9406bab3d059ea968ed9cf43b828c0b2051c19d42517274",
+    "docs/task73_remediation/v1_baseline/baseline_inventory.md": "267cec7a779661cb2c6a4f04c2d7533881f6e7767993e1741ea1b99076b82357",
+    "docs/task73_remediation/v1_baseline/baseline_manifest.json": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+    "docs/task73_remediation/v1_baseline/external_artifacts_pending.md": "31115477ab07e3160722d59e25f1f106925806ed1d294df9667dfccea86c7588",
+    "docs/task73_remediation/v1_baseline/pre_task_snapshot.json": "39f4fe64100b48f1ada85a83f6788d3f393513f7f0c07ce2535cfa732dbe7763",
+    "docs/task73_remediation/v1_baseline/task625_report.md": "60072c69abab51a0be2559923260bfafd9a5533598e65a18ab187714b466efed",
+    "docs/task73_remediation/v1_baseline/test_results.txt": "e06475370281e8c9a1c5aae782b3baa266f1d7a0a6c564ce5084b5b4ecd9480a",
+    "llm_finetuning_serving/tools/verify_v1_baseline.py": "4fd3b010a02be54c011718c385d6a4eac8cf9c3b3de8473dae04605970a479a2",
+    "tests/test_v1_baseline.py": "73cd388e28c562d94012e8e1c3061992010e348656e7c3f4d176458e8d6e1826"
+  },
+  "status": {
+    "task625": "PASS",
+    "v1_local_integrity": "VERIFIED",
+    "external_adapter": "UNVERIFIED",
+    "external_bundles_pending": 3,
+    "v1_files_modified": 0,
+    "training_executed": false,
+    "metadata_v2_implemented": false,
+    "ready_for_metadata_v2_after_user_approval": true
+  },
+  "limits": [
+    "Local baseline verification excludes external Adapter/checkpoints/absent Qwen tokenizer files.",
+    "No content backup, signature, OS write lock, current-law verification or Qdrant server verification is claimed."
+  ]
+}

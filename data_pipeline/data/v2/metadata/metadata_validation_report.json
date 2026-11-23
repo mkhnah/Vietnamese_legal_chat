@@ -1,0 +1,138 @@
+{
+  "all_documents_approved": false,
+  "approval_scope": "snapshot_document_identity_and_observed_corpus_only",
+  "current_law_independently_verified": false,
+  "documents": [
+    {
+      "catalog_id": "BLDS_91_2015_QH13",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "91/2015/QH13",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "BLLD_45_2019_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "45/2019/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_27_2023_QH15",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "27/2023/QH15",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_34_2018_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "34/2018/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_43_2019_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "43/2019/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_12_2022_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "12/2022/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_145_2020_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "145/2020/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_38_2022_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "38/2022/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_74_2024_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "74/2024/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_81_2021_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "81/2021/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_97_2023_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "97/2023/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "declared_review_status": "NEEDS_REVIEW",
+      "disposition": "REVIEW",
+      "document_number": "2699/QĐ-BCT",
+      "errors": [],
+      "expected_review_status": "NEEDS_REVIEW"
+    },
+    {
+      "catalog_id": "TT_08_2021_TT_BGDDT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "08/2021/TT-BGDĐT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "TT_10_2016_TT_BGDDT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "10/2016/TT-BGDĐT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "TT_25_2018_TT_BCT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "25/2018/TT-BCT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    }
+  ],
+  "documents_approved": 14,
+  "documents_blocked_or_invalid": 0,
+  "documents_needing_review": 1,
+  "documents_reviewed": 15,
+  "errors": [],
+  "metadata_schema_version": "2.0",
+  "normative_content_rewritten": false,
+  "schema_valid": true,
+  "source_record_ids_modified": 0,
+  "success": true,
+  "validation_version": "task626-snapshot-identity-1"
+}

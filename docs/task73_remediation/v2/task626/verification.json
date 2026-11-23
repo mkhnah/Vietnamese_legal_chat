@@ -1,0 +1,247 @@
+{
+  "schema_version": "task626-verification-1",
+  "checked_at_utc": "2026-11-23T13:12:09.291496+00:00",
+  "git_commit_before": "1887754097a041b5755a90029dd6e86e242a5baf",
+  "git_commit_after": "1887754097a041b5755a90029dd6e86e242a5baf",
+  "git_status_before": "?? docs/task73_remediation/v1_baseline/audit624c_reference.json\n?? docs/task73_remediation/v1_baseline/baseline_inventory.md\n?? docs/task73_remediation/v1_baseline/baseline_manifest.json\n?? docs/task73_remediation/v1_baseline/external_artifacts_pending.md\n?? docs/task73_remediation/v1_baseline/pre_task_snapshot.json\n?? docs/task73_remediation/v1_baseline/task625_report.md\n?? docs/task73_remediation/v1_baseline/test_results.txt\n?? docs/task73_remediation/v1_baseline/verification.json\n?? llm_finetuning_serving/tools/verify_v1_baseline.py\n?? tests/test_v1_baseline.py\n",
+  "git_summary_after": {
+    "tracked_modified_files": [],
+    "staged_changes": [],
+    "new_task626_files": [
+      "data_pipeline/schemas/legal_metadata_v2.py",
+      "data_pipeline/utils/build_metadata_v2.py",
+      "data_pipeline/utils/validate_metadata_v2.py",
+      "tests/test_legal_metadata_v2.py",
+      "data_pipeline/data/v2/metadata/law_metadata_v2.json",
+      "data_pipeline/data/v2/metadata/metadata_mapping_v1_v2.json",
+      "data_pipeline/data/v2/metadata/metadata_validation_report.json",
+      "data_pipeline/data/v2/metadata/metadata_review_queue.json",
+      "docs/task73_remediation/v2/task626/pre_task_snapshot.json",
+      "docs/task73_remediation/v2/task626/test_results.txt",
+      "docs/task73_remediation/v2/task626/execution_results.json",
+      "docs/task73_remediation/v2/task626/metadata_schema_v2_report.md",
+      "docs/task73_remediation/v2/task626/verification.json"
+    ],
+    "previous_task625_untracked_files_preserved": 10,
+    "expected_total_untracked": 23
+  },
+  "preexisting_files": {
+    "count": 782,
+    "preserved": 782,
+    "modified": [],
+    "deleted": []
+  },
+  "baseline_after": {
+    "artifact_count": 673,
+    "checked_outputs": [],
+    "exit_code": 0,
+    "external_artifacts_pending": 3,
+    "external_integrity_verified": false,
+    "files_hashed": 673,
+    "local_integrity_verified": true,
+    "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+    "overall_integrity_verified": false,
+    "schema_valid": true,
+    "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+    "violations": []
+  },
+  "metadata_validation": {
+    "all_documents_approved": false,
+    "approval_scope": "snapshot_document_identity_and_observed_corpus_only",
+    "current_law_independently_verified": false,
+    "documents": [
+      {
+        "catalog_id": "BLDS_91_2015_QH13",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "91/2015/QH13",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "BLLD_45_2019_QH14",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "45/2019/QH14",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "LUAT_27_2023_QH15",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "27/2023/QH15",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "LUAT_34_2018_QH14",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "34/2018/QH14",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "LUAT_43_2019_QH14",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "43/2019/QH14",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "ND_12_2022_ND_CP",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "12/2022/NĐ-CP",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "ND_145_2020_ND_CP",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "145/2020/NĐ-CP",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "ND_38_2022_ND_CP",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "38/2022/NĐ-CP",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "ND_74_2024_ND_CP",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "74/2024/NĐ-CP",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "ND_81_2021_ND_CP",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "81/2021/NĐ-CP",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "ND_97_2023_ND_CP",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "97/2023/NĐ-CP",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "QD_2699_QD_BCT",
+        "declared_review_status": "NEEDS_REVIEW",
+        "disposition": "REVIEW",
+        "document_number": "2699/QĐ-BCT",
+        "errors": [],
+        "expected_review_status": "NEEDS_REVIEW"
+      },
+      {
+        "catalog_id": "TT_08_2021_TT_BGDDT",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "08/2021/TT-BGDĐT",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "TT_10_2016_TT_BGDDT",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "10/2016/TT-BGDĐT",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      },
+      {
+        "catalog_id": "TT_25_2018_TT_BCT",
+        "declared_review_status": "APPROVED",
+        "disposition": "PASS",
+        "document_number": "25/2018/TT-BCT",
+        "errors": [],
+        "expected_review_status": "APPROVED"
+      }
+    ],
+    "documents_approved": 14,
+    "documents_blocked_or_invalid": 0,
+    "documents_needing_review": 1,
+    "documents_reviewed": 15,
+    "errors": [],
+    "metadata_schema_version": "2.0",
+    "normative_content_rewritten": false,
+    "schema_valid": true,
+    "source_record_ids_modified": 0,
+    "success": true,
+    "validation_version": "task626-snapshot-identity-1"
+  },
+  "reproducible_payloads": true,
+  "published_metadata_hashes": {
+    "data_pipeline/data/v2/metadata/law_metadata_v2.json": "115e6c2aa4f6a1f802016791291ae68a7ae783bb7ee9813573f5c8814abcd3f1",
+    "data_pipeline/data/v2/metadata/metadata_mapping_v1_v2.json": "cd453e3bf91869d0061fd6d69aed47b4c1b627a12268a8fdc30cd5e268c8bb66",
+    "data_pipeline/data/v2/metadata/metadata_review_queue.json": "13e3849671320745d3b5457707ada7af9f34ed1a129588fbc6c741c5437e0d4f",
+    "data_pipeline/data/v2/metadata/metadata_validation_report.json": "9f0337a02e2de16979d77052be71ee78146332bfa1279c3b5efeafe5e7f3b60e"
+  },
+  "tests": {
+    "new_tests": {
+      "passed": 44,
+      "failed": 0,
+      "skipped": 0
+    },
+    "baseline_regression": {
+      "passed": 35,
+      "failed": 0,
+      "skipped": 0
+    },
+    "legacy_metadata_cli_exit_code": 0
+  },
+  "intentional_nonzero_checks": {
+    "require_all_approved": {
+      "expected_exit_code": 1,
+      "actual_exit_code": 1
+    },
+    "refuse_existing_output": {
+      "expected_exit_code": 1,
+      "actual_exit_code": 1
+    }
+  },
+  "new_artifact_hashes_excluding_self": {
+    "data_pipeline/schemas/legal_metadata_v2.py": "e8f01b6eae13f8e3d0cf41d4b80bab842cdc26e59ab38a83f47d3c6bf4dd7f99",
+    "data_pipeline/utils/build_metadata_v2.py": "58ba391df0f4ad62c06c40b4c993f8491f50f017108b010386abad5826a1b68f",
+    "data_pipeline/utils/validate_metadata_v2.py": "8ebcfa28735f41ceaff61f53d1424d68c87fa5236074c1530ce09f7983b34450",
+    "tests/test_legal_metadata_v2.py": "b1fe889f497556a9fbfae47ead4778072b029c99ebaa5206a6e9010de2d2eca3",
+    "data_pipeline/data/v2/metadata/law_metadata_v2.json": "115e6c2aa4f6a1f802016791291ae68a7ae783bb7ee9813573f5c8814abcd3f1",
+    "data_pipeline/data/v2/metadata/metadata_mapping_v1_v2.json": "cd453e3bf91869d0061fd6d69aed47b4c1b627a12268a8fdc30cd5e268c8bb66",
+    "data_pipeline/data/v2/metadata/metadata_validation_report.json": "9f0337a02e2de16979d77052be71ee78146332bfa1279c3b5efeafe5e7f3b60e",
+    "data_pipeline/data/v2/metadata/metadata_review_queue.json": "13e3849671320745d3b5457707ada7af9f34ed1a129588fbc6c741c5437e0d4f",
+    "docs/task73_remediation/v2/task626/pre_task_snapshot.json": "839aa4f8f9d34c72038eec3bf203e393db7ca611b745364681dc12d34f43471d",
+    "docs/task73_remediation/v2/task626/test_results.txt": "e500615e9800a4b39a89963113068d2b3bec4c8ee0862441c14cd6d36e4e3db7",
+    "docs/task73_remediation/v2/task626/execution_results.json": "0c2b0ae4d6fd0d3f5fbedefc1ca25bb114f32a11df1af8c80e7a7a6f9d55efb3",
+    "docs/task73_remediation/v2/task626/metadata_schema_v2_report.md": "454e4971c795bfec06aff0c994885b056fd2981416701dd5595bd38e7bdcb235"
+  },
+  "status": {
+    "task626": "PASS",
+    "metadata_schema": "VALID",
+    "documents_reviewed": 15,
+    "documents_approved": 14,
+    "documents_needing_review": 1,
+    "v1_files_modified": 0,
+    "sft_dataset_modified": false,
+    "adapter_modified": false,
+    "training_executed": false,
+    "ready_for_task627_after_approval": true
+  },
+  "limitations": [
+    "pytest is not installed in available local Python 3.14/3.12/3.11 interpreters; no dependency was installed. The existing pytest-based suite was not run.",
+    "Read-only production source, chunk and critical validators are exercised by the new regression tests; the old report-writing coverage runner was not executed.",
+    "Strict approval and overwrite attempts intentionally exit 1; these are expected guard results, not baseline hash failures."
+  ]
+}

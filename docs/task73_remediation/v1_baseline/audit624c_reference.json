@@ -1,0 +1,70 @@
+{
+  "source": "Read-only AUDIT 6.24C snapshot retained in this conversation before Task 6.25",
+  "critical": {
+    "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl": [
+      8861621,
+      "702aecf73b384192ae006e0cd7e0038b4b5a8509a984b010b85fd59b2f574c52"
+    ],
+    "data_pipeline/data/03_chunks/legal_chunks.jsonl": [
+      9295789,
+      "20fc818b1515e7eec5c421304dca1180864371a159a134e5f620f3c2bad4a811"
+    ],
+    "data_pipeline/data/law_metadata.json": [
+      39954,
+      "16aa11301977e6a0403e51cd11d3dace04d515c19cac6a4a2dd9de7bc442e875"
+    ],
+    "llm_finetuning_serving/data_processing/sft_train.jsonl": [
+      14894153,
+      "c35a5b1a9b0bcb5f2de7d5e6fc77a7f9a2a96826233378afccd16bc58208f070"
+    ],
+    "llm_finetuning_serving/data_processing/sft_val.jsonl": [
+      1919846,
+      "1df4a3a149deb185242bc3222b0afc5ce144be4a8f918c2d60f25f443146bd6c"
+    ],
+    "backend/data/bm25_index.json.gz": [
+      1899119,
+      "bcbef22ce1cc61e6a45c67821d891e6f48cf133832b3919ecba78fd67bdbb842"
+    ]
+  },
+  "trees": {
+    "data_pipeline": {
+      "files": 574,
+      "bytes": 253285329,
+      "sha256": "01b78a4148a490e0b6e3cc8f5c0b9593ebb2d77515f8eff04c012a611d5a5665"
+    },
+    "llm_finetuning_serving": {
+      "files": 27,
+      "bytes": 70912653,
+      "sha256": "7c53e904e03c3cfb08c48943f4d0449e8bbed283a02fe9798e002492c3673c97"
+    },
+    "backend": {
+      "files": 17,
+      "bytes": 13322181,
+      "sha256": "d3af0fe439dc5344b3df67283d1c0613dfa8ffa4435682cd4b47c853a3d61549"
+    },
+    "tests": {
+      "files": 46,
+      "bytes": 2480394,
+      "sha256": "1793d6e7d8f437fef5f3508551230de80d9642c06db834038a05fab060bab49a"
+    },
+    "docs": {
+      "files": 54,
+      "bytes": 19370074,
+      "sha256": "e5f8e43f6717e66a904e296ed1767bcae5045e2d80e0fea60eb3f9579a37fa0a"
+    },
+    "notebooks": {
+      "files": 3,
+      "bytes": 290865,
+      "sha256": "dbade98260a3d5a542af4a028a48c0a0725287a39c08cb0aed325c3da8eb334b"
+    },
+    "outputs": {
+      "files": 31,
+      "bytes": 17098079,
+      "sha256": "599029d088abbab229c9989410c8f23d0c702421de09dfdead8b2b85761be4ef"
+    }
+  },
+  "limitations": [
+    "Tree hashes cover the audited directories with the original exclusion rules; they are historical comparison evidence, not a legal-quality certificate.",
+    "External Adapter/checkpoints were not locally verified by AUDIT 6.24C."
+  ]
+}
