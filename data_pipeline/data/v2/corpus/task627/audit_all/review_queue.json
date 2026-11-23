@@ -1,0 +1,61 @@
+{
+  "current_law_independently_verified": false,
+  "mode": "audit-all",
+  "records": [
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "eligible_for_approved_consumers": false,
+      "included_in_projection": true,
+      "reasons": [
+        "archived_portal_identity_detail_missing",
+        "official_title_inherited_from_v1; raw/source artifacts exist but independent title corroboration remains pending"
+      ],
+      "review_status": "NEEDS_REVIEW",
+      "source_record_id": "DOC::QD_2699_QD_BCT::ART-1"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "eligible_for_approved_consumers": false,
+      "included_in_projection": true,
+      "reasons": [
+        "archived_portal_identity_detail_missing",
+        "official_title_inherited_from_v1; raw/source artifacts exist but independent title corroboration remains pending"
+      ],
+      "review_status": "NEEDS_REVIEW",
+      "source_record_id": "DOC::QD_2699_QD_BCT::ART-2"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "eligible_for_approved_consumers": false,
+      "included_in_projection": true,
+      "reasons": [
+        "archived_portal_identity_detail_missing",
+        "official_title_inherited_from_v1; raw/source artifacts exist but independent title corroboration remains pending"
+      ],
+      "review_status": "NEEDS_REVIEW",
+      "source_record_id": "DOC::QD_2699_QD_BCT::ART-3"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "eligible_for_approved_consumers": false,
+      "included_in_projection": true,
+      "reasons": [
+        "archived_portal_identity_detail_missing",
+        "official_title_inherited_from_v1; raw/source artifacts exist but independent title corroboration remains pending"
+      ],
+      "review_status": "NEEDS_REVIEW",
+      "source_record_id": "DOC::QD_2699_QD_BCT::ART-4"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "eligible_for_approved_consumers": false,
+      "included_in_projection": true,
+      "reasons": [
+        "archived_portal_identity_detail_missing",
+        "official_title_inherited_from_v1; raw/source artifacts exist but independent title corroboration remains pending"
+      ],
+      "review_status": "NEEDS_REVIEW",
+      "source_record_id": "QD_2699_QD_BCT::SUPPLEMENT::31"
+    }
+  ]
+}

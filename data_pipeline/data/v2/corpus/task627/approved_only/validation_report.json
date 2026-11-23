@@ -1,0 +1,14 @@
+{
+  "current_law_independently_verified": false,
+  "errors": [],
+  "excluded_review_records": 5,
+  "expected_policy_records": 1540,
+  "mode": "approved-only",
+  "projection_records": 1540,
+  "review_records": 5,
+  "source_content_integrity_verified": true,
+  "source_id_integrity_verified": true,
+  "source_records": 1545,
+  "success": true,
+  "validation_version": "task627-corpus-projection-1"
+}

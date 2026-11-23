@@ -1,0 +1,80 @@
+{
+  "mode": "approved-only",
+  "records": [
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "content_fingerprint": "8432c4604ffc794be7abe3ab925e03389706fe4857145de302d4df4ecec1bc11",
+      "document_number": "2699/QĐ-BCT",
+      "law_id": "2699/QĐ-BCT",
+      "projection_included": false,
+      "reason": "metadata_status_NEEDS_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "source_location": {
+        "line": 208,
+        "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+      },
+      "source_record_fingerprint": "8ab9cfb57595b709e088ec4115203fe3fc0f3646126675f9d385920cc32f3965",
+      "source_record_id": "DOC::QD_2699_QD_BCT::ART-1"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "content_fingerprint": "ad430b3ac7ae00bed1fa457d49d2aac4af7d7e99e8be246ccabd322f34554b8f",
+      "document_number": "2699/QĐ-BCT",
+      "law_id": "2699/QĐ-BCT",
+      "projection_included": false,
+      "reason": "metadata_status_NEEDS_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "source_location": {
+        "line": 209,
+        "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+      },
+      "source_record_fingerprint": "9771578cf24fb12f376ee4e528dd6d1fdfde80b71dc04f7b290afec4e05a9b77",
+      "source_record_id": "DOC::QD_2699_QD_BCT::ART-2"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "content_fingerprint": "ba88fa440c8bcc8d92dc2a5a90298a292a02cc4b26885b8581864c3d199b5f28",
+      "document_number": "2699/QĐ-BCT",
+      "law_id": "2699/QĐ-BCT",
+      "projection_included": false,
+      "reason": "metadata_status_NEEDS_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "source_location": {
+        "line": 210,
+        "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+      },
+      "source_record_fingerprint": "33dcd3f6b6545e95e57fc45498df226f3d69f033f8b3d7b572c8f7c3d5abe378",
+      "source_record_id": "DOC::QD_2699_QD_BCT::ART-3"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "content_fingerprint": "853c59ec5379f21e703a71064227e3bd4546ce449e23923846df73fc4ede3eb1",
+      "document_number": "2699/QĐ-BCT",
+      "law_id": "2699/QĐ-BCT",
+      "projection_included": false,
+      "reason": "metadata_status_NEEDS_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "source_location": {
+        "line": 211,
+        "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+      },
+      "source_record_fingerprint": "74cebb64522b45459ddc14fb62910f90ce5e4b0454fb6987922c628289066b31",
+      "source_record_id": "DOC::QD_2699_QD_BCT::ART-4"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "content_fingerprint": "c53f0dff01f47215def4c2f97be82a94ff7b90033e5ab336497d5898b433fe4e",
+      "document_number": "2699/QĐ-BCT",
+      "law_id": "2699/QĐ-BCT",
+      "projection_included": false,
+      "reason": "metadata_status_NEEDS_REVIEW",
+      "review_status": "NEEDS_REVIEW",
+      "source_location": {
+        "line": 20,
+        "path": "data_pipeline/data/02_cleaned/parsed_legal_supplements.jsonl"
+      },
+      "source_record_fingerprint": "ef7afc534435a6d6881f82e89a5df36dce5f3213d823e5e1cb4e199d50c2abea",
+      "source_record_id": "QD_2699_QD_BCT::SUPPLEMENT::31"
+    }
+  ]
+}

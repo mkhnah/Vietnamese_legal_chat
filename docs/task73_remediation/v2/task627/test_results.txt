@@ -1,0 +1,141 @@
+Task 6.27: 40 new + 44 metadata + 35 baseline tests; 119 PASS, 0 FAIL, 0 SKIP.
+
+task627_tests
+test_fresh_only_no_overwrite (test_corpus_projection_v2.FreshWriter.test_fresh_only_no_overwrite) ... ok
+test_hardlink_output_forbidden (test_corpus_projection_v2.FreshWriter.test_hardlink_output_forbidden) ... ok
+test_symlink_directory_forbidden (test_corpus_projection_v2.FreshWriter.test_symlink_directory_forbidden) ... ok
+test_traversal_forbidden (test_corpus_projection_v2.FreshWriter.test_traversal_forbidden) ... ok
+test_v1_output_forbidden (test_corpus_projection_v2.FreshWriter.test_v1_output_forbidden) ... ok
+test_approval_cannot_be_promoted_in_projection (test_corpus_projection_v2.ProjectionFixtures.test_approval_cannot_be_promoted_in_projection) ... ok
+test_approved_records_included (test_corpus_projection_v2.ProjectionFixtures.test_approved_records_included) ... ok
+test_audit_all_keeps_review_status_and_is_not_released (test_corpus_projection_v2.ProjectionFixtures.test_audit_all_keeps_review_status_and_is_not_released) ... ok
+test_content_fingerprint_mismatch_rejected (test_corpus_projection_v2.ProjectionFixtures.test_content_fingerprint_mismatch_rejected) ... ok
+test_content_preserved_by_codepoint_and_utf8 (test_corpus_projection_v2.ProjectionFixtures.test_content_preserved_by_codepoint_and_utf8) ... ok
+test_coverage_tampering_detected (test_corpus_projection_v2.ProjectionFixtures.test_coverage_tampering_detected) ... ok
+test_disk_tampering_detected_in_temp_directory (test_corpus_projection_v2.ProjectionFixtures.test_disk_tampering_detected_in_temp_directory) ... ok
+test_duplicate_projected_record_detected (test_corpus_projection_v2.ProjectionFixtures.test_duplicate_projected_record_detected) ... ok
+test_duplicate_source_id_rejected (test_corpus_projection_v2.ProjectionFixtures.test_duplicate_source_id_rejected) ... ok
+test_expected_articles_gap_is_reported (test_corpus_projection_v2.ProjectionFixtures.test_expected_articles_gap_is_reported) ... ok
+test_identity_not_based_on_law_name (test_corpus_projection_v2.ProjectionFixtures.test_identity_not_based_on_law_name) ... ok
+test_input_fingerprint_tampering_detected (test_corpus_projection_v2.ProjectionFixtures.test_input_fingerprint_tampering_detected) ... ok
+test_mapping_and_exclusion_tampering_detected (test_corpus_projection_v2.ProjectionFixtures.test_mapping_and_exclusion_tampering_detected) ... ok
+test_mapping_conflict_rejected (test_corpus_projection_v2.ProjectionFixtures.test_mapping_conflict_rejected) ... ok
+test_missing_metadata_rejected (test_corpus_projection_v2.ProjectionFixtures.test_missing_metadata_rejected) ... ok
+test_missing_parent_fields_not_replaced_by_empty_values (test_corpus_projection_v2.ProjectionFixtures.test_missing_parent_fields_not_replaced_by_empty_values) ... ok
+test_missing_projected_record_detected (test_corpus_projection_v2.ProjectionFixtures.test_missing_projected_record_detected) ... ok
+test_missing_source_record_rejected (test_corpus_projection_v2.ProjectionFixtures.test_missing_source_record_rejected) ... ok
+test_mode_mix_detected (test_corpus_projection_v2.ProjectionFixtures.test_mode_mix_detected) ... ok
+test_modes_have_distinct_namespaces_and_manifests (test_corpus_projection_v2.ProjectionFixtures.test_modes_have_distinct_namespaces_and_manifests) ... ok
+test_nonunique_metadata_rejected (test_corpus_projection_v2.ProjectionFixtures.test_nonunique_metadata_rejected) ... ok
+test_pending_excluded_and_reported (test_corpus_projection_v2.ProjectionFixtures.test_pending_excluded_and_reported) ... ok
+test_reproducible_outputs (test_corpus_projection_v2.ProjectionFixtures.test_reproducible_outputs) ... ok
+test_subsection_preserved_from_ast (test_corpus_projection_v2.ProjectionFixtures.test_subsection_preserved_from_ast) ... ok
+test_supplement_mapping_uses_literal_span_not_fake_article (test_corpus_projection_v2.ProjectionFixtures.test_supplement_mapping_uses_literal_span_not_fake_article) ... ok
+test_tampered_clause_snapshot_detected (test_corpus_projection_v2.ProjectionFixtures.test_tampered_clause_snapshot_detected) ... ok
+test_tampered_content_detected_after_rehashing_manifest (test_corpus_projection_v2.ProjectionFixtures.test_tampered_content_detected_after_rehashing_manifest) ... ok
+test_tampered_hierarchy_detected (test_corpus_projection_v2.ProjectionFixtures.test_tampered_hierarchy_detected) ... ok
+test_tampered_provenance_detected (test_corpus_projection_v2.ProjectionFixtures.test_tampered_provenance_detected) ... ok
+test_tampered_source_id_detected (test_corpus_projection_v2.ProjectionFixtures.test_tampered_source_id_detected) ... ok
+test_unexpected_source_record_rejected (test_corpus_projection_v2.ProjectionFixtures.test_unexpected_source_record_rejected) ... ok
+test_valid_source_record_resolves (test_corpus_projection_v2.ProjectionFixtures.test_valid_source_record_resolves) ... ok
+test_validator_independent_of_resolver_and_projector (test_corpus_projection_v2.ProjectionFixtures.test_validator_independent_of_resolver_and_projector) ... ok
+test_wrong_document_number_rejected (test_corpus_projection_v2.ProjectionFixtures.test_wrong_document_number_rejected) ... ok
+test_wrong_parent_hierarchy_rejected (test_corpus_projection_v2.ProjectionFixtures.test_wrong_parent_hierarchy_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 1.603s
+
+OK
+
+task627_regression_metadata
+test_blds_scope_measured_from_689_actual_articles (test_legal_metadata_v2.MetadataContract.test_blds_scope_measured_from_689_actual_articles) ... ok
+test_changed_mapping_id_rejected (test_legal_metadata_v2.MetadataContract.test_changed_mapping_id_rejected) ... ok
+test_changing_a_valid_date_still_requires_evidence (test_legal_metadata_v2.MetadataContract.test_changing_a_valid_date_still_requires_evidence) ... ok
+test_collection_domain_is_not_a_legal_topic (test_legal_metadata_v2.MetadataContract.test_collection_domain_is_not_a_legal_topic) ... ok
+test_collection_domain_migration_rejected (test_legal_metadata_v2.MetadataContract.test_collection_domain_migration_rejected) ... ok
+test_corpus_content_fingerprint_change_rejected (test_legal_metadata_v2.MetadataContract.test_corpus_content_fingerprint_change_rejected) ... ok
+test_deterministic_output_for_identical_sources (test_legal_metadata_v2.MetadataContract.test_deterministic_output_for_identical_sources) ... ok
+test_display_title_cannot_reintroduce_project_label (test_legal_metadata_v2.MetadataContract.test_display_title_cannot_reintroduce_project_label) ... ok
+test_duplicate_catalog_id_rejected (test_legal_metadata_v2.MetadataContract.test_duplicate_catalog_id_rejected) ... ok
+test_duplicate_or_malformed_mapping_rejected (test_legal_metadata_v2.MetadataContract.test_duplicate_or_malformed_mapping_rejected) ... ok
+test_every_required_field_is_checked (test_legal_metadata_v2.MetadataContract.test_every_required_field_is_checked) ... ok
+test_fabricated_evidence_hash_rejected (test_legal_metadata_v2.MetadataContract.test_fabricated_evidence_hash_rejected) ... ok
+test_false_approval_of_pending_document_rejected (test_legal_metadata_v2.MetadataContract.test_false_approval_of_pending_document_rejected) ... ok
+test_housing_scope_not_limited_to_contract_chapter (test_legal_metadata_v2.MetadataContract.test_housing_scope_not_limited_to_contract_chapter) ... ok
+test_incomplete_mapping_rejected (test_legal_metadata_v2.MetadataContract.test_incomplete_mapping_rejected) ... ok
+test_invalid_field_types_rejected (test_legal_metadata_v2.MetadataContract.test_invalid_field_types_rejected) ... ok
+test_legacy_view_is_exact_and_does_not_mutate_source (test_legal_metadata_v2.MetadataContract.test_legacy_view_is_exact_and_does_not_mutate_source) ... ok
+test_legal_program_word_is_not_a_project_annotation (test_legal_metadata_v2.MetadataContract.test_legal_program_word_is_not_a_project_annotation) ... ok
+test_mapping_is_complete_and_preserves_identity (test_legal_metadata_v2.MetadataContract.test_mapping_is_complete_and_preserves_identity) ... ok
+test_missing_clause_coverage_cannot_be_hidden_by_same_label (test_legal_metadata_v2.MetadataContract.test_missing_clause_coverage_cannot_be_hidden_by_same_label) ... ok
+test_missing_provenance_rejected (test_legal_metadata_v2.MetadataContract.test_missing_provenance_rejected) ... ok
+test_missing_review_reason_rejected (test_legal_metadata_v2.MetadataContract.test_missing_review_reason_rejected) ... ok
+test_official_title_cannot_include_project_scope (test_legal_metadata_v2.MetadataContract.test_official_title_cannot_include_project_scope) ... ok
+test_provenance_failure_blocks_approval (test_legal_metadata_v2.MetadataContract.test_provenance_failure_blocks_approval) ... ok
+test_queue_cannot_hide_pending_document (test_legal_metadata_v2.MetadataContract.test_queue_cannot_hide_pending_document) ... ok
+test_queue_cannot_promote_pending_document (test_legal_metadata_v2.MetadataContract.test_queue_cannot_promote_pending_document) ... ok
+test_raw_artifact_or_source_url_change_rejected (test_legal_metadata_v2.MetadataContract.test_raw_artifact_or_source_url_change_rejected) ... ok
+test_review_document_is_not_returned_by_approved_consumer (test_legal_metadata_v2.MetadataContract.test_review_document_is_not_returned_by_approved_consumer) ... ok
+test_source_record_identity_change_rejected (test_legal_metadata_v2.MetadataContract.test_source_record_identity_change_rejected) ... ok
+test_temporal_fields_are_copied_without_new_legal_claims (test_legal_metadata_v2.MetadataContract.test_temporal_fields_are_copied_without_new_legal_claims) ... ok
+test_unapproved_additional_legal_claim_field_rejected (test_legal_metadata_v2.MetadataContract.test_unapproved_additional_legal_claim_field_rejected) ... ok
+test_unknown_legacy_fields_cannot_be_lost (test_legal_metadata_v2.MetadataContract.test_unknown_legacy_fields_cannot_be_lost) ... ok
+test_valid_metadata_has_all_15_documents (test_legal_metadata_v2.MetadataContract.test_valid_metadata_has_all_15_documents) ... ok
+test_validator_does_not_call_builder (test_legal_metadata_v2.MetadataContract.test_validator_does_not_call_builder) ... ok
+test_wrong_document_number_rejected (test_legal_metadata_v2.MetadataContract.test_wrong_document_number_rejected) ... ok
+test_existing_source_lineage_and_contiguous_chunks (test_legal_metadata_v2.ReadOnlyV1Regression.test_existing_source_lineage_and_contiguous_chunks) ... ok
+test_frozen_baseline_still_passes (test_legal_metadata_v2.ReadOnlyV1Regression.test_frozen_baseline_still_passes) ... ok
+test_v1_consumer_context_header_remains_unchanged (test_legal_metadata_v2.ReadOnlyV1Regression.test_v1_consumer_context_header_remains_unchanged) ... ok
+test_create_only_fresh_v2_artifact (test_legal_metadata_v2.SafePublication.test_create_only_fresh_v2_artifact) ... ok
+test_writer_cannot_write_v1 (test_legal_metadata_v2.SafePublication.test_writer_cannot_write_v1) ... ok
+test_writer_rejects_existing_file (test_legal_metadata_v2.SafePublication.test_writer_rejects_existing_file) ... ok
+test_writer_rejects_existing_hardlink (test_legal_metadata_v2.SafePublication.test_writer_rejects_existing_hardlink) ... ok
+test_writer_rejects_symlink_directory (test_legal_metadata_v2.SafePublication.test_writer_rejects_symlink_directory) ... ok
+test_writer_rejects_traversal (test_legal_metadata_v2.SafePublication.test_writer_rejects_traversal) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 2.276s
+
+OK
+
+task627_regression_baseline
+test_absolute_fresh_v2_output_allowed (test_v1_baseline.BaselineFixtures.test_absolute_fresh_v2_output_allowed) ... ok
+test_checker_does_not_write_or_repair (test_v1_baseline.BaselineFixtures.test_checker_does_not_write_or_repair) ... ok
+test_cli_errors_are_nonzero_without_traceback (test_v1_baseline.BaselineFixtures.test_cli_errors_are_nonzero_without_traceback) ... ok
+test_cli_trusted_manifest_pin (test_v1_baseline.BaselineFixtures.test_cli_trusted_manifest_pin) ... ok
+test_deleted_file_detected (test_v1_baseline.BaselineFixtures.test_deleted_file_detected) ... ok
+test_duplicate_artifact_blocked (test_v1_baseline.BaselineFixtures.test_duplicate_artifact_blocked) ... ok
+test_duplicate_json_keys_and_nan_rejected (test_v1_baseline.BaselineFixtures.test_duplicate_json_keys_and_nan_rejected) ... ok
+test_existing_v2_file_and_directory_blocked (test_v1_baseline.BaselineFixtures.test_existing_v2_file_and_directory_blocked) ... ok
+test_external_directory_symlink_is_not_traversed (test_v1_baseline.BaselineFixtures.test_external_directory_symlink_is_not_traversed) ... ok
+test_external_pending_never_claimed_preserved (test_v1_baseline.BaselineFixtures.test_external_pending_never_claimed_preserved) ... ok
+test_external_verified_claim_without_evidence_rejected (test_v1_baseline.BaselineFixtures.test_external_verified_claim_without_evidence_rejected) ... ok
+test_fresh_v2_output_allowed_without_creation (test_v1_baseline.BaselineFixtures.test_fresh_v2_output_allowed_without_creation) ... ok
+test_invalid_digest_or_size_blocked (test_v1_baseline.BaselineFixtures.test_invalid_digest_or_size_blocked) ... ok
+test_legitimate_v2_files_do_not_redefine_v1 (test_v1_baseline.BaselineFixtures.test_legitimate_v2_files_do_not_redefine_v1) ... ok
+test_manifest_cannot_relax_protection_policy (test_v1_baseline.BaselineFixtures.test_manifest_cannot_relax_protection_policy) ... ok
+test_new_protected_directory_symlink_detected (test_v1_baseline.BaselineFixtures.test_new_protected_directory_symlink_detected) ... ok
+test_new_protected_file_detected (test_v1_baseline.BaselineFixtures.test_new_protected_file_detected) ... ok
+test_non_v2_namespace_blocked (test_v1_baseline.BaselineFixtures.test_non_v2_namespace_blocked) ... ok
+test_out_of_repository_output_blocked (test_v1_baseline.BaselineFixtures.test_out_of_repository_output_blocked) ... ok
+test_out_of_scope_and_unsafe_manifest_paths_blocked (test_v1_baseline.BaselineFixtures.test_out_of_scope_and_unsafe_manifest_paths_blocked) ... ok
+test_output_containing_v1_blocked (test_v1_baseline.BaselineFixtures.test_output_containing_v1_blocked) ... ok
+test_output_equal_to_v1_blocked (test_v1_baseline.BaselineFixtures.test_output_equal_to_v1_blocked) ... ok
+test_output_hardlink_to_v1_blocked (test_v1_baseline.BaselineFixtures.test_output_hardlink_to_v1_blocked) ... ok
+test_output_parent_symlink_blocked_even_for_missing_leaf (test_v1_baseline.BaselineFixtures.test_output_parent_symlink_blocked_even_for_missing_leaf) ... ok
+test_output_symlink_to_protected_file_blocked (test_v1_baseline.BaselineFixtures.test_output_symlink_to_protected_file_blocked) ... ok
+test_parent_directory_symlink_detected (test_v1_baseline.BaselineFixtures.test_parent_directory_symlink_detected) ... ok
+test_protected_file_replaced_by_symlink (test_v1_baseline.BaselineFixtures.test_protected_file_replaced_by_symlink) ... ok
+test_same_length_content_change_detected (test_v1_baseline.BaselineFixtures.test_same_length_content_change_detected) ... ok
+test_size_change_detected (test_v1_baseline.BaselineFixtures.test_size_change_detected) ... ok
+test_traversal_and_lexical_aliases_blocked (test_v1_baseline.BaselineFixtures.test_traversal_and_lexical_aliases_blocked) ... ok
+test_v2_directory_symlink_detected_without_output_argument (test_v1_baseline.BaselineFixtures.test_v2_directory_symlink_detected_without_output_argument) ... ok
+test_v2_hardlink_detected_without_output_argument (test_v1_baseline.BaselineFixtures.test_v2_hardlink_detected_without_output_argument) ... ok
+test_v2_symlink_detected_without_output_argument (test_v1_baseline.BaselineFixtures.test_v2_symlink_detected_without_output_argument) ... ok
+test_valid_manifest_and_intact_file (test_v1_baseline.BaselineFixtures.test_valid_manifest_and_intact_file) ... ok
+test_real_baseline_preserved_and_repeatable (test_v1_baseline.RealBaselineReadOnly.test_real_baseline_preserved_and_repeatable) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 2.121s
+
+OK

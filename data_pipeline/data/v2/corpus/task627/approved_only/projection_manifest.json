@@ -1,0 +1,248 @@
+{
+  "artifact_sha256": {
+    "approved_corpus_projection.jsonl": "5c8e6b1b14d286f8b6e6acfd7083b220ed5e1a3d218b9389ea121439c13fe2fa",
+    "coverage_reconciliation.json": "a0bfb4bc9cd01ff018ae9c2d3dce1fc4d4bce0a7a757ddb87ce9f802a60b37a8",
+    "excluded_records.json": "bd652cba908a6775c80081c4e453cdd702af22933e68311b46dbba7e57577f7b",
+    "review_queue.json": "f58030a0394d9fe35210216dd6d53c614ff9cf14eec067106b4b35a2acfb64fc",
+    "source_mapping.json": "3f3ba813cc7851d98e2f62c0fb63ef075ca81d51e39e90358fe318db112b9c7c",
+    "validation_report.json": "5e65757b6e9048e02b82fded114f2af55d6360a87af3b4df357b49fe44323695"
+  },
+  "current_law_independently_verified": false,
+  "excluded_records": 5,
+  "input_references": [
+    {
+      "path": "data_pipeline/data/01_raw/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+      "sha256": "35d198bfe6c73d200e027086de970f5f35b12becac68cd7e6620c4e5cbc0e70e",
+      "size_bytes": 49691
+    },
+    {
+      "path": "data_pipeline/data/01_raw/education/81_2021_ND_CP_Hoc_Phi.txt",
+      "sha256": "3615778e391ea6197e43cb96ab6c44b06ac29f160b8562de416ec6b362f35596",
+      "size_bytes": 128368
+    },
+    {
+      "path": "data_pipeline/data/01_raw/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+      "sha256": "122555a3ef6f90421e773e483ed5a4b09884ed25a28b2001599ae331004b078f",
+      "size_bytes": 9653
+    },
+    {
+      "path": "data_pipeline/data/01_raw/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt",
+      "sha256": "739ab87b323363a39eecca95c79fbcdddaa1637dfafb8ac9ff716b25d5eee259",
+      "size_bytes": 321118
+    },
+    {
+      "path": "data_pipeline/data/01_raw/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+      "sha256": "e409e802aefde05cb64177b322ccc8aff058c23fb3837c3c1d90f519183f261b",
+      "size_bytes": 16348
+    },
+    {
+      "path": "data_pipeline/data/01_raw/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt",
+      "sha256": "e8a1bddee4853e482d40d55c5e5226d97468f3d934f7c82813aad95257cd9a95",
+      "size_bytes": 18415
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt",
+      "sha256": "54f81b13ffb7bbe5583b1610b8dbdc96608ceb38e6fc5425fd72984ff3f457d8",
+      "size_bytes": 54497
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+      "sha256": "5a59ff9f7c40c6b45dfb051c4bc8cafeb8e77744c8a96b88fa8fbc64910cd1ee",
+      "size_bytes": 47263
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt",
+      "sha256": "361856c99a474909eceff0ebe348d68d2cba88eb17402608b50b831456a0a7d8",
+      "size_bytes": 104775
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/43_2019_QH14_Luat_Giao_Duc.txt",
+      "sha256": "70ff4242dbe6c5bc4acacaa8b447e4d844760ff704f5304d815bf0b328eec7da",
+      "size_bytes": 136406
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/81_2021_ND_CP_Hoc_Phi.txt",
+      "sha256": "e06dbce1c8a4e9f35fe606e0544b2648463443ec27dc52fb0efbe25d9f529c45",
+      "size_bytes": 126326
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt",
+      "sha256": "cb45d379928930ae80c09d480095ee6de8acba6a6100dacc9a835e515cb7a095",
+      "size_bytes": 13844
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt",
+      "sha256": "a9d89421eb5f5cf90845211af6838836ff97c1e187f890727ca7ffc8df7ca574",
+      "size_bytes": 7083
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+      "sha256": "ed5906bbeedcf3713967945d7a02996d5ddd32adaeee18b056447e244a8c760c",
+      "size_bytes": 6357
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/housing/27_2023_QH15_Luat_Nha_O.txt",
+      "sha256": "ac37ff85e0fa58a9dc8dbf9c66cde31895cd249418bbe79fec123417abc4f618",
+      "size_bytes": 441277
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt",
+      "sha256": "6751390faa99404f3e4c6234443183c9d5010c5df4b22046930ad3377d3bc5b0",
+      "size_bytes": 499077
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt",
+      "sha256": "8314968edb11fe3a4c479c032401fbf32f4ce44750ba7c9d9c13c7f75b2586ea",
+      "size_bytes": 236686
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt",
+      "sha256": "2907f88d61691c4496404879449b39212e97adb384c02dff52f0b26fa5ea7c42",
+      "size_bytes": 318524
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+      "sha256": "5328859962d8cf2809d618c265b946d1fd664aaaf6eaf13f8546d90c2b458aba",
+      "size_bytes": 15420
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt",
+      "sha256": "49b9b239710d260e0781b37b64ff8bdb3b74c1a13db2584f6ceb4a8be646c857",
+      "size_bytes": 254728
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt",
+      "sha256": "c9225b79dce3eab3ab1a4f103b1702f1af2b08b716544f51afca777228cb8b79",
+      "size_bytes": 16550
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+      "sha256": "702aecf73b384192ae006e0cd7e0038b4b5a8509a984b010b85fd59b2f574c52",
+      "size_bytes": 8861621
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_legal_supplements.jsonl",
+      "sha256": "62d071a6cfbda83075a87b10b6fa4250df56fe6b5831961034fc5f4a209b15b1",
+      "size_bytes": 500998
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.json",
+      "sha256": "f6f2d6645f61aca4786d6c1427abec9ce6412e618ad8b49a21fba4bc6c73b4f8",
+      "size_bytes": 450652
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/10_2016_TT_BGDDT_Quy_Che_HSSV.json",
+      "sha256": "78d91fe88f3cec79e16be11776f22c001606c21daed5436ed923301fdd77c118",
+      "size_bytes": 376136
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.json",
+      "sha256": "760984a031d44b7ba1f42a8f7118582fc4b455e43ef97c95b017e1c2bebeec3f",
+      "size_bytes": 609041
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/43_2019_QH14_Luat_Giao_Duc.json",
+      "sha256": "78e2bb88873525e3e2058e46517eda65b69727ae9eb30234c6504229cd2d900a",
+      "size_bytes": 1065430
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/81_2021_ND_CP_Hoc_Phi.json",
+      "sha256": "fb229ebb6013236413111fcffdfdca94dd05eb6e5221bc9edfd6308adf6c2f16",
+      "size_bytes": 737115
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.json",
+      "sha256": "9b82acf4a72f1daf1d9f91d57cf9f2fccec66308bdb9233f4646f0f6b7501591",
+      "size_bytes": 100657
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.json",
+      "sha256": "8a2b631106ead287269b09b93c04f7c4f1364f024e56facd5b95b36abb7fbff2",
+      "size_bytes": 32553
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.json",
+      "sha256": "86612dd471031878d83e7619e2347a4aae6ac8e6be229e062f37b20707d19456",
+      "size_bytes": 10953
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/housing/27_2023_QH15_Luat_Nha_O.json",
+      "sha256": "7ecb7169aeca915db2f6be873ef3a02753fa975cdabc610e290d7aa00da75a1f",
+      "size_bytes": 3269024
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.json",
+      "sha256": "c67c66f5da055950b74214a38521cf7886da97427aa160b9c916f987add959a0",
+      "size_bytes": 4667465
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.json",
+      "sha256": "4377af45be32448fe8a8fbdb1544b6d74e154849d58f0b7c8f4c583636a4cd46",
+      "size_bytes": 2009024
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/145_2020_ND_CP_Huong_Dan_BLLD.json",
+      "sha256": "98a19220d2c8e3ca1b48ada555869b58b26d59fc5dc1d4ee4bb9e8653f97c94c",
+      "size_bytes": 2243058
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.json",
+      "sha256": "b8ac78dd3028dfe0a1497aa79e1eb45eefa4c1ef322acf5fb4fd6a7738081a4a",
+      "size_bytes": 56871
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/45_2019_QH14_Bo_Luat_Lao_Dong.json",
+      "sha256": "506d4d65c0499f2c5350a5f199d1f2b22f5a3905a983b57c57d1bd74f2a318ef",
+      "size_bytes": 2018047
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/74_2024_ND_CP_Luong_Toi_Thieu.json",
+      "sha256": "b6d2cf7fb7cf12739197e413ee0e599c26d70c08955548a549161c4dc796915e",
+      "size_bytes": 59287
+    },
+    {
+      "path": "data_pipeline/data/law_metadata.json",
+      "sha256": "16aa11301977e6a0403e51cd11d3dace04d515c19cac6a4a2dd9de7bc442e875",
+      "size_bytes": 39954
+    },
+    {
+      "path": "data_pipeline/data/v2/metadata/law_metadata_v2.json",
+      "sha256": "115e6c2aa4f6a1f802016791291ae68a7ae783bb7ee9813573f5c8814abcd3f1",
+      "size_bytes": 240672
+    },
+    {
+      "path": "data_pipeline/data/v2/metadata/metadata_mapping_v1_v2.json",
+      "sha256": "cd453e3bf91869d0061fd6d69aed47b4c1b627a12268a8fdc30cd5e268c8bb66",
+      "size_bytes": 116917
+    },
+    {
+      "path": "data_pipeline/data/v2/metadata/metadata_review_queue.json",
+      "sha256": "13e3849671320745d3b5457707ada7af9f34ed1a129588fbc6c741c5437e0d4f",
+      "size_bytes": 954
+    },
+    {
+      "path": "data_pipeline/data/v2/metadata/metadata_validation_report.json",
+      "sha256": "9f0337a02e2de16979d77052be71ee78146332bfa1279c3b5efeafe5e7f3b60e",
+      "size_bytes": 4028
+    },
+    {
+      "path": "data_pipeline/data/validation/expected_articles.json",
+      "sha256": "a75653a89abe8685b4613c3c489a00ef40b9a5f34ac18303647bfe3473c750c7",
+      "size_bytes": 268964
+    },
+    {
+      "path": "docs/task73_remediation/v1_baseline/baseline_manifest.json",
+      "sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+      "size_bytes": 226010
+    }
+  ],
+  "mode": "approved-only",
+  "projected_records": 1540,
+  "record_sequence_sha256": "923cfd9bd135a528849b88646635347fe9d2078eb321581e2d65d5656ac4da47",
+  "resolved_records": 1545,
+  "source_records": 1545,
+  "source_schema_version": "legacy-parsed-legal-jsonl-unversioned",
+  "source_schema_version_basis": "source_JSONL_has_no_declared_schema_version",
+  "usage_policy": "APPROVED_SNAPSHOT_IDENTITY_ONLY",
+  "version": "task627-corpus-projection-1"
+}
