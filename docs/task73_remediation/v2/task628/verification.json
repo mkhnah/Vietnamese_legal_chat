@@ -1,0 +1,281 @@
+{
+  "adapter_modified": false,
+  "artifact_hashes_reproduced": {
+    "data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl": "5192a822defcb293a281f088797952c5c0226b61f9ca40192698581315bdecdf",
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json": "db3bdb09cbc3133b9c5b39920ab40eeb25ccf5b75b719b35a78a0b034e89cc82",
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json": "8abf6fc74f21e4679924fba8aab2d7ca3f0a283571d4793d457c895692cbe8f4",
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl": "bfa1f3da786e70327eee60179017a52d621cefff10a1543740056c0b9c55558e",
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json": "c79635db77525baca4ced1592dd803be0835d2d8000ab6d06f0c4e23f4324e30",
+    "data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl": "cf03da054d983fac9fed1933ded45eba13380eea6d90b93c8b7bd9b6de6f4b5d",
+    "data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json": "160e0f1f8907f0aae707d72a4a68df7015f0055acefcd94a0f8451a8528ddbb0",
+    "data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl": "d46fdbf78f3085b8b6b719f136a8cf741bce73af39713c05b77fbe9de683792b",
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json": "cbf9af4b4994c67d75fc407290e1b9035d3b3623259aecc780ba58958c3d3f91",
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json": "84b2eaf4113882caa8d952ea8f73eb9c5d229f467ca4f698a148939ca90332ef",
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl": "22d501dd6a47a852190d2b2e8fa2552135b0e6239aba3a54f57541aa5cc58ad6",
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json": "0eda0f44e7ccd48d08fb7472bd3b835b8887934307dd13034dc8cc254d6e16a6",
+    "data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl": "ecf5d075064abc2d6f8fd3ad1541a4fa099a51ab1b3380793774ad7c6e357b24",
+    "data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json": "72ba6f94132711c0fcaf976a710b0143c77311330efe174cc65fec84e4f6e6df"
+  },
+  "baseline": {
+    "artifact_count": 673,
+    "checked_outputs": [],
+    "exit_code": 0,
+    "external_artifacts_pending": 3,
+    "external_integrity_verified": false,
+    "files_hashed": 673,
+    "local_integrity_verified": true,
+    "overall_integrity_verified": false,
+    "schema_valid": true,
+    "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+    "violations": []
+  },
+  "current_law_independently_verified": false,
+  "evidence_validator": {
+    "modes": {
+      "approved-only": {
+        "approved_only_policy": "PASS",
+        "errors": [],
+        "evidence_integrity_verified": true,
+        "evidence_units": 16009,
+        "extraction_boundary_review_items": 0,
+        "mode": "approved-only",
+        "semantic_coverage": "PARTIAL",
+        "source_records": 1540,
+        "success": true,
+        "training_ready": false,
+        "version": "task628-evidence-1"
+      },
+      "audit-all": {
+        "approved_only_policy": "PASS",
+        "errors": [],
+        "evidence_integrity_verified": true,
+        "evidence_units": 16018,
+        "extraction_boundary_review_items": 0,
+        "mode": "audit-all",
+        "semantic_coverage": "PARTIAL",
+        "source_records": 1545,
+        "success": true,
+        "training_ready": false,
+        "version": "task628-evidence-1"
+      }
+    },
+    "success": true
+  },
+  "external_artifacts_verified": false,
+  "fixture_hashes_reproduced": {
+    "data_pipeline/data/v2/evidence/task628/regression_cases.jsonl": "14449cdcd9d0a573fddc4cb728a25fe044baf62db86229e959ac0e61ebe25008",
+    "data_pipeline/data/v2/evidence/task628/snapshot_gold_annotations.json": "55977c0b72c61565995edc6d8dbc1e1883106b97421a5a28dba21891c79a1272"
+  },
+  "git_diff_check_passed": true,
+  "git_head_after": "8576d54dc37bad42d75f9edae47b577f28ea4afe",
+  "git_head_before": "8576d54dc37bad42d75f9edae47b577f28ea4afe",
+  "git_status_before": "",
+  "git_status_before_verification_creation": "?? data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl\n?? data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json\n?? data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json\n?? data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl\n?? data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json\n?? data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl\n?? data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json\n?? data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl\n?? data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json\n?? data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json\n?? data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl\n?? data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json\n?? data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl\n?? data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json\n?? data_pipeline/data/v2/evidence/task628/regression_cases.jsonl\n?? data_pipeline/data/v2/evidence/task628/snapshot_gold_annotations.json\n?? data_pipeline/schemas/legal_evidence_v2.py\n?? data_pipeline/utils/build_legal_evidence_v2.py\n?? data_pipeline/utils/build_task628_regression_fixtures.py\n?? data_pipeline/utils/evaluate_legal_coverage_v2.py\n?? data_pipeline/utils/extract_legal_evidence_v2.py\n?? data_pipeline/utils/map_question_evidence_v2.py\n?? data_pipeline/utils/validate_legal_evidence_v2.py\n?? docs/task73_remediation/v2/task628/execution_results.json\n?? docs/task73_remediation/v2/task628/legal_evidence_v2_report.md\n?? docs/task73_remediation/v2/task628/pre_task_snapshot.json\n?? docs/task73_remediation/v2/task628/test_results.txt\n?? tests/test_legal_evidence_v2.py\n",
+  "new_file_count": 29,
+  "new_file_references_except_self": {
+    "data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl": {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl",
+      "sha256": "5192a822defcb293a281f088797952c5c0226b61f9ca40192698581315bdecdf",
+      "size_bytes": 73006
+    },
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json": {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json",
+      "sha256": "db3bdb09cbc3133b9c5b39920ab40eeb25ccf5b75b719b35a78a0b034e89cc82",
+      "size_bytes": 13901
+    },
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json": {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json",
+      "sha256": "8abf6fc74f21e4679924fba8aab2d7ca3f0a283571d4793d457c895692cbe8f4",
+      "size_bytes": 3478
+    },
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl": {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl",
+      "sha256": "bfa1f3da786e70327eee60179017a52d621cefff10a1543740056c0b9c55558e",
+      "size_bytes": 61361128
+    },
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json": {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json",
+      "sha256": "c79635db77525baca4ced1592dd803be0835d2d8000ab6d06f0c4e23f4324e30",
+      "size_bytes": 328
+    },
+    "data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl": {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl",
+      "sha256": "cf03da054d983fac9fed1933ded45eba13380eea6d90b93c8b7bd9b6de6f4b5d",
+      "size_bytes": 7923
+    },
+    "data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json": {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json",
+      "sha256": "160e0f1f8907f0aae707d72a4a68df7015f0055acefcd94a0f8451a8528ddbb0",
+      "size_bytes": 1689503
+    },
+    "data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl": {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl",
+      "sha256": "d46fdbf78f3085b8b6b719f136a8cf741bce73af39713c05b77fbe9de683792b",
+      "size_bytes": 51471
+    },
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json": {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json",
+      "sha256": "cbf9af4b4994c67d75fc407290e1b9035d3b3623259aecc780ba58958c3d3f91",
+      "size_bytes": 13893
+    },
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json": {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json",
+      "sha256": "84b2eaf4113882caa8d952ea8f73eb9c5d229f467ca4f698a148939ca90332ef",
+      "size_bytes": 4387
+    },
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl": {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl",
+      "sha256": "22d501dd6a47a852190d2b2e8fa2552135b0e6239aba3a54f57541aa5cc58ad6",
+      "size_bytes": 61355685
+    },
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json": {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json",
+      "sha256": "0eda0f44e7ccd48d08fb7472bd3b835b8887934307dd13034dc8cc254d6e16a6",
+      "size_bytes": 324
+    },
+    "data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl": {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl",
+      "sha256": "ecf5d075064abc2d6f8fd3ad1541a4fa099a51ab1b3380793774ad7c6e357b24",
+      "size_bytes": 7641
+    },
+    "data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json": {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json",
+      "sha256": "72ba6f94132711c0fcaf976a710b0143c77311330efe174cc65fec84e4f6e6df",
+      "size_bytes": 1691413
+    },
+    "data_pipeline/data/v2/evidence/task628/regression_cases.jsonl": {
+      "path": "data_pipeline/data/v2/evidence/task628/regression_cases.jsonl",
+      "sha256": "14449cdcd9d0a573fddc4cb728a25fe044baf62db86229e959ac0e61ebe25008",
+      "size_bytes": 25348
+    },
+    "data_pipeline/data/v2/evidence/task628/snapshot_gold_annotations.json": {
+      "path": "data_pipeline/data/v2/evidence/task628/snapshot_gold_annotations.json",
+      "sha256": "55977c0b72c61565995edc6d8dbc1e1883106b97421a5a28dba21891c79a1272",
+      "size_bytes": 12056
+    },
+    "data_pipeline/schemas/legal_evidence_v2.py": {
+      "path": "data_pipeline/schemas/legal_evidence_v2.py",
+      "sha256": "5fcd2d7d44ba0750b6b4ee3a116b2a83608b53ee35ed7ec5b1de2d8b69edec6b",
+      "size_bytes": 5040
+    },
+    "data_pipeline/utils/build_legal_evidence_v2.py": {
+      "path": "data_pipeline/utils/build_legal_evidence_v2.py",
+      "sha256": "3be77d55d0cf76a2c0d933f253d9355deffdc45ed1e3978521af256dae3a42a0",
+      "size_bytes": 4373
+    },
+    "data_pipeline/utils/build_task628_regression_fixtures.py": {
+      "path": "data_pipeline/utils/build_task628_regression_fixtures.py",
+      "sha256": "9b0b85ec73441d34f239b04ed3c04658976d746949bed89c1a8ba822dfa90116",
+      "size_bytes": 10556
+    },
+    "data_pipeline/utils/evaluate_legal_coverage_v2.py": {
+      "path": "data_pipeline/utils/evaluate_legal_coverage_v2.py",
+      "sha256": "88ca5f1cc854fb5fe41fdf3785826b49b018e846e6a78820cb800086bd2b666e",
+      "size_bytes": 5559
+    },
+    "data_pipeline/utils/extract_legal_evidence_v2.py": {
+      "path": "data_pipeline/utils/extract_legal_evidence_v2.py",
+      "sha256": "5d1e24912bf84d3028dd1c103910550ac3bea17feb4a278964bd467ac1d999c5",
+      "size_bytes": 9492
+    },
+    "data_pipeline/utils/map_question_evidence_v2.py": {
+      "path": "data_pipeline/utils/map_question_evidence_v2.py",
+      "sha256": "5bd92898d5ae6facf4be5a9325cf29d7d0d34ca132a410c2174e46edccd43dab",
+      "size_bytes": 3909
+    },
+    "data_pipeline/utils/validate_legal_evidence_v2.py": {
+      "path": "data_pipeline/utils/validate_legal_evidence_v2.py",
+      "sha256": "7ec56fd2481710e395969e04c1462a1ed043b843c643c558feec13a43a77c340",
+      "size_bytes": 20714
+    },
+    "docs/task73_remediation/v2/task628/execution_results.json": {
+      "path": "docs/task73_remediation/v2/task628/execution_results.json",
+      "sha256": "7e6208e20a1475f93468a072fc05aa2ea908ffa26b02565158d5aec61531251e",
+      "size_bytes": 44233
+    },
+    "docs/task73_remediation/v2/task628/legal_evidence_v2_report.md": {
+      "path": "docs/task73_remediation/v2/task628/legal_evidence_v2_report.md",
+      "sha256": "9ba317801c08ab6ea2b5ed29aa05a0c8e2e0bab9b5008ba67478efc66deeab09",
+      "size_bytes": 23390
+    },
+    "docs/task73_remediation/v2/task628/pre_task_snapshot.json": {
+      "path": "docs/task73_remediation/v2/task628/pre_task_snapshot.json",
+      "sha256": "8cab21b153f323c5584852a8d624b42f6849fd9235d1ef38833dc71d47f7b11e",
+      "size_bytes": 164088
+    },
+    "docs/task73_remediation/v2/task628/test_results.txt": {
+      "path": "docs/task73_remediation/v2/task628/test_results.txt",
+      "sha256": "686215ff53052901b44dc9931c16360dcdf11c3c0a8e9a7c107778e37e28ee35",
+      "size_bytes": 23210
+    },
+    "tests/test_legal_evidence_v2.py": {
+      "path": "tests/test_legal_evidence_v2.py",
+      "sha256": "1e74f11fc73fe352e52dfb676ec86c9ac4c7041ca367d610637882a3de66bd4d",
+      "size_bytes": 19488
+    }
+  },
+  "new_file_whitespace_check_passed": true,
+  "new_files": [
+    "data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl",
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json",
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json",
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl",
+    "data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json",
+    "data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl",
+    "data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json",
+    "data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl",
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json",
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json",
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl",
+    "data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json",
+    "data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl",
+    "data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json",
+    "data_pipeline/data/v2/evidence/task628/regression_cases.jsonl",
+    "data_pipeline/data/v2/evidence/task628/snapshot_gold_annotations.json",
+    "data_pipeline/schemas/legal_evidence_v2.py",
+    "data_pipeline/utils/build_legal_evidence_v2.py",
+    "data_pipeline/utils/build_task628_regression_fixtures.py",
+    "data_pipeline/utils/evaluate_legal_coverage_v2.py",
+    "data_pipeline/utils/extract_legal_evidence_v2.py",
+    "data_pipeline/utils/map_question_evidence_v2.py",
+    "data_pipeline/utils/validate_legal_evidence_v2.py",
+    "docs/task73_remediation/v2/task628/execution_results.json",
+    "docs/task73_remediation/v2/task628/legal_evidence_v2_report.md",
+    "docs/task73_remediation/v2/task628/pre_task_snapshot.json",
+    "docs/task73_remediation/v2/task628/test_results.txt",
+    "docs/task73_remediation/v2/task628/verification.json",
+    "tests/test_legal_evidence_v2.py"
+  ],
+  "preexisting_files_checked": 819,
+  "preexisting_files_modified": [],
+  "python_syntax_files": [
+    "data_pipeline/schemas/legal_evidence_v2.py",
+    "data_pipeline/utils/build_legal_evidence_v2.py",
+    "data_pipeline/utils/build_task628_regression_fixtures.py",
+    "data_pipeline/utils/evaluate_legal_coverage_v2.py",
+    "data_pipeline/utils/extract_legal_evidence_v2.py",
+    "data_pipeline/utils/map_question_evidence_v2.py",
+    "data_pipeline/utils/validate_legal_evidence_v2.py",
+    "tests/test_legal_evidence_v2.py"
+  ],
+  "rag_index_modified": false,
+  "ready_for_task629": false,
+  "self_hash_policy": "This file omits its own hash; all other 28 new files are hashed.",
+  "semantic_coverage": "PARTIAL",
+  "sft_modified": false,
+  "staged_files_modified": 0,
+  "status": "PASS",
+  "task": "6.28",
+  "tests": {
+    "failed": 0,
+    "new": 57,
+    "skipped": 0,
+    "task625": 35,
+    "task626": 44,
+    "task627": 40,
+    "total": 176
+  },
+  "tracked_files_modified": 0,
+  "training_executed": false,
+  "trusted_baseline_manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36"
+}

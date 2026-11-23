@@ -1,0 +1,119 @@
+{
+  "current_law_independently_verified": false,
+  "mode": "approved-only",
+  "records": [
+    {
+      "question_id": "SCOPE-CLAUSE",
+      "reason": "required_evidence_denominator_unknown"
+    },
+    {
+      "question_id": "SCOPE-POINT",
+      "reason": "required_evidence_denominator_unknown"
+    },
+    {
+      "question_id": "SCOPE-CONDITIONS",
+      "reason": "required_evidence_denominator_unknown"
+    },
+    {
+      "question_id": "SCOPE-EXCEPTIONS",
+      "reason": "required_evidence_denominator_unknown"
+    },
+    {
+      "question_id": "SCOPE-RIGHTS",
+      "reason": "required_evidence_denominator_unknown"
+    },
+    {
+      "question_id": "SCOPE-PRACTICAL",
+      "reason": "required_evidence_denominator_unknown"
+    },
+    {
+      "question_id": "SCOPE-UNRESOLVED",
+      "reason": "required_evidence_denominator_unknown"
+    },
+    {
+      "case_id": "AUDIT6-01-FULL-SOURCE",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-FULL-SOURCE",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-15-FULL-SOURCE",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-15-CLAUSE3-ONLY",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-01-PARTIAL-QUOTE",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-MISSING-EXCEPTION",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-MISSING-CONDITION",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-WRONG-LIMIT",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-WRONG-DEADLINE",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-WRONG-SUBJECT",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-FOREIGN-SOURCE",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "AUDIT6-10-PARAPHRASE-UNREVIEWED",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "SCOPE-CLAUSE-NO-GOLD",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "SCOPE-POINT-NO-GOLD",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "SCOPE-CONDITIONS-NO-GOLD",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "SCOPE-EXCEPTIONS-NO-GOLD",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "SCOPE-RIGHTS-NO-GOLD",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "SCOPE-PRACTICAL-NO-GOLD",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    },
+    {
+      "case_id": "SCOPE-UNRESOLVED-NO-GOLD",
+      "reason": "answer_requires_review_or_has_verified_omission"
+    }
+  ],
+  "semantic_coverage": "PARTIAL"
+}

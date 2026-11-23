@@ -1,0 +1,339 @@
+{
+  "annotations": [
+    {
+      "annotation_id": "SNAPSHOT-GOLD-AUDIT6-01",
+      "question_id": "AUDIT6-01",
+      "question_sha256": "4c491beb9c89e66b0e95f0e8be9e01c2f97d505463a2dc1dcd0c615adbc4c00a",
+      "question_types": [
+        "ARTICLE_FULL"
+      ],
+      "required_references": [
+        {
+          "ast_node_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+          "evidence_type": "ARTICLE",
+          "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41"
+        }
+      ],
+      "required_set_complete": true,
+      "review": {
+        "independent_legal_expert_review": false,
+        "method": "MANUAL_SNAPSHOT_REVIEW",
+        "rationale": "Reviewed snapshot/AST for these regression requirements only; no current-law or independent legal expert certification.",
+        "reviewer": "Codex Task 6.28 literal source-reading audit"
+      },
+      "source_content_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+      "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+      "tags": [
+        {
+          "reference": {
+            "ast_node_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "evidence_type": "ARTICLE",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41"
+          },
+          "tags": [
+            "GENERAL_RULE"
+          ]
+        }
+      ],
+      "verification_scope": "SNAPSHOT_REQUIREMENT_SET_ONLY_NOT_ANSWER_SEMANTICS"
+    },
+    {
+      "annotation_id": "SNAPSHOT-GOLD-AUDIT6-10",
+      "question_id": "AUDIT6-10",
+      "question_sha256": "e96ec266aceae513d37dff49aab3ee8504ba4be379f992baf35793fa29ea76ba",
+      "question_types": [
+        "ARTICLE_FULL",
+        "MULTI_CLAUSE",
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "RIGHTS_AND_OBLIGATIONS"
+      ],
+      "required_references": [
+        {
+          "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-1",
+          "evidence_type": "CLAUSE",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+        },
+        {
+          "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-2",
+          "evidence_type": "CLAUSE",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+        },
+        {
+          "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-3",
+          "evidence_type": "CLAUSE",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+        }
+      ],
+      "required_set_complete": true,
+      "review": {
+        "independent_legal_expert_review": false,
+        "method": "MANUAL_SNAPSHOT_REVIEW",
+        "rationale": "Reviewed snapshot/AST for these regression requirements only; no current-law or independent legal expert certification.",
+        "reviewer": "Codex Task 6.28 literal source-reading audit"
+      },
+      "source_content_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+      "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+      "tags": [
+        {
+          "reference": {
+            "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-1",
+            "evidence_type": "CLAUSE",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+          },
+          "tags": [
+            "RIGHT",
+            "CONDITION",
+            "LIMITATION"
+          ]
+        },
+        {
+          "reference": {
+            "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-2",
+            "evidence_type": "CLAUSE",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+          },
+          "tags": [
+            "OBLIGATION",
+            "CONDITION",
+            "LIMITATION",
+            "EXCEPTION",
+            "DEADLINE",
+            "AMOUNT",
+            "PROHIBITION"
+          ]
+        },
+        {
+          "reference": {
+            "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-3",
+            "evidence_type": "CLAUSE",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+          },
+          "tags": [
+            "RIGHT",
+            "CONDITION",
+            "AMOUNT"
+          ]
+        }
+      ],
+      "verification_scope": "SNAPSHOT_REQUIREMENT_SET_ONLY_NOT_ANSWER_SEMANTICS"
+    },
+    {
+      "annotation_id": "SNAPSHOT-GOLD-AUDIT6-15",
+      "question_id": "AUDIT6-15",
+      "question_sha256": "9aa3084fde8e727e61cb40877f656e27f497013e70b0693a1562a8d61819a726",
+      "question_types": [
+        "ARTICLE_FULL"
+      ],
+      "required_references": [
+        {
+          "ast_node_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450::CLAUSE-1",
+          "evidence_type": "CLAUSE",
+          "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450"
+        },
+        {
+          "ast_node_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450::CLAUSE-2",
+          "evidence_type": "CLAUSE",
+          "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450"
+        },
+        {
+          "ast_node_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450::CLAUSE-3",
+          "evidence_type": "CLAUSE",
+          "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450"
+        }
+      ],
+      "required_set_complete": true,
+      "review": {
+        "independent_legal_expert_review": false,
+        "method": "MANUAL_SNAPSHOT_REVIEW",
+        "rationale": "Reviewed snapshot/AST for these regression requirements only; no current-law or independent legal expert certification.",
+        "reviewer": "Codex Task 6.28 literal source-reading audit"
+      },
+      "source_content_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+      "tags": [
+        {
+          "reference": {
+            "ast_node_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450::CLAUSE-1",
+            "evidence_type": "CLAUSE",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450"
+          },
+          "tags": [
+            "OBLIGATION",
+            "PROCEDURE"
+          ]
+        },
+        {
+          "reference": {
+            "ast_node_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450::CLAUSE-2",
+            "evidence_type": "CLAUSE",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450"
+          },
+          "tags": [
+            "CONDITION",
+            "OBLIGATION",
+            "DEADLINE"
+          ]
+        },
+        {
+          "reference": {
+            "ast_node_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450::CLAUSE-3",
+            "evidence_type": "CLAUSE",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450"
+          },
+          "tags": [
+            "GENERAL_RULE",
+            "CONDITION"
+          ]
+        }
+      ],
+      "verification_scope": "SNAPSHOT_REQUIREMENT_SET_ONLY_NOT_ANSWER_SEMANTICS"
+    }
+  ],
+  "independent_legal_expert_review": false,
+  "purpose": "Task 6.28 regression annotations, not SFT or independent benchmark",
+  "questions": [
+    {
+      "question": "Điều 41 Luật Giáo dục số 43/2019/QH14 quy định đầy đủ những mục tiêu nào của giáo dục thường xuyên theo snapshot?",
+      "question_id": "AUDIT6-01",
+      "question_types": [
+        "ARTICLE_FULL"
+      ],
+      "references": [
+        {
+          "ast_node_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+          "evidence_type": "ARTICLE",
+          "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41"
+        }
+      ]
+    },
+    {
+      "question": "Trình bày toàn bộ Điều 101 Bộ luật Lao động số 45/2019/QH14 về tạm ứng tiền lương, gồm điều kiện, giới hạn, hoàn trả và ngoại lệ theo snapshot.",
+      "question_id": "AUDIT6-10",
+      "question_types": [
+        "ARTICLE_FULL",
+        "MULTI_CLAUSE",
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "RIGHTS_AND_OBLIGATIONS"
+      ],
+      "references": [
+        {
+          "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "evidence_type": "ARTICLE",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+        }
+      ]
+    },
+    {
+      "question": "Trình bày toàn bộ nội dung Điều 450 Bộ luật Dân sự số 91/2015/QH13 về mua bán quyền tài sản theo snapshot.",
+      "question_id": "AUDIT6-15",
+      "question_types": [
+        "ARTICLE_FULL"
+      ],
+      "references": [
+        {
+          "ast_node_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+          "evidence_type": "ARTICLE",
+          "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450"
+        }
+      ]
+    },
+    {
+      "question": "Khoản 1 Điều 101 quy định gì theo snapshot?",
+      "question_id": "SCOPE-CLAUSE",
+      "question_types": [
+        "CLAUSE_SPECIFIC"
+      ],
+      "references": [
+        {
+          "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-1",
+          "evidence_type": "CLAUSE",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+        }
+      ]
+    },
+    {
+      "question": "Điểm được chỉ định trong source reference quy định gì?",
+      "question_id": "SCOPE-POINT",
+      "question_types": [
+        "POINT_SPECIFIC"
+      ],
+      "references": [
+        {
+          "ast_node_id": "DOC::TT_08_2021_TT_BGDDT::ANNEX-13::CHAP-I::ART-2::CLAUSE-4::POINT-a",
+          "evidence_type": "POINT",
+          "source_record_id": "DOC::TT_08_2021_TT_BGDDT::ANNEX-13::CHAP-I::ART-2"
+        }
+      ]
+    },
+    {
+      "question": "Điều kiện áp dụng nào liên quan đến tình huống chưa được cung cấp?",
+      "question_id": "SCOPE-CONDITIONS",
+      "question_types": [
+        "CONDITIONS"
+      ],
+      "references": [
+        {
+          "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "evidence_type": "ARTICLE",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+        }
+      ]
+    },
+    {
+      "question": "Những ngoại lệ nào liên quan đến trường hợp chưa rõ phạm vi?",
+      "question_id": "SCOPE-EXCEPTIONS",
+      "question_types": [
+        "EXCEPTIONS"
+      ],
+      "references": [
+        {
+          "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "evidence_type": "ARTICLE",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+        }
+      ]
+    },
+    {
+      "question": "Quyền và nghĩa vụ của chủ thể chưa xác định là gì?",
+      "question_id": "SCOPE-RIGHTS",
+      "question_types": [
+        "RIGHTS_AND_OBLIGATIONS"
+      ],
+      "references": [
+        {
+          "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "evidence_type": "ARTICLE",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+        }
+      ]
+    },
+    {
+      "question": "Áp dụng vào tình huống thực tế chưa đủ dữ kiện như thế nào?",
+      "question_id": "SCOPE-PRACTICAL",
+      "question_types": [
+        "PRACTICAL_APPLICATION",
+        "MULTI_CLAUSE",
+        "CONDITIONS",
+        "EXCEPTIONS"
+      ],
+      "references": [
+        {
+          "ast_node_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "evidence_type": "ARTICLE",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+        }
+      ]
+    },
+    {
+      "question": "Tôi cần làm gì trong trường hợp này?",
+      "question_id": "SCOPE-UNRESOLVED",
+      "question_types": [
+        "PRACTICAL_APPLICATION"
+      ],
+      "references": []
+    }
+  ],
+  "version": "task628-evidence-1"
+}

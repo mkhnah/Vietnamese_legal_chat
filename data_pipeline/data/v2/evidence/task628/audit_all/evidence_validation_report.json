@@ -1,0 +1,13 @@
+{
+  "approved_only_policy": "PASS",
+  "errors": [],
+  "evidence_integrity_verified": true,
+  "evidence_units": 16018,
+  "extraction_boundary_review_items": 0,
+  "mode": "audit-all",
+  "semantic_coverage": "PARTIAL",
+  "source_records": 1545,
+  "success": true,
+  "training_ready": false,
+  "version": "task628-evidence-1"
+}

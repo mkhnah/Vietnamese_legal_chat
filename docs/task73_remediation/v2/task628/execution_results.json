@@ -1,0 +1,870 @@
+{
+  "task": "6.28",
+  "date": "2026-11-23",
+  "git_head": "8576d54dc37bad42d75f9edae47b577f28ea4afe",
+  "tests": {
+    "new": 57,
+    "task627": 40,
+    "task626": 44,
+    "task625": 35,
+    "total": 176,
+    "failed": 0,
+    "skipped": 0
+  },
+  "reproduction_16_artifacts_identical": true,
+  "stats": {
+    "approved-only": {
+      "source_records": 1540,
+      "evidence_units": 16009,
+      "types": {
+        "ARTICLE": 1521,
+        "UNNUMBERED": 7400,
+        "CLAUSE": 4282,
+        "POINT": 2787,
+        "SUPPLEMENT": 19
+      },
+      "confidence_statuses": {
+        "VERIFIED": 16009
+      },
+      "semantic_statuses": {
+        "UNVERIFIED": 16009
+      },
+      "tag_statuses": {
+        "CANDIDATE": 12556,
+        "VERIFIED": 21
+      },
+      "documents": [
+        {
+          "catalog_id": "BLDS_91_2015_QH13",
+          "source_records": 689,
+          "total": 4366,
+          "types": {
+            "ARTICLE": 689,
+            "UNNUMBERED": 1947,
+            "CLAUSE": 1418,
+            "POINT": 312
+          }
+        },
+        {
+          "catalog_id": "BLLD_45_2019_QH14",
+          "source_records": 220,
+          "total": 2111,
+          "types": {
+            "ARTICLE": 220,
+            "UNNUMBERED": 964,
+            "CLAUSE": 640,
+            "POINT": 287
+          }
+        },
+        {
+          "catalog_id": "LUAT_27_2023_QH15",
+          "source_records": 198,
+          "total": 2983,
+          "types": {
+            "ARTICLE": 198,
+            "UNNUMBERED": 1396,
+            "CLAUSE": 780,
+            "POINT": 609
+          }
+        },
+        {
+          "catalog_id": "LUAT_34_2018_QH14",
+          "source_records": 3,
+          "total": 396,
+          "types": {
+            "ARTICLE": 3,
+            "UNNUMBERED": 197,
+            "CLAUSE": 39,
+            "POINT": 157
+          }
+        },
+        {
+          "catalog_id": "LUAT_43_2019_QH14",
+          "source_records": 115,
+          "total": 1093,
+          "types": {
+            "ARTICLE": 115,
+            "UNNUMBERED": 500,
+            "CLAUSE": 329,
+            "POINT": 149
+          }
+        },
+        {
+          "catalog_id": "ND_12_2022_ND_CP",
+          "source_records": 64,
+          "total": 1866,
+          "types": {
+            "ARTICLE": 64,
+            "UNNUMBERED": 903,
+            "CLAUSE": 334,
+            "POINT": 565
+          }
+        },
+        {
+          "catalog_id": "ND_145_2020_ND_CP",
+          "source_records": 139,
+          "total": 1804,
+          "types": {
+            "ARTICLE": 133,
+            "UNNUMBERED": 846,
+            "CLAUSE": 401,
+            "POINT": 418,
+            "SUPPLEMENT": 6
+          }
+        },
+        {
+          "catalog_id": "ND_38_2022_ND_CP",
+          "source_records": 6,
+          "total": 51,
+          "types": {
+            "ARTICLE": 5,
+            "UNNUMBERED": 23,
+            "CLAUSE": 12,
+            "POINT": 10,
+            "SUPPLEMENT": 1
+          }
+        },
+        {
+          "catalog_id": "ND_74_2024_ND_CP",
+          "source_records": 6,
+          "total": 51,
+          "types": {
+            "ARTICLE": 5,
+            "UNNUMBERED": 23,
+            "CLAUSE": 12,
+            "POINT": 10,
+            "SUPPLEMENT": 1
+          }
+        },
+        {
+          "catalog_id": "ND_81_2021_ND_CP",
+          "source_records": 43,
+          "total": 470,
+          "types": {
+            "ARTICLE": 33,
+            "UNNUMBERED": 216,
+            "CLAUSE": 126,
+            "POINT": 85,
+            "SUPPLEMENT": 10
+          }
+        },
+        {
+          "catalog_id": "ND_97_2023_ND_CP",
+          "source_records": 3,
+          "total": 46,
+          "types": {
+            "ARTICLE": 3,
+            "UNNUMBERED": 22,
+            "CLAUSE": 10,
+            "POINT": 11
+          }
+        },
+        {
+          "catalog_id": "TT_08_2021_TT_BGDDT",
+          "source_records": 25,
+          "total": 444,
+          "types": {
+            "ARTICLE": 25,
+            "UNNUMBERED": 211,
+            "CLAUSE": 88,
+            "POINT": 120
+          }
+        },
+        {
+          "catalog_id": "TT_10_2016_TT_BGDDT",
+          "source_records": 27,
+          "total": 310,
+          "types": {
+            "ARTICLE": 26,
+            "UNNUMBERED": 144,
+            "CLAUSE": 85,
+            "POINT": 54,
+            "SUPPLEMENT": 1
+          }
+        },
+        {
+          "catalog_id": "TT_25_2018_TT_BCT",
+          "source_records": 2,
+          "total": 18,
+          "types": {
+            "ARTICLE": 2,
+            "UNNUMBERED": 8,
+            "CLAUSE": 8
+          }
+        }
+      ],
+      "mapping_statuses": {
+        "VERIFIED": 3,
+        "CANDIDATE": 6,
+        "UNRESOLVED": 1
+      },
+      "scopes": {
+        "ARTICLE_FULL": {
+          "questions": 3,
+          "verified_requirement_sets": 3,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "CLAUSE_SPECIFIC": {
+          "questions": 1,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "CONDITIONS": {
+          "questions": 3,
+          "verified_requirement_sets": 1,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "EXCEPTIONS": {
+          "questions": 3,
+          "verified_requirement_sets": 1,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "MULTI_CLAUSE": {
+          "questions": 2,
+          "verified_requirement_sets": 1,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "POINT_SPECIFIC": {
+          "questions": 1,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "PRACTICAL_APPLICATION": {
+          "questions": 2,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "RIGHTS_AND_OBLIGATIONS": {
+          "questions": 2,
+          "verified_requirement_sets": 1,
+          "semantic_coverage_quantified_cases": 0
+        }
+      },
+      "coverage_review_statuses": {
+        "NEEDS_REVIEW": 11,
+        "FAIL": 10
+      },
+      "cases": [
+        {
+          "case_id": "AUDIT6-01-FULL-SOURCE",
+          "literal_coverage": 1,
+          "reviewed_evidence_coverage": 1,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-FULL-SOURCE",
+          "literal_coverage": 1,
+          "reviewed_evidence_coverage": 1,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-15-FULL-SOURCE",
+          "literal_coverage": 1,
+          "reviewed_evidence_coverage": 1,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-15-CLAUSE3-ONLY",
+          "literal_coverage": 0.3333333333333333,
+          "reviewed_evidence_coverage": 0.3333333333333333,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-01-PARTIAL-QUOTE",
+          "literal_coverage": 0,
+          "reviewed_evidence_coverage": 0,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-10-MISSING-EXCEPTION",
+          "literal_coverage": 0.6666666666666666,
+          "reviewed_evidence_coverage": 0.6666666666666666,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-10-MISSING-CONDITION",
+          "literal_coverage": 0.6666666666666666,
+          "reviewed_evidence_coverage": 0.6666666666666666,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-10-WRONG-LIMIT",
+          "literal_coverage": 0.6666666666666666,
+          "reviewed_evidence_coverage": 0.6666666666666666,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-10-WRONG-DEADLINE",
+          "literal_coverage": 0.6666666666666666,
+          "reviewed_evidence_coverage": 0.6666666666666666,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-10-WRONG-SUBJECT",
+          "literal_coverage": 0.6666666666666666,
+          "reviewed_evidence_coverage": 0.6666666666666666,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+          "literal_coverage": 1,
+          "reviewed_evidence_coverage": 1,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+          "literal_coverage": 1,
+          "reviewed_evidence_coverage": 1,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-10-FOREIGN-SOURCE",
+          "literal_coverage": 0,
+          "reviewed_evidence_coverage": 0,
+          "coverage": null,
+          "review_status": "FAIL"
+        },
+        {
+          "case_id": "AUDIT6-10-PARAPHRASE-UNREVIEWED",
+          "literal_coverage": 0,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-CLAUSE-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-POINT-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-CONDITIONS-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-EXCEPTIONS-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-RIGHTS-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-PRACTICAL-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-UNRESOLVED-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        }
+      ],
+      "queue_records": 28,
+      "size_bytes": 63149267
+    },
+    "audit-all": {
+      "source_records": 1545,
+      "evidence_units": 16018,
+      "types": {
+        "ARTICLE": 1525,
+        "UNNUMBERED": 7404,
+        "CLAUSE": 4282,
+        "POINT": 2787,
+        "SUPPLEMENT": 20
+      },
+      "confidence_statuses": {
+        "VERIFIED": 16009,
+        "NEEDS_REVIEW": 9
+      },
+      "semantic_statuses": {
+        "UNVERIFIED": 16018
+      },
+      "tag_statuses": {
+        "CANDIDATE": 12559,
+        "VERIFIED": 21
+      },
+      "documents": [
+        {
+          "catalog_id": "BLDS_91_2015_QH13",
+          "source_records": 689,
+          "total": 4366,
+          "types": {
+            "ARTICLE": 689,
+            "UNNUMBERED": 1947,
+            "CLAUSE": 1418,
+            "POINT": 312
+          }
+        },
+        {
+          "catalog_id": "BLLD_45_2019_QH14",
+          "source_records": 220,
+          "total": 2111,
+          "types": {
+            "ARTICLE": 220,
+            "UNNUMBERED": 964,
+            "CLAUSE": 640,
+            "POINT": 287
+          }
+        },
+        {
+          "catalog_id": "LUAT_27_2023_QH15",
+          "source_records": 198,
+          "total": 2983,
+          "types": {
+            "ARTICLE": 198,
+            "UNNUMBERED": 1396,
+            "CLAUSE": 780,
+            "POINT": 609
+          }
+        },
+        {
+          "catalog_id": "LUAT_34_2018_QH14",
+          "source_records": 3,
+          "total": 396,
+          "types": {
+            "ARTICLE": 3,
+            "UNNUMBERED": 197,
+            "CLAUSE": 39,
+            "POINT": 157
+          }
+        },
+        {
+          "catalog_id": "LUAT_43_2019_QH14",
+          "source_records": 115,
+          "total": 1093,
+          "types": {
+            "ARTICLE": 115,
+            "UNNUMBERED": 500,
+            "CLAUSE": 329,
+            "POINT": 149
+          }
+        },
+        {
+          "catalog_id": "ND_12_2022_ND_CP",
+          "source_records": 64,
+          "total": 1866,
+          "types": {
+            "ARTICLE": 64,
+            "UNNUMBERED": 903,
+            "CLAUSE": 334,
+            "POINT": 565
+          }
+        },
+        {
+          "catalog_id": "ND_145_2020_ND_CP",
+          "source_records": 139,
+          "total": 1804,
+          "types": {
+            "ARTICLE": 133,
+            "UNNUMBERED": 846,
+            "CLAUSE": 401,
+            "POINT": 418,
+            "SUPPLEMENT": 6
+          }
+        },
+        {
+          "catalog_id": "ND_38_2022_ND_CP",
+          "source_records": 6,
+          "total": 51,
+          "types": {
+            "ARTICLE": 5,
+            "UNNUMBERED": 23,
+            "CLAUSE": 12,
+            "POINT": 10,
+            "SUPPLEMENT": 1
+          }
+        },
+        {
+          "catalog_id": "ND_74_2024_ND_CP",
+          "source_records": 6,
+          "total": 51,
+          "types": {
+            "ARTICLE": 5,
+            "UNNUMBERED": 23,
+            "CLAUSE": 12,
+            "POINT": 10,
+            "SUPPLEMENT": 1
+          }
+        },
+        {
+          "catalog_id": "ND_81_2021_ND_CP",
+          "source_records": 43,
+          "total": 470,
+          "types": {
+            "ARTICLE": 33,
+            "UNNUMBERED": 216,
+            "CLAUSE": 126,
+            "POINT": 85,
+            "SUPPLEMENT": 10
+          }
+        },
+        {
+          "catalog_id": "ND_97_2023_ND_CP",
+          "source_records": 3,
+          "total": 46,
+          "types": {
+            "ARTICLE": 3,
+            "UNNUMBERED": 22,
+            "CLAUSE": 10,
+            "POINT": 11
+          }
+        },
+        {
+          "catalog_id": "QD_2699_QD_BCT",
+          "source_records": 5,
+          "total": 9,
+          "types": {
+            "ARTICLE": 4,
+            "UNNUMBERED": 4,
+            "SUPPLEMENT": 1
+          }
+        },
+        {
+          "catalog_id": "TT_08_2021_TT_BGDDT",
+          "source_records": 25,
+          "total": 444,
+          "types": {
+            "ARTICLE": 25,
+            "UNNUMBERED": 211,
+            "CLAUSE": 88,
+            "POINT": 120
+          }
+        },
+        {
+          "catalog_id": "TT_10_2016_TT_BGDDT",
+          "source_records": 27,
+          "total": 310,
+          "types": {
+            "ARTICLE": 26,
+            "UNNUMBERED": 144,
+            "CLAUSE": 85,
+            "POINT": 54,
+            "SUPPLEMENT": 1
+          }
+        },
+        {
+          "catalog_id": "TT_25_2018_TT_BCT",
+          "source_records": 2,
+          "total": 18,
+          "types": {
+            "ARTICLE": 2,
+            "UNNUMBERED": 8,
+            "CLAUSE": 8
+          }
+        }
+      ],
+      "mapping_statuses": {
+        "NEEDS_REVIEW": 3,
+        "CANDIDATE": 6,
+        "UNRESOLVED": 1
+      },
+      "scopes": {
+        "ARTICLE_FULL": {
+          "questions": 3,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "CLAUSE_SPECIFIC": {
+          "questions": 1,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "CONDITIONS": {
+          "questions": 3,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "EXCEPTIONS": {
+          "questions": 3,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "MULTI_CLAUSE": {
+          "questions": 2,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "POINT_SPECIFIC": {
+          "questions": 1,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "PRACTICAL_APPLICATION": {
+          "questions": 2,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        },
+        "RIGHTS_AND_OBLIGATIONS": {
+          "questions": 2,
+          "verified_requirement_sets": 0,
+          "semantic_coverage_quantified_cases": 0
+        }
+      },
+      "coverage_review_statuses": {
+        "NEEDS_REVIEW": 21
+      },
+      "cases": [
+        {
+          "case_id": "AUDIT6-01-FULL-SOURCE",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-FULL-SOURCE",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-15-FULL-SOURCE",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-15-CLAUSE3-ONLY",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-01-PARTIAL-QUOTE",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-MISSING-EXCEPTION",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-MISSING-CONDITION",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-WRONG-LIMIT",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-WRONG-DEADLINE",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-WRONG-SUBJECT",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-FOREIGN-SOURCE",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "AUDIT6-10-PARAPHRASE-UNREVIEWED",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-CLAUSE-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-POINT-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-CONDITIONS-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-EXCEPTIONS-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-RIGHTS-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-PRACTICAL-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        },
+        {
+          "case_id": "SCOPE-UNRESOLVED-NO-GOLD",
+          "literal_coverage": null,
+          "reviewed_evidence_coverage": null,
+          "coverage": null,
+          "review_status": "NEEDS_REVIEW"
+        }
+      ],
+      "queue_records": 36,
+      "size_bytes": 63124814
+    }
+  },
+  "task628_pre_1": {
+    "chunk_id": "119a02",
+    "wall_time_seconds": 0.648780209,
+    "exit_code": 0,
+    "original_token_count": 106,
+    "output": "{\n  \"artifact_count\": 673,\n  \"checked_outputs\": [],\n  \"exit_code\": 0,\n  \"external_artifacts_pending\": 3,\n  \"external_integrity_verified\": false,\n  \"files_hashed\": 673,\n  \"local_integrity_verified\": true,\n  \"manifest_sha256\": \"7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36\",\n  \"overall_integrity_verified\": false,\n  \"schema_valid\": true,\n  \"status\": \"LOCAL_VERIFIED_EXTERNAL_PENDING\",\n  \"violations\": []\n}\n"
+  },
+  "task628_pre_2": {
+    "chunk_id": "6f48db",
+    "wall_time_seconds": 0.000006084,
+    "exit_code": 0,
+    "original_token_count": 1007,
+    "output": "{\n  \"all_documents_approved\": false,\n  \"approval_scope\": \"snapshot_document_identity_and_observed_corpus_only\",\n  \"current_law_independently_verified\": false,\n  \"documents\": [\n    {\n      \"catalog_id\": \"BLDS_91_2015_QH13\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"91/2015/QH13\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"BLLD_45_2019_QH14\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"45/2019/QH14\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"LUAT_27_2023_QH15\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"27/2023/QH15\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"LUAT_34_2018_QH14\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"34/2018/QH14\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"LUAT_43_2019_QH14\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"43/2019/QH14\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_12_2022_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"12/2022/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_145_2020_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"145/2020/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_38_2022_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"38/2022/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_74_2024_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"74/2024/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_81_2021_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"81/2021/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_97_2023_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"97/2023/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"QD_2699_QD_BCT\",\n      \"declared_review_status\": \"NEEDS_REVIEW\",\n      \"disposition\": \"REVIEW\",\n      \"document_number\": \"2699/QĐ-BCT\",\n      \"errors\": [],\n      \"expected_review_status\": \"NEEDS_REVIEW\"\n    },\n    {\n      \"catalog_id\": \"TT_08_2021_TT_BGDDT\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"08/2021/TT-BGDĐT\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"TT_10_2016_TT_BGDDT\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"10/2016/TT-BGDĐT\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"TT_25_2018_TT_BCT\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"25/2018/TT-BCT\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    }\n  ],\n  \"documents_approved\": 14,\n  \"documents_blocked_or_invalid\": 0,\n  \"documents_needing_review\": 1,\n  \"documents_reviewed\": 15,\n  \"errors\": [],\n  \"metadata_schema_version\": \"2.0\",\n  \"normative_content_rewritten\": false,\n  \"schema_valid\": true,\n  \"source_record_ids_modified\": 0,\n  \"success\": true,\n  \"validation_version\": \"task626-snapshot-identity-1\"\n}\n"
+  },
+  "task628_pre_3": {
+    "chunk_id": "7a13cc",
+    "wall_time_seconds": 0.000005583,
+    "exit_code": 0,
+    "original_token_count": 244,
+    "output": "{\n  \"modes\": {\n    \"approved-only\": {\n      \"current_law_independently_verified\": false,\n      \"errors\": [],\n      \"excluded_review_records\": 5,\n      \"expected_policy_records\": 1540,\n      \"mode\": \"approved-only\",\n      \"projection_records\": 1540,\n      \"review_records\": 5,\n      \"source_content_integrity_verified\": true,\n      \"source_id_integrity_verified\": true,\n      \"source_records\": 1545,\n      \"success\": true,\n      \"validation_version\": \"task627-corpus-projection-1\"\n    },\n    \"audit-all\": {\n      \"current_law_independently_verified\": false,\n      \"errors\": [],\n      \"excluded_review_records\": 0,\n      \"expected_policy_records\": 1545,\n      \"mode\": \"audit-all\",\n      \"projection_records\": 1545,\n      \"review_records\": 5,\n      \"source_content_integrity_verified\": true,\n      \"source_id_integrity_verified\": true,\n      \"source_records\": 1545,\n      \"success\": true,\n      \"validation_version\": \"task627-corpus-projection-1\"\n    }\n  },\n  \"success\": true\n}\n"
+  },
+  "task628_path_preflight": {
+    "chunk_id": "06337a",
+    "wall_time_seconds": 0.721715583,
+    "exit_code": 0,
+    "original_token_count": 660,
+    "output": "data_pipeline/data/v2/corpus/task627/approved_only/projection_manifest.json 530953af1dd52f5ca1ed5256a8273fcd088ff5295835d869673bdedcbe8c2509\ndata_pipeline/data/v2/corpus/task627/audit_all/projection_manifest.json dbde93c4c63f440b4b48f78bc4d79c201b8a9783158ac14dc090177b89e19c3c\n{\"schema_valid\": true, \"status\": \"LOCAL_VERIFIED_EXTERNAL_PENDING\", \"artifact_count\": 673, \"files_hashed\": 673, \"local_integrity_verified\": true, \"external_integrity_verified\": false, \"overall_integrity_verified\": false, \"external_artifacts_pending\": 3, \"checked_outputs\": [{\"path\": \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/snapshot_gold_annotations.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/evidence/task628/regression_cases.jsonl\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628/pre_task_snapshot.json\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628/test_results.txt\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628/execution_results.json\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628/legal_evidence_v2_report.md\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628/verification.json\", \"safe\": true}], \"violations\": [], \"exit_code\": 0}\n"
+  },
+  "task628_check_pre": {
+    "chunk_id": "a31131",
+    "wall_time_seconds": 0.000018333,
+    "exit_code": 0,
+    "original_token_count": 759,
+    "output": "{\n  \"success\": true,\n  \"check_only\": true,\n  \"modes\": {\n    \"approved-only\": {\n      \"success\": true,\n      \"mode\": \"approved-only\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1540,\n      \"evidence_units\": 16009,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    },\n    \"audit-all\": {\n      \"success\": true,\n      \"mode\": \"audit-all\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1545,\n      \"evidence_units\": 16018,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    }\n  },\n  \"artifact_sha256\": {\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl\": \"bfa1f3da786e70327eee60179017a52d621cefff10a1543740056c0b9c55558e\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json\": \"160e0f1f8907f0aae707d72a4a68df7015f0055acefcd94a0f8451a8528ddbb0\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl\": \"cf03da054d983fac9fed1933ded45eba13380eea6d90b93c8b7bd9b6de6f4b5d\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl\": \"5192a822defcb293a281f088797952c5c0226b61f9ca40192698581315bdecdf\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json\": \"8abf6fc74f21e4679924fba8aab2d7ca3f0a283571d4793d457c895692cbe8f4\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json\": \"db3bdb09cbc3133b9c5b39920ab40eeb25ccf5b75b719b35a78a0b034e89cc82\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json\": \"c79635db77525baca4ced1592dd803be0835d2d8000ab6d06f0c4e23f4324e30\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl\": \"22d501dd6a47a852190d2b2e8fa2552135b0e6239aba3a54f57541aa5cc58ad6\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json\": \"72ba6f94132711c0fcaf976a710b0143c77311330efe174cc65fec84e4f6e6df\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl\": \"ecf5d075064abc2d6f8fd3ad1541a4fa099a51ab1b3380793774ad7c6e357b24\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl\": \"d46fdbf78f3085b8b6b719f136a8cf741bce73af39713c05b77fbe9de683792b\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json\": \"84b2eaf4113882caa8d952ea8f73eb9c5d229f467ca4f698a148939ca90332ef\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json\": \"cbf9af4b4994c67d75fc407290e1b9035d3b3623259aecc780ba58958c3d3f91\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json\": \"0eda0f44e7ccd48d08fb7472bd3b835b8887934307dd13034dc8cc254d6e16a6\"\n  },\n  \"v1_local_integrity_verified\": true\n}\n"
+  },
+  "task628_publish": {
+    "chunk_id": "b4fb2e",
+    "wall_time_seconds": 0.000309959,
+    "exit_code": 0,
+    "original_token_count": 759,
+    "output": "{\n  \"success\": true,\n  \"check_only\": false,\n  \"modes\": {\n    \"approved-only\": {\n      \"success\": true,\n      \"mode\": \"approved-only\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1540,\n      \"evidence_units\": 16009,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    },\n    \"audit-all\": {\n      \"success\": true,\n      \"mode\": \"audit-all\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1545,\n      \"evidence_units\": 16018,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    }\n  },\n  \"artifact_sha256\": {\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl\": \"bfa1f3da786e70327eee60179017a52d621cefff10a1543740056c0b9c55558e\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json\": \"160e0f1f8907f0aae707d72a4a68df7015f0055acefcd94a0f8451a8528ddbb0\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl\": \"cf03da054d983fac9fed1933ded45eba13380eea6d90b93c8b7bd9b6de6f4b5d\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl\": \"5192a822defcb293a281f088797952c5c0226b61f9ca40192698581315bdecdf\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json\": \"8abf6fc74f21e4679924fba8aab2d7ca3f0a283571d4793d457c895692cbe8f4\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json\": \"db3bdb09cbc3133b9c5b39920ab40eeb25ccf5b75b719b35a78a0b034e89cc82\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json\": \"c79635db77525baca4ced1592dd803be0835d2d8000ab6d06f0c4e23f4324e30\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl\": \"22d501dd6a47a852190d2b2e8fa2552135b0e6239aba3a54f57541aa5cc58ad6\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json\": \"72ba6f94132711c0fcaf976a710b0143c77311330efe174cc65fec84e4f6e6df\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl\": \"ecf5d075064abc2d6f8fd3ad1541a4fa099a51ab1b3380793774ad7c6e357b24\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl\": \"d46fdbf78f3085b8b6b719f136a8cf741bce73af39713c05b77fbe9de683792b\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json\": \"84b2eaf4113882caa8d952ea8f73eb9c5d229f467ca4f698a148939ca90332ef\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json\": \"cbf9af4b4994c67d75fc407290e1b9035d3b3623259aecc780ba58958c3d3f91\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json\": \"0eda0f44e7ccd48d08fb7472bd3b835b8887934307dd13034dc8cc254d6e16a6\"\n  },\n  \"v1_local_integrity_verified\": true\n}\n"
+  },
+  "task628_validator": {
+    "chunk_id": "f62e61",
+    "wall_time_seconds": 0.000023625,
+    "exit_code": 0,
+    "original_token_count": 207,
+    "output": "{\n  \"success\": true,\n  \"modes\": {\n    \"approved-only\": {\n      \"success\": true,\n      \"mode\": \"approved-only\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1540,\n      \"evidence_units\": 16009,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    },\n    \"audit-all\": {\n      \"success\": true,\n      \"mode\": \"audit-all\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1545,\n      \"evidence_units\": 16018,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    }\n  }\n}\n"
+  },
+  "task628_reproduce": {
+    "chunk_id": "604fee",
+    "wall_time_seconds": 0.000008875,
+    "exit_code": 0,
+    "original_token_count": 759,
+    "output": "{\n  \"success\": true,\n  \"check_only\": true,\n  \"modes\": {\n    \"approved-only\": {\n      \"success\": true,\n      \"mode\": \"approved-only\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1540,\n      \"evidence_units\": 16009,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    },\n    \"audit-all\": {\n      \"success\": true,\n      \"mode\": \"audit-all\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1545,\n      \"evidence_units\": 16018,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    }\n  },\n  \"artifact_sha256\": {\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl\": \"bfa1f3da786e70327eee60179017a52d621cefff10a1543740056c0b9c55558e\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json\": \"160e0f1f8907f0aae707d72a4a68df7015f0055acefcd94a0f8451a8528ddbb0\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl\": \"cf03da054d983fac9fed1933ded45eba13380eea6d90b93c8b7bd9b6de6f4b5d\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl\": \"5192a822defcb293a281f088797952c5c0226b61f9ca40192698581315bdecdf\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json\": \"8abf6fc74f21e4679924fba8aab2d7ca3f0a283571d4793d457c895692cbe8f4\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json\": \"db3bdb09cbc3133b9c5b39920ab40eeb25ccf5b75b719b35a78a0b034e89cc82\",\n    \"data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json\": \"c79635db77525baca4ced1592dd803be0835d2d8000ab6d06f0c4e23f4324e30\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl\": \"22d501dd6a47a852190d2b2e8fa2552135b0e6239aba3a54f57541aa5cc58ad6\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json\": \"72ba6f94132711c0fcaf976a710b0143c77311330efe174cc65fec84e4f6e6df\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl\": \"ecf5d075064abc2d6f8fd3ad1541a4fa099a51ab1b3380793774ad7c6e357b24\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl\": \"d46fdbf78f3085b8b6b719f136a8cf741bce73af39713c05b77fbe9de683792b\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json\": \"84b2eaf4113882caa8d952ea8f73eb9c5d229f467ca4f698a148939ca90332ef\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json\": \"cbf9af4b4994c67d75fc407290e1b9035d3b3623259aecc780ba58958c3d3f91\",\n    \"data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json\": \"0eda0f44e7ccd48d08fb7472bd3b835b8887934307dd13034dc8cc254d6e16a6\"\n  },\n  \"v1_local_integrity_verified\": true\n}\n"
+  },
+  "task628_fixture_reproduce": {
+    "chunk_id": "77d7ab",
+    "wall_time_seconds": 0.000009709,
+    "exit_code": 0,
+    "original_token_count": 91,
+    "output": "{\"success\": true, \"questions\": 10, \"annotations\": 3, \"cases\": 21, \"artifact_sha256\": {\"data_pipeline/data/v2/evidence/task628/snapshot_gold_annotations.json\": \"55977c0b72c61565995edc6d8dbc1e1883106b97421a5a28dba21891c79a1272\", \"data_pipeline/data/v2/evidence/task628/regression_cases.jsonl\": \"14449cdcd9d0a573fddc4cb728a25fe044baf62db86229e959ac0e61ebe25008\"}}\n"
+  },
+  "task628_baseline_post": {
+    "chunk_id": "75c079",
+    "wall_time_seconds": 0.45598125,
+    "exit_code": 0,
+    "original_token_count": 106,
+    "output": "{\n  \"artifact_count\": 673,\n  \"checked_outputs\": [],\n  \"exit_code\": 0,\n  \"external_artifacts_pending\": 3,\n  \"external_integrity_verified\": false,\n  \"files_hashed\": 673,\n  \"local_integrity_verified\": true,\n  \"manifest_sha256\": \"7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36\",\n  \"overall_integrity_verified\": false,\n  \"schema_valid\": true,\n  \"status\": \"LOCAL_VERIFIED_EXTERNAL_PENDING\",\n  \"violations\": []\n}\n"
+  },
+  "task628_preservation": {
+    "chunk_id": "2b5a78",
+    "wall_time_seconds": 0.837288917,
+    "exit_code": 0,
+    "original_token_count": 120,
+    "output": "{\"preexisting_files_checked\": 819, \"preexisting_files_modified\": [], \"git_head\": \"8576d54dc37bad42d75f9edae47b577f28ea4afe\", \"tracked_files_modified\": 0, \"baseline\": {\"schema_valid\": true, \"status\": \"LOCAL_VERIFIED_EXTERNAL_PENDING\", \"artifact_count\": 673, \"files_hashed\": 673, \"local_integrity_verified\": true, \"external_integrity_verified\": false, \"overall_integrity_verified\": false, \"external_artifacts_pending\": 3, \"checked_outputs\": [], \"violations\": [], \"exit_code\": 0}}\n"
+  }
+}
