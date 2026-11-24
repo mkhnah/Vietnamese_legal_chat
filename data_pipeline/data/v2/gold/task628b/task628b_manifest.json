@@ -1,0 +1,514 @@
+{
+  "artifact_sha256": {
+    "data_pipeline/data/v2/gold/task628b/atomic_claim_candidates.jsonl": "22e8f2a9364d36874f8b80fad0fa32699081482e339e6af36adf6e1400660a19",
+    "data_pipeline/data/v2/gold/task628b/benchmark_v2_design.json": "bccdd36b75fe0d7be7a23c4cbd9adf449ceb21c21d4d58e2a95a2c0426ac11cc",
+    "data_pipeline/data/v2/gold/task628b/gold_content_audit.json": "e7d01ba052d133dc424ba9be807f64b7247d7e74eb32dc678a253dba34d6356a",
+    "data_pipeline/data/v2/gold/task628b/holdout_source_reservation.json": "8f6a4481ec50046a8d204927202cae972dae8b60353cfc91cbb75ab005aab173",
+    "data_pipeline/data/v2/gold/task628b/legacy_benchmark_leakage_audit.json": "64359bb97c6e47568518002a4e151b5592ae9858f1c30eff9b6b926c43648e7b",
+    "data_pipeline/data/v2/gold/task628b/pilot_benchmark_candidates.jsonl": "eb82990a993170b5a3e62cbbd1cbb2394cdc9347667e6079790b699f45624407",
+    "data_pipeline/data/v2/gold/task628b/pilot_leakage_report.json": "ccbef64577e30ea44cc208daecf764860e430173b6ab9c451d0cfc7584a0dd7f",
+    "data_pipeline/data/v2/gold/task628b/proposition_review_candidates.jsonl": "9fcce004fb18d35c7d25861a5d57aaed113ce41455a1309ab516a14b0a679110",
+    "data_pipeline/data/v2/gold/task628b/review_readiness_report.json": "b6eb731f92402089fdd49d91688710bba9ef1b30602fe43221950a40b3e90a17",
+    "docs/task73_remediation/v2/task628b/legacy_benchmark_leakage_report.md": "77a0a5ce0d7a6d4a28930631b2800bd3c888831a67f7742df3945cc183e08761",
+    "docs/task73_remediation/v2/task628b/research_review_checklist.md": "17f4d2b66190a3bb36ede914abb99b17c25a2b2f8839d93244da99aa184c1423",
+    "docs/task73_remediation/v2/task628b/research_review_packet.md": "abdba5abd810e2015a8b8d5b64cbdd07e3bd538321e8261a7efc573a48c25394",
+    "docs/task73_remediation/v2/task628b/task628b_report.md": "22fdd6e90fde5d368a9e14ef8e24fe59e5d6a5c358634e8725b0d7ff43b3626f"
+  },
+  "fresh_only": true,
+  "input_references": [
+    {
+      "path": "data_pipeline/data/01_raw/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+      "sha256": "35d198bfe6c73d200e027086de970f5f35b12becac68cd7e6620c4e5cbc0e70e",
+      "size_bytes": 49691
+    },
+    {
+      "path": "data_pipeline/data/01_raw/education/81_2021_ND_CP_Hoc_Phi.txt",
+      "sha256": "3615778e391ea6197e43cb96ab6c44b06ac29f160b8562de416ec6b362f35596",
+      "size_bytes": 128368
+    },
+    {
+      "path": "data_pipeline/data/01_raw/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+      "sha256": "122555a3ef6f90421e773e483ed5a4b09884ed25a28b2001599ae331004b078f",
+      "size_bytes": 9653
+    },
+    {
+      "path": "data_pipeline/data/01_raw/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt",
+      "sha256": "739ab87b323363a39eecca95c79fbcdddaa1637dfafb8ac9ff716b25d5eee259",
+      "size_bytes": 321118
+    },
+    {
+      "path": "data_pipeline/data/01_raw/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+      "sha256": "e409e802aefde05cb64177b322ccc8aff058c23fb3837c3c1d90f519183f261b",
+      "size_bytes": 16348
+    },
+    {
+      "path": "data_pipeline/data/01_raw/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt",
+      "sha256": "e8a1bddee4853e482d40d55c5e5226d97468f3d934f7c82813aad95257cd9a95",
+      "size_bytes": 18415
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.txt",
+      "sha256": "54f81b13ffb7bbe5583b1610b8dbdc96608ceb38e6fc5425fd72984ff3f457d8",
+      "size_bytes": 54497
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/10_2016_TT_BGDDT_Quy_Che_HSSV.txt",
+      "sha256": "5a59ff9f7c40c6b45dfb051c4bc8cafeb8e77744c8a96b88fa8fbc64910cd1ee",
+      "size_bytes": 47263
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.txt",
+      "sha256": "361856c99a474909eceff0ebe348d68d2cba88eb17402608b50b831456a0a7d8",
+      "size_bytes": 104775
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/43_2019_QH14_Luat_Giao_Duc.txt",
+      "sha256": "70ff4242dbe6c5bc4acacaa8b447e4d844760ff704f5304d815bf0b328eec7da",
+      "size_bytes": 136406
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/81_2021_ND_CP_Hoc_Phi.txt",
+      "sha256": "e06dbce1c8a4e9f35fe606e0544b2648463443ec27dc52fb0efbe25d9f529c45",
+      "size_bytes": 126326
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.txt",
+      "sha256": "cb45d379928930ae80c09d480095ee6de8acba6a6100dacc9a835e515cb7a095",
+      "size_bytes": 13844
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.txt",
+      "sha256": "a9d89421eb5f5cf90845211af6838836ff97c1e187f890727ca7ffc8df7ca574",
+      "size_bytes": 7083
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.txt",
+      "sha256": "ed5906bbeedcf3713967945d7a02996d5ddd32adaeee18b056447e244a8c760c",
+      "size_bytes": 6357
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/housing/27_2023_QH15_Luat_Nha_O.txt",
+      "sha256": "ac37ff85e0fa58a9dc8dbf9c66cde31895cd249418bbe79fec123417abc4f618",
+      "size_bytes": 441277
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.txt",
+      "sha256": "6751390faa99404f3e4c6234443183c9d5010c5df4b22046930ad3377d3bc5b0",
+      "size_bytes": 499077
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.txt",
+      "sha256": "8314968edb11fe3a4c479c032401fbf32f4ce44750ba7c9d9c13c7f75b2586ea",
+      "size_bytes": 236686
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/145_2020_ND_CP_Huong_Dan_BLLD.txt",
+      "sha256": "2907f88d61691c4496404879449b39212e97adb384c02dff52f0b26fa5ea7c42",
+      "size_bytes": 318524
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.txt",
+      "sha256": "5328859962d8cf2809d618c265b946d1fd664aaaf6eaf13f8546d90c2b458aba",
+      "size_bytes": 15420
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/45_2019_QH14_Bo_Luat_Lao_Dong.txt",
+      "sha256": "49b9b239710d260e0781b37b64ff8bdb3b74c1a13db2584f6ceb4a8be646c857",
+      "size_bytes": 254728
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/labor/74_2024_ND_CP_Luong_Toi_Thieu.txt",
+      "sha256": "c9225b79dce3eab3ab1a4f103b1702f1af2b08b716544f51afca777228cb8b79",
+      "size_bytes": 16550
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+      "sha256": "702aecf73b384192ae006e0cd7e0038b4b5a8509a984b010b85fd59b2f574c52",
+      "size_bytes": 8861621
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_legal_supplements.jsonl",
+      "sha256": "62d071a6cfbda83075a87b10b6fa4250df56fe6b5831961034fc5f4a209b15b1",
+      "size_bytes": 500998
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/08_2021_TT_BGDDT_Quy_Che_Dao_Tao_DH.json",
+      "sha256": "f6f2d6645f61aca4786d6c1427abec9ce6412e618ad8b49a21fba4bc6c73b4f8",
+      "size_bytes": 450652
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/10_2016_TT_BGDDT_Quy_Che_HSSV.json",
+      "sha256": "78d91fe88f3cec79e16be11776f22c001606c21daed5436ed923301fdd77c118",
+      "size_bytes": 376136
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/34_2018_QH14_Luat_Giao_Duc_Dai_Hoc.json",
+      "sha256": "760984a031d44b7ba1f42a8f7118582fc4b455e43ef97c95b017e1c2bebeec3f",
+      "size_bytes": 609041
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/43_2019_QH14_Luat_Giao_Duc.json",
+      "sha256": "78e2bb88873525e3e2058e46517eda65b69727ae9eb30234c6504229cd2d900a",
+      "size_bytes": 1065430
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/81_2021_ND_CP_Hoc_Phi.json",
+      "sha256": "fb229ebb6013236413111fcffdfdca94dd05eb6e5221bc9edfd6308adf6c2f16",
+      "size_bytes": 737115
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/education/97_2023_ND_CP_Sua_Doi_Hoc_Phi.json",
+      "sha256": "9b82acf4a72f1daf1d9f91d57cf9f2fccec66308bdb9233f4646f0f6b7501591",
+      "size_bytes": 100657
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/housing/25_2018_TT_BCT_Gia_Dien_Thue_Tro.json",
+      "sha256": "8a2b631106ead287269b09b93c04f7c4f1364f024e56facd5b95b36abb7fbff2",
+      "size_bytes": 32553
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/housing/2699_QD_BCT_Gia_Ban_Dien_Hien_Hanh.json",
+      "sha256": "86612dd471031878d83e7619e2347a4aae6ac8e6be229e062f37b20707d19456",
+      "size_bytes": 10953
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/housing/27_2023_QH15_Luat_Nha_O.json",
+      "sha256": "7ecb7169aeca915db2f6be873ef3a02753fa975cdabc610e290d7aa00da75a1f",
+      "size_bytes": 3269024
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/housing/91_2015_QH13_Bo_Luat_Dan_Su_Thue_Nha.json",
+      "sha256": "c67c66f5da055950b74214a38521cf7886da97427aa160b9c916f987add959a0",
+      "size_bytes": 4667465
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/12_2022_ND_CP_Xu_Phat_Lao_Dong.json",
+      "sha256": "4377af45be32448fe8a8fbdb1544b6d74e154849d58f0b7c8f4c583636a4cd46",
+      "size_bytes": 2009024
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/145_2020_ND_CP_Huong_Dan_BLLD.json",
+      "sha256": "98a19220d2c8e3ca1b48ada555869b58b26d59fc5dc1d4ee4bb9e8653f97c94c",
+      "size_bytes": 2243058
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/38_2022_ND_CP_Luong_Toi_Thieu_Het_HL.json",
+      "sha256": "b8ac78dd3028dfe0a1497aa79e1eb45eefa4c1ef322acf5fb4fd6a7738081a4a",
+      "size_bytes": 56871
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/45_2019_QH14_Bo_Luat_Lao_Dong.json",
+      "sha256": "506d4d65c0499f2c5350a5f199d1f2b22f5a3905a983b57c57d1bd74f2a318ef",
+      "size_bytes": 2018047
+    },
+    {
+      "path": "data_pipeline/data/02_cleaned/parsed_trees/labor/74_2024_ND_CP_Luong_Toi_Thieu.json",
+      "sha256": "b6d2cf7fb7cf12739197e413ee0e599c26d70c08955548a549161c4dc796915e",
+      "size_bytes": 59287
+    },
+    {
+      "path": "data_pipeline/data/law_metadata.json",
+      "sha256": "16aa11301977e6a0403e51cd11d3dace04d515c19cac6a4a2dd9de7bc442e875",
+      "size_bytes": 39954
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/approved_only/approved_corpus_projection.jsonl",
+      "sha256": "5c8e6b1b14d286f8b6e6acfd7083b220ed5e1a3d218b9389ea121439c13fe2fa",
+      "size_bytes": 38052935
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/approved_only/coverage_reconciliation.json",
+      "sha256": "a0bfb4bc9cd01ff018ae9c2d3dce1fc4d4bce0a7a757ddb87ce9f802a60b37a8",
+      "size_bytes": 15109
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/approved_only/excluded_records.json",
+      "sha256": "bd652cba908a6775c80081c4e453cdd702af22933e68311b46dbba7e57577f7b",
+      "size_bytes": 3230
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/approved_only/projection_manifest.json",
+      "sha256": "530953af1dd52f5ca1ed5256a8273fcd088ff5295835d869673bdedcbe8c2509",
+      "size_bytes": 10822
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/approved_only/review_queue.json",
+      "sha256": "f58030a0394d9fe35210216dd6d53c614ff9cf14eec067106b4b35a2acfb64fc",
+      "size_bytes": 2270
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/approved_only/source_mapping.json",
+      "sha256": "3f3ba813cc7851d98e2f62c0fb63ef075ca81d51e39e90358fe318db112b9c7c",
+      "size_bytes": 948427
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/approved_only/validation_report.json",
+      "sha256": "5e65757b6e9048e02b82fded114f2af55d6360a87af3b4df357b49fe44323695",
+      "size_bytes": 398
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/audit_all/audit_all_corpus_projection.jsonl",
+      "sha256": "65eb883026665f1dd76f7d030bc86d8d5885c15e31b3fb484e514f96769961c1",
+      "size_bytes": 38108966
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/audit_all/coverage_reconciliation.json",
+      "sha256": "aa307999ebdcdd99db58fbe70e1fc9c563985b7c28f5dfa71dc3e6637ebe770d",
+      "size_bytes": 15089
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/audit_all/excluded_records.json",
+      "sha256": "8e02086ab9b268e296c1d4a87d4681296aacfbac2a4f4caa211c899f5bbfcd27",
+      "size_bytes": 43
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/audit_all/projection_manifest.json",
+      "sha256": "dbde93c4c63f440b4b48f78bc4d79c201b8a9783158ac14dc090177b89e19c3c",
+      "size_bytes": 10815
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/audit_all/review_queue.json",
+      "sha256": "53b403a97d03bd3412e6ec88f2e77e70466933f65e24f5918ba126f901466d37",
+      "size_bytes": 2261
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/audit_all/source_mapping.json",
+      "sha256": "201a45a025333dd694e086fd85b29d944a836c5040c8b4f7dc4726a7d7ed66ef",
+      "size_bytes": 948418
+    },
+    {
+      "path": "data_pipeline/data/v2/corpus/task627/audit_all/validation_report.json",
+      "sha256": "0454f2c8bbdb1a44021c6299d27800e5b61ad3aa036c0f53794124708a429c8f",
+      "size_bytes": 394
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/coverage_results.jsonl",
+      "sha256": "5192a822defcb293a281f088797952c5c0226b61f9ca40192698581315bdecdf",
+      "size_bytes": 73006
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json",
+      "sha256": "db3bdb09cbc3133b9c5b39920ab40eeb25ccf5b75b719b35a78a0b034e89cc82",
+      "size_bytes": 13901
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/evidence_review_queue.json",
+      "sha256": "8abf6fc74f21e4679924fba8aab2d7ca3f0a283571d4793d457c895692cbe8f4",
+      "size_bytes": 3478
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/evidence_units.jsonl",
+      "sha256": "bfa1f3da786e70327eee60179017a52d621cefff10a1543740056c0b9c55558e",
+      "size_bytes": 61361128
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/evidence_validation_report.json",
+      "sha256": "c79635db77525baca4ced1592dd803be0835d2d8000ab6d06f0c4e23f4324e30",
+      "size_bytes": 328
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/question_evidence_mapping.jsonl",
+      "sha256": "cf03da054d983fac9fed1933ded45eba13380eea6d90b93c8b7bd9b6de6f4b5d",
+      "size_bytes": 7923
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/approved_only/source_mapping.json",
+      "sha256": "160e0f1f8907f0aae707d72a4a68df7015f0055acefcd94a0f8451a8528ddbb0",
+      "size_bytes": 1689503
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/coverage_results.jsonl",
+      "sha256": "d46fdbf78f3085b8b6b719f136a8cf741bce73af39713c05b77fbe9de683792b",
+      "size_bytes": 51471
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json",
+      "sha256": "cbf9af4b4994c67d75fc407290e1b9035d3b3623259aecc780ba58958c3d3f91",
+      "size_bytes": 13893
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/evidence_review_queue.json",
+      "sha256": "84b2eaf4113882caa8d952ea8f73eb9c5d229f467ca4f698a148939ca90332ef",
+      "size_bytes": 4387
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/evidence_units.jsonl",
+      "sha256": "22d501dd6a47a852190d2b2e8fa2552135b0e6239aba3a54f57541aa5cc58ad6",
+      "size_bytes": 61355685
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/evidence_validation_report.json",
+      "sha256": "0eda0f44e7ccd48d08fb7472bd3b835b8887934307dd13034dc8cc254d6e16a6",
+      "size_bytes": 324
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/question_evidence_mapping.jsonl",
+      "sha256": "ecf5d075064abc2d6f8fd3ad1541a4fa099a51ab1b3380793774ad7c6e357b24",
+      "size_bytes": 7641
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/audit_all/source_mapping.json",
+      "sha256": "72ba6f94132711c0fcaf976a710b0143c77311330efe174cc65fec84e4f6e6df",
+      "size_bytes": 1691413
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/regression_cases.jsonl",
+      "sha256": "14449cdcd9d0a573fddc4cb728a25fe044baf62db86229e959ac0e61ebe25008",
+      "size_bytes": 25348
+    },
+    {
+      "path": "data_pipeline/data/v2/evidence/task628/snapshot_gold_annotations.json",
+      "sha256": "55977c0b72c61565995edc6d8dbc1e1883106b97421a5a28dba21891c79a1272",
+      "size_bytes": 12056
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/annotation_candidates.jsonl",
+      "sha256": "e3f9bf4a069f6d9d9855418f79c1733ea08ffffe22d350e6b0551544ca7eb358",
+      "size_bytes": 34854
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/annotation_manifest.json",
+      "sha256": "8d20572eb8a91f2d49fbe9c19653824e2d1e1e553f6260569e6cc77e0812baa6",
+      "size_bytes": 18257
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/benchmark_candidates.jsonl",
+      "sha256": "2cde257ad42492154cf2bda5d2bd3142dd3eac93df67c228377bd0f2a669cb5b",
+      "size_bytes": 14740
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/benchmark_manifest.json",
+      "sha256": "9f3e568b14b9870e16c1965fe34c75ebb72f195b6f4862ea45c662fd15b3e685",
+      "size_bytes": 4227
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/claim_review_candidates.jsonl",
+      "sha256": "b60d78eb8c7193dbf1ce7439c9c21607f88639693cfd1d23c8066bf3bf3be7c5",
+      "size_bytes": 56517
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/conclusion_review_candidates.jsonl",
+      "sha256": "b42c89c7ecb2a7db4a748edb49b45d69c57ecd7d1d32a0f5bf0c9ed9c1a9ecbe",
+      "size_bytes": 15358
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/gold_annotation_schema.json",
+      "sha256": "44171cbca38fd619f38de297b10190773ad4377c5e64060a3345f74006b3111c",
+      "size_bytes": 20915
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/independent_validation_report.json",
+      "sha256": "7ff39cfc320d6be24f189bd20379b59a9f411967549faa83f38f5ac68bd947ea",
+      "size_bytes": 417
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/leakage_report.json",
+      "sha256": "9e65d0d9807cfa5fe5690dc1ba21012ef10cb4e7ef637d02282398bf5ba93e2a",
+      "size_bytes": 4329
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/proposition_candidates.jsonl",
+      "sha256": "4d954460461f5857ef0bd22164fc9debf4d92791d4d0b13ff4383830aff3fa13",
+      "size_bytes": 40991
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/quality_gate_report.json",
+      "sha256": "0441858107bf84349c141d93fde24b46ffe109054343ed72152f67bf0f8a1838",
+      "size_bytes": 1306
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/reviewer_queue.json",
+      "sha256": "01fc32e10a2de96e9ad3b938a9f149f773c52c56fcc6a26efdba0aa667505648",
+      "size_bytes": 6660
+    },
+    {
+      "path": "data_pipeline/data/v2/gold/task628a/reviewer_registry.json",
+      "sha256": "0f0e289d6f58e4a04a21a4502b6d2efe2c7dc980facdcefa3cc2c867bf47a1ff",
+      "size_bytes": 195
+    },
+    {
+      "path": "data_pipeline/data/v2/metadata/law_metadata_v2.json",
+      "sha256": "115e6c2aa4f6a1f802016791291ae68a7ae783bb7ee9813573f5c8814abcd3f1",
+      "size_bytes": 240672
+    },
+    {
+      "path": "data_pipeline/data/v2/metadata/metadata_mapping_v1_v2.json",
+      "sha256": "cd453e3bf91869d0061fd6d69aed47b4c1b627a12268a8fdc30cd5e268c8bb66",
+      "size_bytes": 116917
+    },
+    {
+      "path": "data_pipeline/data/v2/metadata/metadata_review_queue.json",
+      "sha256": "13e3849671320745d3b5457707ada7af9f34ed1a129588fbc6c741c5437e0d4f",
+      "size_bytes": 954
+    },
+    {
+      "path": "data_pipeline/data/v2/metadata/metadata_validation_report.json",
+      "sha256": "9f0337a02e2de16979d77052be71ee78146332bfa1279c3b5efeafe5e7f3b60e",
+      "size_bytes": 4028
+    },
+    {
+      "path": "data_pipeline/data/validation/expected_articles.json",
+      "sha256": "a75653a89abe8685b4613c3c489a00ef40b9a5f34ac18303647bfe3473c750c7",
+      "size_bytes": 268964
+    },
+    {
+      "path": "docs/task73_remediation/v1_baseline/baseline_manifest.json",
+      "sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+      "size_bytes": 226010
+    },
+    {
+      "path": "docs/task73_remediation/v2/task628a/execution_results.json",
+      "sha256": "924d8eab04f71a86cb6f042a5df4a56b36c26d4962959f2395803d4c851eeb88",
+      "size_bytes": 30784
+    },
+    {
+      "path": "docs/task73_remediation/v2/task628a/gold_annotation_v2_report.md",
+      "sha256": "658c6d2c16895eff274c0d491f529870967fa26d71008307d96d2d25520e8366",
+      "size_bytes": 23395
+    },
+    {
+      "path": "docs/task73_remediation/v2/task628a/pre_task_snapshot.json",
+      "sha256": "43fde07297265593111bac9bccf12e39a80a485798c90982e9169cf986441bb1",
+      "size_bytes": 170352
+    },
+    {
+      "path": "docs/task73_remediation/v2/task628a/review_packet.md",
+      "sha256": "a4adee3595cf75b3752025c7a3cf1d9b7fc86751e18dbfcbf614ee5b4f2cd757",
+      "size_bytes": 55084
+    },
+    {
+      "path": "docs/task73_remediation/v2/task628a/test_results.txt",
+      "sha256": "88e0b11cca890999d34d1ab29a0038604e0d67e6543bde36b98c9e1e60cc2c63",
+      "size_bytes": 34791
+    },
+    {
+      "path": "docs/task73_remediation/v2/task628a/verification.json",
+      "sha256": "f31d28a3a5f6009037be71c63d80629bbe249a8a5c6eb4eee97a5a4c9af2f175",
+      "size_bytes": 14129
+    },
+    {
+      "path": "docs/task73_remediation/v2/task628b/prepare_review.py",
+      "sha256": "ef0f1cb2dc5879d4019850788b17a37fee7e204ce81c11ffb246a3b1fe30faf8",
+      "size_bytes": 60476
+    },
+    {
+      "path": "llm_finetuning_serving/data_processing/sft_train.jsonl",
+      "sha256": "c35a5b1a9b0bcb5f2de7d5e6fc77a7f9a2a96826233378afccd16bc58208f070",
+      "size_bytes": 14894153
+    },
+    {
+      "path": "llm_finetuning_serving/data_processing/sft_val.jsonl",
+      "sha256": "1df4a3a149deb185242bc3222b0afc5ce144be4a8f918c2d60f25f443146bd6c",
+      "size_bytes": 1919846
+    },
+    {
+      "path": "tests/benchmarks/benchmark_150_questions.json",
+      "sha256": "f4a1aab2b96419eb8bca2a6a3b7f02eb61ff003c45aee61dd3958c7f8ea2444e",
+      "size_bytes": 526170
+    }
+  ],
+  "reservation_sha256_before_pilot": "8f6a4481ec50046a8d204927202cae972dae8b60353cfc91cbb75ab005aab173",
+  "review_policy": "No human/expert decisions synthesized; production 6.28A gates unchanged",
+  "task628a_manifest_pin": "8d20572eb8a91f2d49fbe9c19653824e2d1e1e553f6260569e6cc77e0812baa6",
+  "version": "task628b-review-preparation-1"
+}

@@ -1,0 +1,119 @@
+{
+  "blocklist_source_ids_unchanged": 414,
+  "claim_role_counts": {
+    "ATOMIC_SEMANTIC_CLAIM": 5,
+    "COMPOUND_CLAIM": 30,
+    "CONTEXT_DEPENDENT_CLAIM": 19,
+    "SEMANTIC_FACET": 1
+  },
+  "counts": {
+    "annotations": 10,
+    "atomic_candidates_reviewed": 55,
+    "conclusions": 21,
+    "corrected_proposition_facets": 32,
+    "facet_candidates": 39,
+    "original_claims": 54,
+    "original_propositions": 32,
+    "pilot_drafts": 8,
+    "semantic_context_bundles": 10
+  },
+  "expert_review": "PENDING",
+  "findings": [
+    {
+      "finding_id": "C-EDU-01",
+      "proposed_correction": "11 fragments được tổ chức thành 4 bundles nhưng phải kiểm đủ 11 facets và 3 quan hệ; không dùng bundle count làm gold denominator.",
+      "review_status": "AI_PROPOSED",
+      "scope": "AUDIT6-01",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-LAB-01",
+      "proposed_correction": "DEADLINE→CONDITION cho ngưỡng 01 tuần; giữ ID legacy WRONG-DEADLINE, thêm semantic alias WRONG_DURATION_THRESHOLD.",
+      "review_status": "AI_PROPOSED",
+      "scope": "AUDIT6-10",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-LAB-02",
+      "proposed_correction": "AMOUNT là alias của facet L3_MIN đã nằm trong quyền khoản 3; không đếm hai lần.",
+      "review_status": "AI_PROPOSED",
+      "scope": "AUDIT6-10",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-LAB-03",
+      "proposed_correction": "Ngoại lệ nhập ngũ gắn khoản 2; không suy phạm vi ngoài khoản 2 hoặc thời hạn hoàn trả.",
+      "review_status": "AI_PROPOSED",
+      "scope": "AUDIT6-10",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-CIVIL-01",
+      "proposed_correction": "Biểu diễn bốn điều kiện AND trước trách nhiệm liên đới; nghĩa vụ hai bên khoản 1 và OR/if thời điểm khoản 3 được giữ.",
+      "review_status": "AI_PROPOSED",
+      "scope": "AUDIT6-15",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-SCOPE-01",
+      "proposed_correction": "Required chỉ khoản 1 Điều 101; không bắt toàn Điều.",
+      "review_status": "AI_PROPOSED",
+      "scope": "SCOPE-CLAUSE",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-SCOPE-02",
+      "proposed_correction": "Identity thật là điểm a khoản 4 Điều 2 Quy chế kèm TT08/2021, có lead-in và correction relationship pending.",
+      "review_status": "AI_PROPOSED",
+      "scope": "SCOPE-POINT",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-SCOPE-03",
+      "proposed_correction": "Năm scope còn thiếu dữ kiện giữ answer null; tạo clarification/abstention proposals, không gán denominator.",
+      "review_status": "AI_PROPOSED",
+      "scope": "SCOPE-CONDITIONS/EXCEPTIONS/RIGHTS/PRACTICAL/UNRESOLVED",
+      "severity": "P2"
+    },
+    {
+      "finding_id": "C-CLAIM-01",
+      "proposed_correction": "55 atomic candidates không đều atomic; giữ semantic components/context và phân biệt local correctness với parent validity.",
+      "review_status": "AI_PROPOSED",
+      "scope": "ALL-CLAIMS",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-CLAIM-02",
+      "proposed_correction": "02 tháng trái snapshot; repayment child vẫn locally supported, parent clause context contradicted.",
+      "review_status": "AI_PROPOSED",
+      "scope": "WRONG-LIMIT",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-CLAIM-03",
+      "proposed_correction": "Hai ý thỏa thuận/không lãi được nguồn hỗ trợ về ngữ nghĩa; thiếu toàn Điều, actor implicit chờ review.",
+      "review_status": "AI_PROPOSED",
+      "scope": "PARAPHRASE-UNREVIEWED",
+      "severity": "P1"
+    },
+    {
+      "finding_id": "C-PILOT-01",
+      "proposed_correction": "Rewrite tự nhiên theo 8 nguồn cũ; official answer null, không chứng nhận unseen khi dependency closure chưa đầy đủ.",
+      "review_status": "AI_PROPOSED",
+      "scope": "ALL-PILOTS",
+      "severity": "P1"
+    }
+  ],
+  "gold_data_ready": false,
+  "human_review": "PENDING",
+  "limits": [
+    "Finite explicit AI source-reading proposals, not a general semantic entailment engine.",
+    "Unmatched literal facets do not prove an arbitrary paraphrase wrong; alignment proposals need review.",
+    "No current-law certification or independent reviewer approval.",
+    "Pilot temporal/cross-reference closure unresolved; no sources added."
+  ],
+  "new_source_ids": [],
+  "sft_generator_executed": false,
+  "training_export_allowed": false,
+  "version": "task628c-research-candidates-1"
+}

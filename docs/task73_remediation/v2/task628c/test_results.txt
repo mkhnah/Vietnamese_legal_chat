@@ -1,0 +1,463 @@
+$ python3 -B -m unittest tests.test_gold_annotation_v2 tests.test_legal_evidence_v2 tests.test_corpus_projection_v2 tests.test_legal_metadata_v2 tests.test_v1_baseline
+.....................................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 261 tests in 23.237s
+
+OK
+
+EXIT 0
+
+$ python3 -B -m unittest discover -s docs/task73_remediation/v2/task628b -p test_*.py -v
+test_all_actual_v1_fingerprints (test_fingerprint_contract.FingerprintContractTests.test_all_actual_v1_fingerprints) ... ok
+test_json_string_and_raw_utf8_are_different_domains (test_fingerprint_contract.FingerprintContractTests.test_json_string_and_raw_utf8_are_different_domains) ... ok
+test_nfc_strip_contract (test_fingerprint_contract.FingerprintContractTests.test_nfc_strip_contract) ... ok
+test_verified_supersedes_pinned_first_pass (test_fingerprint_contract.FingerprintContractTests.test_verified_supersedes_pinned_first_pass) ... ok
+test_atomic_gap (test_review.ReviewPacketTests.test_atomic_gap) ... ok
+test_bad_answer_hash (test_review.ReviewPacketTests.test_bad_answer_hash) ... ok
+test_bad_answer_span (test_review.ReviewPacketTests.test_bad_answer_span) ... ok
+test_checklist_no_decisions (test_review.ReviewPacketTests.test_checklist_no_decisions) ... ok
+test_conclusion_facets_blank (test_review.ReviewPacketTests.test_conclusion_facets_blank) ... ok
+test_condition_not_detached (test_review.ReviewPacketTests.test_condition_not_detached) ... ok
+test_current_law_not_certified (test_review.ReviewPacketTests.test_current_law_not_certified) ... ok
+test_exactly_eight_scopes (test_review.ReviewPacketTests.test_exactly_eight_scopes) ... ok
+test_exposed_holdout (test_review.ReviewPacketTests.test_exposed_holdout) ... ok
+test_fake_approval (test_review.ReviewPacketTests.test_fake_approval) ... ok
+test_fake_verdict (test_review.ReviewPacketTests.test_fake_verdict) ... ok
+test_fresh_only_existing_refused (test_review.ReviewPacketTests.test_fresh_only_existing_refused) ... ok
+test_heading_excluded (test_review.ReviewPacketTests.test_heading_excluded) ... ok
+test_missing_evidence_ref (test_review.ReviewPacketTests.test_missing_evidence_ref) ... ok
+test_missing_prop_ref (test_review.ReviewPacketTests.test_missing_prop_ref) ... ok
+test_no_draft_answer (test_review.ReviewPacketTests.test_no_draft_answer) ... ok
+test_no_old_writer_destination (test_review.ReviewPacketTests.test_no_old_writer_destination) ... ok
+test_not_line_equals_claim (test_review.ReviewPacketTests.test_not_line_equals_claim) ... ok
+test_real_packet (test_review.ReviewPacketTests.test_real_packet) ... ok
+test_timing_alternative_not_detached (test_review.ReviewPacketTests.test_timing_alternative_not_detached) ... ok
+test_unreserved_pilot (test_review.ReviewPacketTests.test_unreserved_pilot) ... ok
+test_wrong_legacy_question_count (test_review.ReviewPacketTests.test_wrong_legacy_question_count) ... ok
+test_wrong_legacy_sample_count (test_review.ReviewPacketTests.test_wrong_legacy_sample_count) ... ok
+test_wrong_prop_source (test_review.ReviewPacketTests.test_wrong_prop_source) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.255s
+
+OK
+
+EXIT 0
+
+$ python3 -B -m unittest discover -s docs/task73_remediation/v2/task628c -p test_remediation.py -v
+test_amount_not_counted_twice (test_remediation.RemediationTests.test_amount_not_counted_twice) ... ok
+test_bad_claim_span (test_remediation.RemediationTests.test_bad_claim_span) ... ok
+test_clause1_scope_does_not_require_whole_article (test_remediation.RemediationTests.test_clause1_scope_does_not_require_whole_article) ... ok
+test_clause1_wrong_actor_from_answer_content (test_remediation.RemediationTests.test_clause1_wrong_actor_from_answer_content) ... ok
+test_compound_atomic_mutation (test_remediation.RemediationTests.test_compound_atomic_mutation) ... ok
+test_compound_not_independent_atomic (test_remediation.RemediationTests.test_compound_not_independent_atomic) ... ok
+test_contradictory_conclusion_not_blessed_by_full_quote (test_remediation.RemediationTests.test_contradictory_conclusion_not_blessed_by_full_quote) ... ok
+test_drop_education_facet (test_remediation.RemediationTests.test_drop_education_facet) ... ok
+test_empty_answer_blessing_mutation (test_remediation.RemediationTests.test_empty_answer_blessing_mutation) ... ok
+test_empty_scope_no_denominator (test_remediation.RemediationTests.test_empty_scope_no_denominator) ... ok
+test_exception_not_detached (test_remediation.RemediationTests.test_exception_not_detached) ... ok
+test_exception_scope_mutation (test_remediation.RemediationTests.test_exception_scope_mutation) ... ok
+test_fake_denominator (test_remediation.RemediationTests.test_fake_denominator) ... ok
+test_fake_gold_verdict (test_remediation.RemediationTests.test_fake_gold_verdict) ... ok
+test_foreign_source_relevance (test_remediation.RemediationTests.test_foreign_source_relevance) ... ok
+test_full_sources_are_only_candidates (test_remediation.RemediationTests.test_full_sources_are_only_candidates) ... ok
+test_gate_mutation (test_remediation.RemediationTests.test_gate_mutation) ... ok
+test_heading_not_substantive (test_remediation.RemediationTests.test_heading_not_substantive) ... ok
+test_independent_real_artifact_validation (test_remediation.RemediationTests.test_independent_real_artifact_validation) ... ok
+test_joint_liability_conditions_mutation (test_remediation.RemediationTests.test_joint_liability_conditions_mutation) ... ok
+test_labor_duration_label (test_remediation.RemediationTests.test_labor_duration_label) ... ok
+test_missing_education_relation (test_remediation.RemediationTests.test_missing_education_relation) ... ok
+test_mutate_source_span (test_remediation.RemediationTests.test_mutate_source_span) ... ok
+test_old_destinations_blocked (test_remediation.RemediationTests.test_old_destinations_blocked) ... ok
+test_paraphrase_local_support_not_full_scope (test_remediation.RemediationTests.test_paraphrase_local_support_not_full_scope) ... ok
+test_pilot_answer_mutation (test_remediation.RemediationTests.test_pilot_answer_mutation) ... ok
+test_pilot_answers_stay_null (test_remediation.RemediationTests.test_pilot_answers_stay_null) ... ok
+test_pilot_current_law_mutation (test_remediation.RemediationTests.test_pilot_current_law_mutation) ... ok
+test_pilot_independence_pending (test_remediation.RemediationTests.test_pilot_independence_pending) ... ok
+test_pilot_no_source_added (test_remediation.RemediationTests.test_pilot_no_source_added) ... ok
+test_point_scope_parent_and_identity (test_remediation.RemediationTests.test_point_scope_parent_and_identity) ... ok
+test_remove_semantic_facet_C1_CONDITION (test_remediation.RemediationTests.test_remove_semantic_facet_C1_CONDITION) ... ok
+test_remove_semantic_facet_C1_PAPERS (test_remediation.RemediationTests.test_remove_semantic_facet_C1_PAPERS) ... ok
+test_remove_semantic_facet_C1_PAY (test_remediation.RemediationTests.test_remove_semantic_facet_C1_PAY) ... ok
+test_remove_semantic_facet_C1_PROCEDURE (test_remediation.RemediationTests.test_remove_semantic_facet_C1_PROCEDURE) ... ok
+test_remove_semantic_facet_C2_DEBT (test_remediation.RemediationTests.test_remove_semantic_facet_C2_DEBT) ... ok
+test_remove_semantic_facet_C2_DUE (test_remediation.RemediationTests.test_remove_semantic_facet_C2_DUE) ... ok
+test_remove_semantic_facet_C2_GUARANTEE (test_remediation.RemediationTests.test_remove_semantic_facet_C2_GUARANTEE) ... ok
+test_remove_semantic_facet_C2_JOINT (test_remediation.RemediationTests.test_remove_semantic_facet_C2_JOINT) ... ok
+test_remove_semantic_facet_C2_NONPAY (test_remediation.RemediationTests.test_remove_semantic_facet_C2_NONPAY) ... ok
+test_remove_semantic_facet_C3_LAW (test_remediation.RemediationTests.test_remove_semantic_facet_C3_LAW) ... ok
+test_remove_semantic_facet_C3_OR (test_remediation.RemediationTests.test_remove_semantic_facet_C3_OR) ... ok
+test_remove_semantic_facet_C3_RECEIPT (test_remediation.RemediationTests.test_remove_semantic_facet_C3_RECEIPT) ... ok
+test_remove_semantic_facet_C3_REGISTER (test_remediation.RemediationTests.test_remove_semantic_facet_C3_REGISTER) ... ok
+test_remove_semantic_facet_E1 (test_remediation.RemediationTests.test_remove_semantic_facet_E1) ... ok
+test_remove_semantic_facet_E10 (test_remediation.RemediationTests.test_remove_semantic_facet_E10) ... ok
+test_remove_semantic_facet_E11 (test_remediation.RemediationTests.test_remove_semantic_facet_E11) ... ok
+test_remove_semantic_facet_E2 (test_remediation.RemediationTests.test_remove_semantic_facet_E2) ... ok
+test_remove_semantic_facet_E3 (test_remediation.RemediationTests.test_remove_semantic_facet_E3) ... ok
+test_remove_semantic_facet_E4 (test_remediation.RemediationTests.test_remove_semantic_facet_E4) ... ok
+test_remove_semantic_facet_E5 (test_remediation.RemediationTests.test_remove_semantic_facet_E5) ... ok
+test_remove_semantic_facet_E6 (test_remediation.RemediationTests.test_remove_semantic_facet_E6) ... ok
+test_remove_semantic_facet_E7 (test_remediation.RemediationTests.test_remove_semantic_facet_E7) ... ok
+test_remove_semantic_facet_E8 (test_remediation.RemediationTests.test_remove_semantic_facet_E8) ... ok
+test_remove_semantic_facet_E9 (test_remediation.RemediationTests.test_remove_semantic_facet_E9) ... ok
+test_remove_semantic_facet_L1_ACTOR (test_remediation.RemediationTests.test_remove_semantic_facet_L1_ACTOR) ... ok
+test_remove_semantic_facet_L1_AGREEMENT (test_remediation.RemediationTests.test_remove_semantic_facet_L1_AGREEMENT) ... ok
+test_remove_semantic_facet_L1_INTEREST (test_remediation.RemediationTests.test_remove_semantic_facet_L1_INTEREST) ... ok
+test_remove_semantic_facet_L1_RIGHT (test_remediation.RemediationTests.test_remove_semantic_facet_L1_RIGHT) ... ok
+test_remove_semantic_facet_L2_ACTOR (test_remediation.RemediationTests.test_remove_semantic_facet_L2_ACTOR) ... ok
+test_remove_semantic_facet_L2_CAP (test_remediation.RemediationTests.test_remove_semantic_facet_L2_CAP) ... ok
+test_remove_semantic_facet_L2_CIVIC (test_remediation.RemediationTests.test_remove_semantic_facet_L2_CIVIC) ... ok
+test_remove_semantic_facet_L2_DAYS (test_remediation.RemediationTests.test_remove_semantic_facet_L2_DAYS) ... ok
+test_remove_semantic_facet_L2_DURATION (test_remediation.RemediationTests.test_remove_semantic_facet_L2_DURATION) ... ok
+test_remove_semantic_facet_L2_DUTY (test_remediation.RemediationTests.test_remove_semantic_facet_L2_DUTY) ... ok
+test_remove_semantic_facet_L2_EXCEPTION (test_remediation.RemediationTests.test_remove_semantic_facet_L2_EXCEPTION) ... ok
+test_remove_semantic_facet_L2_RETURN (test_remediation.RemediationTests.test_remove_semantic_facet_L2_RETURN) ... ok
+test_remove_semantic_facet_L3_CONDITION (test_remediation.RemediationTests.test_remove_semantic_facet_L3_CONDITION) ... ok
+test_remove_semantic_facet_L3_MIN (test_remediation.RemediationTests.test_remove_semantic_facet_L3_MIN) ... ok
+test_remove_semantic_facet_L3_RIGHT (test_remediation.RemediationTests.test_remove_semantic_facet_L3_RIGHT) ... ok
+test_unseen_certification_mutation (test_remediation.RemediationTests.test_unseen_certification_mutation) ... ok
+test_unsupported_not_automatically_contradicted (test_remediation.RemediationTests.test_unsupported_not_automatically_contradicted) ... ok
+test_wrong_duration_alias_preserves_id (test_remediation.RemediationTests.test_wrong_duration_alias_preserves_id) ... ok
+test_wrong_limit_child_has_own_contradiction (test_remediation.RemediationTests.test_wrong_limit_child_has_own_contradiction) ... ok
+test_wrong_limit_repayment_local_vs_context (test_remediation.RemediationTests.test_wrong_limit_repayment_local_vs_context) ... ok
+
+----------------------------------------------------------------------
+Ran 75 tests in 9.693s
+
+OK
+
+EXIT 0
+
+$ python3 -B docs/task73_remediation/v2/task628c/validate_candidates.py --reproduce
+{
+  "success": true,
+  "errors": [],
+  "counts": {
+    "annotations": 10,
+    "atomic_candidates_reviewed": 55,
+    "conclusions": 21,
+    "corrected_proposition_facets": 32,
+    "facet_candidates": 39,
+    "original_claims": 54,
+    "original_propositions": 32,
+    "pilot_drafts": 8,
+    "semantic_context_bundles": 10
+  },
+  "artifact_hashes_checked": 13,
+  "input_hashes_checked": 122,
+  "byte_identical_reproduction": true,
+  "pilot_leakage_clear": true,
+  "gold_data_ready": false,
+  "training_export_allowed": false
+}
+
+EXIT 0
+
+$ python3 -B docs/task73_remediation/v2/task628c/remediate_candidates.py --write
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/task73_remediation/v2/task628c/remediate_candidates.py", line 562, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/task73_remediation/v2/task628c/remediate_candidates.py", line 557, in main
+    baseline_preflight(ROOT,list(outputs))
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/validate_metadata_v2.py", line 46, in baseline_preflight
+    raise ValueError("baseline_failed:" + json.dumps(result["violations"], ensure_ascii=False))
+ValueError: baseline_failed:[{"path": "data_pipeline/data/v2/gold/task628c/corrected_annotation_candidates.jsonl", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/corrected_proposition_candidates.jsonl", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/semantic_requirement_candidates.json", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/corrected_claim_candidates.jsonl", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/original_claim_review_proposals.jsonl", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/conclusion_assessment_proposals.jsonl", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/rewritten_pilot_benchmark_candidates.jsonl", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/pilot_answer_proposals.jsonl", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/pilot_dependency_leakage_report.json", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/candidate_lineage_mapping.json", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/semantic_remediation_report.json", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "docs/task73_remediation/v2/task628c/review_packet.md", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "docs/task73_remediation/v2/task628c/unsigned_review_checklist.md", "code": "unsafe_v2_output", "detail": "output_already_exists"}, {"path": "data_pipeline/data/v2/gold/task628c/task628c_manifest.json", "code": "unsafe_v2_output", "detail": "output_already_exists"}]
+
+EXIT 1
+
+$ python3 -B llm_finetuning_serving/tools/verify_v1_baseline.py --manifest-sha256 7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36
+{
+  "artifact_count": 673,
+  "checked_outputs": [],
+  "exit_code": 0,
+  "external_artifacts_pending": 3,
+  "external_integrity_verified": false,
+  "files_hashed": 673,
+  "local_integrity_verified": true,
+  "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+  "overall_integrity_verified": false,
+  "schema_valid": true,
+  "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+  "violations": []
+}
+
+EXIT 0
+
+$ python3 -B data_pipeline/utils/validate_metadata_v2.py
+{
+  "all_documents_approved": false,
+  "approval_scope": "snapshot_document_identity_and_observed_corpus_only",
+  "current_law_independently_verified": false,
+  "documents": [
+    {
+      "catalog_id": "BLDS_91_2015_QH13",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "91/2015/QH13",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "BLLD_45_2019_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "45/2019/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_27_2023_QH15",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "27/2023/QH15",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_34_2018_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "34/2018/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_43_2019_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "43/2019/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_12_2022_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "12/2022/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_145_2020_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "145/2020/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_38_2022_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "38/2022/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_74_2024_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "74/2024/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_81_2021_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "81/2021/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_97_2023_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "97/2023/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "declared_review_status": "NEEDS_REVIEW",
+      "disposition": "REVIEW",
+      "document_number": "2699/QĐ-BCT",
+      "errors": [],
+      "expected_review_status": "NEEDS_REVIEW"
+    },
+    {
+      "catalog_id": "TT_08_2021_TT_BGDDT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "08/2021/TT-BGDĐT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "TT_10_2016_TT_BGDDT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "10/2016/TT-BGDĐT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "TT_25_2018_TT_BCT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "25/2018/TT-BCT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    }
+  ],
+  "documents_approved": 14,
+  "documents_blocked_or_invalid": 0,
+  "documents_needing_review": 1,
+  "documents_reviewed": 15,
+  "errors": [],
+  "metadata_schema_version": "2.0",
+  "normative_content_rewritten": false,
+  "schema_valid": true,
+  "source_record_ids_modified": 0,
+  "success": true,
+  "validation_version": "task626-snapshot-identity-1"
+}
+
+EXIT 0
+
+$ python3 -B data_pipeline/utils/validate_corpus_projection_v2.py --mode both
+{
+  "modes": {
+    "approved-only": {
+      "current_law_independently_verified": false,
+      "errors": [],
+      "excluded_review_records": 5,
+      "expected_policy_records": 1540,
+      "mode": "approved-only",
+      "projection_records": 1540,
+      "review_records": 5,
+      "source_content_integrity_verified": true,
+      "source_id_integrity_verified": true,
+      "source_records": 1545,
+      "success": true,
+      "validation_version": "task627-corpus-projection-1"
+    },
+    "audit-all": {
+      "current_law_independently_verified": false,
+      "errors": [],
+      "excluded_review_records": 0,
+      "expected_policy_records": 1545,
+      "mode": "audit-all",
+      "projection_records": 1545,
+      "review_records": 5,
+      "source_content_integrity_verified": true,
+      "source_id_integrity_verified": true,
+      "source_records": 1545,
+      "success": true,
+      "validation_version": "task627-corpus-projection-1"
+    }
+  },
+  "success": true
+}
+
+EXIT 0
+
+$ python3 -B data_pipeline/utils/validate_legal_evidence_v2.py --mode both
+{
+  "success": true,
+  "modes": {
+    "approved-only": {
+      "success": true,
+      "mode": "approved-only",
+      "version": "task628-evidence-1",
+      "source_records": 1540,
+      "evidence_units": 16009,
+      "extraction_boundary_review_items": 0,
+      "evidence_integrity_verified": true,
+      "semantic_coverage": "PARTIAL",
+      "approved_only_policy": "PASS",
+      "training_ready": false,
+      "errors": []
+    },
+    "audit-all": {
+      "success": true,
+      "mode": "audit-all",
+      "version": "task628-evidence-1",
+      "source_records": 1545,
+      "evidence_units": 16018,
+      "extraction_boundary_review_items": 0,
+      "evidence_integrity_verified": true,
+      "semantic_coverage": "PARTIAL",
+      "approved_only_policy": "PASS",
+      "training_ready": false,
+      "errors": []
+    }
+  }
+}
+
+EXIT 0
+
+$ python3 -B data_pipeline/utils/validate_gold_annotations_v2.py --require-gold-ready
+{
+  "success": true,
+  "version": "task628a-gold-candidates-1",
+  "integrity_verified": true,
+  "implementation_ready": true,
+  "gold_data_ready": false,
+  "independent_review": "PENDING",
+  "semantic_coverage": "UNVERIFIED",
+  "training_export_allowed": false,
+  "counts": {
+    "annotations": 10,
+    "propositions": 32,
+    "claims": 54,
+    "conclusions": 21,
+    "benchmark_candidates": 14
+  },
+  "errors": []
+}
+{"success": false, "error": "TRAINING_EXPORT_BLOCKED: no approved gold release; candidates are not training data"}
+
+EXIT 1
+
+$ python3 -B docs/task73_remediation/v2/task628b/validate_packet.py
+{
+  "success": true,
+  "errors": [],
+  "counts": {
+    "annotations": 10,
+    "atomic_claim_candidates": 55,
+    "claims": 54,
+    "claims_needing_segmentation_or_scope_correction": 29,
+    "conclusions": 21,
+    "propositions": 32,
+    "propositions_needing_structural_correction": 17
+  },
+  "pilot_distribution": {
+    "ARTICLE_FULL": 1,
+    "CLAUSE_SPECIFIC": 1,
+    "POINT_SPECIFIC": 1,
+    "MULTI_CLAUSE": 1,
+    "CONDITIONS": 1,
+    "EXCEPTIONS": 1,
+    "RIGHTS_AND_OBLIGATIONS": 1,
+    "PRACTICAL_APPLICATION": 1
+  },
+  "input_hashes_checked": 98,
+  "artifact_hashes_checked": 13,
+  "byte_identical_reproduction": null,
+  "training_export_allowed": false,
+  "gold_data_ready": false
+}
+
+EXIT 0
+
+$ git diff --check
+
+EXIT 0
+
+$ git diff --cached --check
+
+EXIT 0

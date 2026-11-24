@@ -1,0 +1,887 @@
+{
+  "$defs": {
+    "claim": {
+      "additionalProperties": false,
+      "properties": {
+        "annotation_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "answer_sha256": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "answer_span": {
+          "additionalProperties": false,
+          "properties": {
+            "end": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "end_exclusive": {
+              "const": true
+            },
+            "start": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "unit": {
+              "enum": [
+                "unicode_codepoint"
+              ]
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "unit",
+            "end_exclusive"
+          ],
+          "type": "object"
+        },
+        "case_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "claim_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "claim_text": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "classification": {
+          "enum": [
+            "SUPPORTED",
+            "CONTRADICTED",
+            "PARTIALLY_SUPPORTED",
+            "UNSUPPORTED",
+            "UNKNOWN"
+          ]
+        },
+        "evidence_ids": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "proposed_classification": {
+          "enum": [
+            "SUPPORTED",
+            "CONTRADICTED",
+            "PARTIALLY_SUPPORTED",
+            "UNSUPPORTED",
+            "UNKNOWN"
+          ]
+        },
+        "proposition_ids": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "provenance": {
+          "additionalProperties": false,
+          "properties": {
+            "approval_receipts": {
+              "items": {
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "case_input_path": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "origin": {
+              "const": "AI_PROPOSAL"
+            }
+          },
+          "required": [
+            "origin",
+            "case_input_path",
+            "approval_receipts"
+          ],
+          "type": "object"
+        },
+        "question_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "review_status": {
+          "enum": [
+            "DRAFT",
+            "AI_PROPOSED",
+            "SOURCE_CHECKED",
+            "HUMAN_REVIEWED",
+            "EXPERT_APPROVED",
+            "REJECTED",
+            "NEEDS_REVIEW"
+          ]
+        }
+      },
+      "required": [
+        "claim_id",
+        "annotation_id",
+        "case_id",
+        "question_id",
+        "answer_sha256",
+        "answer_span",
+        "claim_text",
+        "proposition_ids",
+        "evidence_ids",
+        "classification",
+        "proposed_classification",
+        "review_status",
+        "provenance",
+        "reason"
+      ],
+      "type": "object"
+    },
+    "proposition": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "additionalProperties": false,
+          "properties": {
+            "review_status": {
+              "enum": [
+                "DRAFT",
+                "AI_PROPOSED",
+                "SOURCE_CHECKED",
+                "HUMAN_REVIEWED",
+                "EXPERT_APPROVED",
+                "REJECTED",
+                "NEEDS_REVIEW"
+              ]
+            },
+            "source_span": {
+              "additionalProperties": false,
+              "properties": {
+                "end": {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "end_exclusive": {
+                  "const": true
+                },
+                "start": {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "unit": {
+                  "enum": [
+                    "unicode_codepoint"
+                  ]
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "unit",
+                "end_exclusive"
+              ],
+              "type": "object"
+            },
+            "text": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "text",
+            "source_span",
+            "review_status"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "annotation_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "condition": {
+          "additionalProperties": false,
+          "properties": {
+            "review_status": {
+              "enum": [
+                "DRAFT",
+                "AI_PROPOSED",
+                "SOURCE_CHECKED",
+                "HUMAN_REVIEWED",
+                "EXPERT_APPROVED",
+                "REJECTED",
+                "NEEDS_REVIEW"
+              ]
+            },
+            "source_span": {
+              "additionalProperties": false,
+              "properties": {
+                "end": {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "end_exclusive": {
+                  "const": true
+                },
+                "start": {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "unit": {
+                  "enum": [
+                    "unicode_codepoint"
+                  ]
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "unit",
+                "end_exclusive"
+              ],
+              "type": "object"
+            },
+            "text": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "text",
+            "source_span",
+            "review_status"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "dependency": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "evidence_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "exception": {
+          "additionalProperties": false,
+          "properties": {
+            "review_status": {
+              "enum": [
+                "DRAFT",
+                "AI_PROPOSED",
+                "SOURCE_CHECKED",
+                "HUMAN_REVIEWED",
+                "EXPERT_APPROVED",
+                "REJECTED",
+                "NEEDS_REVIEW"
+              ]
+            },
+            "source_span": {
+              "additionalProperties": false,
+              "properties": {
+                "end": {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "end_exclusive": {
+                  "const": true
+                },
+                "start": {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "unit": {
+                  "enum": [
+                    "unicode_codepoint"
+                  ]
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "unit",
+                "end_exclusive"
+              ],
+              "type": "object"
+            },
+            "text": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "text",
+            "source_span",
+            "review_status"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "limitation": {
+          "additionalProperties": false,
+          "properties": {
+            "review_status": {
+              "enum": [
+                "DRAFT",
+                "AI_PROPOSED",
+                "SOURCE_CHECKED",
+                "HUMAN_REVIEWED",
+                "EXPERT_APPROVED",
+                "REJECTED",
+                "NEEDS_REVIEW"
+              ]
+            },
+            "source_span": {
+              "additionalProperties": false,
+              "properties": {
+                "end": {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "end_exclusive": {
+                  "const": true
+                },
+                "start": {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "unit": {
+                  "enum": [
+                    "unicode_codepoint"
+                  ]
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "unit",
+                "end_exclusive"
+              ],
+              "type": "object"
+            },
+            "text": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "text",
+            "source_span",
+            "review_status"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "proposition_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "proposition_type": {
+          "enum": [
+            "AMOUNT",
+            "CONDITION",
+            "DEADLINE",
+            "EXCEPTION",
+            "GENERAL_RULE",
+            "LIMITATION",
+            "OBLIGATION",
+            "PROCEDURE",
+            "PROHIBITION",
+            "RIGHT",
+            "SUBJECT"
+          ]
+        },
+        "provenance": {
+          "additionalProperties": false,
+          "properties": {
+            "approval_receipts": {
+              "items": {
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "evidence_source_location": {
+              "type": "object"
+            },
+            "origin": {
+              "const": "AI_PROPOSAL"
+            },
+            "source_record_fingerprint": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "origin",
+            "evidence_source_location",
+            "source_record_fingerprint",
+            "approval_receipts"
+          ],
+          "type": "object"
+        },
+        "review_status": {
+          "enum": [
+            "DRAFT",
+            "AI_PROPOSED",
+            "SOURCE_CHECKED",
+            "HUMAN_REVIEWED",
+            "EXPERT_APPROVED",
+            "REJECTED",
+            "NEEDS_REVIEW"
+          ]
+        },
+        "source_binding_status": {
+          "enum": [
+            "SOURCE_CHECKED",
+            "PENDING"
+          ]
+        },
+        "source_content_sha256": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "source_record_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "source_span": {
+          "additionalProperties": false,
+          "properties": {
+            "end": {
+              "minimum": 1,
+              "type": "integer"
+            },
+            "end_exclusive": {
+              "const": true
+            },
+            "start": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "unit": {
+              "enum": [
+                "unicode_codepoint"
+              ]
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "unit",
+            "end_exclusive"
+          ],
+          "type": "object"
+        },
+        "subject": {
+          "additionalProperties": false,
+          "properties": {
+            "review_status": {
+              "enum": [
+                "DRAFT",
+                "AI_PROPOSED",
+                "SOURCE_CHECKED",
+                "HUMAN_REVIEWED",
+                "EXPERT_APPROVED",
+                "REJECTED",
+                "NEEDS_REVIEW"
+              ]
+            },
+            "source_span": {
+              "additionalProperties": false,
+              "properties": {
+                "end": {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "end_exclusive": {
+                  "const": true
+                },
+                "start": {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "unit": {
+                  "enum": [
+                    "unicode_codepoint"
+                  ]
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "unit",
+                "end_exclusive"
+              ],
+              "type": "object"
+            },
+            "text": {
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "required": [
+            "text",
+            "source_span",
+            "review_status"
+          ],
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "text": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "unavailable_fields": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array",
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "proposition_id",
+        "annotation_id",
+        "source_record_id",
+        "evidence_id",
+        "source_content_sha256",
+        "source_span",
+        "text",
+        "proposition_type",
+        "subject",
+        "action",
+        "condition",
+        "exception",
+        "limitation",
+        "dependency",
+        "review_status",
+        "source_binding_status",
+        "provenance",
+        "unavailable_fields"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Schema validity and source checking do not authenticate legal approval.",
+  "properties": {
+    "annotation_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "annotation_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "answer_claims": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "claim_fingerprints": {
+      "type": "object"
+    },
+    "conclusion_requirements": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "description": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "proposition_ids": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "type": "array",
+            "uniqueItems": true
+          },
+          "requirement_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "review_status": {
+            "enum": [
+              "DRAFT",
+              "AI_PROPOSED",
+              "SOURCE_CHECKED",
+              "HUMAN_REVIEWED",
+              "EXPERT_APPROVED",
+              "REJECTED",
+              "NEEDS_REVIEW"
+            ]
+          }
+        },
+        "required": [
+          "requirement_id",
+          "description",
+          "proposition_ids",
+          "review_status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "current_law_certified": {
+      "const": false
+    },
+    "dependency_relations": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "from": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "relation": {
+            "enum": [
+              "REQUIRES",
+              "EXCEPTS",
+              "LIMITS",
+              "CONTEXT"
+            ]
+          },
+          "review_status": {
+            "enum": [
+              "DRAFT",
+              "AI_PROPOSED",
+              "SOURCE_CHECKED",
+              "HUMAN_REVIEWED",
+              "EXPERT_APPROVED",
+              "REJECTED",
+              "NEEDS_REVIEW"
+            ]
+          },
+          "to": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "relation",
+          "review_status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "excluded_evidence_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "optional_evidence_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "projection_mode": {
+      "enum": [
+        "approved-only",
+        "audit-all"
+      ]
+    },
+    "proposition_fingerprints": {
+      "type": "object"
+    },
+    "purpose": {
+      "enum": [
+        "REGRESSION_REVIEW_CANDIDATE",
+        "SCOPE_REVIEW_CANDIDATE",
+        "BENCHMARK_REVIEW_CANDIDATE"
+      ]
+    },
+    "question_hash": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "question_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "question_text": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "question_types": {
+      "items": {
+        "enum": [
+          "ARTICLE_FULL",
+          "CLAUSE_SPECIFIC",
+          "CONDITIONS",
+          "EXCEPTIONS",
+          "MULTI_CLAUSE",
+          "POINT_SPECIFIC",
+          "PRACTICAL_APPLICATION",
+          "RIGHTS_AND_OBLIGATIONS"
+        ]
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "required_evidence_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "required_propositions": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "review_status": {
+      "enum": [
+        "DRAFT",
+        "AI_PROPOSED",
+        "SOURCE_CHECKED",
+        "HUMAN_REVIEWED",
+        "EXPERT_APPROVED",
+        "REJECTED",
+        "NEEDS_REVIEW"
+      ]
+    },
+    "reviewer_provenance": {
+      "additionalProperties": false,
+      "properties": {
+        "actor": {
+          "const": "Codex"
+        },
+        "approval_receipts": {
+          "items": {
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "origin": {
+          "enum": [
+            "AI_PROPOSAL"
+          ]
+        },
+        "source_verification": {
+          "enum": [
+            "SOURCE_CHECKED",
+            "PENDING"
+          ]
+        }
+      },
+      "required": [
+        "origin",
+        "actor",
+        "source_verification",
+        "approval_receipts"
+      ],
+      "type": "object"
+    },
+    "scope_definition": {
+      "additionalProperties": false,
+      "properties": {
+        "denominator_complete": {
+          "type": "boolean"
+        },
+        "description": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "required_set_verified_by_human": {
+          "type": "boolean"
+        },
+        "unresolved_dependencies": {
+          "items": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "description",
+        "denominator_complete",
+        "required_set_verified_by_human",
+        "unresolved_dependencies"
+      ],
+      "type": "object"
+    },
+    "source_fingerprints": {
+      "type": "object"
+    },
+    "source_record_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "annotation_id",
+    "question_id",
+    "question_text",
+    "question_hash",
+    "question_types",
+    "source_record_ids",
+    "source_fingerprints",
+    "required_evidence_ids",
+    "required_propositions",
+    "proposition_fingerprints",
+    "optional_evidence_ids",
+    "excluded_evidence_ids",
+    "dependency_relations",
+    "scope_definition",
+    "answer_claims",
+    "claim_fingerprints",
+    "conclusion_requirements",
+    "review_status",
+    "reviewer_provenance",
+    "annotation_version",
+    "projection_mode",
+    "current_law_certified",
+    "purpose"
+  ],
+  "title": "Gold annotation candidate v2",
+  "type": "object"
+}

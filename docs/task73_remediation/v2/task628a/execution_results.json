@@ -1,0 +1,314 @@
+{
+  "task": "6.28A",
+  "date": "2026-11-23",
+  "git_head": "fcb8266e89cf8c4247eae3650db65d20c3908923",
+  "tests": {
+    "new": 85,
+    "evidence_regression": 57,
+    "projection_regression": 40,
+    "metadata_regression": 44,
+    "baseline_regression": 35,
+    "total": 261,
+    "failed": 0,
+    "skipped": 0
+  },
+  "reproduction_13_artifacts_identical": true,
+  "expected_export_block_exit_code": 1,
+  "stats": {
+    "counts": {
+      "annotations": 10,
+      "benchmark_candidates": 14,
+      "claims": 54,
+      "conclusions": 21,
+      "propositions": 32
+    },
+    "propositions_by_question": {
+      "AUDIT6-01": 11,
+      "AUDIT6-10": 12,
+      "AUDIT6-15": 9,
+      "SCOPE-CLAUSE": 0,
+      "SCOPE-POINT": 0,
+      "SCOPE-CONDITIONS": 0,
+      "SCOPE-EXCEPTIONS": 0,
+      "SCOPE-RIGHTS": 0,
+      "SCOPE-PRACTICAL": 0,
+      "SCOPE-UNRESOLVED": 0
+    },
+    "proposition_types": {
+      "GENERAL_RULE": 12,
+      "RIGHT": 2,
+      "CONDITION": 7,
+      "LIMITATION": 2,
+      "OBLIGATION": 5,
+      "DEADLINE": 1,
+      "EXCEPTION": 1,
+      "AMOUNT": 1,
+      "PROCEDURE": 1
+    },
+    "benchmark_by_document": [
+      {
+        "benchmark_id": "BENCH-DRAFT-37a25e4cbb69f350738d1eb7",
+        "catalog_id": "BLDS_91_2015_QH13",
+        "source_record_ids": [
+          "DOC::BLDS_91_2015_QH13::PART-thứ nhất::CHAP-I::ART-1"
+        ],
+        "structural_stratum": {
+          "clause_count": 0,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-0f6a01b7e4ac4046b5ba5b25",
+        "catalog_id": "BLLD_45_2019_QH14",
+        "source_record_ids": [
+          "DOC::BLLD_45_2019_QH14::CHAP-I::ART-1"
+        ],
+        "structural_stratum": {
+          "clause_count": 0,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-85be588894f0b4c17632b007",
+        "catalog_id": "LUAT_27_2023_QH15",
+        "source_record_ids": [
+          "DOC::LUAT_27_2023_QH15::CHAP-II::SEC-3::ART-19"
+        ],
+        "structural_stratum": {
+          "clause_count": 3,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-035f7bfa4aa9c2741feee232",
+        "catalog_id": "LUAT_34_2018_QH14",
+        "source_record_ids": [
+          "DOC::LUAT_34_2018_QH14::ART-1"
+        ],
+        "structural_stratum": {
+          "clause_count": 37,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-c9272c86c4633a0516818068",
+        "catalog_id": "LUAT_43_2019_QH14",
+        "source_record_ids": [
+          "DOC::LUAT_43_2019_QH14::CHAP-I::ART-2"
+        ],
+        "structural_stratum": {
+          "clause_count": 0,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-febae52194d014d0ad1d483d",
+        "catalog_id": "ND_12_2022_ND_CP",
+        "source_record_ids": [
+          "DOC::ND_12_2022_ND_CP::CHAP-I::ART-1"
+        ],
+        "structural_stratum": {
+          "clause_count": 0,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-9fe9b62be2a65e3fbba0999f",
+        "catalog_id": "ND_145_2020_ND_CP",
+        "source_record_ids": [
+          "DOC::ND_145_2020_ND_CP::CHAP-I::ART-2"
+        ],
+        "structural_stratum": {
+          "clause_count": 3,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-8bee7ca89a84c6c46906050c",
+        "catalog_id": "ND_38_2022_ND_CP",
+        "source_record_ids": [
+          "DOC::ND_38_2022_ND_CP::ART-4"
+        ],
+        "structural_stratum": {
+          "clause_count": 3,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-3d9d3fdbb431ce4863ab6bf8",
+        "catalog_id": "ND_74_2024_ND_CP",
+        "source_record_ids": [
+          "DOC::ND_74_2024_ND_CP::ART-1"
+        ],
+        "structural_stratum": {
+          "clause_count": 0,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-41c0d1abde48bbdd43766ae2",
+        "catalog_id": "ND_81_2021_ND_CP",
+        "source_record_ids": [
+          "DOC::ND_81_2021_ND_CP::CHAP-I::ART-1"
+        ],
+        "structural_stratum": {
+          "clause_count": 0,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-3c75910876828e759d16a543",
+        "catalog_id": "ND_97_2023_ND_CP",
+        "source_record_ids": [
+          "DOC::ND_97_2023_ND_CP::ART-1"
+        ],
+        "structural_stratum": {
+          "clause_count": 7,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-a72e1f3a55a5261d1771c761",
+        "catalog_id": "TT_08_2021_TT_BGDDT",
+        "source_record_ids": [
+          "DOC::TT_08_2021_TT_BGDDT::ART-1"
+        ],
+        "structural_stratum": {
+          "clause_count": 0,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-d1033abbd3f90fba81c5ca88",
+        "catalog_id": "TT_10_2016_TT_BGDDT",
+        "source_record_ids": [
+          "DOC::TT_10_2016_TT_BGDDT::ART-1"
+        ],
+        "structural_stratum": {
+          "clause_count": 0,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      },
+      {
+        "benchmark_id": "BENCH-DRAFT-8eaf69b5cb7a9e94734754e2",
+        "catalog_id": "TT_25_2018_TT_BCT",
+        "source_record_ids": [
+          "DOC::TT_25_2018_TT_BCT::ART-2"
+        ],
+        "structural_stratum": {
+          "clause_count": 2,
+          "content_kind": "original_source_text",
+          "is_annex": false
+        }
+      }
+    ],
+    "inventory": {
+      "legacy_benchmark": 150,
+      "task628_regression": 10,
+      "train": 2158,
+      "validation": 294
+    },
+    "legacy_benchmark_sft_overlap_count": 63,
+    "train_validation_source_overlap_count": 0,
+    "new_benchmark_findings": 0,
+    "inventory_unresolved": 0,
+    "artifact_size_bytes": 218766
+  },
+  "pre_baseline": {
+    "chunk_id": "5f1ad3",
+    "wall_time_seconds": 0.672153292,
+    "exit_code": 0,
+    "original_token_count": 106,
+    "output": "{\n  \"artifact_count\": 673,\n  \"checked_outputs\": [],\n  \"exit_code\": 0,\n  \"external_artifacts_pending\": 3,\n  \"external_integrity_verified\": false,\n  \"files_hashed\": 673,\n  \"local_integrity_verified\": true,\n  \"manifest_sha256\": \"7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36\",\n  \"overall_integrity_verified\": false,\n  \"schema_valid\": true,\n  \"status\": \"LOCAL_VERIFIED_EXTERNAL_PENDING\",\n  \"violations\": []\n}\n"
+  },
+  "pre_metadata": {
+    "chunk_id": "e4c176",
+    "wall_time_seconds": 0.000006125,
+    "exit_code": 0,
+    "original_token_count": 1007,
+    "output": "{\n  \"all_documents_approved\": false,\n  \"approval_scope\": \"snapshot_document_identity_and_observed_corpus_only\",\n  \"current_law_independently_verified\": false,\n  \"documents\": [\n    {\n      \"catalog_id\": \"BLDS_91_2015_QH13\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"91/2015/QH13\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"BLLD_45_2019_QH14\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"45/2019/QH14\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"LUAT_27_2023_QH15\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"27/2023/QH15\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"LUAT_34_2018_QH14\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"34/2018/QH14\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"LUAT_43_2019_QH14\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"43/2019/QH14\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_12_2022_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"12/2022/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_145_2020_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"145/2020/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_38_2022_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"38/2022/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_74_2024_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"74/2024/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_81_2021_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"81/2021/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_97_2023_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"97/2023/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"QD_2699_QD_BCT\",\n      \"declared_review_status\": \"NEEDS_REVIEW\",\n      \"disposition\": \"REVIEW\",\n      \"document_number\": \"2699/QĐ-BCT\",\n      \"errors\": [],\n      \"expected_review_status\": \"NEEDS_REVIEW\"\n    },\n    {\n      \"catalog_id\": \"TT_08_2021_TT_BGDDT\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"08/2021/TT-BGDĐT\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"TT_10_2016_TT_BGDDT\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"10/2016/TT-BGDĐT\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"TT_25_2018_TT_BCT\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"25/2018/TT-BCT\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    }\n  ],\n  \"documents_approved\": 14,\n  \"documents_blocked_or_invalid\": 0,\n  \"documents_needing_review\": 1,\n  \"documents_reviewed\": 15,\n  \"errors\": [],\n  \"metadata_schema_version\": \"2.0\",\n  \"normative_content_rewritten\": false,\n  \"schema_valid\": true,\n  \"source_record_ids_modified\": 0,\n  \"success\": true,\n  \"validation_version\": \"task626-snapshot-identity-1\"\n}\n"
+  },
+  "pre_projection": {
+    "chunk_id": "c28f2e",
+    "wall_time_seconds": 0.000004959,
+    "exit_code": 0,
+    "original_token_count": 244,
+    "output": "{\n  \"modes\": {\n    \"approved-only\": {\n      \"current_law_independently_verified\": false,\n      \"errors\": [],\n      \"excluded_review_records\": 5,\n      \"expected_policy_records\": 1540,\n      \"mode\": \"approved-only\",\n      \"projection_records\": 1540,\n      \"review_records\": 5,\n      \"source_content_integrity_verified\": true,\n      \"source_id_integrity_verified\": true,\n      \"source_records\": 1545,\n      \"success\": true,\n      \"validation_version\": \"task627-corpus-projection-1\"\n    },\n    \"audit-all\": {\n      \"current_law_independently_verified\": false,\n      \"errors\": [],\n      \"excluded_review_records\": 0,\n      \"expected_policy_records\": 1545,\n      \"mode\": \"audit-all\",\n      \"projection_records\": 1545,\n      \"review_records\": 5,\n      \"source_content_integrity_verified\": true,\n      \"source_id_integrity_verified\": true,\n      \"source_records\": 1545,\n      \"success\": true,\n      \"validation_version\": \"task627-corpus-projection-1\"\n    }\n  },\n  \"success\": true\n}\n"
+  },
+  "pre_evidence": {
+    "chunk_id": "fb25bf",
+    "wall_time_seconds": 0.000004167,
+    "exit_code": 0,
+    "original_token_count": 207,
+    "output": "{\n  \"success\": true,\n  \"modes\": {\n    \"approved-only\": {\n      \"success\": true,\n      \"mode\": \"approved-only\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1540,\n      \"evidence_units\": 16009,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    },\n    \"audit-all\": {\n      \"success\": true,\n      \"mode\": \"audit-all\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1545,\n      \"evidence_units\": 16018,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    }\n  }\n}\n"
+  },
+  "paths": {
+    "chunk_id": "49d553",
+    "wall_time_seconds": 0.698564375,
+    "exit_code": 0,
+    "original_token_count": 565,
+    "output": "data_pipeline/data/v2/evidence/task628/approved_only/evidence_manifest.json db3bdb09cbc3133b9c5b39920ab40eeb25ccf5b75b719b35a78a0b034e89cc82\ndata_pipeline/data/v2/evidence/task628/audit_all/evidence_manifest.json cbf9af4b4994c67d75fc407290e1b9035d3b3623259aecc780ba58958c3d3f91\n{\"schema_valid\": true, \"status\": \"LOCAL_VERIFIED_EXTERNAL_PENDING\", \"artifact_count\": 673, \"files_hashed\": 673, \"local_integrity_verified\": true, \"external_integrity_verified\": false, \"overall_integrity_verified\": false, \"external_artifacts_pending\": 3, \"checked_outputs\": [{\"path\": \"data_pipeline/data/v2/gold/task628a/gold_annotation_schema.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/annotation_candidates.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/proposition_candidates.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/claim_review_candidates.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/conclusion_review_candidates.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/reviewer_queue.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/reviewer_registry.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/benchmark_candidates.jsonl\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/benchmark_manifest.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/leakage_report.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/quality_gate_report.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/annotation_manifest.json\", \"safe\": true}, {\"path\": \"data_pipeline/data/v2/gold/task628a/independent_validation_report.json\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628a/pre_task_snapshot.json\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628a/test_results.txt\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628a/execution_results.json\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628a/gold_annotation_v2_report.md\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628a/review_packet.md\", \"safe\": true}, {\"path\": \"docs/task73_remediation/v2/task628a/verification.json\", \"safe\": true}], \"violations\": [], \"exit_code\": 0}\n"
+  },
+  "check_pre": {
+    "chunk_id": "601ad0",
+    "wall_time_seconds": 0.000003667,
+    "exit_code": 0,
+    "original_token_count": 855,
+    "output": "{\n  \"success\": true,\n  \"check_only\": true,\n  \"quality_gate\": {\n    \"implementation_ready\": true,\n    \"gold_data_ready\": false,\n    \"semantic_coverage\": \"UNVERIFIED\",\n    \"independent_review\": \"PENDING\",\n    \"benchmark_ready\": false,\n    \"training_export_allowed\": false,\n    \"training_export_blockers\": [\n      \"ANNOTATION_APPROVAL_PENDING\",\n      \"CLAIM_REVIEW_INCOMPLETE\",\n      \"CONCLUSION_REVIEW_INCOMPLETE\",\n      \"GOLD_DENOMINATOR_UNVERIFIED\",\n      \"INDEPENDENT_BENCHMARK_GOLD_APPROVAL_PENDING\",\n      \"NO_AUTHENTICATED_INDEPENDENT_REVIEWER\",\n      \"PROPOSITION_APPROVAL_PENDING\"\n    ],\n    \"counts\": {\n      \"annotation_statuses\": {\n        \"DRAFT\": 0,\n        \"AI_PROPOSED\": 7,\n        \"SOURCE_CHECKED\": 3,\n        \"HUMAN_REVIEWED\": 0,\n        \"EXPERT_APPROVED\": 0,\n        \"REJECTED\": 0,\n        \"NEEDS_REVIEW\": 0\n      },\n      \"proposition_statuses\": {\n        \"DRAFT\": 0,\n        \"AI_PROPOSED\": 32,\n        \"SOURCE_CHECKED\": 0,\n        \"HUMAN_REVIEWED\": 0,\n        \"EXPERT_APPROVED\": 0,\n        \"REJECTED\": 0,\n        \"NEEDS_REVIEW\": 0\n      },\n      \"proposition_source_checked\": 32,\n      \"claim_classifications\": {\n        \"UNKNOWN\": 54\n      },\n      \"conclusion_classifications\": {\n        \"UNKNOWN\": 21\n      },\n      \"benchmark_candidates\": 14,\n      \"conflicts\": 0\n    },\n    \"release_policy\": \"This namespace is a candidate review packet. An authenticated, separately frozen release and approved independent benchmark are required.\"\n  },\n  \"counts\": {\n    \"annotations\": 10,\n    \"propositions\": 32,\n    \"claims\": 54,\n    \"conclusions\": 21,\n    \"benchmark_candidates\": 14\n  },\n  \"artifact_sha256\": {\n    \"data_pipeline/data/v2/gold/task628a/gold_annotation_schema.json\": \"44171cbca38fd619f38de297b10190773ad4377c5e64060a3345f74006b3111c\",\n    \"data_pipeline/data/v2/gold/task628a/annotation_candidates.jsonl\": \"e3f9bf4a069f6d9d9855418f79c1733ea08ffffe22d350e6b0551544ca7eb358\",\n    \"data_pipeline/data/v2/gold/task628a/proposition_candidates.jsonl\": \"4d954460461f5857ef0bd22164fc9debf4d92791d4d0b13ff4383830aff3fa13\",\n    \"data_pipeline/data/v2/gold/task628a/claim_review_candidates.jsonl\": \"b60d78eb8c7193dbf1ce7439c9c21607f88639693cfd1d23c8066bf3bf3be7c5\",\n    \"data_pipeline/data/v2/gold/task628a/conclusion_review_candidates.jsonl\": \"b42c89c7ecb2a7db4a748edb49b45d69c57ecd7d1d32a0f5bf0c9ed9c1a9ecbe\",\n    \"data_pipeline/data/v2/gold/task628a/reviewer_queue.json\": \"01fc32e10a2de96e9ad3b938a9f149f773c52c56fcc6a26efdba0aa667505648\",\n    \"data_pipeline/data/v2/gold/task628a/reviewer_registry.json\": \"0f0e289d6f58e4a04a21a4502b6d2efe2c7dc980facdcefa3cc2c867bf47a1ff\",\n    \"data_pipeline/data/v2/gold/task628a/benchmark_candidates.jsonl\": \"2cde257ad42492154cf2bda5d2bd3142dd3eac93df67c228377bd0f2a669cb5b\",\n    \"data_pipeline/data/v2/gold/task628a/benchmark_manifest.json\": \"9f3e568b14b9870e16c1965fe34c75ebb72f195b6f4862ea45c662fd15b3e685\",\n    \"data_pipeline/data/v2/gold/task628a/leakage_report.json\": \"9e65d0d9807cfa5fe5690dc1ba21012ef10cb4e7ef637d02282398bf5ba93e2a\",\n    \"data_pipeline/data/v2/gold/task628a/quality_gate_report.json\": \"0441858107bf84349c141d93fde24b46ffe109054343ed72152f67bf0f8a1838\",\n    \"data_pipeline/data/v2/gold/task628a/annotation_manifest.json\": \"8d20572eb8a91f2d49fbe9c19653824e2d1e1e553f6260569e6cc77e0812baa6\",\n    \"data_pipeline/data/v2/gold/task628a/independent_validation_report.json\": \"7ff39cfc320d6be24f189bd20379b59a9f411967549faa83f38f5ac68bd947ea\"\n  }\n}\n"
+  },
+  "publish": {
+    "chunk_id": "13d9be",
+    "wall_time_seconds": 0.000020292,
+    "exit_code": 0,
+    "original_token_count": 855,
+    "output": "{\n  \"success\": true,\n  \"check_only\": false,\n  \"quality_gate\": {\n    \"implementation_ready\": true,\n    \"gold_data_ready\": false,\n    \"semantic_coverage\": \"UNVERIFIED\",\n    \"independent_review\": \"PENDING\",\n    \"benchmark_ready\": false,\n    \"training_export_allowed\": false,\n    \"training_export_blockers\": [\n      \"ANNOTATION_APPROVAL_PENDING\",\n      \"CLAIM_REVIEW_INCOMPLETE\",\n      \"CONCLUSION_REVIEW_INCOMPLETE\",\n      \"GOLD_DENOMINATOR_UNVERIFIED\",\n      \"INDEPENDENT_BENCHMARK_GOLD_APPROVAL_PENDING\",\n      \"NO_AUTHENTICATED_INDEPENDENT_REVIEWER\",\n      \"PROPOSITION_APPROVAL_PENDING\"\n    ],\n    \"counts\": {\n      \"annotation_statuses\": {\n        \"DRAFT\": 0,\n        \"AI_PROPOSED\": 7,\n        \"SOURCE_CHECKED\": 3,\n        \"HUMAN_REVIEWED\": 0,\n        \"EXPERT_APPROVED\": 0,\n        \"REJECTED\": 0,\n        \"NEEDS_REVIEW\": 0\n      },\n      \"proposition_statuses\": {\n        \"DRAFT\": 0,\n        \"AI_PROPOSED\": 32,\n        \"SOURCE_CHECKED\": 0,\n        \"HUMAN_REVIEWED\": 0,\n        \"EXPERT_APPROVED\": 0,\n        \"REJECTED\": 0,\n        \"NEEDS_REVIEW\": 0\n      },\n      \"proposition_source_checked\": 32,\n      \"claim_classifications\": {\n        \"UNKNOWN\": 54\n      },\n      \"conclusion_classifications\": {\n        \"UNKNOWN\": 21\n      },\n      \"benchmark_candidates\": 14,\n      \"conflicts\": 0\n    },\n    \"release_policy\": \"This namespace is a candidate review packet. An authenticated, separately frozen release and approved independent benchmark are required.\"\n  },\n  \"counts\": {\n    \"annotations\": 10,\n    \"propositions\": 32,\n    \"claims\": 54,\n    \"conclusions\": 21,\n    \"benchmark_candidates\": 14\n  },\n  \"artifact_sha256\": {\n    \"data_pipeline/data/v2/gold/task628a/gold_annotation_schema.json\": \"44171cbca38fd619f38de297b10190773ad4377c5e64060a3345f74006b3111c\",\n    \"data_pipeline/data/v2/gold/task628a/annotation_candidates.jsonl\": \"e3f9bf4a069f6d9d9855418f79c1733ea08ffffe22d350e6b0551544ca7eb358\",\n    \"data_pipeline/data/v2/gold/task628a/proposition_candidates.jsonl\": \"4d954460461f5857ef0bd22164fc9debf4d92791d4d0b13ff4383830aff3fa13\",\n    \"data_pipeline/data/v2/gold/task628a/claim_review_candidates.jsonl\": \"b60d78eb8c7193dbf1ce7439c9c21607f88639693cfd1d23c8066bf3bf3be7c5\",\n    \"data_pipeline/data/v2/gold/task628a/conclusion_review_candidates.jsonl\": \"b42c89c7ecb2a7db4a748edb49b45d69c57ecd7d1d32a0f5bf0c9ed9c1a9ecbe\",\n    \"data_pipeline/data/v2/gold/task628a/reviewer_queue.json\": \"01fc32e10a2de96e9ad3b938a9f149f773c52c56fcc6a26efdba0aa667505648\",\n    \"data_pipeline/data/v2/gold/task628a/reviewer_registry.json\": \"0f0e289d6f58e4a04a21a4502b6d2efe2c7dc980facdcefa3cc2c867bf47a1ff\",\n    \"data_pipeline/data/v2/gold/task628a/benchmark_candidates.jsonl\": \"2cde257ad42492154cf2bda5d2bd3142dd3eac93df67c228377bd0f2a669cb5b\",\n    \"data_pipeline/data/v2/gold/task628a/benchmark_manifest.json\": \"9f3e568b14b9870e16c1965fe34c75ebb72f195b6f4862ea45c662fd15b3e685\",\n    \"data_pipeline/data/v2/gold/task628a/leakage_report.json\": \"9e65d0d9807cfa5fe5690dc1ba21012ef10cb4e7ef637d02282398bf5ba93e2a\",\n    \"data_pipeline/data/v2/gold/task628a/quality_gate_report.json\": \"0441858107bf84349c141d93fde24b46ffe109054343ed72152f67bf0f8a1838\",\n    \"data_pipeline/data/v2/gold/task628a/annotation_manifest.json\": \"8d20572eb8a91f2d49fbe9c19653824e2d1e1e553f6260569e6cc77e0812baa6\",\n    \"data_pipeline/data/v2/gold/task628a/independent_validation_report.json\": \"7ff39cfc320d6be24f189bd20379b59a9f411967549faa83f38f5ac68bd947ea\"\n  }\n}\n"
+  },
+  "validator": {
+    "chunk_id": "ab2c3b",
+    "wall_time_seconds": 0.000015541,
+    "exit_code": 0,
+    "original_token_count": 105,
+    "output": "{\n  \"success\": true,\n  \"version\": \"task628a-gold-candidates-1\",\n  \"integrity_verified\": true,\n  \"implementation_ready\": true,\n  \"gold_data_ready\": false,\n  \"independent_review\": \"PENDING\",\n  \"semantic_coverage\": \"UNVERIFIED\",\n  \"training_export_allowed\": false,\n  \"counts\": {\n    \"annotations\": 10,\n    \"propositions\": 32,\n    \"claims\": 54,\n    \"conclusions\": 21,\n    \"benchmark_candidates\": 14\n  },\n  \"errors\": []\n}\n"
+  },
+  "export_block": {
+    "chunk_id": "a0a579",
+    "wall_time_seconds": 0.000012875,
+    "exit_code": 1,
+    "original_token_count": 133,
+    "output": "{\n  \"success\": true,\n  \"version\": \"task628a-gold-candidates-1\",\n  \"integrity_verified\": true,\n  \"implementation_ready\": true,\n  \"gold_data_ready\": false,\n  \"independent_review\": \"PENDING\",\n  \"semantic_coverage\": \"UNVERIFIED\",\n  \"training_export_allowed\": false,\n  \"counts\": {\n    \"annotations\": 10,\n    \"propositions\": 32,\n    \"claims\": 54,\n    \"conclusions\": 21,\n    \"benchmark_candidates\": 14\n  },\n  \"errors\": []\n}\n{\"success\": false, \"error\": \"TRAINING_EXPORT_BLOCKED: no approved gold release; candidates are not training data\"}\n"
+  },
+  "reproduce": {
+    "chunk_id": "20e667",
+    "wall_time_seconds": 0.00000575,
+    "exit_code": 0,
+    "original_token_count": 855,
+    "output": "{\n  \"success\": true,\n  \"check_only\": true,\n  \"quality_gate\": {\n    \"implementation_ready\": true,\n    \"gold_data_ready\": false,\n    \"semantic_coverage\": \"UNVERIFIED\",\n    \"independent_review\": \"PENDING\",\n    \"benchmark_ready\": false,\n    \"training_export_allowed\": false,\n    \"training_export_blockers\": [\n      \"ANNOTATION_APPROVAL_PENDING\",\n      \"CLAIM_REVIEW_INCOMPLETE\",\n      \"CONCLUSION_REVIEW_INCOMPLETE\",\n      \"GOLD_DENOMINATOR_UNVERIFIED\",\n      \"INDEPENDENT_BENCHMARK_GOLD_APPROVAL_PENDING\",\n      \"NO_AUTHENTICATED_INDEPENDENT_REVIEWER\",\n      \"PROPOSITION_APPROVAL_PENDING\"\n    ],\n    \"counts\": {\n      \"annotation_statuses\": {\n        \"DRAFT\": 0,\n        \"AI_PROPOSED\": 7,\n        \"SOURCE_CHECKED\": 3,\n        \"HUMAN_REVIEWED\": 0,\n        \"EXPERT_APPROVED\": 0,\n        \"REJECTED\": 0,\n        \"NEEDS_REVIEW\": 0\n      },\n      \"proposition_statuses\": {\n        \"DRAFT\": 0,\n        \"AI_PROPOSED\": 32,\n        \"SOURCE_CHECKED\": 0,\n        \"HUMAN_REVIEWED\": 0,\n        \"EXPERT_APPROVED\": 0,\n        \"REJECTED\": 0,\n        \"NEEDS_REVIEW\": 0\n      },\n      \"proposition_source_checked\": 32,\n      \"claim_classifications\": {\n        \"UNKNOWN\": 54\n      },\n      \"conclusion_classifications\": {\n        \"UNKNOWN\": 21\n      },\n      \"benchmark_candidates\": 14,\n      \"conflicts\": 0\n    },\n    \"release_policy\": \"This namespace is a candidate review packet. An authenticated, separately frozen release and approved independent benchmark are required.\"\n  },\n  \"counts\": {\n    \"annotations\": 10,\n    \"propositions\": 32,\n    \"claims\": 54,\n    \"conclusions\": 21,\n    \"benchmark_candidates\": 14\n  },\n  \"artifact_sha256\": {\n    \"data_pipeline/data/v2/gold/task628a/gold_annotation_schema.json\": \"44171cbca38fd619f38de297b10190773ad4377c5e64060a3345f74006b3111c\",\n    \"data_pipeline/data/v2/gold/task628a/annotation_candidates.jsonl\": \"e3f9bf4a069f6d9d9855418f79c1733ea08ffffe22d350e6b0551544ca7eb358\",\n    \"data_pipeline/data/v2/gold/task628a/proposition_candidates.jsonl\": \"4d954460461f5857ef0bd22164fc9debf4d92791d4d0b13ff4383830aff3fa13\",\n    \"data_pipeline/data/v2/gold/task628a/claim_review_candidates.jsonl\": \"b60d78eb8c7193dbf1ce7439c9c21607f88639693cfd1d23c8066bf3bf3be7c5\",\n    \"data_pipeline/data/v2/gold/task628a/conclusion_review_candidates.jsonl\": \"b42c89c7ecb2a7db4a748edb49b45d69c57ecd7d1d32a0f5bf0c9ed9c1a9ecbe\",\n    \"data_pipeline/data/v2/gold/task628a/reviewer_queue.json\": \"01fc32e10a2de96e9ad3b938a9f149f773c52c56fcc6a26efdba0aa667505648\",\n    \"data_pipeline/data/v2/gold/task628a/reviewer_registry.json\": \"0f0e289d6f58e4a04a21a4502b6d2efe2c7dc980facdcefa3cc2c867bf47a1ff\",\n    \"data_pipeline/data/v2/gold/task628a/benchmark_candidates.jsonl\": \"2cde257ad42492154cf2bda5d2bd3142dd3eac93df67c228377bd0f2a669cb5b\",\n    \"data_pipeline/data/v2/gold/task628a/benchmark_manifest.json\": \"9f3e568b14b9870e16c1965fe34c75ebb72f195b6f4862ea45c662fd15b3e685\",\n    \"data_pipeline/data/v2/gold/task628a/leakage_report.json\": \"9e65d0d9807cfa5fe5690dc1ba21012ef10cb4e7ef637d02282398bf5ba93e2a\",\n    \"data_pipeline/data/v2/gold/task628a/quality_gate_report.json\": \"0441858107bf84349c141d93fde24b46ffe109054343ed72152f67bf0f8a1838\",\n    \"data_pipeline/data/v2/gold/task628a/annotation_manifest.json\": \"8d20572eb8a91f2d49fbe9c19653824e2d1e1e553f6260569e6cc77e0812baa6\",\n    \"data_pipeline/data/v2/gold/task628a/independent_validation_report.json\": \"7ff39cfc320d6be24f189bd20379b59a9f411967549faa83f38f5ac68bd947ea\"\n  }\n}\n"
+  },
+  "baseline_post": {
+    "chunk_id": "74ddd3",
+    "wall_time_seconds": 0.467483709,
+    "exit_code": 0,
+    "original_token_count": 106,
+    "output": "{\n  \"artifact_count\": 673,\n  \"checked_outputs\": [],\n  \"exit_code\": 0,\n  \"external_artifacts_pending\": 3,\n  \"external_integrity_verified\": false,\n  \"files_hashed\": 673,\n  \"local_integrity_verified\": true,\n  \"manifest_sha256\": \"7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36\",\n  \"overall_integrity_verified\": false,\n  \"schema_valid\": true,\n  \"status\": \"LOCAL_VERIFIED_EXTERNAL_PENDING\",\n  \"violations\": []\n}\n"
+  },
+  "preservation": {
+    "chunk_id": "190ec7",
+    "wall_time_seconds": 0.839382333,
+    "exit_code": 0,
+    "original_token_count": 112,
+    "output": "{\"preexisting_files_checked\": 848, \"preexisting_files_changed\": [], \"git_head\": \"fcb8266e89cf8c4247eae3650db65d20c3908923\", \"baseline\": {\"schema_valid\": true, \"status\": \"LOCAL_VERIFIED_EXTERNAL_PENDING\", \"artifact_count\": 673, \"files_hashed\": 673, \"local_integrity_verified\": true, \"external_integrity_verified\": false, \"overall_integrity_verified\": false, \"external_artifacts_pending\": 3, \"checked_outputs\": [], \"violations\": [], \"exit_code\": 0}}\n"
+  }
+}

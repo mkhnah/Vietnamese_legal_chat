@@ -1,0 +1,118 @@
+{
+  "approval_policy": "human_scope_and_gold_review_required",
+  "benchmark_ready": false,
+  "candidate_count": 14,
+  "candidate_hashes": {
+    "BENCH-DRAFT-035f7bfa4aa9c2741feee232": "9c7252a9765311a644fc221c61dac75c0af8a1387ba440f6f03c3cec912ed514",
+    "BENCH-DRAFT-0f6a01b7e4ac4046b5ba5b25": "c7357a6024d8959e8d3c07a6c855bda65a2623a7ec53b4cd209449f4b6c85eaf",
+    "BENCH-DRAFT-37a25e4cbb69f350738d1eb7": "02144cd7d7e806580f81d4a62db08a0596883d787327fec08f6bb30dfa800a8e",
+    "BENCH-DRAFT-3c75910876828e759d16a543": "828da4b13fe1d61168d90ac3352c597f3d6e616c7ec48e99c00ac5ed1d815c9d",
+    "BENCH-DRAFT-3d9d3fdbb431ce4863ab6bf8": "5be0ea27ac5d622b0988c278d8ec68127a4853dcbf9b823b10623e58791ad6a5",
+    "BENCH-DRAFT-41c0d1abde48bbdd43766ae2": "db419441507d3173959ef9c57bc75157679648caa0e1443be825ff6719251679",
+    "BENCH-DRAFT-85be588894f0b4c17632b007": "fb23c45786c39ba19d728cb22d2c26055307d5c42f2aae1f2a95a094ae3811be",
+    "BENCH-DRAFT-8bee7ca89a84c6c46906050c": "d315ba7307231d1e570feb851f84bb7f2b65d502a3d9c8a32763ab59a44fde89",
+    "BENCH-DRAFT-8eaf69b5cb7a9e94734754e2": "8616b0cdcc0f999adfa6e6e20ee27ce3584480aa680be88f5138b597782c776e",
+    "BENCH-DRAFT-9fe9b62be2a65e3fbba0999f": "a71ed55046f85acaae834fd9e9aa7bf63383686f349d60b77c1ab4a919a2eb81",
+    "BENCH-DRAFT-a72e1f3a55a5261d1771c761": "83f000d6acb77bee66ef9d54be0f0977762c9c596bea79c4f1f8c4ee6d220cd3",
+    "BENCH-DRAFT-c9272c86c4633a0516818068": "3cb0745e7a088faa0d677af9053d7641a1f79e7f1fc9bab52add78778a8969d6",
+    "BENCH-DRAFT-d1033abbd3f90fba81c5ca88": "3bef34cf84563134c288660aaf2db9886683d80ab9eecf092a02c369cd6c0f66",
+    "BENCH-DRAFT-febae52194d014d0ad1d483d": "a2fef32b6f61c9795808fecef08e6be3ef7b9124da9ceda1d4c023832b0f3b40"
+  },
+  "excludes_regression_fixture_promotion": true,
+  "purpose": "DRAFT_BENCHMARK_CANDIDATES_NOT_APPROVED_GOLD",
+  "question_type_counts": {
+    "ARTICLE_FULL": 14
+  },
+  "selection_policy": "initial per-document source availability survey; no target benchmark proportions inferred",
+  "stratification": [
+    {
+      "candidates": 1,
+      "catalog_id": "BLDS_91_2015_QH13",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 204
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "BLLD_45_2019_QH14",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 48
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "LUAT_27_2023_QH15",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 45
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "LUAT_34_2018_QH14",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 2
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "LUAT_43_2019_QH14",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 17
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "ND_12_2022_ND_CP",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 14
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "ND_145_2020_ND_CP",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 43
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "ND_38_2022_ND_CP",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 2
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "ND_74_2024_ND_CP",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 2
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "ND_81_2021_ND_CP",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 10
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "ND_97_2023_ND_CP",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 2
+    },
+    {
+      "candidates": 0,
+      "catalog_id": "QD_2699_QD_BCT",
+      "status": "EXCLUDED_NEEDS_REVIEW"
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "TT_08_2021_TT_BGDDT",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 2
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "TT_10_2016_TT_BGDDT",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 6
+    },
+    {
+      "candidates": 1,
+      "catalog_id": "TT_25_2018_TT_BCT",
+      "status": "DRAFT_SELECTED",
+      "unoccupied_article_records": 1
+    }
+  ]
+}

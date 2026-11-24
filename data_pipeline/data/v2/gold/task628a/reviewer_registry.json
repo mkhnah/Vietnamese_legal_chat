@@ -1,0 +1,5 @@
+{
+  "reviewers": [],
+  "status": "NO_REVIEWER_ENROLLED",
+  "trust_policy": "Human operator must authenticate identity and pin registry SHA out of band; candidate registry grants no authority."
+}

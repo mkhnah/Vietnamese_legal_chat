@@ -1,0 +1,78 @@
+{
+  "adjustment_policy": "Reallocate only after measuring clean source availability, annotation capacity and model error strata; do not fill quotas with duplicates.",
+  "answer_source": "Never Adapter v1; answers remain null until scope and evidence review.",
+  "future_multi_source_contract": "List and reserve ALL source IDs, exact evidence spans and source hashes; if reference resolution adds any seen-source record, relabel seen-source or exclude from independent holdout.",
+  "pilot_count": 8,
+  "pilot_distribution": {
+    "ARTICLE_FULL": 1,
+    "CLAUSE_SPECIFIC": 1,
+    "CONDITIONS": 1,
+    "EXCEPTIONS": 1,
+    "MULTI_CLAUSE": 1,
+    "POINT_SPECIFIC": 1,
+    "PRACTICAL_APPLICATION": 1,
+    "RIGHTS_AND_OBLIGATIONS": 1
+  },
+  "pilot_strata": {
+    "complexity": {
+      "MULTI_UNIT": 4,
+      "SINGLE_UNIT": 4
+    },
+    "document": {
+      "BLDS_91_2015_QH13": 1,
+      "BLLD_45_2019_QH14": 1,
+      "LUAT_27_2023_QH15": 1,
+      "LUAT_43_2019_QH14": 1,
+      "ND_12_2022_ND_CP": 1,
+      "ND_74_2024_ND_CP": 1,
+      "ND_81_2021_ND_CP": 1,
+      "ND_97_2023_ND_CP": 1
+    },
+    "domain": {
+      "education": 3,
+      "housing": 2,
+      "labor": 3
+    },
+    "is_annex": {
+      "False": 8
+    },
+    "source_count": {
+      "1": 8
+    }
+  },
+  "primary_types_mutually_exclusive": true,
+  "release_requirements": [
+    "real independent question/scope/claims/conclusion review",
+    "adjudication and version freeze",
+    "content-alias and dependency closure",
+    "no SFT holdout derivatives",
+    "independent benchmark approval before training"
+  ],
+  "remaining_strata": "Pilot is a scope survey, not all 150 or exhaustive coverage. Multi-source and supplement questions require separate source/dependency review; no quota forced.",
+  "secondary_tags_nonexclusive": true,
+  "status": "RESEARCH_PLANNING_TARGET_NOT_OPTIMALITY_CLAIM",
+  "stratify": [
+    "collection_domain",
+    "document",
+    "article_complexity",
+    "clause_count",
+    "point_count",
+    "annex_or_supplement",
+    "single_or_multi_source",
+    "conditions",
+    "exceptions",
+    "difficulty"
+  ],
+  "target_by_primary_type": {
+    "ARTICLE_FULL": 20,
+    "CLAUSE_SPECIFIC": 20,
+    "CONDITIONS": 20,
+    "EXCEPTIONS": 15,
+    "MULTI_CLAUSE": 20,
+    "POINT_SPECIFIC": 15,
+    "PRACTICAL_APPLICATION": 20,
+    "RIGHTS_AND_OBLIGATIONS": 20
+  },
+  "target_total": 150,
+  "version": "task628b-review-preparation-1"
+}

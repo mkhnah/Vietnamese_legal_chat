@@ -1,0 +1,23 @@
+{
+  "content_alias_check": "All pilot source IDs within precomputed content-closure-filtered reservation",
+  "current_law_certified": false,
+  "distribution": {
+    "ARTICLE_FULL": 1,
+    "CLAUSE_SPECIFIC": 1,
+    "CONDITIONS": 1,
+    "EXCEPTIONS": 1,
+    "MULTI_CLAUSE": 1,
+    "POINT_SPECIFIC": 1,
+    "PRACTICAL_APPLICATION": 1,
+    "RIGHTS_AND_OBLIGATIONS": 1
+  },
+  "findings": [],
+  "inventory_unresolved": [],
+  "jaccard_threshold": 0.8,
+  "leakage_clear": true,
+  "method": "source_record_id + NFC/casefold word tokens + word 3-shingle Jaccard",
+  "near_duplicate_is_candidate_not_semantic_verdict": true,
+  "release_status": "DRAFT_REQUIRES_SCOPE_AND_DEPENDENCY_REVIEW",
+  "semantic_independence_verified": false,
+  "shortages": []
+}

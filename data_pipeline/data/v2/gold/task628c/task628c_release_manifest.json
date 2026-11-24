@@ -1,0 +1,112 @@
+{
+  "artifact_references": {
+    "data_pipeline/data/v2/gold/task628c/candidate_lineage_mapping.json": {
+      "sha256": "ba7c1df7e19b57cbbd09168e46e7ce476d27eaaa58d2ebdc37a3e38d7a6fb434",
+      "size_bytes": 16543
+    },
+    "data_pipeline/data/v2/gold/task628c/conclusion_assessment_proposals.jsonl": {
+      "sha256": "9634030c60da35cbb902418aa6c0d06960a1475665393e6ce70a6bbaf2dd36ba",
+      "size_bytes": 91019
+    },
+    "data_pipeline/data/v2/gold/task628c/corrected_annotation_candidates.jsonl": {
+      "sha256": "41ef72a589f0987d8477bef5923d030f1652a7bd13241f6be495932730ca8aa8",
+      "size_bytes": 45177
+    },
+    "data_pipeline/data/v2/gold/task628c/corrected_claim_candidates.jsonl": {
+      "sha256": "573d572e50ef2e105288828f1935d16e3e1d8c6ccbc0ab4561eef76cfe4623cd",
+      "size_bytes": 392861
+    },
+    "data_pipeline/data/v2/gold/task628c/corrected_proposition_candidates.jsonl": {
+      "sha256": "0d07c1204850283104b750d1f1bc0531f13b6f8eca1eac719a5691c79f295a91",
+      "size_bytes": 72479
+    },
+    "data_pipeline/data/v2/gold/task628c/original_claim_review_proposals.jsonl": {
+      "sha256": "2478c7bb827b4f973ca82bf83d74225738f0d48ec7c37414754e55a4f73825cc",
+      "size_bytes": 299360
+    },
+    "data_pipeline/data/v2/gold/task628c/pilot_answer_proposals.jsonl": {
+      "sha256": "3882bd275aaa6700408a059ea82359a1633cbe746e67edb5f02a51f2e4ede5ba",
+      "size_bytes": 12908
+    },
+    "data_pipeline/data/v2/gold/task628c/pilot_dependency_leakage_report.json": {
+      "sha256": "db2728ed552cad6299059e5076ede1385f57a4d57b27b33255463cf6b4a8488a",
+      "size_bytes": 10662
+    },
+    "data_pipeline/data/v2/gold/task628c/rewritten_pilot_benchmark_candidates.jsonl": {
+      "sha256": "f64d0ddc07bab80e43be32e1122f7d72d07f8e0ad93624ddb6c47c98f752544d",
+      "size_bytes": 40140
+    },
+    "data_pipeline/data/v2/gold/task628c/semantic_remediation_report.json": {
+      "sha256": "4fe66442723456c0625eeac0022f64084f06dab54634683f7e44cfadad2361ee",
+      "size_bytes": 4637
+    },
+    "data_pipeline/data/v2/gold/task628c/semantic_requirement_candidates.json": {
+      "sha256": "c54382d80ff31108553b6c8e1e61f016c945c9237eb5427e93b6d7e38e60865c",
+      "size_bytes": 51651
+    },
+    "data_pipeline/data/v2/gold/task628c/task628c_manifest.json": {
+      "sha256": "b2750d09255102dd6c41a8469ccbeaf491d36da159e5a1c8e9c054c805bf25eb",
+      "size_bytes": 27789
+    },
+    "docs/task73_remediation/v2/task628c/execution_results.json": {
+      "sha256": "000f90d418eb5fec491cef9d16c2b719e1790e996aae2bf3074b58105c0a8919",
+      "size_bytes": 27661
+    },
+    "docs/task73_remediation/v2/task628c/pre_task_snapshot.json": {
+      "sha256": "b2d5b21926295c8f2c5cfdcfda34dff778384c950be9642d9ac653094120eef7",
+      "size_bytes": 127613
+    },
+    "docs/task73_remediation/v2/task628c/preflight_results.json": {
+      "sha256": "73be746859a15ca07598f27ecaefbbcda25afc91728a26ed47271a8ab208a224",
+      "size_bytes": 10187
+    },
+    "docs/task73_remediation/v2/task628c/remediate_candidates.py": {
+      "sha256": "7633b15c11f7b562a19d1ece45f27e67218b7b91a71eaac700416721f4abbb2a",
+      "size_bytes": 51355
+    },
+    "docs/task73_remediation/v2/task628c/review_packet.md": {
+      "sha256": "f8b557f5ef5ec669f9d2ad5014c09dbbe785468b258b28a40af1039c9e723af9",
+      "size_bytes": 206284
+    },
+    "docs/task73_remediation/v2/task628c/semantic_remediation_report.md": {
+      "sha256": "7f550d82ce47ce081fa7b756f4d43b1371c558066f5727385dd780b3afa6f04a",
+      "size_bytes": 21133
+    },
+    "docs/task73_remediation/v2/task628c/test_remediation.py": {
+      "sha256": "d503f86fd8941831bd7922f5202c48c393e55bec307bcbb45787382b4fda9dc6",
+      "size_bytes": 11309
+    },
+    "docs/task73_remediation/v2/task628c/test_results.txt": {
+      "sha256": "538cc5e64791183207042ba80091a4b426397ab79cc8326ab9be51df09db4f5c",
+      "size_bytes": 23569
+    },
+    "docs/task73_remediation/v2/task628c/unsigned_review_checklist.md": {
+      "sha256": "4c34fd2dc5cd157f932c61b48b450f5b5a2fa7f35c6bbae0b0927cbebef130dd",
+      "size_bytes": 48826
+    },
+    "docs/task73_remediation/v2/task628c/validate_candidates.py": {
+      "sha256": "3614596436a4496fd557db5a6d6c7e92e72213430923923c75c7f1d7b987a28e",
+      "size_bytes": 15748
+    }
+  },
+  "candidate_manifest": "data_pipeline/data/v2/gold/task628c/task628c_manifest.json",
+  "candidate_manifest_sha256": "b2750d09255102dd6c41a8469ccbeaf491d36da159e5a1c8e9c054c805bf25eb",
+  "counts": {
+    "annotations": 10,
+    "atomic_candidates_reviewed": 55,
+    "conclusions": 21,
+    "corrected_proposition_facets": 32,
+    "facet_candidates": 39,
+    "original_claims": 54,
+    "original_propositions": 32,
+    "pilot_drafts": 8,
+    "semantic_context_bundles": 10
+  },
+  "expert_review": "PENDING",
+  "gold_data_ready": false,
+  "human_review": "PENDING",
+  "report": "docs/task73_remediation/v2/task628c/semantic_remediation_report.md",
+  "status": "CORRECTED_RESEARCH_CANDIDATES_READY_NOT_GOLD",
+  "tests_passed": 364,
+  "training_export_allowed": false
+}

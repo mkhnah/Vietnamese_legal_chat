@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "annotations": 10,
+    "benchmark_candidates": 14,
+    "claims": 54,
+    "conclusions": 21,
+    "propositions": 32
+  },
+  "errors": [],
+  "gold_data_ready": false,
+  "implementation_ready": true,
+  "independent_review": "PENDING",
+  "integrity_verified": true,
+  "semantic_coverage": "UNVERIFIED",
+  "success": true,
+  "training_export_allowed": false,
+  "version": "task628a-gold-candidates-1"
+}

@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "annotations": 10,
+    "atomic_claim_candidates": 55,
+    "claims": 54,
+    "claims_needing_segmentation_or_scope_correction": 29,
+    "conclusions": 21,
+    "propositions": 32,
+    "propositions_needing_structural_correction": 17
+  },
+  "expert_review": "PENDING",
+  "gold_content_audit": "COMPLETE",
+  "gold_data_ready": false,
+  "holdout_reservation": "READY_FOR_RESEARCH_PLANNING_NOT_SEMANTIC_RELEASE",
+  "human_review": "PENDING",
+  "independent_benchmark_approved": false,
+  "pending": [
+    "Actual reviewer decisions and authentic receipts",
+    "Complete denominator and atomic claims review",
+    "Cross-reference/amendment closure for release",
+    "Independent benchmark gold approval",
+    "Current law not independently certified; external Adapter/checkpoint/tokenizer unverified"
+  ],
+  "pilot_benchmark": "DRAFT",
+  "preparation": "PASS",
+  "ready_for_sft_generator_v2": false,
+  "research_review_packet": "READY",
+  "training_export_allowed": false,
+  "version": "task628b-review-preparation-1"
+}

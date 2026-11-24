@@ -1,0 +1,264 @@
+{
+  "additional_source_ids": [],
+  "blocklist_source_count": 414,
+  "dependency_reviews": [
+    {
+      "additional_source_ids": [],
+      "benchmark_id": "PILOT628C-ARTICLE_FULL",
+      "cross_reference_literals": [
+        "khoản 3 Điều 31"
+      ],
+      "dependency_closure_complete": false,
+      "independent_unseen_certified": false,
+      "release_blocked_pending_review": true,
+      "review_note": "Điều 2 chỉ ghi bãi bỏ khoản 3 Điều 31; không tự diễn giải nội dung khoản bị bãi bỏ hay suy tình trạng hiện hành. Việc gắn Điều 31 với văn bản đích cần review từ toàn văn/quan hệ sửa đổi.",
+      "source_record_ids": [
+        "DOC::ND_97_2023_ND_CP::ART-2"
+      ],
+      "temporal_relationships": [
+        {
+          "document_number": "238/2025/NĐ-CP",
+          "effective_from": "2025-09-03",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "replaced_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215169"
+        }
+      ]
+    },
+    {
+      "additional_source_ids": [],
+      "benchmark_id": "PILOT628C-CLAUSE_SPECIFIC",
+      "cross_reference_literals": [
+        "Điều 48",
+        "Điều 49",
+        "điều 50"
+      ],
+      "dependency_closure_complete": false,
+      "independent_unseen_certified": false,
+      "release_blocked_pending_review": true,
+      "review_note": "Dẫn chiếu Điều 48; khoản 2,3 Điều 49; Điều 50–56 là phạm vi chủ thể. Câu hỏi chỉ yêu cầu danh sách dẫn chiếu literal, chưa yêu cầu suy tên chức danh từ nguồn khác. Muốn liệt kê chức danh phải bổ sung nguồn và reservation.",
+      "source_record_ids": [
+        "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-57"
+      ],
+      "temporal_relationships": [
+        {
+          "document_number": "283/2026/NĐ-CP",
+          "effective_from": "2026-09-10",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "replaced_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218871"
+        }
+      ]
+    },
+    {
+      "additional_source_ids": [],
+      "benchmark_id": "PILOT628C-POINT_SPECIFIC",
+      "cross_reference_literals": [],
+      "dependency_closure_complete": false,
+      "independent_unseen_certified": false,
+      "release_blocked_pending_review": true,
+      "review_note": "Giữ parent lead-in: bất động sản bao gồm. Điểm a là đất đai; không đưa nhóm phân loại vào câu hỏi.",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ nhất::CHAP-VII::ART-107"
+      ],
+      "temporal_relationships": []
+    },
+    {
+      "additional_source_ids": [],
+      "benchmark_id": "PILOT628C-MULTI_CLAUSE",
+      "cross_reference_literals": [],
+      "dependency_closure_complete": false,
+      "independent_unseen_certified": false,
+      "release_blocked_pending_review": true,
+      "review_note": "Giữ cả căn cứ pháp luật về giá/cơ chế tự chủ và lộ trình tương xứng chất lượng, trần 15%/năm. Không tự dẫn thêm luật/điều khoản chưa có.",
+      "source_record_ids": [
+        "DOC::ND_81_2021_ND_CP::CHAP-I::ART-5"
+      ],
+      "temporal_relationships": [
+        {
+          "document_number": "238/2025/NĐ-CP",
+          "effective_from": "2025-09-03",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "replaced_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215169"
+        }
+      ]
+    },
+    {
+      "additional_source_ids": [],
+      "benchmark_id": "PILOT628C-CONDITIONS",
+      "cross_reference_literals": [],
+      "dependency_closure_complete": false,
+      "independent_unseen_certified": false,
+      "release_blocked_pending_review": true,
+      "review_note": "Snapshot dẫn quy định của Chính phủ, chưa cung cấp mức giảm/thủ tục/đối tượng chi tiết ngoài câu này; không suy thêm.",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-V::SEC-2::ART-86"
+      ],
+      "temporal_relationships": [
+        {
+          "document_number": "123/2025/QH15",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504"
+        }
+      ]
+    },
+    {
+      "additional_source_ids": [],
+      "benchmark_id": "PILOT628C-EXCEPTIONS",
+      "cross_reference_literals": [],
+      "dependency_closure_complete": false,
+      "independent_unseen_certified": false,
+      "release_blocked_pending_review": true,
+      "review_note": "Ngoại lệ thỏa thuận khác gắn nội dung trả lương có lợi hơn; không tự áp ngoại lệ để cho phép cắt giảm chế độ bị cấm trong câu kế tiếp. Snapshot quan hệ NĐ38/NĐ74 và hiệu lực phải được review trước current-law use.",
+      "source_record_ids": [
+        "DOC::ND_74_2024_ND_CP::ART-5"
+      ],
+      "temporal_relationships": [
+        {
+          "document_number": "293/2025/NĐ-CP",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "replaced_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=215832"
+        }
+      ]
+    },
+    {
+      "additional_source_ids": [],
+      "benchmark_id": "PILOT628C-RIGHTS_AND_OBLIGATIONS",
+      "cross_reference_literals": [],
+      "dependency_closure_complete": false,
+      "independent_unseen_certified": false,
+      "release_blocked_pending_review": true,
+      "review_note": "Chỉ xác định các chủ thể nêu tại Điều 132; nội dung chi tiết pháp luật an toàn vệ sinh lao động là external dependency chưa giải quyết.",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-IX::ART-132"
+      ],
+      "temporal_relationships": []
+    },
+    {
+      "additional_source_ids": [],
+      "benchmark_id": "PILOT628C-PRACTICAL_APPLICATION",
+      "cross_reference_literals": [],
+      "dependency_closure_complete": false,
+      "independent_unseen_certified": false,
+      "release_blocked_pending_review": true,
+      "review_note": "Nhận diện tính chất/mức độ vi phạm và có thiệt hại; chưa đủ facts/chế tài chi tiết để kết luận ngay loại trách nhiệm hay mức bồi thường.",
+      "source_record_ids": [
+        "DOC::LUAT_27_2023_QH15::CHAP-XII::ART-195"
+      ],
+      "temporal_relationships": [
+        {
+          "document_number": "43/2024/QH15",
+          "effective_from": "2024-08-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "effective_date_amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211201"
+        }
+      ]
+    }
+  ],
+  "findings": [],
+  "independent_unseen_certified": false,
+  "inventory_unresolved": [],
+  "jaccard_threshold": 0.8,
+  "leakage_clear": true,
+  "method": "source_record_id + NFC/casefold word tokens + word 3-shingle Jaccard",
+  "near_duplicate_is_candidate_not_semantic_verdict": true,
+  "official_answers_all_null": true,
+  "release_allowed": false,
+  "reservation_changed": false,
+  "rewrite_ancestry_matches_not_independent_duplicates": [
+    {
+      "against_id": "PILOT628B-ARTICLE_FULL",
+      "against_split": "task628b_pre_rewrite",
+      "candidate_id": "PILOT628C-ARTICLE_FULL",
+      "disposition": "BLOCK",
+      "exact_question_duplicate": false,
+      "near_duplicate_jaccard": null,
+      "source_record_overlap": [
+        "DOC::ND_97_2023_ND_CP::ART-2"
+      ]
+    },
+    {
+      "against_id": "PILOT628B-CLAUSE_SPECIFIC",
+      "against_split": "task628b_pre_rewrite",
+      "candidate_id": "PILOT628C-CLAUSE_SPECIFIC",
+      "disposition": "BLOCK",
+      "exact_question_duplicate": false,
+      "near_duplicate_jaccard": null,
+      "source_record_overlap": [
+        "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-57"
+      ]
+    },
+    {
+      "against_id": "PILOT628B-POINT_SPECIFIC",
+      "against_split": "task628b_pre_rewrite",
+      "candidate_id": "PILOT628C-POINT_SPECIFIC",
+      "disposition": "BLOCK",
+      "exact_question_duplicate": false,
+      "near_duplicate_jaccard": null,
+      "source_record_overlap": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ nhất::CHAP-VII::ART-107"
+      ]
+    },
+    {
+      "against_id": "PILOT628B-MULTI_CLAUSE",
+      "against_split": "task628b_pre_rewrite",
+      "candidate_id": "PILOT628C-MULTI_CLAUSE",
+      "disposition": "BLOCK",
+      "exact_question_duplicate": false,
+      "near_duplicate_jaccard": null,
+      "source_record_overlap": [
+        "DOC::ND_81_2021_ND_CP::CHAP-I::ART-5"
+      ]
+    },
+    {
+      "against_id": "PILOT628B-CONDITIONS",
+      "against_split": "task628b_pre_rewrite",
+      "candidate_id": "PILOT628C-CONDITIONS",
+      "disposition": "BLOCK",
+      "exact_question_duplicate": false,
+      "near_duplicate_jaccard": null,
+      "source_record_overlap": [
+        "DOC::LUAT_43_2019_QH14::CHAP-V::SEC-2::ART-86"
+      ]
+    },
+    {
+      "against_id": "PILOT628B-EXCEPTIONS",
+      "against_split": "task628b_pre_rewrite",
+      "candidate_id": "PILOT628C-EXCEPTIONS",
+      "disposition": "BLOCK",
+      "exact_question_duplicate": false,
+      "near_duplicate_jaccard": null,
+      "source_record_overlap": [
+        "DOC::ND_74_2024_ND_CP::ART-5"
+      ]
+    },
+    {
+      "against_id": "PILOT628B-RIGHTS_AND_OBLIGATIONS",
+      "against_split": "task628b_pre_rewrite",
+      "candidate_id": "PILOT628C-RIGHTS_AND_OBLIGATIONS",
+      "disposition": "BLOCK",
+      "exact_question_duplicate": false,
+      "near_duplicate_jaccard": null,
+      "source_record_overlap": [
+        "DOC::BLLD_45_2019_QH14::CHAP-IX::ART-132"
+      ]
+    },
+    {
+      "against_id": "PILOT628B-PRACTICAL_APPLICATION",
+      "against_split": "task628b_pre_rewrite",
+      "candidate_id": "PILOT628C-PRACTICAL_APPLICATION",
+      "disposition": "BLOCK",
+      "exact_question_duplicate": false,
+      "near_duplicate_jaccard": null,
+      "source_record_overlap": [
+        "DOC::LUAT_27_2023_QH15::CHAP-XII::ART-195"
+      ]
+    }
+  ]
+}

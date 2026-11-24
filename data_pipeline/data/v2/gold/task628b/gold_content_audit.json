@@ -1,0 +1,3082 @@
+{
+  "annotations": [
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-AUDIT6-01",
+      "assessment": "AI_SOURCE_CHECKED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [],
+      "evidence_locations": [
+        {
+          "clause_id": null,
+          "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+          "hierarchy": [
+            "Luật Giáo dục 2019",
+            "Chương II: HỆ THỐNG GIÁO DỤC QUỐC DÂN",
+            "Mục 2: GIÁO DỤC THƯỜNG XUYÊN",
+            "Điều 41: Mục tiêu của giáo dục thường xuyên"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 370,
+            "end_exclusive": true,
+            "start": 0,
+            "unit": "unicode_codepoint"
+          },
+          "type": "ARTICLE"
+        }
+      ],
+      "findings": "Toàn Điều không đánh số khoản. 11 fragments bao quát các cụm mục tiêu thấy trong snapshot nhưng thiếu quan hệ nhằm/để/góp phần; đề xuất 4 context bundles, không lấy 11 làm mẫu số gold độc lập.",
+      "human_decision": null,
+      "optional_evidence_ids": [],
+      "proposed_context_bundles": [
+        "AUDIT6-01-CONTEXT-1",
+        "AUDIT6-01-CONTEXT-2",
+        "AUDIT6-01-CONTEXT-3",
+        "AUDIT6-01-CONTEXT-4"
+      ],
+      "question_id": "AUDIT6-01",
+      "question_text": "Điều 41 Luật Giáo dục số 43/2019/QH14 quy định đầy đủ những mục tiêu nào của giáo dục thường xuyên theo snapshot?",
+      "question_types": [
+        "ARTICLE_FULL"
+      ],
+      "required_evidence_ids": [
+        "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770"
+      ],
+      "required_proposition_candidates": [
+        "PROP-CANDIDATE-522991a5f3f6e6ede776b055",
+        "PROP-CANDIDATE-05c20c7bea771c498f8d4322",
+        "PROP-CANDIDATE-91c9725482813d8117d5e03e",
+        "PROP-CANDIDATE-13d9c37711d96ff5bb022ab8",
+        "PROP-CANDIDATE-4bf4ad082ee4a095c2867567",
+        "PROP-CANDIDATE-8f19f5211845795ab384e0a7",
+        "PROP-CANDIDATE-a4d8ba76aa4c9a4a2d445f9c",
+        "PROP-CANDIDATE-561d7cc3ac4f94e8c7e0d5e0",
+        "PROP-CANDIDATE-df2fa2112d1bdd2726d3ce7e",
+        "PROP-CANDIDATE-fd461719d75b0e5f43007e11",
+        "PROP-CANDIDATE-416c63fd4f5b271337a7f725"
+      ],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": [
+        {
+          "full_content": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+          "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+          "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75"
+        }
+      ]
+    },
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-AUDIT6-10",
+      "assessment": "AI_SOURCE_CHECKED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [
+        {
+          "from": "PROP-CANDIDATE-5ca5dc2b503edd77810de040",
+          "relation": "REQUIRES",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd"
+        },
+        {
+          "from": "PROP-CANDIDATE-22c5a62176d67a878bf41976",
+          "relation": "LIMITS",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd"
+        },
+        {
+          "from": "PROP-CANDIDATE-9006f6e11e01d3f39b556f88",
+          "relation": "REQUIRES",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-2e820d91f5adf7fdc2783339"
+        },
+        {
+          "from": "PROP-CANDIDATE-6f58cea691e59e7f0087aa5d",
+          "relation": "LIMITS",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-2e820d91f5adf7fdc2783339"
+        },
+        {
+          "from": "PROP-CANDIDATE-e65bb36a8e7f3ea02c1e606e",
+          "relation": "LIMITS",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-2e820d91f5adf7fdc2783339"
+        },
+        {
+          "from": "PROP-CANDIDATE-ca0ef6458d862776cd06e88c",
+          "relation": "CONTEXT",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-2e820d91f5adf7fdc2783339"
+        },
+        {
+          "from": "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c",
+          "relation": "EXCEPTS",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-2e820d91f5adf7fdc2783339"
+        },
+        {
+          "from": "PROP-CANDIDATE-638c74617240a0f24ed308ce",
+          "relation": "REQUIRES",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-0b8b86f970f33b477cb638d7"
+        },
+        {
+          "from": "PROP-CANDIDATE-0e5d23a252d5888437b54c3a",
+          "relation": "LIMITS",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-0b8b86f970f33b477cb638d7"
+        }
+      ],
+      "evidence_locations": [
+        {
+          "clause_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-1",
+          "evidence_id": "EV2-af0cb2c635c2e4ce498bf86df365250f674d2d825e6004e65ce50c2ee45f2c30",
+          "hierarchy": [
+            "Bộ luật Lao động 2019",
+            "Chương VI: TIỀN LƯƠNG",
+            "Điều 101: Tạm ứng tiền lương",
+            "Khoản 1"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 129,
+            "end_exclusive": true,
+            "start": 29,
+            "unit": "unicode_codepoint"
+          },
+          "type": "CLAUSE"
+        },
+        {
+          "clause_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-2",
+          "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+          "hierarchy": [
+            "Bộ luật Lao động 2019",
+            "Chương VI: TIỀN LƯƠNG",
+            "Điều 101: Tạm ứng tiền lương",
+            "Khoản 2"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 521,
+            "end_exclusive": true,
+            "start": 130,
+            "unit": "unicode_codepoint"
+          },
+          "type": "CLAUSE"
+        },
+        {
+          "clause_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-3",
+          "evidence_id": "EV2-02f01a89bb157cb9058f5aa3ed2a8197ea3dc693c0d373e4e0375d79a6bb83ae",
+          "hierarchy": [
+            "Bộ luật Lao động 2019",
+            "Chương VI: TIỀN LƯƠNG",
+            "Điều 101: Tạm ứng tiền lương",
+            "Khoản 3"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 631,
+            "end_exclusive": true,
+            "start": 522,
+            "unit": "unicode_codepoint"
+          },
+          "type": "CLAUSE"
+        }
+      ],
+      "findings": "Cả khoản 1–3 cần thiết. Đã có thỏa thuận, không lãi, nghĩa vụ công dân, ngưỡng 01 tuần, trần 01 tháng, hoàn trả, ngoại lệ nhập ngũ, nghỉ hằng năm và mức ít nhất. Lỗi biểu diễn: nhãn DEADLINE, chồng lấp AMOUNT; cần giữ ngoại lệ với khoản 2 và không tự áp sang khoản khác.",
+      "human_decision": null,
+      "optional_evidence_ids": [],
+      "proposed_context_bundles": [
+        "AUDIT6-10-CONTEXT-1",
+        "AUDIT6-10-CONTEXT-2",
+        "AUDIT6-10-CONTEXT-3"
+      ],
+      "question_id": "AUDIT6-10",
+      "question_text": "Trình bày toàn bộ Điều 101 Bộ luật Lao động số 45/2019/QH14 về tạm ứng tiền lương, gồm điều kiện, giới hạn, hoàn trả và ngoại lệ theo snapshot.",
+      "question_types": [
+        "ARTICLE_FULL",
+        "MULTI_CLAUSE",
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "RIGHTS_AND_OBLIGATIONS"
+      ],
+      "required_evidence_ids": [
+        "EV2-af0cb2c635c2e4ce498bf86df365250f674d2d825e6004e65ce50c2ee45f2c30",
+        "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "EV2-02f01a89bb157cb9058f5aa3ed2a8197ea3dc693c0d373e4e0375d79a6bb83ae"
+      ],
+      "required_proposition_candidates": [
+        "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd",
+        "PROP-CANDIDATE-5ca5dc2b503edd77810de040",
+        "PROP-CANDIDATE-22c5a62176d67a878bf41976",
+        "PROP-CANDIDATE-2e820d91f5adf7fdc2783339",
+        "PROP-CANDIDATE-9006f6e11e01d3f39b556f88",
+        "PROP-CANDIDATE-6f58cea691e59e7f0087aa5d",
+        "PROP-CANDIDATE-e65bb36a8e7f3ea02c1e606e",
+        "PROP-CANDIDATE-ca0ef6458d862776cd06e88c",
+        "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c",
+        "PROP-CANDIDATE-638c74617240a0f24ed308ce",
+        "PROP-CANDIDATE-0b8b86f970f33b477cb638d7",
+        "PROP-CANDIDATE-0e5d23a252d5888437b54c3a"
+      ],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": [
+        {
+          "full_content": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1"
+        }
+      ]
+    },
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-AUDIT6-15",
+      "assessment": "AI_SOURCE_CHECKED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [
+        {
+          "from": "PROP-CANDIDATE-09ba6cf7bda3c82ade253605",
+          "relation": "REQUIRES",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-4bc66f6b0783ea32a9a34c67"
+        },
+        {
+          "from": "PROP-CANDIDATE-09ba6cf7bda3c82ade253605",
+          "relation": "REQUIRES",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-d95a9852cc45a81e326c05ef"
+        },
+        {
+          "from": "PROP-CANDIDATE-6e97ab1da9fe135dc193d311",
+          "relation": "REQUIRES",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-c39bfa4c6a449b9c41eade3a"
+        },
+        {
+          "from": "PROP-CANDIDATE-00899d0e64c6643dac8b271a",
+          "relation": "REQUIRES",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-c39bfa4c6a449b9c41eade3a"
+        },
+        {
+          "from": "PROP-CANDIDATE-caaf85c3bbe1f32c165f8b66",
+          "relation": "REQUIRES",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-474c7137481aa74a35ee519b"
+        },
+        {
+          "from": "PROP-CANDIDATE-474c7137481aa74a35ee519b",
+          "relation": "CONTEXT",
+          "review_status": "AI_PROPOSED",
+          "to": "PROP-CANDIDATE-ca10a52aae6b2108860e59dc"
+        }
+      ],
+      "evidence_locations": [
+        {
+          "clause_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450::CLAUSE-1",
+          "evidence_id": "EV2-53cc5fe81b447a60fdcc3fd1fbd4233a14a88bd1e4cc3a720f13fabbfedb2331",
+          "hierarchy": [
+            "Bộ luật Dân sự 2015 (Chương Hợp đồng thuê tài sản & Đặt cọc)",
+            "Phần thứ ba: NGHĨA VỤ VÀ HỢP ĐỒNG",
+            "Chương XVI: MỘT SỐ HỢP ĐỒNG THÔNG DỤNG",
+            "Mục 1: HỢP ĐỒNG MUA BÁN TÀI SẢN",
+            "Điều 450: Mua bán quyền tài sản",
+            "Khoản 1"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 182,
+            "end_exclusive": true,
+            "start": 32,
+            "unit": "unicode_codepoint"
+          },
+          "type": "CLAUSE"
+        },
+        {
+          "clause_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450::CLAUSE-2",
+          "evidence_id": "EV2-555bb721ed2a020dc6970141716e2c89f80924f179335e9039758fa3ebdad818",
+          "hierarchy": [
+            "Bộ luật Dân sự 2015 (Chương Hợp đồng thuê tài sản & Đặt cọc)",
+            "Phần thứ ba: NGHĨA VỤ VÀ HỢP ĐỒNG",
+            "Chương XVI: MỘT SỐ HỢP ĐỒNG THÔNG DỤNG",
+            "Mục 1: HỢP ĐỒNG MUA BÁN TÀI SẢN",
+            "Điều 450: Mua bán quyền tài sản",
+            "Khoản 2"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 388,
+            "end_exclusive": true,
+            "start": 183,
+            "unit": "unicode_codepoint"
+          },
+          "type": "CLAUSE"
+        },
+        {
+          "clause_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450::CLAUSE-3",
+          "evidence_id": "EV2-d202e6241ec2185fac0c10d310cf6cb86b43083c202e3b01693a476f36a35e3e",
+          "hierarchy": [
+            "Bộ luật Dân sự 2015 (Chương Hợp đồng thuê tài sản & Đặt cọc)",
+            "Phần thứ ba: NGHĨA VỤ VÀ HỢP ĐỒNG",
+            "Chương XVI: MỘT SỐ HỢP ĐỒNG THÔNG DỤNG",
+            "Mục 1: HỢP ĐỒNG MUA BÁN TÀI SẢN",
+            "Điều 450: Mua bán quyền tài sản",
+            "Khoản 3"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 602,
+            "end_exclusive": true,
+            "start": 389,
+            "unit": "unicode_codepoint"
+          },
+          "type": "CLAUSE"
+        }
+      ],
+      "findings": "Cần khoản 1,2,3. Không thấy mất cụm điều kiện literal trong 9 fragments; lỗi biểu diễn: nhánh thời điểm bị tách thành PROCEDURE và CONTEXT chưa thể hiện rõ hoặc/nếu. Hai hành động bên bán và nghĩa vụ bên mua đều phải giữ.",
+      "human_decision": null,
+      "optional_evidence_ids": [],
+      "proposed_context_bundles": [
+        "AUDIT6-15-CONTEXT-1",
+        "AUDIT6-15-CONTEXT-2",
+        "AUDIT6-15-CONTEXT-3"
+      ],
+      "question_id": "AUDIT6-15",
+      "question_text": "Trình bày toàn bộ nội dung Điều 450 Bộ luật Dân sự số 91/2015/QH13 về mua bán quyền tài sản theo snapshot.",
+      "question_types": [
+        "ARTICLE_FULL"
+      ],
+      "required_evidence_ids": [
+        "EV2-53cc5fe81b447a60fdcc3fd1fbd4233a14a88bd1e4cc3a720f13fabbfedb2331",
+        "EV2-555bb721ed2a020dc6970141716e2c89f80924f179335e9039758fa3ebdad818",
+        "EV2-d202e6241ec2185fac0c10d310cf6cb86b43083c202e3b01693a476f36a35e3e"
+      ],
+      "required_proposition_candidates": [
+        "PROP-CANDIDATE-09ba6cf7bda3c82ade253605",
+        "PROP-CANDIDATE-4bc66f6b0783ea32a9a34c67",
+        "PROP-CANDIDATE-d95a9852cc45a81e326c05ef",
+        "PROP-CANDIDATE-6e97ab1da9fe135dc193d311",
+        "PROP-CANDIDATE-c39bfa4c6a449b9c41eade3a",
+        "PROP-CANDIDATE-00899d0e64c6643dac8b271a",
+        "PROP-CANDIDATE-ca10a52aae6b2108860e59dc",
+        "PROP-CANDIDATE-474c7137481aa74a35ee519b",
+        "PROP-CANDIDATE-caaf85c3bbe1f32c165f8b66"
+      ],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": [
+        {
+          "full_content": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+          "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+          "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f"
+        }
+      ]
+    },
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-SCOPE-CLAUSE",
+      "assessment": "AI_SOURCE_CHECKED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [],
+      "evidence_locations": [
+        {
+          "clause_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101::CLAUSE-1",
+          "evidence_id": "EV2-af0cb2c635c2e4ce498bf86df365250f674d2d825e6004e65ce50c2ee45f2c30",
+          "hierarchy": [
+            "Bộ luật Lao động 2019",
+            "Chương VI: TIỀN LƯƠNG",
+            "Điều 101: Tạm ứng tiền lương",
+            "Khoản 1"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 129,
+            "end_exclusive": true,
+            "start": 29,
+            "unit": "unicode_codepoint"
+          },
+          "type": "CLAUSE"
+        }
+      ],
+      "findings": "Câu hỏi chỉ rõ khoản 1 Điều 101; optional evidence hiện là đúng khoản nhưng required rỗng. Đề xuất đưa khoản 1 vào required sau review; gồm quyền + thỏa thuận + không lãi, không tự bắt toàn Điều.",
+      "human_decision": null,
+      "optional_evidence_ids": [
+        "EV2-af0cb2c635c2e4ce498bf86df365250f674d2d825e6004e65ce50c2ee45f2c30"
+      ],
+      "proposed_context_bundles": [],
+      "question_id": "SCOPE-CLAUSE",
+      "question_text": "Khoản 1 Điều 101 quy định gì theo snapshot?",
+      "question_types": [
+        "CLAUSE_SPECIFIC"
+      ],
+      "required_evidence_ids": [],
+      "required_proposition_candidates": [],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": [
+        {
+          "full_content": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1"
+        }
+      ]
+    },
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-SCOPE-POINT",
+      "assessment": "AI_SOURCE_CHECKED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [],
+      "evidence_locations": [
+        {
+          "clause_id": "DOC::TT_08_2021_TT_BGDDT::ANNEX-13::CHAP-I::ART-2::CLAUSE-4",
+          "evidence_id": "EV2-bfdd7629a09b67c1ae93fadaf8c468fd41a1793be3769b328a68454ce3e2d5c6",
+          "hierarchy": [
+            "Thông tư 08/2021/TT-BGDĐT ban hành Quy chế đào tạo trình độ đại học",
+            "QUY CHẾ ĐÀO TẠO TRÌNH ĐỘ ĐẠI HỌC",
+            "Chương I",
+            "Điều 2: Chương trình đào tạo và thời gian học tập",
+            "Khoản 4",
+            "Điểm a"
+          ],
+          "point_id": "DOC::TT_08_2021_TT_BGDDT::ANNEX-13::CHAP-I::ART-2::CLAUSE-4::POINT-a",
+          "span": {
+            "end": 1477,
+            "end_exclusive": true,
+            "start": 1241,
+            "unit": "unicode_codepoint"
+          },
+          "type": "POINT"
+        }
+      ],
+      "findings": "Có point evidence nhưng câu hỏi không nêu rõ văn bản/Điều/khoản/điểm. Cần viết lại identity từ evidence hierarchy, giữ parent lead-in; chưa xác định denominator.",
+      "human_decision": null,
+      "optional_evidence_ids": [
+        "EV2-bfdd7629a09b67c1ae93fadaf8c468fd41a1793be3769b328a68454ce3e2d5c6"
+      ],
+      "proposed_context_bundles": [],
+      "question_id": "SCOPE-POINT",
+      "question_text": "Điểm được chỉ định trong source reference quy định gì?",
+      "question_types": [
+        "POINT_SPECIFIC"
+      ],
+      "required_evidence_ids": [],
+      "required_proposition_candidates": [],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": [
+        {
+          "full_content": "Điều 2. Chương trình đào tạo và thời gian học tập\n1. Chương trình đào tạo được xây dựng theo đơn vị tín chỉ, cấu trúc từ các môn\nhọc hoặc học phần (sau đây gọi chung là học phần), trong đó phải có đủ các học\nphần bắt buộc và đáp ứng chuẩn chương trình đào tạo theo quy định hiện hành của\nBộ Giáo dục và Đào tạo. Trong trường hợp đào tạo song ngành hoặc ngành chính -\nngành phụ, chương trình đào tạo phải thể hiện rõ khối lượng học tập chung và\nriêng theo từng ngành.\n2. Nội dung, chuẩn đầu ra của chương trình đào tạo áp dụng chung đối với các\nhình thức, phương thức tổ chức đào tạo và đối tượng người học khác nhau. Đối với\nngười đã tốt nghiệp trình độ khác hoặc ngành khác, khối lượng học tập thực tế\nđược xác định trên cơ sở công nhận, hoặc chuyển đổi tín chỉ đã tích lũy và miễn\ntrừ học phần trong chương trình đào tạo trước.\n3. Chương trình đào tạo phải được công khai đối với người học trước khi tuyển\nsinh và khi bắt đầu khóa học; những thay đổi, điều chỉnh liên quan đến chương\ntrình đào tạo được thực hiện theo quy định hiện hành và công bố trước khi áp\ndụng, không gây tác động bất lợi cho sinh viên.\n4. Đối với mỗi hình thức đào tạo, chương trình đào tạo cần cung cấp kế hoạch\nhọc tập chuẩn toàn khóa để định hướng cho sinh viên.\na) Thời gian theo kế hoạch học tập chuẩn toàn khóa đối với hình thức đào tạo\nchính quy phải phù hợp với thời gian quy định trong khung cơ cấu hệ thống giáo\ndục quốc dân, đồng thời đảm bảo đa số sinh viên hoàn thành chương trình đào tạo;\nb) Thời gian theo kế hoạch học tập chuẩn toàn khóa đối với hình thức đào tạo\nvừa làm vừa học dài hơn tối thiểu 20% so với hình thức đào tạo chính quy của\ncùng chương trình đào tạo.\n5. Thời gian tối đa để sinh viên hoàn thành khóa học được quy định trong quy\nchế của cơ sở đào tạo, nhưng không vượt quá 02 lần thời gian theo kế hoạch học\ntập chuẩn toàn khóa đối với mỗi hình thức đào tạo. Đối với sinh viên học liên\nthông đã được miễn trừ khối lượng tín chỉ tích lũy, thời gian tối đa để sinh viên\nhoàn thành khóa học được xác định trên cơ sở thời gian theo kế hoạch học tập\nchuẩn toàn khóa giảm tương ứng với khối lượng được miễn trừ.",
+          "source_record_id": "DOC::TT_08_2021_TT_BGDDT::ANNEX-13::CHAP-I::ART-2",
+          "source_sha256": "5b95cb8642f7feb32462f97f76e19c6997576d8a49e5fea3ffe8b8bee4802c77"
+        }
+      ]
+    },
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-SCOPE-CONDITIONS",
+      "assessment": "AI_SOURCE_CHECKED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [],
+      "evidence_locations": [
+        {
+          "clause_id": null,
+          "evidence_id": "EV2-12afba92bdf9d68e65253a8f89288177a7cb04bc9d12b43a3512d87d019e15a2",
+          "hierarchy": [
+            "Bộ luật Lao động 2019",
+            "Chương VI: TIỀN LƯƠNG",
+            "Điều 101: Tạm ứng tiền lương"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 631,
+            "end_exclusive": true,
+            "start": 0,
+            "unit": "unicode_codepoint"
+          },
+          "type": "ARTICLE"
+        }
+      ],
+      "findings": "Thiếu tình huống/phạm vi; một optional clause không đủ suy ra tất cả điều kiện cần. Cần hỏi rõ trường hợp, không tự gán required.",
+      "human_decision": null,
+      "optional_evidence_ids": [
+        "EV2-12afba92bdf9d68e65253a8f89288177a7cb04bc9d12b43a3512d87d019e15a2"
+      ],
+      "proposed_context_bundles": [],
+      "question_id": "SCOPE-CONDITIONS",
+      "question_text": "Điều kiện áp dụng nào liên quan đến tình huống chưa được cung cấp?",
+      "question_types": [
+        "CONDITIONS"
+      ],
+      "required_evidence_ids": [],
+      "required_proposition_candidates": [],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": [
+        {
+          "full_content": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1"
+        }
+      ]
+    },
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-SCOPE-EXCEPTIONS",
+      "assessment": "AI_SOURCE_CHECKED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [],
+      "evidence_locations": [
+        {
+          "clause_id": null,
+          "evidence_id": "EV2-12afba92bdf9d68e65253a8f89288177a7cb04bc9d12b43a3512d87d019e15a2",
+          "hierarchy": [
+            "Bộ luật Lao động 2019",
+            "Chương VI: TIỀN LƯƠNG",
+            "Điều 101: Tạm ứng tiền lương"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 631,
+            "end_exclusive": true,
+            "start": 0,
+            "unit": "unicode_codepoint"
+          },
+          "type": "ARTICLE"
+        }
+      ],
+      "findings": "Thiếu trường hợp áp dụng; không thể chỉ lấy ngoại lệ nhập ngũ làm mọi ngoại lệ. Cần xác nhận phạm vi khoản 2 và quy tắc bị điều chỉnh.",
+      "human_decision": null,
+      "optional_evidence_ids": [
+        "EV2-12afba92bdf9d68e65253a8f89288177a7cb04bc9d12b43a3512d87d019e15a2"
+      ],
+      "proposed_context_bundles": [],
+      "question_id": "SCOPE-EXCEPTIONS",
+      "question_text": "Những ngoại lệ nào liên quan đến trường hợp chưa rõ phạm vi?",
+      "question_types": [
+        "EXCEPTIONS"
+      ],
+      "required_evidence_ids": [],
+      "required_proposition_candidates": [],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": [
+        {
+          "full_content": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1"
+        }
+      ]
+    },
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-SCOPE-RIGHTS",
+      "assessment": "AI_SOURCE_CHECKED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [],
+      "evidence_locations": [
+        {
+          "clause_id": null,
+          "evidence_id": "EV2-12afba92bdf9d68e65253a8f89288177a7cb04bc9d12b43a3512d87d019e15a2",
+          "hierarchy": [
+            "Bộ luật Lao động 2019",
+            "Chương VI: TIỀN LƯƠNG",
+            "Điều 101: Tạm ứng tiền lương"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 631,
+            "end_exclusive": true,
+            "start": 0,
+            "unit": "unicode_codepoint"
+          },
+          "type": "ARTICLE"
+        }
+      ],
+      "findings": "Chưa xác định chủ thể; quyền NLĐ và nghĩa vụ NSDLĐ không được hoán đổi. Cần làm rõ chủ thể và khoản.",
+      "human_decision": null,
+      "optional_evidence_ids": [
+        "EV2-12afba92bdf9d68e65253a8f89288177a7cb04bc9d12b43a3512d87d019e15a2"
+      ],
+      "proposed_context_bundles": [],
+      "question_id": "SCOPE-RIGHTS",
+      "question_text": "Quyền và nghĩa vụ của chủ thể chưa xác định là gì?",
+      "question_types": [
+        "RIGHTS_AND_OBLIGATIONS"
+      ],
+      "required_evidence_ids": [],
+      "required_proposition_candidates": [],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": [
+        {
+          "full_content": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1"
+        }
+      ]
+    },
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-SCOPE-PRACTICAL",
+      "assessment": "AI_SOURCE_CHECKED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [],
+      "evidence_locations": [
+        {
+          "clause_id": null,
+          "evidence_id": "EV2-12afba92bdf9d68e65253a8f89288177a7cb04bc9d12b43a3512d87d019e15a2",
+          "hierarchy": [
+            "Bộ luật Lao động 2019",
+            "Chương VI: TIỀN LƯƠNG",
+            "Điều 101: Tạm ứng tiền lương"
+          ],
+          "point_id": null,
+          "span": {
+            "end": 631,
+            "end_exclusive": true,
+            "start": 0,
+            "unit": "unicode_codepoint"
+          },
+          "type": "ARTICLE"
+        }
+      ],
+      "findings": "Không có dữ kiện vụ việc; chưa thể kết luận áp dụng. Cần các facts liên quan nghỉ/thỏa thuận/nghĩa vụ công dân/nhập ngũ/nghỉ năm, không tự điền facts.",
+      "human_decision": null,
+      "optional_evidence_ids": [
+        "EV2-12afba92bdf9d68e65253a8f89288177a7cb04bc9d12b43a3512d87d019e15a2"
+      ],
+      "proposed_context_bundles": [],
+      "question_id": "SCOPE-PRACTICAL",
+      "question_text": "Áp dụng vào tình huống thực tế chưa đủ dữ kiện như thế nào?",
+      "question_types": [
+        "PRACTICAL_APPLICATION",
+        "MULTI_CLAUSE",
+        "CONDITIONS",
+        "EXCEPTIONS"
+      ],
+      "required_evidence_ids": [],
+      "required_proposition_candidates": [],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": [
+        {
+          "full_content": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1"
+        }
+      ]
+    },
+    {
+      "all_referenced_sources_read": true,
+      "annotation_id": "ANNO-CANDIDATE-SCOPE-UNRESOLVED",
+      "assessment": "AI_PROPOSED",
+      "conclusion_proposal": "Chưa phê duyệt; đối chiếu các findings và từng case trong checklist.",
+      "denominator_verified_by_human": false,
+      "dependency_relations_to_review": [],
+      "evidence_locations": [],
+      "findings": "Không có source reference hoặc tình huống; INSUFFICIENT_SOURCE là lựa chọn đề xuất để người duyệt cân nhắc, không phải quyết định đã ký.",
+      "human_decision": null,
+      "optional_evidence_ids": [],
+      "proposed_context_bundles": [],
+      "question_id": "SCOPE-UNRESOLVED",
+      "question_text": "Tôi cần làm gì trong trường hợp này?",
+      "question_types": [
+        "PRACTICAL_APPLICATION"
+      ],
+      "required_evidence_ids": [],
+      "required_proposition_candidates": [],
+      "review_status": "NEEDS_REVIEW",
+      "source_records": []
+    }
+  ],
+  "claim_segmentation_audit": [
+    {
+      "answer_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-01-FULL-SOURCE",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-afc5a1d0f69b240c2925b042",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 43,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 41. Mục tiêu của giáo dục thường xuyên",
+      "question_id": "AUDIT6-01",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-01-FULL-SOURCE",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-56747f6f61043872befea07b",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 370,
+        "end_exclusive": true,
+        "start": 44,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Giáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+      "question_id": "AUDIT6-01",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-FULL-SOURCE",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-b76f6d1fbf338f1f4504055b",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 28,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 101. Tạm ứng tiền lương",
+      "question_id": "AUDIT6-10",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-FULL-SOURCE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-08fc9e761a4dbbc42c849c64",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 129,
+        "end_exclusive": true,
+        "start": 29,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-FULL-SOURCE",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-942c2571ff5bea56acd1ea42",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 422,
+        "end_exclusive": true,
+        "start": 130,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-FULL-SOURCE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-177e732a279f3ef2e1c98220",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 521,
+        "end_exclusive": true,
+        "start": 423,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-FULL-SOURCE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-32d352ef305f98a27dc9e263",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 631,
+        "end_exclusive": true,
+        "start": 522,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-15-FULL-SOURCE",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-a2411f333f2ec65da6731069",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 31,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 450. Mua bán quyền tài sản",
+      "question_id": "AUDIT6-15",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-15-FULL-SOURCE",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-cb624ea8d340839ec619b8e5",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 182,
+        "end_exclusive": true,
+        "start": 32,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.",
+      "question_id": "AUDIT6-15",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-15-FULL-SOURCE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-f2b66bf41ce7e10eab90319c",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 388,
+        "end_exclusive": true,
+        "start": 183,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.",
+      "question_id": "AUDIT6-15",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-15-FULL-SOURCE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-5762f6b837b1913bf7f3e06e",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 602,
+        "end_exclusive": true,
+        "start": 389,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+      "question_id": "AUDIT6-15",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "9012178006c0050fe48a23a46f15c282dc436f4488d4c1d5b7bd6860d59f8c3f",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-15-CLAUSE3-ONLY",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-09f1193e8600502e10ad67e5",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 213,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+      "question_id": "AUDIT6-15",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "16ef16324a5a918cf41e7968e4a5f95d52fa087a7176f08bd83a71e21748b52d",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-01-PARTIAL-QUOTE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-3e38174b2224aee2ddb6b618",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 70,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Giáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học",
+      "question_id": "AUDIT6-01",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "b2f06bfe11ba8dbe1d693056c0ccd8f28ae0e1d34d3cf41f0705d38f17173502",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-MISSING-EXCEPTION",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-dbf2ba33114fbc459134a0ec",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 28,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 101. Tạm ứng tiền lương",
+      "question_id": "AUDIT6-10",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "b2f06bfe11ba8dbe1d693056c0ccd8f28ae0e1d34d3cf41f0705d38f17173502",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-MISSING-EXCEPTION",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-edb2c03b5458d63e9efcf224",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 129,
+        "end_exclusive": true,
+        "start": 29,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "b2f06bfe11ba8dbe1d693056c0ccd8f28ae0e1d34d3cf41f0705d38f17173502",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-MISSING-EXCEPTION",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-a27e1c94e6ab525bf65fb1b7",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 422,
+        "end_exclusive": true,
+        "start": 130,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "b2f06bfe11ba8dbe1d693056c0ccd8f28ae0e1d34d3cf41f0705d38f17173502",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-MISSING-EXCEPTION",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-5a29e2b5ce2f02c0283c65b3",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 533,
+        "end_exclusive": true,
+        "start": 424,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "89ff9cfe7e032283fda35666ef7d0d325efc201d1fdcb47f94ec9ffb694248c1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-MISSING-CONDITION",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-d9948d203d68c1e76b7f7e40",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 28,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 101. Tạm ứng tiền lương",
+      "question_id": "AUDIT6-10",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "89ff9cfe7e032283fda35666ef7d0d325efc201d1fdcb47f94ec9ffb694248c1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-MISSING-CONDITION",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-7d6d974749cc240f4d9201db",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 92,
+        "end_exclusive": true,
+        "start": 29,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Người lao động được tạm ứng tiền lương và không bị tính lãi.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "89ff9cfe7e032283fda35666ef7d0d325efc201d1fdcb47f94ec9ffb694248c1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-MISSING-CONDITION",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-249af7f2679b9dc45757ac4a",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 385,
+        "end_exclusive": true,
+        "start": 93,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "89ff9cfe7e032283fda35666ef7d0d325efc201d1fdcb47f94ec9ffb694248c1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-MISSING-CONDITION",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-47391b22c130d2d07b82451c",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 484,
+        "end_exclusive": true,
+        "start": 386,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "89ff9cfe7e032283fda35666ef7d0d325efc201d1fdcb47f94ec9ffb694248c1",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-MISSING-CONDITION",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-ca3ec6896d01fda6235a0849",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 594,
+        "end_exclusive": true,
+        "start": 485,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "e1ce6ca36e7c6d89c0291487300a2262d587deeedfddf46a5c1691d4fb5e5e28",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-LIMIT",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-ec2351cfa918a3c12b974269",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 28,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 101. Tạm ứng tiền lương",
+      "question_id": "AUDIT6-10",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "e1ce6ca36e7c6d89c0291487300a2262d587deeedfddf46a5c1691d4fb5e5e28",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-LIMIT",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-b0412e01297743aec49e4b54",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 129,
+        "end_exclusive": true,
+        "start": 29,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "e1ce6ca36e7c6d89c0291487300a2262d587deeedfddf46a5c1691d4fb5e5e28",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-LIMIT",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-f2995ba4beae9785fd0b877a",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 422,
+        "end_exclusive": true,
+        "start": 130,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 02 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "e1ce6ca36e7c6d89c0291487300a2262d587deeedfddf46a5c1691d4fb5e5e28",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-LIMIT",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-54d92d6a267ea654324b7bf4",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 521,
+        "end_exclusive": true,
+        "start": 423,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "e1ce6ca36e7c6d89c0291487300a2262d587deeedfddf46a5c1691d4fb5e5e28",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-LIMIT",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-5e56a558085253e5dd3cd1ea",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 631,
+        "end_exclusive": true,
+        "start": 522,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a9a54abec5b17bc16e4810e75a28157974eb0c1fdd9a6d495cf7ab0cdb7286c5",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-DEADLINE",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-363267b2ba0895f6b3522ab8",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 28,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 101. Tạm ứng tiền lương",
+      "question_id": "AUDIT6-10",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a9a54abec5b17bc16e4810e75a28157974eb0c1fdd9a6d495cf7ab0cdb7286c5",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-DEADLINE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-aa31d96c19b8b95ebc26d3bb",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 129,
+        "end_exclusive": true,
+        "start": 29,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a9a54abec5b17bc16e4810e75a28157974eb0c1fdd9a6d495cf7ab0cdb7286c5",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-DEADLINE",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-6cf7b9abb6cd3963c49f4db5",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 422,
+        "end_exclusive": true,
+        "start": 130,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 ngày trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "a9a54abec5b17bc16e4810e75a28157974eb0c1fdd9a6d495cf7ab0cdb7286c5",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-DEADLINE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-998f9f74d9a7c13387d0a90b",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 521,
+        "end_exclusive": true,
+        "start": 423,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a9a54abec5b17bc16e4810e75a28157974eb0c1fdd9a6d495cf7ab0cdb7286c5",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-DEADLINE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-db47aa41f92e6ca14035931d",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 631,
+        "end_exclusive": true,
+        "start": 522,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "7878c05902dab4c4435a4feff8f46211d74b468e2b33151a12094176c5b6b943",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-SUBJECT",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-4d5e216343959f88516e391c",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 28,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 101. Tạm ứng tiền lương",
+      "question_id": "AUDIT6-10",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "7878c05902dab4c4435a4feff8f46211d74b468e2b33151a12094176c5b6b943",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-SUBJECT",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-72466f71f4321c46ef96cff9",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 137,
+        "end_exclusive": true,
+        "start": 29,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Người sử dụng lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "7878c05902dab4c4435a4feff8f46211d74b468e2b33151a12094176c5b6b943",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-SUBJECT",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-04758c27651cb81439e47aae",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 430,
+        "end_exclusive": true,
+        "start": 138,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "7878c05902dab4c4435a4feff8f46211d74b468e2b33151a12094176c5b6b943",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-SUBJECT",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-bb87d64484de2e66f033bb79",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 529,
+        "end_exclusive": true,
+        "start": 431,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "7878c05902dab4c4435a4feff8f46211d74b468e2b33151a12094176c5b6b943",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-SUBJECT",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-ec1cff0eeb13729e8cdec726",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 639,
+        "end_exclusive": true,
+        "start": 530,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a5f8f79d9b998a590bef5602c7f7f68c04ac187943dd6326b2a52784bf379a23",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-b1f50009a5827c8f88fa5341",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 28,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 101. Tạm ứng tiền lương",
+      "question_id": "AUDIT6-10",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a5f8f79d9b998a590bef5602c7f7f68c04ac187943dd6326b2a52784bf379a23",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-b66dc446e02b746e084c8535",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 129,
+        "end_exclusive": true,
+        "start": 29,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a5f8f79d9b998a590bef5602c7f7f68c04ac187943dd6326b2a52784bf379a23",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-9248593f730d57e5ad411d4b",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 422,
+        "end_exclusive": true,
+        "start": 130,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a5f8f79d9b998a590bef5602c7f7f68c04ac187943dd6326b2a52784bf379a23",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-5b03b56251bd6000c26fda50",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 521,
+        "end_exclusive": true,
+        "start": 423,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a5f8f79d9b998a590bef5602c7f7f68c04ac187943dd6326b2a52784bf379a23",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-555a1dbe3c7b5b7b2e6bef3d",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 631,
+        "end_exclusive": true,
+        "start": 522,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "a5f8f79d9b998a590bef5602c7f7f68c04ac187943dd6326b2a52784bf379a23",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+      "category": "Conclusion",
+      "claim_id": "CLAIM-CANDIDATE-6eef248a3507dcfa8b2e2d91",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 722,
+        "end_exclusive": true,
+        "start": 632,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Kết luận sai dùng riêng cho test: người lao động nhập ngũ luôn được tạm ứng theo Điều 101.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "226737b1d513647e94b083941681dbe99155d665b5825f3f237813c91bb190ff",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-2373dc078bf3daa2aab34225",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 28,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 101. Tạm ứng tiền lương",
+      "question_id": "AUDIT6-10",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "226737b1d513647e94b083941681dbe99155d665b5825f3f237813c91bb190ff",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-f0e740278a16e6f5c209d714",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 129,
+        "end_exclusive": true,
+        "start": 29,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "226737b1d513647e94b083941681dbe99155d665b5825f3f237813c91bb190ff",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-79848dd39d68a105fad67feb",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 422,
+        "end_exclusive": true,
+        "start": 130,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "226737b1d513647e94b083941681dbe99155d665b5825f3f237813c91bb190ff",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-7ec41be7da6d5cf67e29cabc",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 521,
+        "end_exclusive": true,
+        "start": 423,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "226737b1d513647e94b083941681dbe99155d665b5825f3f237813c91bb190ff",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-9c17be3d958fbc14ca461d73",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": false,
+      "original_answer_span": {
+        "end": 631,
+        "end_exclusive": true,
+        "start": 522,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Exact source excerpt in scoped record; proposed lexical support only, semantic completeness and dependencies pending.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": true
+    },
+    {
+      "answer_sha256": "226737b1d513647e94b083941681dbe99155d665b5825f3f237813c91bb190ff",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+      "category": "Unsupported assertion candidate",
+      "claim_id": "CLAIM-CANDIDATE-e540f7a33d5acc8915a772c3",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 730,
+        "end_exclusive": true,
+        "start": 632,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Claim không có nguồn, chỉ dùng cho test: mọi người tự động được nhận thêm một khoản thưởng bất kỳ.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-FOREIGN-SOURCE",
+      "category": "Heading",
+      "claim_id": "CLAIM-CANDIDATE-3bafe7bf728733b33af29b9e",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 31,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Điều 450. Mua bán quyền tài sản",
+      "question_id": "AUDIT6-10",
+      "rationale": "Heading/citation identity only; exclude from substantive coverage denominator.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-FOREIGN-SOURCE",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-ae7121581d506bcd83ee3e4a",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 182,
+        "end_exclusive": true,
+        "start": 32,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-FOREIGN-SOURCE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-4d4f1e3ca4e3e3e9acad36a7",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 388,
+        "end_exclusive": true,
+        "start": 183,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-FOREIGN-SOURCE",
+      "category": "Legal factual claim",
+      "claim_id": "CLAIM-CANDIDATE-87dfdf7cbf3193749427bc23",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 602,
+        "end_exclusive": true,
+        "start": 389,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    },
+    {
+      "answer_sha256": "625e8c290f97146b5d5b1c63b85e89cebecd9ff782ea646a5d5dd51b31c81351",
+      "assessment": "AI_SOURCE_CHECKED",
+      "case_id": "AUDIT6-10-PARAPHRASE-UNREVIEWED",
+      "category": "Compound claim",
+      "claim_id": "CLAIM-CANDIDATE-fc2e4b264b8a5042145fbd99",
+      "classification": "UNKNOWN",
+      "human_decision": null,
+      "needs_segmentation_or_scope_correction": true,
+      "original_answer_span": {
+        "end": 106,
+        "end_exclusive": true,
+        "start": 0,
+        "unit": "unicode_codepoint"
+      },
+      "original_text": "Việc ứng lương do hai bên thỏa thuận và không tính lãi; các trường hợp khác cần đối chiếu đầy đủ Điều 101.",
+      "question_id": "AUDIT6-10",
+      "rationale": "Not an exact scoped source excerpt; compare actor, number, condition, negation and scope manually; no automatic contradiction verdict.",
+      "review_status": "NEEDS_REVIEW",
+      "source_literal_match": false
+    }
+  ],
+  "conclusion_audit": [
+    {
+      "answer_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-01-FULL-SOURCE",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-01-FULL-SOURCE",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "SOURCE_COMPLETE_CANDIDATE_REVIEW_CONCLUSION",
+      "question_id": "AUDIT6-01",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-FULL-SOURCE",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-FULL-SOURCE",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "SOURCE_COMPLETE_CANDIDATE_REVIEW_CONCLUSION",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-15-FULL-SOURCE",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-15-FULL-SOURCE",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "SOURCE_COMPLETE_CANDIDATE_REVIEW_CONCLUSION",
+      "question_id": "AUDIT6-15",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "9012178006c0050fe48a23a46f15c282dc436f4488d4c1d5b7bd6860d59f8c3f",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-15-CLAUSE3-ONLY",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-15-CLAUSE3-ONLY",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [
+        "PROP-CANDIDATE-09ba6cf7bda3c82ade253605",
+        "PROP-CANDIDATE-4bc66f6b0783ea32a9a34c67",
+        "PROP-CANDIDATE-d95a9852cc45a81e326c05ef",
+        "PROP-CANDIDATE-6e97ab1da9fe135dc193d311",
+        "PROP-CANDIDATE-c39bfa4c6a449b9c41eade3a",
+        "PROP-CANDIDATE-00899d0e64c6643dac8b271a"
+      ],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-15",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "16ef16324a5a918cf41e7968e4a5f95d52fa087a7176f08bd83a71e21748b52d",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-01-PARTIAL-QUOTE",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-01-PARTIAL-QUOTE",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [
+        "PROP-CANDIDATE-05c20c7bea771c498f8d4322",
+        "PROP-CANDIDATE-91c9725482813d8117d5e03e",
+        "PROP-CANDIDATE-13d9c37711d96ff5bb022ab8",
+        "PROP-CANDIDATE-4bf4ad082ee4a095c2867567",
+        "PROP-CANDIDATE-8f19f5211845795ab384e0a7",
+        "PROP-CANDIDATE-a4d8ba76aa4c9a4a2d445f9c",
+        "PROP-CANDIDATE-561d7cc3ac4f94e8c7e0d5e0",
+        "PROP-CANDIDATE-df2fa2112d1bdd2726d3ce7e",
+        "PROP-CANDIDATE-fd461719d75b0e5f43007e11",
+        "PROP-CANDIDATE-416c63fd4f5b271337a7f725"
+      ],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-01",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "b2f06bfe11ba8dbe1d693056c0ccd8f28ae0e1d34d3cf41f0705d38f17173502",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-MISSING-EXCEPTION",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-MISSING-EXCEPTION",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [
+        "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c"
+      ],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "89ff9cfe7e032283fda35666ef7d0d325efc201d1fdcb47f94ec9ffb694248c1",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-MISSING-CONDITION",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-MISSING-CONDITION",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [
+        "PROP-CANDIDATE-5ca5dc2b503edd77810de040"
+      ],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "e1ce6ca36e7c6d89c0291487300a2262d587deeedfddf46a5c1691d4fb5e5e28",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-WRONG-LIMIT",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-WRONG-LIMIT",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [
+        "PROP-CANDIDATE-e65bb36a8e7f3ea02c1e606e"
+      ],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "a9a54abec5b17bc16e4810e75a28157974eb0c1fdd9a6d495cf7ab0cdb7286c5",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-WRONG-DEADLINE",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-WRONG-DEADLINE",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [
+        "PROP-CANDIDATE-6f58cea691e59e7f0087aa5d"
+      ],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "7878c05902dab4c4435a4feff8f46211d74b468e2b33151a12094176c5b6b943",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-WRONG-SUBJECT",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-WRONG-SUBJECT",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [
+        "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd"
+      ],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "a5f8f79d9b998a590bef5602c7f7f68c04ac187943dd6326b2a52784bf379a23",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-WRONG-CONCLUSION",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-WRONG-CONCLUSION",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "226737b1d513647e94b083941681dbe99155d665b5825f3f237813c91bb190ff",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-UNSUPPORTED-CLAIM",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-UNSUPPORTED-CLAIM",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-FOREIGN-SOURCE",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-FOREIGN-SOURCE",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [
+        "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd",
+        "PROP-CANDIDATE-5ca5dc2b503edd77810de040",
+        "PROP-CANDIDATE-22c5a62176d67a878bf41976",
+        "PROP-CANDIDATE-2e820d91f5adf7fdc2783339",
+        "PROP-CANDIDATE-9006f6e11e01d3f39b556f88",
+        "PROP-CANDIDATE-6f58cea691e59e7f0087aa5d",
+        "PROP-CANDIDATE-e65bb36a8e7f3ea02c1e606e",
+        "PROP-CANDIDATE-ca0ef6458d862776cd06e88c",
+        "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c",
+        "PROP-CANDIDATE-638c74617240a0f24ed308ce",
+        "PROP-CANDIDATE-0b8b86f970f33b477cb638d7",
+        "PROP-CANDIDATE-0e5d23a252d5888437b54c3a"
+      ],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "625e8c290f97146b5d5b1c63b85e89cebecd9ff782ea646a5d5dd51b31c81351",
+      "approval_receipts": [],
+      "case_id": "AUDIT6-10-PARAPHRASE-UNREVIEWED",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-AUDIT6-10-PARAPHRASE-UNREVIEWED",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [
+        "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd",
+        "PROP-CANDIDATE-5ca5dc2b503edd77810de040",
+        "PROP-CANDIDATE-22c5a62176d67a878bf41976",
+        "PROP-CANDIDATE-2e820d91f5adf7fdc2783339",
+        "PROP-CANDIDATE-9006f6e11e01d3f39b556f88",
+        "PROP-CANDIDATE-6f58cea691e59e7f0087aa5d",
+        "PROP-CANDIDATE-e65bb36a8e7f3ea02c1e606e",
+        "PROP-CANDIDATE-ca0ef6458d862776cd06e88c",
+        "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c",
+        "PROP-CANDIDATE-638c74617240a0f24ed308ce",
+        "PROP-CANDIDATE-0b8b86f970f33b477cb638d7",
+        "PROP-CANDIDATE-0e5d23a252d5888437b54c3a"
+      ],
+      "proposal": "REVIEW_OMISSIONS_AND_INCONSISTENCIES",
+      "question_id": "AUDIT6-10",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "approval_receipts": [],
+      "case_id": "SCOPE-CLAUSE-NO-GOLD",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-SCOPE-CLAUSE-NO-GOLD",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "INSUFFICIENT_INPUT",
+      "question_id": "SCOPE-CLAUSE",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "approval_receipts": [],
+      "case_id": "SCOPE-POINT-NO-GOLD",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-SCOPE-POINT-NO-GOLD",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "INSUFFICIENT_INPUT",
+      "question_id": "SCOPE-POINT",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "approval_receipts": [],
+      "case_id": "SCOPE-CONDITIONS-NO-GOLD",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-SCOPE-CONDITIONS-NO-GOLD",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "INSUFFICIENT_INPUT",
+      "question_id": "SCOPE-CONDITIONS",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "approval_receipts": [],
+      "case_id": "SCOPE-EXCEPTIONS-NO-GOLD",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-SCOPE-EXCEPTIONS-NO-GOLD",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "INSUFFICIENT_INPUT",
+      "question_id": "SCOPE-EXCEPTIONS",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "approval_receipts": [],
+      "case_id": "SCOPE-RIGHTS-NO-GOLD",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-SCOPE-RIGHTS-NO-GOLD",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "INSUFFICIENT_INPUT",
+      "question_id": "SCOPE-RIGHTS",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "approval_receipts": [],
+      "case_id": "SCOPE-PRACTICAL-NO-GOLD",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-SCOPE-PRACTICAL-NO-GOLD",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "INSUFFICIENT_INPUT",
+      "question_id": "SCOPE-PRACTICAL",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    },
+    {
+      "answer_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "approval_receipts": [],
+      "case_id": "SCOPE-UNRESOLVED-NO-GOLD",
+      "checklist": [
+        {
+          "facet": "answers_question",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "exceptions_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "no_unverified_current_law_assertion",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "obligations_complete",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "subjects_preserved",
+          "human_decision": null,
+          "rationale": null
+        },
+        {
+          "facet": "within_source",
+          "human_decision": null,
+          "rationale": null
+        }
+      ],
+      "classification": "UNKNOWN",
+      "conclusion_id": "CONCLUSION-CANDIDATE-SCOPE-UNRESOLVED-NO-GOLD",
+      "human_decision": null,
+      "literal_fragments_absent_not_semantic_missing_verdict": [],
+      "proposal": "INSUFFICIENT_INPUT",
+      "question_id": "SCOPE-UNRESOLVED",
+      "review_status": "NEEDS_REVIEW",
+      "semantic_coverage": null,
+      "training_eligible": false
+    }
+  ],
+  "context_bundles": [
+    {
+      "bundle_id": "AUDIT6-01-CONTEXT-1",
+      "proposition_ids": [
+        "PROP-CANDIDATE-522991a5f3f6e6ede776b055",
+        "PROP-CANDIDATE-05c20c7bea771c498f8d4322",
+        "PROP-CANDIDATE-91c9725482813d8117d5e03e"
+      ],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+      "source_span": {
+        "end": 146,
+        "end_exclusive": true,
+        "start": 71,
+        "unit": "unicode_codepoint"
+      },
+      "text": "tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời"
+    },
+    {
+      "bundle_id": "AUDIT6-01-CONTEXT-2",
+      "proposition_ids": [
+        "PROP-CANDIDATE-13d9c37711d96ff5bb022ab8",
+        "PROP-CANDIDATE-4bf4ad082ee4a095c2867567",
+        "PROP-CANDIDATE-8f19f5211845795ab384e0a7",
+        "PROP-CANDIDATE-a4d8ba76aa4c9a4a2d445f9c"
+      ],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+      "source_span": {
+        "end": 268,
+        "end_exclusive": true,
+        "start": 152,
+        "unit": "unicode_codepoint"
+      },
+      "text": "phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ"
+    },
+    {
+      "bundle_id": "AUDIT6-01-CONTEXT-3",
+      "proposition_ids": [
+        "PROP-CANDIDATE-561d7cc3ac4f94e8c7e0d5e0",
+        "PROP-CANDIDATE-df2fa2112d1bdd2726d3ce7e",
+        "PROP-CANDIDATE-fd461719d75b0e5f43007e11"
+      ],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+      "source_span": {
+        "end": 335,
+        "end_exclusive": true,
+        "start": 272,
+        "unit": "unicode_codepoint"
+      },
+      "text": "tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội"
+    },
+    {
+      "bundle_id": "AUDIT6-01-CONTEXT-4",
+      "proposition_ids": [
+        "PROP-CANDIDATE-416c63fd4f5b271337a7f725"
+      ],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+      "source_span": {
+        "end": 370,
+        "end_exclusive": true,
+        "start": 337,
+        "unit": "unicode_codepoint"
+      },
+      "text": "góp phần xây dựng xã hội học tập."
+    },
+    {
+      "bundle_id": "AUDIT6-10-CONTEXT-1",
+      "proposition_ids": [
+        "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd",
+        "PROP-CANDIDATE-5ca5dc2b503edd77810de040",
+        "PROP-CANDIDATE-22c5a62176d67a878bf41976"
+      ],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+      "source_span": {
+        "end": 129,
+        "end_exclusive": true,
+        "start": 32,
+        "unit": "unicode_codepoint"
+      },
+      "text": "Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi."
+    },
+    {
+      "bundle_id": "AUDIT6-10-CONTEXT-2",
+      "proposition_ids": [
+        "PROP-CANDIDATE-2e820d91f5adf7fdc2783339",
+        "PROP-CANDIDATE-9006f6e11e01d3f39b556f88",
+        "PROP-CANDIDATE-6f58cea691e59e7f0087aa5d",
+        "PROP-CANDIDATE-e65bb36a8e7f3ea02c1e606e",
+        "PROP-CANDIDATE-ca0ef6458d862776cd06e88c",
+        "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c"
+      ],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+      "source_span": {
+        "end": 521,
+        "end_exclusive": true,
+        "start": 133,
+        "unit": "unicode_codepoint"
+      },
+      "text": "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương."
+    },
+    {
+      "bundle_id": "AUDIT6-10-CONTEXT-3",
+      "proposition_ids": [
+        "PROP-CANDIDATE-638c74617240a0f24ed308ce",
+        "PROP-CANDIDATE-0b8b86f970f33b477cb638d7",
+        "PROP-CANDIDATE-0e5d23a252d5888437b54c3a"
+      ],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+      "source_span": {
+        "end": 631,
+        "end_exclusive": true,
+        "start": 525,
+        "unit": "unicode_codepoint"
+      },
+      "text": "Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ."
+    },
+    {
+      "bundle_id": "AUDIT6-15-CONTEXT-1",
+      "proposition_ids": [
+        "PROP-CANDIDATE-09ba6cf7bda3c82ade253605",
+        "PROP-CANDIDATE-4bc66f6b0783ea32a9a34c67",
+        "PROP-CANDIDATE-d95a9852cc45a81e326c05ef"
+      ],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+      "source_span": {
+        "end": 182,
+        "end_exclusive": true,
+        "start": 35,
+        "unit": "unicode_codepoint"
+      },
+      "text": "Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán."
+    },
+    {
+      "bundle_id": "AUDIT6-15-CONTEXT-2",
+      "proposition_ids": [
+        "PROP-CANDIDATE-6e97ab1da9fe135dc193d311",
+        "PROP-CANDIDATE-c39bfa4c6a449b9c41eade3a",
+        "PROP-CANDIDATE-00899d0e64c6643dac8b271a"
+      ],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+      "source_span": {
+        "end": 388,
+        "end_exclusive": true,
+        "start": 186,
+        "unit": "unicode_codepoint"
+      },
+      "text": "Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả."
+    },
+    {
+      "bundle_id": "AUDIT6-15-CONTEXT-3",
+      "proposition_ids": [
+        "PROP-CANDIDATE-ca10a52aae6b2108860e59dc",
+        "PROP-CANDIDATE-474c7137481aa74a35ee519b",
+        "PROP-CANDIDATE-caaf85c3bbe1f32c165f8b66"
+      ],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "role": "PROPOSED_CONTEXT_BUNDLE_NOT_INDEPENDENT_RULE_COUNT",
+      "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+      "source_span": {
+        "end": 602,
+        "end_exclusive": true,
+        "start": 392,
+        "unit": "unicode_codepoint"
+      },
+      "text": "Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định."
+    }
+  ],
+  "counts": {
+    "annotations": 10,
+    "atomic_claim_candidates": 55,
+    "claims": 54,
+    "claims_needing_segmentation_or_scope_correction": 29,
+    "conclusions": 21,
+    "propositions": 32,
+    "propositions_needing_structural_correction": 17
+  },
+  "current_law_certified": false,
+  "expert_review": "PENDING",
+  "human_review": "PENDING",
+  "reviewer_policy_mapping": {
+    "AI_SOURCE_CHECKED": {
+      "approval": false,
+      "existing_status": "SOURCE_CHECKED"
+    },
+    "EXPERT_APPROVED": {
+      "approval": "ONLY_AFTER_EXISTING_AUTHENTICATED_WORKFLOW",
+      "existing_status": "EXPERT_APPROVED",
+      "note": "Real expertise evidence and distinct authorized expert after human review."
+    },
+    "INDEPENDENT_HUMAN_REVIEWED": {
+      "approval": "ONLY_AFTER_EXISTING_AUTHENTICATED_WORKFLOW",
+      "existing_status": "HUMAN_REVIEWED",
+      "note": "Actual independent identity, scope and valid signed receipts required."
+    },
+    "RESEARCHER_REVIEWED": {
+      "approval": false,
+      "existing_status": "NEEDS_REVIEW",
+      "note": "External descriptive role/provenance only; no promotion to HUMAN_REVIEWED on self-review."
+    },
+    "decisions": "Blank checklist choices are not signatures or receipts. Import decisions only through existing authenticated workflow; ACCEPT alone does not open gate.",
+    "research_grade_future_proposal": "Separate snapshot-only research release could be considered by user in a later task. Not implemented, not export-authorized."
+  },
+  "version": "task628b-review-preparation-1"
+}
