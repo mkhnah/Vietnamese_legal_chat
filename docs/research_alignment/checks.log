@@ -1,0 +1,44 @@
+176 core unittest cases
+
+................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 176 tests in 13.583s
+
+OK
+
+
+8 finalization unittest cases
+
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.938s
+
+OK
+
+
+Accepted analyzer --reproduce
+
+{"actual_accepted": 70, "batch1_accepted": 43, "validation": {"protection_counts": {"original": 414, "minimum": 423, "effective": 437}, "payloads_checked": 70, "evidence_spans_checked": 165, "source_fingerprints_checked": 60, "holdout_violations": [], "group_conflicts": [], "errors": []}, "reproducibility": "PASS"}
+
+
+Training gate --require-gold-ready (expected exit 1; before new files)
+
+{
+  "success": true,
+  "version": "task628a-gold-candidates-1",
+  "integrity_verified": true,
+  "implementation_ready": true,
+  "gold_data_ready": false,
+  "independent_review": "PENDING",
+  "semantic_coverage": "UNVERIFIED",
+  "training_export_allowed": false,
+  "counts": {
+    "annotations": 10,
+    "propositions": 32,
+    "claims": 54,
+    "conclusions": 21,
+    "benchmark_candidates": 14
+  },
+  "errors": []
+}
+{"success": false, "error": "TRAINING_EXPORT_BLOCKED: no approved gold release; candidates are not training data"}

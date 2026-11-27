@@ -1,0 +1,92 @@
+[
+  {
+    "id": "EDU_SUBJECT",
+    "reproduced": true,
+    "before": "FALSE_POSITIVE_COMPLETE"
+  },
+  {
+    "id": "EDU_NEGATION",
+    "reproduced": true,
+    "before": "FALSE_POSITIVE_COMPLETE"
+  },
+  {
+    "id": "EDU_MISSING_SPECIALISM",
+    "reproduced": true,
+    "before": "DETECTED_COMPONENT_GAP"
+  },
+  {
+    "id": "CIV_AND_OR",
+    "reproduced": true,
+    "before": "FALSE_POSITIVE_COMPLETE"
+  },
+  {
+    "id": "CIV_SUBJECT",
+    "reproduced": true,
+    "before": "DETECTED_GAP_WITHOUT_SEMANTIC_DIAGNOSIS"
+  },
+  {
+    "id": "CIV_NO_JOINT",
+    "reproduced": true,
+    "before": "FALSE_POSITIVE_COMPLETE"
+  },
+  {
+    "id": "LAB_NO_RETURN",
+    "reproduced": true,
+    "before": "FALSE_POSITIVE_COMPLETE"
+  },
+  {
+    "id": "LAB_INVERT_MIN",
+    "reproduced": true,
+    "before": "DETECTED_GAP_WITHOUT_SEMANTIC_DIAGNOSIS"
+  },
+  {
+    "id": "LAB_MOVE_EXCEPTION",
+    "reproduced": true,
+    "before": "DETECTED_GAP_WITHOUT_SEMANTIC_DIAGNOSIS"
+  },
+  {
+    "id": "EDU_ADDED_FALSE",
+    "reproduced": true,
+    "before": "FALSE_POSITIVE_COMPLETE"
+  },
+  {
+    "id": "LAB_PARAPHRASE",
+    "reproduced": true,
+    "before": "SAFE_UNKNOWN_UNSUPPORTED_CAPABILITY"
+  },
+  {
+    "id": "ANSWER_WRONG_CLAUSE",
+    "reproduced": true,
+    "before": "NOT_EVALUATED"
+  },
+  {
+    "id": "META_OR_TO_AND",
+    "reproduced": true,
+    "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR"
+  },
+  {
+    "id": "META_MISSING_CONNECTIVE",
+    "reproduced": true,
+    "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR"
+  },
+  {
+    "id": "META_LOCAL_LABEL",
+    "reproduced": true,
+    "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR"
+  },
+  {
+    "id": "META_ATOMIC_ROLE",
+    "reproduced": true,
+    "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR"
+  },
+  {
+    "id": "META_WRONG_ALIAS",
+    "reproduced": true,
+    "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR"
+  },
+  {
+    "id": "META_WRONG_QUESTION_SCOPE",
+    "reproduced": true,
+    "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR"
+  }
+]

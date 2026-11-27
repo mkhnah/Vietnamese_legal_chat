@@ -1,0 +1,40 @@
+{
+  "approval_status_enum_changed": false,
+  "claim_dimensions": {
+    "completeness": "Separate claim, parent, question, structural and semantic completeness",
+    "contextual_validity": "Parent-context assessment separate from local correctness",
+    "contradiction": "Only a bound comparison establishes contradiction",
+    "dependency_satisfaction": "Typed coverage dependencies; not untyped legal prerequisites",
+    "local_claim_correctness": "Local source fragment/finite contradiction; does not inherit parent errors",
+    "source_relevance": "Supporting, contradicting and comparison evidence are relevant; foreign source is not asked-scope support",
+    "unsupported_additions": "Additional assertions without source support, separate from answering"
+  },
+  "conclusion_facets": {
+    "answers_question": "In-scope answer content independent of extra assertions",
+    "exceptions_preserved": "Scope of exceptions must be preserved",
+    "no_unverified_current_law_assertion": "Snapshot results cannot certify current law",
+    "obligations_complete": "Obligations in declared scope; omitted conditions are not implicitly preserved",
+    "subjects_preserved": "Actor-to-action mapping",
+    "within_source": "No unsupported additions or conflicting interpretation"
+  },
+  "dimensions": {
+    "actor_alignment": "Whole-input equality or anchored actor transformation only",
+    "assessment_capability": "Method scope, never approval",
+    "condition_exception_scope": "Clause-bound; no inference beyond declared scope",
+    "lexical_alignment": "Presence of fragments; never entailment",
+    "logical_relation_consistency": "Typed source-bound AND/OR/direction, outside finite forms UNKNOWN",
+    "polarity_consistency": "Exact source-bound negation transformations only",
+    "quantitative_consistency": "Anchored unit/threshold comparisons only",
+    "review_status": "Always REVIEW_REQUIRED",
+    "semantic_assessment": "Bounded restatement/annotated local facts/verified transformation; otherwise UNKNOWN",
+    "source_attribution": "Declared snapshot record/hash/span, not current validity",
+    "structural_coverage": "Observed components/clauses, not semantic coverage"
+  },
+  "expert_review": "PENDING",
+  "free_text_semantic_capability": "NOT_VERIFIED",
+  "gold_denominator_verified": false,
+  "human_review": "PENDING",
+  "semantic_complete_policy": "Entire scoped input equality with no unaccounted text only; substring presence cannot certify. Bounded restatement completeness, not expert legal entailment.",
+  "training_export": "BLOCKED",
+  "version": "task628d2-bounded-source-check-v1"
+}

@@ -1,0 +1,35 @@
+{
+  "capabilities": [
+    {
+      "category": "EXACT_SOURCE_ALIGNMENT",
+      "evidence": "Every result carries source/hash/span and method",
+      "limits": "AI technical candidate only; human/expert pending",
+      "method": "Whole-input equality to full declared source scope or exact clause"
+    },
+    {
+      "category": "VERIFIED_STRUCTURED_CHECK",
+      "evidence": "Every result carries source/hash/span and method",
+      "limits": "AI technical candidate only; human/expert pending",
+      "method": "One anchored transformation with unchanged remaining source text"
+    },
+    {
+      "category": "ANNOTATED_PARAPHRASE_ALIGNMENT",
+      "evidence": "Every result carries source/hash/span and method",
+      "limits": "AI technical candidate only; human/expert pending",
+      "method": "Exact whole answer in source-bound AI annotation registry"
+    },
+    {
+      "category": "LEXICAL_CANDIDATE_ONLY",
+      "evidence": "Every result carries source/hash/span and method",
+      "limits": "AI technical candidate only; human/expert pending",
+      "method": "Components or complete source prefix, interpretation unknown"
+    },
+    {
+      "category": "UNSUPPORTED_FREE_TEXT_CAPABILITY",
+      "evidence": "Every result carries source/hash/span and method",
+      "limits": "AI technical candidate only; human/expert pending",
+      "method": "No demonstrated structured method; abstain"
+    }
+  ],
+  "general_free_text": "NOT_VERIFIED"
+}

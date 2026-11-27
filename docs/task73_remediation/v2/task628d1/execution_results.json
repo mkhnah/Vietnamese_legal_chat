@@ -1,0 +1,138 @@
+[
+  {
+    "command": [
+      "python3",
+      "-B",
+      "llm_finetuning_serving/tools/verify_v1_baseline.py",
+      "--manifest-sha256",
+      "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36"
+    ],
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "stderr": "",
+    "stdout": "{\n  \"artifact_count\": 673,\n  \"checked_outputs\": [],\n  \"exit_code\": 0,\n  \"external_artifacts_pending\": 3,\n  \"external_integrity_verified\": false,\n  \"files_hashed\": 673,\n  \"local_integrity_verified\": true,\n  \"manifest_sha256\": \"7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36\",\n  \"overall_integrity_verified\": false,\n  \"schema_valid\": true,\n  \"status\": \"LOCAL_VERIFIED_EXTERNAL_PENDING\",\n  \"violations\": []\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "data_pipeline/utils/validate_metadata_v2.py"
+    ],
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "stderr": "",
+    "stdout": "{\n  \"all_documents_approved\": false,\n  \"approval_scope\": \"snapshot_document_identity_and_observed_corpus_only\",\n  \"current_law_independently_verified\": false,\n  \"documents\": [\n    {\n      \"catalog_id\": \"BLDS_91_2015_QH13\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"91/2015/QH13\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"BLLD_45_2019_QH14\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"45/2019/QH14\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"LUAT_27_2023_QH15\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"27/2023/QH15\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"LUAT_34_2018_QH14\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"34/2018/QH14\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"LUAT_43_2019_QH14\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"43/2019/QH14\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_12_2022_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"12/2022/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_145_2020_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"145/2020/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_38_2022_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"38/2022/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_74_2024_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"74/2024/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_81_2021_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"81/2021/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"ND_97_2023_ND_CP\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"97/2023/NĐ-CP\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"QD_2699_QD_BCT\",\n      \"declared_review_status\": \"NEEDS_REVIEW\",\n      \"disposition\": \"REVIEW\",\n      \"document_number\": \"2699/QĐ-BCT\",\n      \"errors\": [],\n      \"expected_review_status\": \"NEEDS_REVIEW\"\n    },\n    {\n      \"catalog_id\": \"TT_08_2021_TT_BGDDT\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"08/2021/TT-BGDĐT\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"TT_10_2016_TT_BGDDT\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"10/2016/TT-BGDĐT\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    },\n    {\n      \"catalog_id\": \"TT_25_2018_TT_BCT\",\n      \"declared_review_status\": \"APPROVED\",\n      \"disposition\": \"PASS\",\n      \"document_number\": \"25/2018/TT-BCT\",\n      \"errors\": [],\n      \"expected_review_status\": \"APPROVED\"\n    }\n  ],\n  \"documents_approved\": 14,\n  \"documents_blocked_or_invalid\": 0,\n  \"documents_needing_review\": 1,\n  \"documents_reviewed\": 15,\n  \"errors\": [],\n  \"metadata_schema_version\": \"2.0\",\n  \"normative_content_rewritten\": false,\n  \"schema_valid\": true,\n  \"source_record_ids_modified\": 0,\n  \"success\": true,\n  \"validation_version\": \"task626-snapshot-identity-1\"\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "data_pipeline/utils/validate_corpus_projection_v2.py",
+      "--mode",
+      "both"
+    ],
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "stderr": "",
+    "stdout": "{\n  \"modes\": {\n    \"approved-only\": {\n      \"current_law_independently_verified\": false,\n      \"errors\": [],\n      \"excluded_review_records\": 5,\n      \"expected_policy_records\": 1540,\n      \"mode\": \"approved-only\",\n      \"projection_records\": 1540,\n      \"review_records\": 5,\n      \"source_content_integrity_verified\": true,\n      \"source_id_integrity_verified\": true,\n      \"source_records\": 1545,\n      \"success\": true,\n      \"validation_version\": \"task627-corpus-projection-1\"\n    },\n    \"audit-all\": {\n      \"current_law_independently_verified\": false,\n      \"errors\": [],\n      \"excluded_review_records\": 0,\n      \"expected_policy_records\": 1545,\n      \"mode\": \"audit-all\",\n      \"projection_records\": 1545,\n      \"review_records\": 5,\n      \"source_content_integrity_verified\": true,\n      \"source_id_integrity_verified\": true,\n      \"source_records\": 1545,\n      \"success\": true,\n      \"validation_version\": \"task627-corpus-projection-1\"\n    }\n  },\n  \"success\": true\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "data_pipeline/utils/validate_legal_evidence_v2.py",
+      "--mode",
+      "both"
+    ],
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "stderr": "",
+    "stdout": "{\n  \"success\": true,\n  \"modes\": {\n    \"approved-only\": {\n      \"success\": true,\n      \"mode\": \"approved-only\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1540,\n      \"evidence_units\": 16009,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    },\n    \"audit-all\": {\n      \"success\": true,\n      \"mode\": \"audit-all\",\n      \"version\": \"task628-evidence-1\",\n      \"source_records\": 1545,\n      \"evidence_units\": 16018,\n      \"extraction_boundary_review_items\": 0,\n      \"evidence_integrity_verified\": true,\n      \"semantic_coverage\": \"PARTIAL\",\n      \"approved_only_policy\": \"PASS\",\n      \"training_ready\": false,\n      \"errors\": []\n    }\n  }\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "data_pipeline/utils/validate_gold_annotations_v2.py",
+      "--require-gold-ready"
+    ],
+    "exit_code": 1,
+    "expected_exit_code": 1,
+    "stderr": "",
+    "stdout": "{\n  \"success\": true,\n  \"version\": \"task628a-gold-candidates-1\",\n  \"integrity_verified\": true,\n  \"implementation_ready\": true,\n  \"gold_data_ready\": false,\n  \"independent_review\": \"PENDING\",\n  \"semantic_coverage\": \"UNVERIFIED\",\n  \"training_export_allowed\": false,\n  \"counts\": {\n    \"annotations\": 10,\n    \"propositions\": 32,\n    \"claims\": 54,\n    \"conclusions\": 21,\n    \"benchmark_candidates\": 14\n  },\n  \"errors\": []\n}\n{\"success\": false, \"error\": \"TRAINING_EXPORT_BLOCKED: no approved gold release; candidates are not training data\"}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "docs/task73_remediation/v2/task628b/validate_packet.py"
+    ],
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "stderr": "",
+    "stdout": "{\n  \"success\": true,\n  \"errors\": [],\n  \"counts\": {\n    \"annotations\": 10,\n    \"atomic_claim_candidates\": 55,\n    \"claims\": 54,\n    \"claims_needing_segmentation_or_scope_correction\": 29,\n    \"conclusions\": 21,\n    \"propositions\": 32,\n    \"propositions_needing_structural_correction\": 17\n  },\n  \"pilot_distribution\": {\n    \"ARTICLE_FULL\": 1,\n    \"CLAUSE_SPECIFIC\": 1,\n    \"POINT_SPECIFIC\": 1,\n    \"MULTI_CLAUSE\": 1,\n    \"CONDITIONS\": 1,\n    \"EXCEPTIONS\": 1,\n    \"RIGHTS_AND_OBLIGATIONS\": 1,\n    \"PRACTICAL_APPLICATION\": 1\n  },\n  \"input_hashes_checked\": 98,\n  \"artifact_hashes_checked\": 13,\n  \"byte_identical_reproduction\": null,\n  \"training_export_allowed\": false,\n  \"gold_data_ready\": false\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "docs/task73_remediation/v2/task628c/validate_candidates.py",
+      "--reproduce"
+    ],
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "stderr": "",
+    "stdout": "{\n  \"success\": true,\n  \"errors\": [],\n  \"counts\": {\n    \"annotations\": 10,\n    \"atomic_candidates_reviewed\": 55,\n    \"conclusions\": 21,\n    \"corrected_proposition_facets\": 32,\n    \"facet_candidates\": 39,\n    \"original_claims\": 54,\n    \"original_propositions\": 32,\n    \"pilot_drafts\": 8,\n    \"semantic_context_bundles\": 10\n  },\n  \"artifact_hashes_checked\": 13,\n  \"input_hashes_checked\": 122,\n  \"byte_identical_reproduction\": true,\n  \"pilot_leakage_clear\": true,\n  \"gold_data_ready\": false,\n  \"training_export_allowed\": false\n}\n"
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "tests.test_gold_annotation_v2",
+      "tests.test_legal_evidence_v2",
+      "tests.test_corpus_projection_v2",
+      "tests.test_legal_metadata_v2",
+      "tests.test_v1_baseline"
+    ],
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "stderr": ".....................................................................................................................................................................................................................................................................\n----------------------------------------------------------------------\nRan 261 tests in 27.369s\n\nOK\n",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "docs/task73_remediation/v2/task628b",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "stderr": "............................\n----------------------------------------------------------------------\nRan 28 tests in 1.700s\n\nOK\n",
+    "stdout": ""
+  },
+  {
+    "command": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "docs/task73_remediation/v2/task628c",
+      "-p",
+      "test_remediation.py"
+    ],
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "stderr": "...........................................................................\n----------------------------------------------------------------------\nRan 75 tests in 10.592s\n\nOK\n",
+    "stdout": ""
+  }
+]

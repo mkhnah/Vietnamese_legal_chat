@@ -1,0 +1,17 @@
+{
+  "alias_violations": [],
+  "base_pretraining_exposure": "UNKNOWN",
+  "benchmark_directions": {
+    "ND12_ART57": "A, nine references with38train samples protected",
+    "ND97_ART2": "IDENTIFY, target content distinct; two target validation samples recorded in D3"
+  },
+  "free_text_semantic_capability": "NOT_VERIFIED",
+  "historical_exposure_preserved": true,
+  "historical_question_inventory": 2624,
+  "historical_question_matches": [],
+  "holdout_violations": [],
+  "no_adapter_memorization_claim": true,
+  "required_dependency_violations": [],
+  "semantic_leakage": "UNVERIFIED",
+  "unresolved_lineage": []
+}

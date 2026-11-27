@@ -1,0 +1,8 @@
+{
+  "findings": [],
+  "historical_question_count": 10,
+  "not_blinded_or_expert_approved": true,
+  "pilot_count": 8,
+  "scope": "Independent lexical comparison against ten historical regression question scopes, supplement to independent_leakage_checks.json",
+  "semantic_leakage": "UNVERIFIED"
+}

@@ -1,0 +1,180 @@
+{
+  "actual_gate_execution": {
+    "command": "python3 -B data_pipeline/utils/validate_gold_annotations_v2.py --require-gold-ready",
+    "exit_code": 1,
+    "final_output_in_test_log": true,
+    "result": "TRAINING_EXPORT_BLOCKED"
+  },
+  "actual_tests": {
+    "A_regression_suite": {
+      "failed": 0,
+      "passed": 59,
+      "skipped": 0
+    },
+    "B_regression_suite": {
+      "failed": 0,
+      "passed": 28,
+      "skipped": 0
+    },
+    "log_path": "docs/task73_remediation/v2/task629b_finalization/test_results.txt",
+    "log_sha256": "dbd96334cac313e2c1e83db417b324a563ca2da3e1ca528853e994ab138b91d8",
+    "new_selection_suite": {
+      "failed": 0,
+      "passed": 29,
+      "skipped": 0
+    },
+    "unique_executed": 116
+  },
+  "approval_status": {
+    "authenticated_approval": "NOT_PROVIDED",
+    "expert_review": "PENDING",
+    "gold_data_ready": false,
+    "human_content_approval": "NOT_VERIFIED_BY_THIS_REQUEST",
+    "independent_benchmark_review": "PENDING",
+    "researcher_selection_decisions": "RECORDED_FROM_CURRENT_REQUEST",
+    "training_export": "BLOCKED"
+  },
+  "baseline": {
+    "artifact_count": 673,
+    "checked_outputs": [],
+    "exit_code": 0,
+    "external_artifacts_pending": 3,
+    "external_integrity_verified": false,
+    "files_hashed": 673,
+    "local_integrity_verified": true,
+    "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+    "overall_integrity_verified": false,
+    "schema_valid": true,
+    "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+    "violations": []
+  },
+  "checks": {
+    "all_added_paths_in_new_namespaces": true,
+    "assigned_splits": 0,
+    "at_most_one_selected_version_per_original": true,
+    "conditional_selection": 1,
+    "decision_records": 30,
+    "excluded_only_samples": [
+      6,
+      10
+    ],
+    "git_diff_check_exit_code": 0,
+    "holdout_violations_for_declared_scope": 0,
+    "human_content_approval_not_inferred_from_selection": true,
+    "new_dependencies": 0,
+    "new_sources": 0,
+    "no_Drive_Colab_access": true,
+    "no_commit_push": true,
+    "no_dependency_install": true,
+    "no_fake_authenticated_identity_signature_receipt_or_review_time": true,
+    "no_model_adapter_index_changes": true,
+    "no_training": true,
+    "no_training_dataset_or_train_val_export": true,
+    "original_payload_digest_mapping": true,
+    "original_selections": 17,
+    "preexisting_files_missing": 0,
+    "preexisting_files_modified": 0,
+    "protection_sets_414_423_437_unchanged": true,
+    "revision_payload_digest_mapping": true,
+    "sample12_new_revision_not_automatically_selected": true,
+    "sample12_source_gap_bindings_verified": true,
+    "sample12_still_requires_human_confirmation": true,
+    "schema_registry_workflow_unchanged": true,
+    "selected_including_conditional": 28,
+    "selected_without_selection_condition": 27,
+    "source_spans_ids_hashes_verified": true,
+    "split_groups_and_historical_exposure_preserved": true,
+    "stable_original_ids_unique_and_complete": true,
+    "tracked_and_staged_diff_empty": true,
+    "unconditional_revision_selections": 10
+  },
+  "determinism": {
+    "byte_identical": true,
+    "compared_content_artifacts": 12
+  },
+  "limitations": [
+    "No independent expert/current-law validity verification",
+    "Source spans and inherited bounded review do not prove arbitrary free-text semantic entailment",
+    "Semantic leakage UNVERIFIED; original train/val exposure retained",
+    "Three external baseline groups remain EXTERNAL_UNVERIFIED; not accessed"
+  ],
+  "manifest_validation": {
+    "all_input_implementation_artifact_hashes_valid": true,
+    "path": "data_pipeline/data/v2/sft/task629b_finalization/pilot_selection_manifest.json",
+    "sha256": "18cfa6a4c0f439f2e79ad8c265659473b85711db8f0e8aaf52fde999398b44c2"
+  },
+  "new_file_count_including_self": 18,
+  "new_file_sha256": {
+    "data_pipeline/data/v2/sft/task629b_finalization/conditional_review_queue.jsonl": "5343a32a0d7a6a76c8998e30e513527497410ca0200c6fdb49de855934ea8c6f",
+    "data_pipeline/data/v2/sft/task629b_finalization/excluded_pilot_candidates.jsonl": "444752681b4b21fe598b5deba96493831a646649c08ad1fdfea5d6611b16c045",
+    "data_pipeline/data/v2/sft/task629b_finalization/pilot_selection_manifest.json": "18cfa6a4c0f439f2e79ad8c265659473b85711db8f0e8aaf52fde999398b44c2",
+    "data_pipeline/data/v2/sft/task629b_finalization/pilot_selection_quality_report.json": "e93ff1777f6689420621d1b4eb956712e34a1bb2547193593527495f2b82ac13",
+    "data_pipeline/data/v2/sft/task629b_finalization/researcher_selection_decisions.jsonl": "ba62b56d6024b87488f9135d62dd3c6c460656956a587964e7febf9e40d0fb04",
+    "data_pipeline/data/v2/sft/task629b_finalization/selected_pilot_candidates.jsonl": "0c719f2ec2ed0ba971eee423f53c128b6ddbabaf13bae7661882f6bebd9144ea",
+    "docs/task73_remediation/v2/task629b_finalization/START_HERE.md": "e1fbf09457a7817c046a81ea6896e98260aa9cb0c68030e653d2698c6dbe9dd3",
+    "docs/task73_remediation/v2/task629b_finalization/finalize_pilot.py": "90b22401b19246a4c7267224beb7cc3fb118c976ea66004b7431dc7942176623",
+    "docs/task73_remediation/v2/task629b_finalization/finalized_selection_checklist.csv": "594ae9a9dd76e74b63e79b2770e4417391f512e147141a8dcba343d908407e54",
+    "docs/task73_remediation/v2/task629b_finalization/pilot_lessons_learned.md": "fd0f262f3e71f888840dd26fb9811314e0bdb9ead9687de16f15ff699cad358f",
+    "docs/task73_remediation/v2/task629b_finalization/pilot_selection_report.md": "e138af3e0c6b7c4ca2e791ed028d8e3382915e2eb27910956e1c2cf45dd9695f",
+    "docs/task73_remediation/v2/task629b_finalization/pre_task_snapshot.json": "2bd26d6f7e03d4212af638b86f5d4dbe68e82b801fa4f222d09cbfb2674df421",
+    "docs/task73_remediation/v2/task629b_finalization/researcher_decision_record.md": "102b8d66c1d3d822b9f87993f2eea9113ca6b835b64bdedd74a9416fab9fde35",
+    "docs/task73_remediation/v2/task629b_finalization/sample_12_focused_review.md": "22a2bfea5ead36b545a8dfe9366c2cf2197c00dfaba7ef74e610b4263e1e4129",
+    "docs/task73_remediation/v2/task629b_finalization/task630_expansion_proposal.md": "5c4cfb69d048bb8814f996b02b50d271a9892c18160839ee7798d7f38c5d1270",
+    "docs/task73_remediation/v2/task629b_finalization/test_finalize_pilot.py": "92eae043af2e33424bc1cdc6bbc36bc6adbc6e8e4ea364b9200783f3c9810001",
+    "docs/task73_remediation/v2/task629b_finalization/test_results.txt": "dbd96334cac313e2c1e83db417b324a563ca2da3e1ca528853e994ab138b91d8"
+  },
+  "preflight": {
+    "authoritative_A_B_manifests_valid": true,
+    "excluded_file_names": ".DS_Store, names starting/ending .env; symlinks not followed",
+    "exclusions": [
+      ".git",
+      ".idea",
+      ".mypy_cache",
+      ".pytest_cache",
+      ".ruff_cache",
+      ".tox",
+      ".venv",
+      ".vscode",
+      "ENV",
+      "__pycache__",
+      "env",
+      "node_modules",
+      "venv"
+    ],
+    "external_artifacts_not_accessed": true,
+    "pre_B_snapshot_1022_unchanged": true,
+    "pre_B_verification_output_hashes_checked": true,
+    "preexisting_project_files": 1039,
+    "snapshot_path": "docs/task73_remediation/v2/task629b_finalization/pre_task_snapshot.json",
+    "snapshot_sha256": "2bd26d6f7e03d4212af638b86f5d4dbe68e82b801fa4f222d09cbfb2674df421"
+  },
+  "readiness": {
+    "google_colab_fine_tuning": false,
+    "task630_execution_authorized": false,
+    "task630_expansion_proposal": "READY",
+    "training_dataset_created": false,
+    "training_executed": false
+  },
+  "remaining_human_inputs": [
+    "Mẫu12: choose new proposal / keep B revision / specify further edits; confirm group/institution/event/damage/provincial process/time scope",
+    "State actual source/claim content-review coverage already performed; provide real reviewer provenance if applicable, without treating selection as approval"
+  ],
+  "self_hash_excluded": true,
+  "statistics": {
+    "authenticated_approvals": 0,
+    "conditional_selection": 1,
+    "distinct_selected_sources": 11,
+    "excluded": 2,
+    "human_content_approved_verified": 0,
+    "keep_original": 17,
+    "new_revision_proposals_not_selected": 1,
+    "original_inventory": 30,
+    "select_revision_unconditional": 10,
+    "selected_original_versions": 17,
+    "selected_revision_versions_including_conditional": 11,
+    "selected_without_outstanding_selection_condition": 27,
+    "total_selected_including_conditional": 28
+  },
+  "status": "PASS_SELECTION_RECORDING_ONLY",
+  "task": "6.29B_RESEARCHER_DECISION_RECORDING"
+}

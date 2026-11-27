@@ -1,0 +1,102 @@
+test_all_variants_cover_and_reconstruct (tests.test_task631_harness.ChunkTests.test_all_variants_cover_and_reconstruct) ... 
+  test_all_variants_cover_and_reconstruct (tests.test_task631_harness.ChunkTests.test_all_variants_cover_and_reconstruct) (strategy='fixed') ... FAIL
+  test_all_variants_cover_and_reconstruct (tests.test_task631_harness.ChunkTests.test_all_variants_cover_and_reconstruct) (strategy='recursive') ... FAIL
+  test_all_variants_cover_and_reconstruct (tests.test_task631_harness.ChunkTests.test_all_variants_cover_and_reconstruct) (strategy='structure') ... FAIL
+test_bad_configuration_rejected (tests.test_task631_harness.ChunkTests.test_bad_configuration_rejected) ... ok
+test_duplicate_ids_rejected (tests.test_task631_harness.ChunkTests.test_duplicate_ids_rejected) ... ok
+test_headers_separate_from_canonical_body (tests.test_task631_harness.ChunkTests.test_headers_separate_from_canonical_body) ... ok
+test_ids_differ_across_variants (tests.test_task631_harness.ChunkTests.test_ids_differ_across_variants) ... ok
+test_missing_exception_chunk_rejected (tests.test_task631_harness.ChunkTests.test_missing_exception_chunk_rejected) ... ok
+test_orphan_unit_rejected (tests.test_task631_harness.ChunkTests.test_orphan_unit_rejected) ... ok
+test_outputs_deterministic (tests.test_task631_harness.ChunkTests.test_outputs_deterministic) ... ok
+test_overlap_no_source_loss (tests.test_task631_harness.ChunkTests.test_overlap_no_source_loss) ... FAIL
+test_oversize_provision_continuations (tests.test_task631_harness.ChunkTests.test_oversize_provision_continuations) ... ok
+test_source_universe_contamination_rejected (tests.test_task631_harness.ChunkTests.test_source_universe_contamination_rejected) ... ok
+test_wrong_subject_or_citation_text_rejected (tests.test_task631_harness.ChunkTests.test_wrong_subject_or_citation_text_rejected) ... ok
+test_context_citation_offsets_exact (tests.test_task631_harness.ContextTests.test_context_citation_offsets_exact) ... ok
+test_dedup_context_spans (tests.test_task631_harness.ContextTests.test_dedup_context_spans) ... ok
+test_explicit_sibling_logged_separately (tests.test_task631_harness.ContextTests.test_explicit_sibling_logged_separately) ... ok
+test_no_silent_truncation_under_budget (tests.test_task631_harness.ContextTests.test_no_silent_truncation_under_budget) ... ok
+test_restoration_ablation_changes_context (tests.test_task631_harness.ContextTests.test_restoration_ablation_changes_context) ... ok
+test_restores_intro_subject_and_exception (tests.test_task631_harness.ContextTests.test_restores_intro_subject_and_exception) ... ok
+test_unknown_dependency_not_certified (tests.test_task631_harness.ContextTests.test_unknown_dependency_not_certified) ... ok
+test_pin_rejects_substituted_projection (tests.test_task631_harness.ContractTests.test_pin_rejects_substituted_projection) ... ok
+test_real_admitted_source_contract (tests.test_task631_harness.ContractTests.test_real_admitted_source_contract) ... ok
+test_source_hash_rejected (tests.test_task631_harness.ContractTests.test_source_hash_rejected) ... ok
+test_span_bounds_unicode_and_identity (tests.test_task631_harness.ContractTests.test_span_bounds_unicode_and_identity) ... ok
+test_unknown_source_rejected (tests.test_task631_harness.ContractTests.test_unknown_source_rejected) ... ok
+test_changed_extension_fails (tests.test_task631_harness.ExtensionTests.test_changed_extension_fails) ... ok
+test_exact_extension_preserves_strict_status (tests.test_task631_harness.ExtensionTests.test_exact_extension_preserves_strict_status) ... ok
+test_invalid_registration_digest (tests.test_task631_harness.ExtensionTests.test_invalid_registration_digest) ... ok
+test_modified_historical_file_still_fails (tests.test_task631_harness.ExtensionTests.test_modified_historical_file_still_fails) ... ok
+test_no_wildcard_registration (tests.test_task631_harness.ExtensionTests.test_no_wildcard_registration) ... ok
+test_unregistered_new_file_still_fails (tests.test_task631_harness.ExtensionTests.test_unregistered_new_file_still_fails) ... ok
+test_conflicting_hash_rejected (tests.test_task631_harness.MetricTests.test_conflicting_hash_rejected) ... ok
+test_duplicate_evidence_no_inflation (tests.test_task631_harness.MetricTests.test_duplicate_evidence_no_inflation) ... ok
+test_efficiency_excludes_headers (tests.test_task631_harness.MetricTests.test_efficiency_excludes_headers) ... ok
+test_empty_results (tests.test_task631_harness.MetricTests.test_empty_results) ... ok
+test_irrelevant_then_relevant_mrr_ndcg (tests.test_task631_harness.MetricTests.test_irrelevant_then_relevant_mrr_ndcg) ... ok
+test_missing_required_unit (tests.test_task631_harness.MetricTests.test_missing_required_unit) ... ok
+test_negative_interval_rejected (tests.test_task631_harness.MetricTests.test_negative_interval_rejected) ... ok
+test_overlap_union_not_inflated (tests.test_task631_harness.MetricTests.test_overlap_union_not_inflated) ... ok
+test_partial_evidence_hand_calculated (tests.test_task631_harness.MetricTests.test_partial_evidence_hand_calculated) ... ok
+test_perfect_retrieval (tests.test_task631_harness.MetricTests.test_perfect_retrieval) ... ok
+test_unanswerable_empty_gold_not_one (tests.test_task631_harness.MetricTests.test_unanswerable_empty_gold_not_one) ... ok
+test_unknown_is_null (tests.test_task631_harness.MetricTests.test_unknown_is_null) ... ok
+test_duplicates_keep_original_ranks (tests.test_task631_harness.RetrievalTests.test_duplicates_keep_original_ranks) ... ok
+test_empty_query_does_not_touch_branches (tests.test_task631_harness.RetrievalTests.test_empty_query_does_not_touch_branches) ... ok
+test_index_isolation_rejects_legacy (tests.test_task631_harness.RetrievalTests.test_index_isolation_rejects_legacy) ... ok
+test_invalid_index_manifest (tests.test_task631_harness.RetrievalTests.test_invalid_index_manifest) ... ok
+test_legacy_actual_rrf_equivalence (tests.test_task631_harness.RetrievalTests.test_legacy_actual_rrf_equivalence) ... Duplicate chunk_id in dense: 1; retained first original rank
+ok
+test_missing_branch_error_not_empty (tests.test_task631_harness.RetrievalTests.test_missing_branch_error_not_empty) ... ok
+test_rrf_formula_one_based (tests.test_task631_harness.RetrievalTests.test_rrf_formula_one_based) ... ok
+test_rrf_nonfinite_and_conflict (tests.test_task631_harness.RetrievalTests.test_rrf_nonfinite_and_conflict) ... ok
+test_rrf_ties_stable (tests.test_task631_harness.RetrievalTests.test_rrf_ties_stable) ... ok
+test_nine_cells (tests.test_task631_harness.RunnerTests.test_nine_cells) ... ok
+test_official_evaluation_disabled (tests.test_task631_harness.RunnerTests.test_official_evaluation_disabled) ... ok
+test_stale_candidate_digest (tests.test_task631_harness.RunnerTests.test_stale_candidate_digest) ... ok
+test_synthetic_end_to_end_trace_reproducible (tests.test_task631_harness.RunnerTests.test_synthetic_end_to_end_trace_reproducible) ... ok
+test_real_bm25_import (tests.test_task631_harness.RuntimeAvailabilityTests.test_real_bm25_import) ... skipped 'PyVi/rank_bm25 unavailable; real BM25 smoke blocked'
+test_real_dense_import (tests.test_task631_harness.RuntimeAvailabilityTests.test_real_dense_import) ... skipped 'Qdrant/Torch unavailable; real dense/hybrid smoke blocked'
+
+======================================================================
+FAIL: test_all_variants_cover_and_reconstruct (tests.test_task631_harness.ChunkTests.test_all_variants_cover_and_reconstruct) (strategy='fixed')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_task631_harness.py", line 59, in test_all_variants_cover_and_reconstruct
+    self.assertEqual(stats['source_coverage'],1);self.assertGreater(len(cs),1)
+                                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: 1 not greater than 1
+
+======================================================================
+FAIL: test_all_variants_cover_and_reconstruct (tests.test_task631_harness.ChunkTests.test_all_variants_cover_and_reconstruct) (strategy='recursive')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_task631_harness.py", line 59, in test_all_variants_cover_and_reconstruct
+    self.assertEqual(stats['source_coverage'],1);self.assertGreater(len(cs),1)
+                                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: 1 not greater than 1
+
+======================================================================
+FAIL: test_all_variants_cover_and_reconstruct (tests.test_task631_harness.ChunkTests.test_all_variants_cover_and_reconstruct) (strategy='structure')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_task631_harness.py", line 59, in test_all_variants_cover_and_reconstruct
+    self.assertEqual(stats['source_coverage'],1);self.assertGreater(len(cs),1)
+                                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: 1 not greater than 1
+
+======================================================================
+FAIL: test_overlap_no_source_loss (tests.test_task631_harness.ChunkTests.test_overlap_no_source_loss)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_task631_harness.py", line 64, in test_overlap_no_source_loss
+    c=fixture();cs=chunks(c,overlap=8);r=validate_chunks(cs,c);self.assertGreater(r['redundancy'],0)
+                                                               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.0 not greater than 0
+
+----------------------------------------------------------------------
+Ran 57 tests in 1.070s
+
+FAILED (failures=4, skipped=2)

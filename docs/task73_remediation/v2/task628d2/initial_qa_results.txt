@@ -1,0 +1,103 @@
+test_META_ATOMIC_ROLE (test_semantic_remediation.SemanticRemediationTests.test_META_ATOMIC_ROLE) ... ok
+test_META_LOCAL_LABEL (test_semantic_remediation.SemanticRemediationTests.test_META_LOCAL_LABEL) ... ok
+test_META_MISSING_CONNECTIVE (test_semantic_remediation.SemanticRemediationTests.test_META_MISSING_CONNECTIVE) ... ok
+test_META_OR_TO_AND (test_semantic_remediation.SemanticRemediationTests.test_META_OR_TO_AND) ... ok
+test_META_WRONG_ALIAS (test_semantic_remediation.SemanticRemediationTests.test_META_WRONG_ALIAS) ... ok
+test_META_WRONG_QUESTION_SCOPE (test_semantic_remediation.SemanticRemediationTests.test_META_WRONG_QUESTION_SCOPE) ... ok
+test_alias_does_not_add_denominator (test_semantic_remediation.SemanticRemediationTests.test_alias_does_not_add_denominator) ... ok
+test_all109_claims_lineage (test_semantic_remediation.SemanticRemediationTests.test_all109_claims_lineage) ... ok
+test_all2452_fingerprint_domains (test_semantic_remediation.SemanticRemediationTests.test_all2452_fingerprint_domains) ... ok
+test_all_pilot_answers_null (test_semantic_remediation.SemanticRemediationTests.test_all_pilot_answers_null) ... ok
+test_blocklist_union_independent (test_semantic_remediation.SemanticRemediationTests.test_blocklist_union_independent) ... ok
+test_fixture_ANSWER_WRONG_CLAUSE (test_semantic_remediation.SemanticRemediationTests.test_fixture_ANSWER_WRONG_CLAUSE) ... ok
+test_fixture_CIV_AND_OR (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_AND_OR) ... ok
+test_fixture_CIV_NO_BUYER_DUTY (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_BUYER_DUTY) ... ok
+test_fixture_CIV_NO_DUE (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_DUE) ... ok
+test_fixture_CIV_NO_JOINT (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_JOINT) ... ok
+test_fixture_CIV_NO_NONPAY (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_NONPAY) ... ok
+test_fixture_CIV_NO_SELLER_DUTY (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_SELLER_DUTY) ... ok
+test_fixture_CIV_OR_TO_AND (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_OR_TO_AND) ... ok
+test_fixture_CIV_REGISTER_SCOPE (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_REGISTER_SCOPE) ... ok
+test_fixture_CIV_SUBJECT (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_SUBJECT) ... ok
+test_fixture_CORRECT_CITATION_WRONG_CONCLUSION (test_semantic_remediation.SemanticRemediationTests.test_fixture_CORRECT_CITATION_WRONG_CONCLUSION) ... ok
+test_fixture_EDU_ADDED_FALSE (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_ADDED_FALSE) ... ok
+test_fixture_EDU_MISSING_SPECIALISM (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_MISSING_SPECIALISM) ... ok
+test_fixture_EDU_NEGATION (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NEGATION) ... ok
+test_fixture_EDU_NO_CHUYENMON (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NO_CHUYENMON) ... ok
+test_fixture_EDU_NO_HOCVAN (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NO_HOCVAN) ... ok
+test_fixture_EDU_NO_NGHIEPVU (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NO_NGHIEPVU) ... ok
+test_fixture_EDU_NO_SUBJECT (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NO_SUBJECT) ... FAIL
+test_fixture_EDU_REVERSE_DIRECTION (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_REVERSE_DIRECTION) ... ok
+test_fixture_EDU_SUBJECT (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_SUBJECT) ... ok
+test_fixture_FOREIGN_SOURCE_COMPOUND (test_semantic_remediation.SemanticRemediationTests.test_fixture_FOREIGN_SOURCE_COMPOUND) ... ok
+test_fixture_FULL_SOURCE_UNSUPPORTED_ADDITION (test_semantic_remediation.SemanticRemediationTests.test_fixture_FULL_SOURCE_UNSUPPORTED_ADDITION) ... ok
+test_fixture_HIGH_OVERLAP_BAD_PARAPHRASE (test_semantic_remediation.SemanticRemediationTests.test_fixture_HIGH_OVERLAP_BAD_PARAPHRASE) ... ok
+test_fixture_LAB_1DAY (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_1DAY) ... ok
+test_fixture_LAB_2MONTH (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_2MONTH) ... ok
+test_fixture_LAB_INVERT_MIN (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_INVERT_MIN) ... ok
+test_fixture_LAB_MAX_INSTEAD_MIN (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_MAX_INSTEAD_MIN) ... ok
+test_fixture_LAB_MOVE_EXCEPTION (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_MOVE_EXCEPTION) ... ok
+test_fixture_LAB_NO_CONTRACT_BASIS (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_NO_CONTRACT_BASIS) ... ok
+test_fixture_LAB_NO_EXCEPTION (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_NO_EXCEPTION) ... ok
+test_fixture_LAB_NO_RETURN (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_NO_RETURN) ... ok
+test_fixture_LAB_PARAPHRASE (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_PARAPHRASE) ... ok
+test_fixture_LAB_WRONG_ACTOR (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_WRONG_ACTOR) ... ok
+test_fixture_LAB_WRONG_UNIT (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_WRONG_UNIT) ... ok
+test_fixture_POS_ANNOTATED_PARAPHRASE (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_ANNOTATED_PARAPHRASE) ... ok
+test_fixture_POS_EXACT_AUDIT6-01 (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_EXACT_AUDIT6-01) ... ok
+test_fixture_POS_EXACT_AUDIT6-10 (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_EXACT_AUDIT6-10) ... ok
+test_fixture_POS_EXACT_AUDIT6-15 (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_EXACT_AUDIT6-15) ... ok
+test_fixture_POS_PARTIAL_CLAUSE3 (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_PARTIAL_CLAUSE3) ... ok
+test_fixture_UNSEEN_FREE_TEXT (test_semantic_remediation.SemanticRemediationTests.test_fixture_UNSEEN_FREE_TEXT) ... ok
+test_fresh_writer_refuses_old_namespace_and_existing (test_semantic_remediation.SemanticRemediationTests.test_fresh_writer_refuses_old_namespace_and_existing) ... ERROR
+test_graph_actual (test_semantic_remediation.SemanticRemediationTests.test_graph_actual) ... ok
+test_graph_alias_cycle (test_semantic_remediation.SemanticRemediationTests.test_graph_alias_cycle) ... ok
+test_graph_exception_not_positive_precondition (test_semantic_remediation.SemanticRemediationTests.test_graph_exception_not_positive_precondition) ... ok
+test_graph_positive_cycle (test_semantic_remediation.SemanticRemediationTests.test_graph_positive_cycle) ... ok
+test_graph_reversed_exception (test_semantic_remediation.SemanticRemediationTests.test_graph_reversed_exception) ... ok
+test_graph_span_tamper (test_semantic_remediation.SemanticRemediationTests.test_graph_span_tamper) ... ok
+test_graph_wrong_parent_scope (test_semantic_remediation.SemanticRemediationTests.test_graph_wrong_parent_scope) ... ok
+test_independent38_train2_validation_fingerprints (test_semantic_remediation.SemanticRemediationTests.test_independent38_train2_validation_fingerprints) ... ok
+test_intrinsic_role_unresolved_not_atomic_guess (test_semantic_remediation.SemanticRemediationTests.test_intrinsic_role_unresolved_not_atomic_guess) ... ok
+test_no_false_contradiction_when_bad_phrase_is_quoted (test_semantic_remediation.SemanticRemediationTests.test_no_false_contradiction_when_bad_phrase_is_quoted) ... ok
+test_pilot49_scope (test_semantic_remediation.SemanticRemediationTests.test_pilot49_scope) ... ok
+test_preserve940_files (test_semantic_remediation.SemanticRemediationTests.test_preserve940_files) ... ok
+test_preserved18_historical_ids (test_semantic_remediation.SemanticRemediationTests.test_preserved18_historical_ids) ... ok
+test_review_advice_excluded (test_semantic_remediation.SemanticRemediationTests.test_review_advice_excluded) ... ok
+test_same_foreign_compound_intrinsic_role_four_contexts (test_semantic_remediation.SemanticRemediationTests.test_same_foreign_compound_intrinsic_role_four_contexts) ... ok
+test_unknown_suffix_never_complete (test_semantic_remediation.SemanticRemediationTests.test_unknown_suffix_never_complete) ... ok
+test_unsupported_addition_does_not_erase_question_answer (test_semantic_remediation.SemanticRemediationTests.test_unsupported_addition_does_not_erase_question_answer) ... ok
+
+======================================================================
+ERROR: test_fresh_writer_refuses_old_namespace_and_existing (test_semantic_remediation.SemanticRemediationTests.test_fresh_writer_refuses_old_namespace_and_existing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/task73_remediation/v2/task628d2/test_semantic_remediation.py", line 105, in test_fresh_writer_refuses_old_namespace_and_existing
+    with self.assertRaises(FileExistsError):fresh(D+'/semantic_assessment_contract.json',b'bad')
+                                            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/task73_remediation/v2/task628d2/build_remediation.py", line 21, in fresh
+    baseline_preflight(ROOT,[p]);parent=os.open(ROOT,os.O_RDONLY|os.O_DIRECTORY|os.O_NOFOLLOW)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/validate_metadata_v2.py", line 46, in baseline_preflight
+    raise ValueError("baseline_failed:" + json.dumps(result["violations"], ensure_ascii=False))
+ValueError: baseline_failed:[{"path": "data_pipeline/data/v2/gold/task628d2/semantic_assessment_contract.json", "code": "unsafe_v2_output", "detail": "output_already_exists"}]
+
+======================================================================
+FAIL: test_fixture_EDU_NO_SUBJECT (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NO_SUBJECT)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/task73_remediation/v2/task628d2/test_semantic_remediation.py", line 108, in test
+    def test(self):self.run_fixture(f)
+                   ~~~~~~~~~~~~~~~~^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/docs/task73_remediation/v2/task628d2/test_semantic_remediation.py", line 29, in run_fixture
+    self.assertEqual(actual['structural_coverage'],'LEXICAL_GAP_REQUIRES_REVIEW')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'NOT_EVALUATED' != 'LEXICAL_GAP_REQUIRES_REVIEW'
+- NOT_EVALUATED
++ LEXICAL_GAP_REQUIRES_REVIEW
+
+
+----------------------------------------------------------------------
+Ran 69 tests in 19.890s
+
+FAILED (failures=1, errors=1)

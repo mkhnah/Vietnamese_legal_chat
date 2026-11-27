@@ -1,0 +1,25 @@
+{
+  "automatic_deletions": 0,
+  "embedding_similarity": "NOT_USED_NO_MODEL_DOWNLOAD",
+  "exact_answer_body_pairs": 0,
+  "exact_answer_pairs": 0,
+  "exact_question_pairs": 0,
+  "history_counts": {
+    "benchmark150": 150,
+    "focused_and_compact_proposals": 2,
+    "gold_or_regression_inventory": 226,
+    "legacy_train": 2158,
+    "legacy_val": 294,
+    "original_pilot_including_excluded": 30,
+    "pilot_revisions_including_excluded": 12,
+    "regression_fixture": 21,
+    "selected_pilot28": 28
+  },
+  "near_question_pairs": 0,
+  "normalization": "NFC casefold whitespace; word3 Unicode tokens; nearJaccard>=.8 or shorter containment>=.9 with>=10shared shingles; all exact comparisons independently checked",
+  "pairs": [],
+  "removed_exact_qa": [],
+  "same_source_different_intent": "RETAIN_WITH_REVIEW; not considered duplicates solely by source",
+  "semantic_similarity": "UNVERIFIED",
+  "within_batch_exact_qa": 0
+}

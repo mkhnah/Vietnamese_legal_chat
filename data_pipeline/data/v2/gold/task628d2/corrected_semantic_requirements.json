@@ -1,0 +1,1455 @@
+{
+  "bundles": [
+    {
+      "bundle_id": "AUDIT6-01-SEMANTIC-BUNDLE-1",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "Giáo dục thường xuyên nhằm",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 70,
+          "end_exclusive": true,
+          "start": 44,
+          "unit": "unicode_codepoint"
+        }
+      },
+      "facet_ids": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-522991a5f3f6e6ede776b055",
+        "PROP-CANDIDATE-05c20c7bea771c498f8d4322",
+        "PROP-CANDIDATE-91c9725482813d8117d5e03e"
+      ],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 146,
+          "end_exclusive": true,
+          "start": 71,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "bundle_id": "AUDIT6-01-SEMANTIC-BUNDLE-2",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "nhằm phát huy",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 160,
+          "end_exclusive": true,
+          "start": 147,
+          "unit": "unicode_codepoint"
+        }
+      },
+      "facet_ids": [
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-13d9c37711d96ff5bb022ab8",
+        "PROP-CANDIDATE-4bf4ad082ee4a095c2867567",
+        "PROP-CANDIDATE-8f19f5211845795ab384e0a7",
+        "PROP-CANDIDATE-a4d8ba76aa4c9a4a2d445f9c"
+      ],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 268,
+          "end_exclusive": true,
+          "start": 152,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "bundle_id": "AUDIT6-01-SEMANTIC-BUNDLE-3",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "để tìm việc làm",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 284,
+          "end_exclusive": true,
+          "start": 269,
+          "unit": "unicode_codepoint"
+        }
+      },
+      "facet_ids": [
+        "E8",
+        "E9",
+        "E10"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-561d7cc3ac4f94e8c7e0d5e0",
+        "PROP-CANDIDATE-df2fa2112d1bdd2726d3ce7e",
+        "PROP-CANDIDATE-fd461719d75b0e5f43007e11"
+      ],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 335,
+          "end_exclusive": true,
+          "start": 272,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "bundle_id": "AUDIT6-01-SEMANTIC-BUNDLE-4",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "góp phần",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 345,
+          "end_exclusive": true,
+          "start": 337,
+          "unit": "unicode_codepoint"
+        }
+      },
+      "facet_ids": [
+        "E11"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-416c63fd4f5b271337a7f725"
+      ],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "góp phần xây dựng xã hội học tập.",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 370,
+          "end_exclusive": true,
+          "start": 337,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "bundle_id": "AUDIT6-10-SEMANTIC-BUNDLE-1",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": null,
+      "facet_ids": [
+        "L1_ACTOR",
+        "L1_RIGHT",
+        "L1_AGREEMENT",
+        "L1_INTEREST"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd",
+        "PROP-CANDIDATE-5ca5dc2b503edd77810de040",
+        "PROP-CANDIDATE-22c5a62176d67a878bf41976"
+      ],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-af0cb2c635c2e4ce498bf86df365250f674d2d825e6004e65ce50c2ee45f2c30",
+        "quote": "1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 129,
+          "end_exclusive": true,
+          "start": 29,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "bundle_id": "AUDIT6-10-SEMANTIC-BUNDLE-2",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": null,
+      "facet_ids": [
+        "L2_ACTOR",
+        "L2_DUTY",
+        "L2_DAYS",
+        "L2_CIVIC",
+        "L2_DURATION",
+        "L2_CAP",
+        "L2_RETURN",
+        "L2_EXCEPTION"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [
+        {
+          "facets": [
+            "L2_CIVIC",
+            "L2_DURATION",
+            "L2_CAP"
+          ],
+          "operator": "AND"
+        },
+        {
+          "from": "L2_EXCEPTION",
+          "operator": "EXCEPTS",
+          "outside_clause2_scope": "NEEDS_REVIEW",
+          "to": "L2_DUTY"
+        },
+        {
+          "from": "L2_RETURN",
+          "operator": "CONDITIONAL_OBLIGATION",
+          "repayment_deadline_inferred": false,
+          "to": "L2_DUTY"
+        }
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-2e820d91f5adf7fdc2783339",
+        "PROP-CANDIDATE-9006f6e11e01d3f39b556f88",
+        "PROP-CANDIDATE-6f58cea691e59e7f0087aa5d",
+        "PROP-CANDIDATE-e65bb36a8e7f3ea02c1e606e",
+        "PROP-CANDIDATE-ca0ef6458d862776cd06e88c",
+        "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c"
+      ],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "quote": "2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 521,
+          "end_exclusive": true,
+          "start": 130,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "bundle_id": "AUDIT6-10-SEMANTIC-BUNDLE-3",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": null,
+      "facet_ids": [
+        "L3_CONDITION",
+        "L3_RIGHT",
+        "L3_MIN"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-638c74617240a0f24ed308ce",
+        "PROP-CANDIDATE-0b8b86f970f33b477cb638d7",
+        "PROP-CANDIDATE-0e5d23a252d5888437b54c3a"
+      ],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-02f01a89bb157cb9058f5aa3ed2a8197ea3dc693c0d373e4e0375d79a6bb83ae",
+        "quote": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 631,
+          "end_exclusive": true,
+          "start": 522,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "bundle_id": "AUDIT6-15-SEMANTIC-BUNDLE-1",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": null,
+      "facet_ids": [
+        "C1_CONDITION",
+        "C1_PAPERS",
+        "C1_PROCEDURE",
+        "C1_PAY"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-09ba6cf7bda3c82ade253605",
+        "PROP-CANDIDATE-4bc66f6b0783ea32a9a34c67",
+        "PROP-CANDIDATE-d95a9852cc45a81e326c05ef"
+      ],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-53cc5fe81b447a60fdcc3fd1fbd4233a14a88bd1e4cc3a720f13fabbfedb2331",
+        "quote": "1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 182,
+          "end_exclusive": true,
+          "start": 32,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "bundle_id": "AUDIT6-15-SEMANTIC-BUNDLE-2",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": null,
+      "facet_ids": [
+        "C2_DEBT",
+        "C2_GUARANTEE",
+        "C2_JOINT",
+        "C2_DUE",
+        "C2_NONPAY"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [
+        {
+          "facets": [
+            "C2_DEBT",
+            "C2_GUARANTEE",
+            "C2_DUE",
+            "C2_NONPAY"
+          ],
+          "governs": "C2_JOINT",
+          "operator": "AND"
+        }
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-6e97ab1da9fe135dc193d311",
+        "PROP-CANDIDATE-c39bfa4c6a449b9c41eade3a",
+        "PROP-CANDIDATE-00899d0e64c6643dac8b271a"
+      ],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-555bb721ed2a020dc6970141716e2c89f80924f179335e9039758fa3ebdad818",
+        "quote": "2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 388,
+          "end_exclusive": true,
+          "start": 183,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "bundle_id": "AUDIT6-15-SEMANTIC-BUNDLE-3",
+      "complete_only_if_all_facets_preserved": true,
+      "connective": null,
+      "facet_ids": [
+        "C3_RECEIPT",
+        "C3_OR",
+        "C3_REGISTER",
+        "C3_LAW"
+      ],
+      "gold_denominator_verified": false,
+      "independent_rule_count": null,
+      "logical_constraints": [
+        {
+          "facets": [
+            "C3_RECEIPT",
+            "C3_REGISTER"
+          ],
+          "operator": "OR"
+        },
+        {
+          "from": "C3_REGISTER",
+          "operator": "REQUIRES",
+          "scope_approval": "PENDING",
+          "to": "C3_LAW"
+        }
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-ca10a52aae6b2108860e59dc",
+        "PROP-CANDIDATE-474c7137481aa74a35ee519b",
+        "PROP-CANDIDATE-caaf85c3bbe1f32c165f8b66"
+      ],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "semantic_approval": "REVIEW_REQUIRED",
+      "source": {
+        "evidence_id": "EV2-d202e6241ec2185fac0c10d310cf6cb86b43083c202e3b01693a476f36a35e3e",
+        "quote": "3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 602,
+          "end_exclusive": true,
+          "start": 389,
+          "unit": "unicode_codepoint"
+        }
+      }
+    }
+  ],
+  "facets": [
+    {
+      "clause_scope": null,
+      "facet_id": "E1",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-522991a5f3f6e6ede776b055"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "tạo điều kiện cho mọi người vừa làm vừa học",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 114,
+          "end_exclusive": true,
+          "start": 71,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E2",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-05c20c7bea771c498f8d4322"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "học liên tục",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 128,
+          "end_exclusive": true,
+          "start": 116,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E3",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-91c9725482813d8117d5e03e"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "học tập suốt đời",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 146,
+          "end_exclusive": true,
+          "start": 130,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E4",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-13d9c37711d96ff5bb022ab8"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "phát huy năng lực cá nhân",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 177,
+          "end_exclusive": true,
+          "start": 152,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E5",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-4bf4ad082ee4a095c2867567"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "hoàn thiện nhân cách",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 199,
+          "end_exclusive": true,
+          "start": 179,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E6",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-8f19f5211845795ab384e0a7"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "mở rộng hiểu biết",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 218,
+          "end_exclusive": true,
+          "start": 201,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E7",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-a4d8ba76aa4c9a4a2d445f9c"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "nâng cao trình độ học vấn, chuyên môn, nghiệp vụ",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 268,
+          "end_exclusive": true,
+          "start": 220,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E8",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-561d7cc3ac4f94e8c7e0d5e0"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "tìm việc làm",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 284,
+          "end_exclusive": true,
+          "start": 272,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E9",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-df2fa2112d1bdd2726d3ce7e"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "tự tạo việc làm",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 301,
+          "end_exclusive": true,
+          "start": 286,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E10",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-fd461719d75b0e5f43007e11"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "thích nghi với đời sống xã hội",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 335,
+          "end_exclusive": true,
+          "start": 305,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": null,
+      "facet_id": "E11",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-416c63fd4f5b271337a7f725"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-01",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-e7ef5b347bbc3ccdcb75144d0580ea9c42b8207ac5465557810357aee2f46770",
+        "quote": "góp phần xây dựng xã hội học tập.",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+        "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+        "source_span": {
+          "end": 370,
+          "end_exclusive": true,
+          "start": 337,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 1,
+      "facet_id": "L1_ACTOR",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd",
+        "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-af0cb2c635c2e4ce498bf86df365250f674d2d825e6004e65ce50c2ee45f2c30",
+        "quote": "Người lao động",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 46,
+          "end_exclusive": true,
+          "start": 32,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 1,
+      "facet_id": "L1_RIGHT",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "L1_ACTOR",
+        "L1_AGREEMENT",
+        "L1_INTEREST"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-accbb3c48c2ae5d4ae65fffd",
+        "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-af0cb2c635c2e4ce498bf86df365250f674d2d825e6004e65ce50c2ee45f2c30",
+        "quote": "được tạm ứng tiền lương",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 70,
+          "end_exclusive": true,
+          "start": 47,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 1,
+      "facet_id": "L1_AGREEMENT",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-5ca5dc2b503edd77810de040"
+      ],
+      "proposed_paraphrase_alignments": [
+        "do hai bên thỏa thuận"
+      ],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-af0cb2c635c2e4ce498bf86df365250f674d2d825e6004e65ce50c2ee45f2c30",
+        "quote": "theo điều kiện do hai bên thỏa thuận",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 107,
+          "end_exclusive": true,
+          "start": 71,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 1,
+      "facet_id": "L1_INTEREST",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-22c5a62176d67a878bf41976"
+      ],
+      "proposed_paraphrase_alignments": [
+        "không tính lãi"
+      ],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-af0cb2c635c2e4ce498bf86df365250f674d2d825e6004e65ce50c2ee45f2c30",
+        "quote": "không bị tính lãi",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 128,
+          "end_exclusive": true,
+          "start": 111,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "L2_ACTOR",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-2e820d91f5adf7fdc2783339"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "quote": "Người sử dụng lao động",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 155,
+          "end_exclusive": true,
+          "start": 133,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "L2_DUTY",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "L2_ACTOR",
+        "L2_DAYS",
+        "L2_CIVIC",
+        "L2_DURATION",
+        "L2_CAP",
+        "L2_EXCEPTION"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-2e820d91f5adf7fdc2783339"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "quote": "phải cho người lao động tạm ứng tiền lương",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 198,
+          "end_exclusive": true,
+          "start": 156,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "L2_DAYS",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-9006f6e11e01d3f39b556f88"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "quote": "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 254,
+          "end_exclusive": true,
+          "start": 199,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "L2_CIVIC",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-9006f6e11e01d3f39b556f88"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "quote": "để thực hiện nghĩa vụ công dân",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 285,
+          "end_exclusive": true,
+          "start": 255,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "L2_DURATION",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-6f58cea691e59e7f0087aa5d"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "quote": "từ 01 tuần trở lên",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 304,
+          "end_exclusive": true,
+          "start": 286,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "L2_CAP",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-e65bb36a8e7f3ea02c1e606e"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "quote": "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 370,
+          "end_exclusive": true,
+          "start": 311,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "L2_RETURN",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "L2_DUTY"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-ca0ef6458d862776cd06e88c"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "quote": "người lao động phải hoàn trả số tiền đã tạm ứng",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 421,
+          "end_exclusive": true,
+          "start": 374,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "L2_EXCEPTION",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "L2_DUTY"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-3f3ad011c4f006abf45acd2c"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-a4f3138d019770af2b9979ff87f95cd0cf5588a80bd353dcadc3eecc5ac2b61d",
+        "quote": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 521,
+          "end_exclusive": true,
+          "start": 423,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 3,
+      "facet_id": "L3_CONDITION",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-638c74617240a0f24ed308ce"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-02f01a89bb157cb9058f5aa3ed2a8197ea3dc693c0d373e4e0375d79a6bb83ae",
+        "quote": "Khi nghỉ hằng năm",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 542,
+          "end_exclusive": true,
+          "start": 525,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 3,
+      "facet_id": "L3_RIGHT",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "L3_CONDITION",
+        "L3_MIN"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-0b8b86f970f33b477cb638d7"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-02f01a89bb157cb9058f5aa3ed2a8197ea3dc693c0d373e4e0375d79a6bb83ae",
+        "quote": "người lao động được tạm ứng một khoản tiền",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 586,
+          "end_exclusive": true,
+          "start": 544,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 3,
+      "facet_id": "L3_MIN",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-0b8b86f970f33b477cb638d7",
+        "PROP-CANDIDATE-0e5d23a252d5888437b54c3a"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-10",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-02f01a89bb157cb9058f5aa3ed2a8197ea3dc693c0d373e4e0375d79a6bb83ae",
+        "quote": "ít nhất bằng tiền lương của những ngày nghỉ",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_span": {
+          "end": 630,
+          "end_exclusive": true,
+          "start": 587,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 1,
+      "facet_id": "C1_CONDITION",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-09ba6cf7bda3c82ade253605"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-53cc5fe81b447a60fdcc3fd1fbd4233a14a88bd1e4cc3a720f13fabbfedb2331",
+        "quote": "Trường hợp mua bán quyền tài sản",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 67,
+          "end_exclusive": true,
+          "start": 35,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 1,
+      "facet_id": "C1_PAPERS",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "C1_CONDITION"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-4bc66f6b0783ea32a9a34c67"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-53cc5fe81b447a60fdcc3fd1fbd4233a14a88bd1e4cc3a720f13fabbfedb2331",
+        "quote": "bên bán phải chuyển giấy tờ",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 99,
+          "end_exclusive": true,
+          "start": 72,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 1,
+      "facet_id": "C1_PROCEDURE",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "C1_CONDITION",
+        "C1_PAPERS"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-4bc66f6b0783ea32a9a34c67"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-53cc5fe81b447a60fdcc3fd1fbd4233a14a88bd1e4cc3a720f13fabbfedb2331",
+        "quote": "làm thủ tục chuyển quyền sở hữu cho bên mua",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 146,
+          "end_exclusive": true,
+          "start": 103,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 1,
+      "facet_id": "C1_PAY",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "C1_CONDITION"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-d95a9852cc45a81e326c05ef"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-53cc5fe81b447a60fdcc3fd1fbd4233a14a88bd1e4cc3a720f13fabbfedb2331",
+        "quote": "bên mua phải trả tiền cho bên bán",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 181,
+          "end_exclusive": true,
+          "start": 148,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "C2_DEBT",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-6e97ab1da9fe135dc193d311"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-555bb721ed2a020dc6970141716e2c89f80924f179335e9039758fa3ebdad818",
+        "quote": "quyền tài sản là quyền đòi nợ",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 226,
+          "end_exclusive": true,
+          "start": 197,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "C2_GUARANTEE",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-6e97ab1da9fe135dc193d311"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-555bb721ed2a020dc6970141716e2c89f80924f179335e9039758fa3ebdad818",
+        "quote": "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 290,
+          "end_exclusive": true,
+          "start": 230,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "C2_JOINT",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "C2_DEBT",
+        "C2_GUARANTEE",
+        "C2_DUE",
+        "C2_NONPAY"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-c39bfa4c6a449b9c41eade3a"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-555bb721ed2a020dc6970141716e2c89f80924f179335e9039758fa3ebdad818",
+        "quote": "bên bán phải liên đới chịu trách nhiệm thanh toán",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 344,
+          "end_exclusive": true,
+          "start": 295,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "C2_DUE",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-00899d0e64c6643dac8b271a"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-555bb721ed2a020dc6970141716e2c89f80924f179335e9039758fa3ebdad818",
+        "quote": "khi đến hạn",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 361,
+          "end_exclusive": true,
+          "start": 350,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 2,
+      "facet_id": "C2_NONPAY",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-00899d0e64c6643dac8b271a"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-555bb721ed2a020dc6970141716e2c89f80924f179335e9039758fa3ebdad818",
+        "quote": "người mắc nợ không trả",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 387,
+          "end_exclusive": true,
+          "start": 365,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 3,
+      "facet_id": "C3_RECEIPT",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-ca10a52aae6b2108860e59dc"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-d202e6241ec2185fac0c10d310cf6cb86b43083c202e3b01693a476f36a35e3e",
+        "quote": "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 523,
+          "end_exclusive": true,
+          "start": 447,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 3,
+      "facet_id": "C3_OR",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-474c7137481aa74a35ee519b"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-d202e6241ec2185fac0c10d310cf6cb86b43083c202e3b01693a476f36a35e3e",
+        "quote": "hoặc",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 528,
+          "end_exclusive": true,
+          "start": 524,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 3,
+      "facet_id": "C3_REGISTER",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [
+        "C3_OR",
+        "C3_LAW"
+      ],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-474c7137481aa74a35ee519b"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-d202e6241ec2185fac0c10d310cf6cb86b43083c202e3b01693a476f36a35e3e",
+        "quote": "từ thời điểm đăng ký việc chuyển quyền sở hữu",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 574,
+          "end_exclusive": true,
+          "start": 529,
+          "unit": "unicode_codepoint"
+        }
+      }
+    },
+    {
+      "clause_scope": 3,
+      "facet_id": "C3_LAW",
+      "gold_denominator_member": false,
+      "independent_rule": false,
+      "legacy_requires_facets": [],
+      "original_proposition_ids": [
+        "PROP-CANDIDATE-caaf85c3bbe1f32c165f8b66"
+      ],
+      "proposed_paraphrase_alignments": [],
+      "question_id": "AUDIT6-15",
+      "review_status": "AI_PROPOSED",
+      "source": {
+        "evidence_id": "EV2-d202e6241ec2185fac0c10d310cf6cb86b43083c202e3b01693a476f36a35e3e",
+        "quote": "nếu pháp luật có quy định",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+        "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+        "source_span": {
+          "end": 601,
+          "end_exclusive": true,
+          "start": 576,
+          "unit": "unicode_codepoint"
+        }
+      }
+    }
+  ],
+  "gold_denominator_verified": false,
+  "legacy_untyped_dependencies_semantics": "Historical requires_facets retained for lineage only; authoritative proposed dependency semantics are typed_dependency_graph.json",
+  "supersedes": "data_pipeline/data/v2/gold/task628c/semantic_requirement_candidates.json"
+}

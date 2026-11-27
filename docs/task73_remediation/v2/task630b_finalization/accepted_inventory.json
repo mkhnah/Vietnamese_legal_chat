@@ -1,0 +1,996 @@
+{
+  "batch1_accepted": 43,
+  "binding_digest": "063e005bc968e6d9defe35d47250def30089846c35b9ea0fe8e3d994e5636061",
+  "bindings": [
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-14a01ee70aec7bb97785ec97f49f76c657f57ae9e47027c4640b707412d74550",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-14a01ee70aec7bb97785ec97f49f76c657f57ae9e47027c4640b707412d74550",
+      "selected_payload_sha256": "c83fff2c9e40ed14a4a403bfcc5e553e1f8116e8158bb349bd8b027676cefcf4",
+      "source_group_id": "SOURCEGROUP-e6678d50ab3083eceb252a9879cf2b9a18f44d1c510cdfc2a2a1bf314ce696b2",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-V::SEC-3::ART-77"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-289da7695df3c09fb343776b4b894a739fc2779897734144db45bb6e02c66f41",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-1f99ab375faa2ef2771c39612694dc2a158700355a842695cf57defdb397599a",
+      "selected_payload_sha256": "729a96cbf384cc35a967a24125b80cb13b53fdfd95429e071ad747f259af4cee",
+      "source_group_id": "SOURCEGROUP-5d457e5610194bc5758763c51b8f915c972d37d2f450affa84d8387df83bbff2",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-III::SEC-1::ART-57"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-28bea2d40ec6bc064b7ce5446a505d8989d4192458dc0773f8dc48b398c48c00",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-28bea2d40ec6bc064b7ce5446a505d8989d4192458dc0773f8dc48b398c48c00",
+      "selected_payload_sha256": "5a166e3da4b0f55661ab6ca1e937f98923cef876701cc1d2ff38af4d6ab34eb0",
+      "source_group_id": "SOURCEGROUP-27b826850edcf4acaa462fe72171be0b8dea490bac228f8bef25f10b2e13dd63",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-13::ART-564"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-28d7619dc770aab3661f86b418ca472b78c5713244f05bea123d5ad75ef8bf87",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-fdaa89ef21cebdce367ba8d9f72a19567a054165bdc6108fec7738561cbbfaf0",
+      "selected_payload_sha256": "36def61e7904c852d022a744e5972f5776da45272cf009f466407cbbd63d9fb7",
+      "source_group_id": "SOURCEGROUP-27b826850edcf4acaa462fe72171be0b8dea490bac228f8bef25f10b2e13dd63",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-13::ART-564"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-2a2eb654e5385177ef2b610d8edd8ca1514fde42a34b2aada5709ad3be187882",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-2a2eb654e5385177ef2b610d8edd8ca1514fde42a34b2aada5709ad3be187882",
+      "selected_payload_sha256": "f7085fe3093b24d28059df52cc8a5cb887f68dbd8ddd6e28af22a90b20dafcfe",
+      "source_group_id": "SOURCEGROUP-b0aa09ef11a96371cbbc844ec697e2e798e144885819bbd9aa2c98e94b206580",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-VIII::SEC-2::ART-106"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-42bafb34a5cf778fbf9a4a615a78dfd33b79b6c67f950102ea0bb220508ad57d",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-42bafb34a5cf778fbf9a4a615a78dfd33b79b6c67f950102ea0bb220508ad57d",
+      "selected_payload_sha256": "67b7933790807571db5fdbd3106c6553a6f880ef8d0b232ba5b988f2f701a3e2",
+      "source_group_id": "SOURCEGROUP-de9af9df181690bf994ce8f2153c968bd8f466ae190b47e46e120c4710fdb258",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-346"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-4a3ab842dbfacfb91afe036c6d8fa89df89e1405a01fae24674d80fdd25eaa66",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-4a3ab842dbfacfb91afe036c6d8fa89df89e1405a01fae24674d80fdd25eaa66",
+      "selected_payload_sha256": "db0ca03d0638029789227855c5e96272382c2c29d3b8bdfd910346050b4efc51",
+      "source_group_id": "SOURCEGROUP-a7165761df8a96b2967f814ae7ccbbf43712928f7bdcc05c9712d9e840298115",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-4bbdc8fa21542a40cdd6064d6ea39abb8f500e7e611ee389cee51918b5b747ba",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-4bbdc8fa21542a40cdd6064d6ea39abb8f500e7e611ee389cee51918b5b747ba",
+      "selected_payload_sha256": "cd46acc05ab566fd80206b72d9d034a3702c34a5c4b03e0595d53d55aaef400a",
+      "source_group_id": "SOURCEGROUP-5b5facc1b2a56b43714f3d8fc454daf251215778adf5b4c968241bfeb82760b3",
+      "source_record_ids": [
+        "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-74"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-504ea1568d97c1170796c73d4d8f58749bbc19d7d80fd25c907e55661a4bb21b",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-a63fd9d181adf9482ed033ae7108923c6c483d479de0f5c050ad3139dffda0a1",
+      "selected_payload_sha256": "b2d089bbb00090c2e9afa620e7517209f7324f51bce06eec56bce85078e7c06f",
+      "source_group_id": "SOURCEGROUP-c4960dc43390da7e816aac795cfeb3dc5d59ac6c2da8a1c364471f01c14eedce",
+      "source_record_ids": [
+        "DOC::ND_81_2021_ND_CP::CHAP-IV::SEC-1::ART-17"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-6716ba61d1bc7af0156743a771050f08dbfa94b48dd57e99ad088770500ee8f1",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-362667a9e07cf05466e5b9369b580879e1eef594a806e47fca88036d8a783da9",
+      "selected_payload_sha256": "3d50e0e3921b06e7a3844bd16904e51bb7e3db3fe1a81d0c4af29497f1f28f76",
+      "source_group_id": "SOURCEGROUP-c4960dc43390da7e816aac795cfeb3dc5d59ac6c2da8a1c364471f01c14eedce",
+      "source_record_ids": [
+        "DOC::ND_81_2021_ND_CP::CHAP-IV::SEC-1::ART-17"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-6ac3bd64b61f90ecb7526a44fbf646a03f319e3ad51fe9fd3867f4fc78f518bd",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-6ac3bd64b61f90ecb7526a44fbf646a03f319e3ad51fe9fd3867f4fc78f518bd",
+      "selected_payload_sha256": "10afbbbb409fc6ba5cd1ef117d6630b7b88e9737a8f8cdda9ecc84f30a68af6e",
+      "source_group_id": "SOURCEGROUP-27b826850edcf4acaa462fe72171be0b8dea490bac228f8bef25f10b2e13dd63",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-13::ART-564"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-6c4f750d7b60c33a4aa0083322585d7b049cd0062396f5c0b58febeba69a1266",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-6c4f750d7b60c33a4aa0083322585d7b049cd0062396f5c0b58febeba69a1266",
+      "selected_payload_sha256": "1f03f6394f91af6f4d40eb3fbe7a13f4e4cd56ea4f8a631fbf262b5150dbda36",
+      "source_group_id": "SOURCEGROUP-5d457e5610194bc5758763c51b8f915c972d37d2f450affa84d8387df83bbff2",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-III::SEC-1::ART-57"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-73e8ce7ab76a3130c0a41cd98da3303ccecab75ebe23b4b30b2435eb77917206",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-916a09dcc2ec20cada8bc0488678703cc7fa136d1d1348f85d8bfbe0e6f07e4a",
+      "selected_payload_sha256": "e38d1a77fc6a1c896496015f19c25acde5b79d82b662fa1b88606ec000c64857",
+      "source_group_id": "SOURCEGROUP-de9af9df181690bf994ce8f2153c968bd8f466ae190b47e46e120c4710fdb258",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-346"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-77bda4d363d1c184e82dbdbf02693b2fe4e2b0d8194dc9aef3d3d1435dedb3d0",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-d7446b8cde9e32c7a31b3e837374baf4fedfce0ae1618c6634e4e06e75db1e29",
+      "selected_payload_sha256": "a8a8932419f4a9fa498809a7a6373483cbe89e57c1d61b1f785be3b280af39bb",
+      "source_group_id": "SOURCEGROUP-e6678d50ab3083eceb252a9879cf2b9a18f44d1c510cdfc2a2a1bf314ce696b2",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-V::SEC-3::ART-77"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-79fa02434d17c943abde2be239741fdf6eb57d06e9cb1565bf961545510ff643",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-79fa02434d17c943abde2be239741fdf6eb57d06e9cb1565bf961545510ff643",
+      "selected_payload_sha256": "8256f5271b449173ac6193706cd74ebb4347c45ee5e6f597cc187fb98dc2b07d",
+      "source_group_id": "SOURCEGROUP-5d457e5610194bc5758763c51b8f915c972d37d2f450affa84d8387df83bbff2",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-III::SEC-1::ART-57"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-7a86eb8daf827a91fe95aa3b728e5cadebe10e0f4b57fc7876988efd5d724b8d",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-7a86eb8daf827a91fe95aa3b728e5cadebe10e0f4b57fc7876988efd5d724b8d",
+      "selected_payload_sha256": "fde6746b42c8e23510517ec606d44cd4376d8dd1d7df57b8a195d063bd4e8cd1",
+      "source_group_id": "SOURCEGROUP-6f7adb3bfcf1d1d7a9492bd50166115846921a42df942720b54783b39f806eab",
+      "source_record_ids": [
+        "DOC::LUAT_27_2023_QH15::CHAP-X::SEC-7::ART-187"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-7c8feb20686128b3a45063e46295f9ff8a0cab163644f1d77fc1ed259e460961",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-7c8feb20686128b3a45063e46295f9ff8a0cab163644f1d77fc1ed259e460961",
+      "selected_payload_sha256": "19083790c874f2af9799336768140ed31afcf705f6c14631cd265a2c46da0090",
+      "source_group_id": "SOURCEGROUP-6f7adb3bfcf1d1d7a9492bd50166115846921a42df942720b54783b39f806eab",
+      "source_record_ids": [
+        "DOC::LUAT_27_2023_QH15::CHAP-X::SEC-7::ART-187"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-88ae2eb848cbe4ea43c859d9e26a0df5f2c69b30d7ffb3fdc295263d401385df",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-88ae2eb848cbe4ea43c859d9e26a0df5f2c69b30d7ffb3fdc295263d401385df",
+      "selected_payload_sha256": "d30ac121c3d2bdb92452aaea4702845fae467c1105dd7dd1fcfad7238b6d8872",
+      "source_group_id": "SOURCEGROUP-a7165761df8a96b2967f814ae7ccbbf43712928f7bdcc05c9712d9e840298115",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-9d3f6074952cf7a86ab945aa601f2223b58add3e7a0c6b07da47d1a7ed70aaaf",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-9d3f6074952cf7a86ab945aa601f2223b58add3e7a0c6b07da47d1a7ed70aaaf",
+      "selected_payload_sha256": "7f8ad447999b6ad09e04f37017388600bfac8c66d971cd14e8002a8164abb22e",
+      "source_group_id": "SOURCEGROUP-bda5182f1cbbf27187b7c14bf08d85130190abe22451218a3e7360ba700b5cbd",
+      "source_record_ids": [
+        "DOC::LUAT_27_2023_QH15::CHAP-VIII::SEC-1::ART-118"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-9d4074b9114037b6b1e52669a5b6e4152e3c9fd3d56a437daaa01c5991e418a5",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-9d4074b9114037b6b1e52669a5b6e4152e3c9fd3d56a437daaa01c5991e418a5",
+      "selected_payload_sha256": "ea2cd7ec1738736c759c5974823040d49d4003a9de033f63ac749bc87993d99c",
+      "source_group_id": "SOURCEGROUP-a7165761df8a96b2967f814ae7ccbbf43712928f7bdcc05c9712d9e840298115",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-ac5a7d61e7ef75d508c714f081d7caa8cb6c040d88f25b8b28844d3c3008ad46",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-7b9522b9388b7e282cb0955065865a44ebe201f6523eeff0be07fd285287421c",
+      "selected_payload_sha256": "d2087ce3ec4442092f443d184ea6ec36f554e2a7a35103c99ec3f1c5b2629af5",
+      "source_group_id": "SOURCEGROUP-bda5182f1cbbf27187b7c14bf08d85130190abe22451218a3e7360ba700b5cbd",
+      "source_record_ids": [
+        "DOC::LUAT_27_2023_QH15::CHAP-VIII::SEC-1::ART-118"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-b7c0ca3d932df5e2abc488f4e0b558f3c9bbf73cc9942f6a0952753935f3f073",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-b7c0ca3d932df5e2abc488f4e0b558f3c9bbf73cc9942f6a0952753935f3f073",
+      "selected_payload_sha256": "0c02a29b6fbf3c7d376da6343c008b2c785d538dffd3ea7f6a249bed2d419af4",
+      "source_group_id": "SOURCEGROUP-bda5182f1cbbf27187b7c14bf08d85130190abe22451218a3e7360ba700b5cbd",
+      "source_record_ids": [
+        "DOC::LUAT_27_2023_QH15::CHAP-VIII::SEC-1::ART-118"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-c4fa74a20487c075f6807e2d1aaefec4e553b292091274ef3574115dc984a02e",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-c4fa74a20487c075f6807e2d1aaefec4e553b292091274ef3574115dc984a02e",
+      "selected_payload_sha256": "4f2c67d4eff91486b328915a1cbfb0c6a85dcdf0d1e2a9b62d6b7779c1b9e8eb",
+      "source_group_id": "SOURCEGROUP-c4960dc43390da7e816aac795cfeb3dc5d59ac6c2da8a1c364471f01c14eedce",
+      "source_record_ids": [
+        "DOC::ND_81_2021_ND_CP::CHAP-IV::SEC-1::ART-17"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-cc7caaaddb3b50e05dd7fe62140a6c5f2f66568a6338e2cdd6de09ec33631131",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-a344c26fd7a6609c075101dfd3e4b6a0d2182042e3c5b2549918d09c9f42ecae",
+      "selected_payload_sha256": "7dc7791df15c03c7f2a346bdc0c9ee166fad17073ba852335d9a7e9b3f2c77e4",
+      "source_group_id": "SOURCEGROUP-6f7adb3bfcf1d1d7a9492bd50166115846921a42df942720b54783b39f806eab",
+      "source_record_ids": [
+        "DOC::LUAT_27_2023_QH15::CHAP-X::SEC-7::ART-187"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-f0a100a028e904c550f1856ae15025d144aea30db110d2414af4ede1e7ffa72c",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-9e3011d3be1c644e0890747d8fd497647b48d8feab57700d8426773077565252",
+      "selected_payload_sha256": "61b92b27b31ecafa841fbc338fc8615adb6a2a66e44924d88c14bc9a82256ff9",
+      "source_group_id": "SOURCEGROUP-5b5facc1b2a56b43714f3d8fc454daf251215778adf5b4c968241bfeb82760b3",
+      "source_record_ids": [
+        "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-74"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-f9bba0f04f3b2fdda50965d4806905faa8694a8211a757441aed99fc71b7fe13",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV-533ddd1f984d489f376a05bbf6ea8f698e8d99c377e949be59562c23fbde5aa7",
+      "selected_payload_sha256": "8012ea6f58deaef4462b44dfe19c665ac0e9996dedf7384ed74d4119d1a23e39",
+      "source_group_id": "SOURCEGROUP-3221642de7a9311d34f7fcc90e71b03e90d7aa3fa30b695fb21011bc144ce887",
+      "source_record_ids": [
+        "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-76"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "pilot",
+      "original_candidate_id": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+      "payload_artifact": "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl",
+      "selected_payload_id": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+      "selected_payload_sha256": "06826e96e7ce1937560db7f1d30939929d12eacc91d48b12b710f49298f189a9",
+      "source_group_id": "SOURCEGROUP-5b5facc1b2a56b43714f3d8fc454daf251215778adf5b4c968241bfeb82760b3",
+      "source_record_ids": [
+        "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-74"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d",
+      "selected_payload_sha256": "a59dca99e212bea8321b20393dd8a866c3b721d73783aa29dd790005461f6413",
+      "source_group_id": "SOURCEGROUP-6ae869e460711dedeba999c4bb595126b509c31970379071b956e7d4501cd658",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-II::ART-11"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-63b1246d2e838f32197520c365d7744c490a02ea73b98d790624d674f8ead753",
+      "selected_payload_sha256": "ed0ce74497bfb1ad87602bb513cad26bd732f8d9f4c093046ca6f98e1f94f996",
+      "source_group_id": "SOURCEGROUP-6ae869e460711dedeba999c4bb595126b509c31970379071b956e7d4501cd658",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-II::ART-11"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-0cbfa6da06fae81981dd3c23fa2c3bb8c173e30b5bc178e5957efdff37ae1214",
+      "selected_payload_sha256": "5b97c57976803775601fe317ef7d571160a434c5d508500b4c0bf65015a35317",
+      "source_group_id": "SOURCEGROUP-e9ce7e287e3813b2c180af8220c103409c6ee6b8a1d72864919201f448af46ce",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-13"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd",
+      "selected_payload_sha256": "2f2e0d502f2908dd2ad83d1bacf56882fc72c46b0c44072ba2aef8af8f2ab1c7",
+      "source_group_id": "SOURCEGROUP-e9ce7e287e3813b2c180af8220c103409c6ee6b8a1d72864919201f448af46ce",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-13"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25",
+      "selected_payload_sha256": "283effbe2a70797a43ea795a7de223872a72e729ac4e99f14afc6c06177f13f9",
+      "source_group_id": "SOURCEGROUP-02b5ca5a0c093573453174d08a12b10126e01b291a2f56e7a8da7ef7e82765c7",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-17"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-09da460b1b790a68cf2ca18932b392d60eafd33c9ccafeff818930fd89dac052",
+      "selected_payload_sha256": "64a391697330c317c881c2bfcf281f8344bebf277bf46043affa066c9f84055c",
+      "source_group_id": "SOURCEGROUP-02b5ca5a0c093573453174d08a12b10126e01b291a2f56e7a8da7ef7e82765c7",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-17"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9",
+      "selected_payload_sha256": "6d1c8c14d9122253ee79e51b8c6cf73b480c00d9e80dcd07344be026c56678b3",
+      "source_group_id": "SOURCEGROUP-f04727d86f77c37c384013595c1bcff7df259ac8c40d325febeea9b4e1bc9eb4",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-26"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-77b29d0797243f7369013095bd25588f047cef187dc33e8c9b72172eb130a937",
+      "selected_payload_sha256": "b476fbd3c7dc36077b4119f5144767d8bc9831bb16535c2c763e549c412ea6b2",
+      "source_group_id": "SOURCEGROUP-727d27d39e0d52d1013ecf10cb91f3dfaa5906110a8ca1de1d343c490629c60c",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-27"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-dc2bfa9aa0b65240ccc77e934ad3396965e77df2db401825e95da5f163efe668",
+      "selected_payload_sha256": "12a089cde247acbdf63462cf111cdf0ef2a5c497dfe8511f379cf537ba21f935",
+      "source_group_id": "SOURCEGROUP-727d27d39e0d52d1013ecf10cb91f3dfaa5906110a8ca1de1d343c490629c60c",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-27"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-fce0aa82aa94ca4bee61c02216bf1afb08f36dcf8a4ce8cdba7d3606e62a715a",
+      "selected_payload_sha256": "b4141583820687e301bf422211669f2391eb092b2bf9ec6a44a46b7896a9bd9f",
+      "source_group_id": "SOURCEGROUP-40b0b89adccac70693b226730b145dd61135fd40cec663db4b9e2382d5f67b98",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-60"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-84ac7e3552206032cef9016155411abad4557a512302aeb66a7edadec5ad724b",
+      "selected_payload_sha256": "5464e240a1bc8bf8608f7b63e0affa9f2c1da9d56b3510994ef373502c865a00",
+      "source_group_id": "SOURCEGROUP-40b0b89adccac70693b226730b145dd61135fd40cec663db4b9e2382d5f67b98",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-60"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-b8a51bd519a7eff61f561d04d177e74a23c2c8679fdc92c566aa652c3a91d3e5",
+      "selected_payload_sha256": "21f777ccbb3d8c4daa68a807fa7e7653e5af449feaa6944972f0b96751394dca",
+      "source_group_id": "SOURCEGROUP-2a9591572fa31f4caab74ae32f945871f6893f1bca2df5e11c94d5d02afb64d2",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-XI::SEC-3::ART-155"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6",
+      "selected_payload_sha256": "08081e016fd21426c8d2874ba2ca90bf2e5fb3eff2bb971e1a899cd6fc1fcef0",
+      "source_group_id": "SOURCEGROUP-2a9591572fa31f4caab74ae32f945871f6893f1bca2df5e11c94d5d02afb64d2",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-XI::SEC-3::ART-155"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-fa84db24620963febb506bdc317dd8d1e383e8bbe081c3b64a463bd1375e621b",
+      "selected_payload_sha256": "92094b771b52dede8025d843f173e03a7f2c1f134b37330702d56b0421af8cb8",
+      "source_group_id": "SOURCEGROUP-2dd5962b6be18219f2217a7d3875276c8dc5509b1484301602fff3bc7f7e58c1",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-XIV::SEC-3::ART-194"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57",
+      "selected_payload_sha256": "84ed5ad1518fcc3224cbe3b6e0ed5b3f29ca82b60db202f702215b3ca376531a",
+      "source_group_id": "SOURCEGROUP-2dd5962b6be18219f2217a7d3875276c8dc5509b1484301602fff3bc7f7e58c1",
+      "source_record_ids": [
+        "DOC::BLLD_45_2019_QH14::CHAP-XIV::SEC-3::ART-194"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-ada71a7ef3f47b35b274e0388d3e1fb7c6be87e3e7d7010dc4a5d3a0dfa3040f",
+      "selected_payload_sha256": "c51397311aabf8f228bfa83bf6ead0520a8167ab7f4a08db35ef4cdb5d8fc522",
+      "source_group_id": "SOURCEGROUP-df43641fa211c8def1f1fc622428f4edce7adae1ae69824300268e715723b5cd",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-I::ART-14"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-97a9225f799e65627c0c4c05bc61086eb59215eb4b43aef3e3a56de475a583ff",
+      "selected_payload_sha256": "a058eee93dedc40dd347d4337b0507994dbce9aa249b4f891b7aeaa0e1bf2058",
+      "source_group_id": "SOURCEGROUP-df43641fa211c8def1f1fc622428f4edce7adae1ae69824300268e715723b5cd",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-I::ART-14"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4",
+      "selected_payload_sha256": "4add5f9ee02bf05beab39e32d61db5b155b29ba8d2d80ab8f3ad320977a9d0e0",
+      "source_group_id": "SOURCEGROUP-1c1200776ab56c0578723cc21bafa67cc7ac1fc023f6fd014e80b5a089868163",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-I::ART-22"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-537e2b79d59d9a5fcbc69e39a86861f98c7504aaff6269ad5ad5e272f4396987",
+      "selected_payload_sha256": "e1a8f6c58f4802098352fad7ee53f05939d4e969877a18f866a21fd824125f34",
+      "source_group_id": "SOURCEGROUP-1c1200776ab56c0578723cc21bafa67cc7ac1fc023f6fd014e80b5a089868163",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-I::ART-22"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4",
+      "selected_payload_sha256": "509742f01eea2f313e42b8df02e4f30a5481df04a600256538d8ef86121496bf",
+      "source_group_id": "SOURCEGROUP-7249a02b8a04440332935eed2b39c105b0a7ed935b846afd620887d30b7ba098",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-23"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb",
+      "selected_payload_sha256": "fe09693b548fd2cdb32086b0beb5dc198f59c661f5eeefb3c35118941a63d15d",
+      "source_group_id": "SOURCEGROUP-7249a02b8a04440332935eed2b39c105b0a7ed935b846afd620887d30b7ba098",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-23"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926",
+      "selected_payload_sha256": "21da47f10cd5533e4e0fa5816119b68a0b8326ea9e5d8c913e57add71c1d8053",
+      "source_group_id": "SOURCEGROUP-a0d19d4238052953cfbc3442fc8179f88f5134dcc2d489790dd53cb9f240338b",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-24"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b",
+      "selected_payload_sha256": "4a77b55bac77c384aa8e0872e7e187635831e71f7800d406e5b6780585325521",
+      "source_group_id": "SOURCEGROUP-a0d19d4238052953cfbc3442fc8179f88f5134dcc2d489790dd53cb9f240338b",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-24"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1",
+      "selected_payload_sha256": "ec9adf631fdc6fdfc314946150fac8f38db16737bf19082922ecb4575a513745",
+      "source_group_id": "SOURCEGROUP-75f31c8d2c610e2381b4216bb131640091ce2b3425f23781fa9485844f73e636",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-26"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb",
+      "selected_payload_sha256": "5ee166ef159654145ad867a29602b4380357f9706e577285bdd89524b6c72b59",
+      "source_group_id": "SOURCEGROUP-75f31c8d2c610e2381b4216bb131640091ce2b3425f23781fa9485844f73e636",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-26"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642",
+      "selected_payload_sha256": "d46140af03581e8d7f994db8602b3ee97ec7d18fe21063334c94cff37ae8205a",
+      "source_group_id": "SOURCEGROUP-314bc137abbe913120aa391fab3d18047d34f92dbf269418b1640872ea34084a",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-2::ART-33"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c",
+      "selected_payload_sha256": "1a1289e0dfba0ffdcff48543f25afd2fba1f4e6e41139ade3bcae9173ad6f482",
+      "source_group_id": "SOURCEGROUP-fa126c812341442e6aa189e99b231d8fd12b48be4ef843c1c4fa368ccd4cd841",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-4::ART-38"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a",
+      "selected_payload_sha256": "5e2b1e6fecaf5716afd94f37dbc442f0b24f322a00fb516eb5e1b1de2ec2c0e8",
+      "source_group_id": "SOURCEGROUP-9a6a29ec8e81cd6031c7c620b6f6988fd36879484a84092ef944c1f70cf820b4",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-VI::ART-90"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95",
+      "selected_payload_sha256": "c64ee3e5229c227d644d0c80fce74a1b65052e0b03d700529e8c149cf394b1e7",
+      "source_group_id": "SOURCEGROUP-9a6a29ec8e81cd6031c7c620b6f6988fd36879484a84092ef944c1f70cf820b4",
+      "source_record_ids": [
+        "DOC::LUAT_43_2019_QH14::CHAP-VI::ART-90"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-502fa429ce000ea530819d66c8fa2353a421b1e6aeda789bb267a501d805733e",
+      "selected_payload_sha256": "41e57e6d341fc0dc1c61ae7e99af6c87dc1bf4f8c8b518604f7334db0fcad689",
+      "source_group_id": "SOURCEGROUP-b1de7254b603b6a15fc10c567d9f948844beef62b5b69359537f5c35302ac727",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-2::ART-279"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-2af6a82862a7240f6e4e98e11883a31255576800b51e884d6f2fb242f1a289df",
+      "selected_payload_sha256": "aeb62b30a6fa69b4273e620115f20228a9e91e59324a90d799257b37b782d947",
+      "source_group_id": "SOURCEGROUP-b1de7254b603b6a15fc10c567d9f948844beef62b5b69359537f5c35302ac727",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-2::ART-279"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-7507dd83c30ec1d5000b2dc8227b09f98bd5ff0f7bd6442298ca770dd7ddd3f5",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-b02c0289cb1b97c2b1a567fb43676e2f5e11940a604041c979492d8b1166151b",
+      "selected_payload_sha256": "2a94fa550722893f3bda21aa5bbe874eafa22d5bf060425cda5f5586bf7b33b8",
+      "source_group_id": "SOURCEGROUP-75cb2c1bc587564791105fa5ac1dd585f3557593c680261db275c9fd551bb705",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-2::ART-283"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-b3fa585672bc7d12c7fc4fc35fa8afecf92b9d5720b7ca3fb9289a928fda94ea",
+      "selected_payload_sha256": "a28664660e16d750a6ae1ae9bd846b0cbeaee6477a2987ba061e408ffdd1b15d",
+      "source_group_id": "SOURCEGROUP-0a3b03e3f8afea13e3772e3acb1848090443403e8be29339a0b10defbfbd28d6",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-1::ART-295"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9",
+      "selected_payload_sha256": "0d5e74fb3ff3c466f2cdbe06bd70994784e64e12151646be07f1e42ac83b8ee3",
+      "source_group_id": "SOURCEGROUP-0a3b03e3f8afea13e3772e3acb1848090443403e8be29339a0b10defbfbd28d6",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-1::ART-295"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-2b0d1320fac3af5e120063cf419d389c25009932b7973e5064d05da657518f55",
+      "selected_payload_sha256": "653c884014cd60902fb8c3c6ceef6b511f913080311acb466302f0d7fa8c278e",
+      "source_group_id": "SOURCEGROUP-72b154800349f0c0e7ea80666cf37681a45d06c3f78bf628f4143ca31fcaaabf",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-2::ART-311"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-87e84e416d15e43706fa1a481b38f4bf2817f15bb93cc81cc1095089345b09d3",
+      "selected_payload_sha256": "b0e40a47af68cfe86c0879731fce47547b4c28adfeb375bb6be9c83e9f42b2f2",
+      "source_group_id": "SOURCEGROUP-72b154800349f0c0e7ea80666cf37681a45d06c3f78bf628f4143ca31fcaaabf",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-2::ART-311"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc",
+      "selected_payload_sha256": "6a8b5e6f70e1891a2096af6c4cb69c989a3b0965e0ddbb25e9fb05c1b1c87e8c",
+      "source_group_id": "SOURCEGROUP-5b18b7db91c37bad916c032138752caf888a97dbe1323e6829c940b9660847a6",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-4::ART-328"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-6fd27b24133c157d99161607f974fa697376f867f08e8920a53cc1a561bfe40e",
+      "selected_payload_sha256": "b52be10b018d2ed0d22dbcc41e0dcde4f8b605e5a60ebcb14079e55875efe777",
+      "source_group_id": "SOURCEGROUP-1e4e32df03d4c8c8015642aaa0a43eaa3daf16d9b30acd32ea3b2b7dc1b8b3e2",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-6::ART-336"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-ba9c00a08c2a56c26027ace2fd2bf1fe88ddaf82c5bdf4d945b98a49f7a226df",
+      "selected_payload_sha256": "520935f243fc8cdafad4692d94d8b79985ff7b72b26734f62302026a9ce58438",
+      "source_group_id": "SOURCEGROUP-1e4e32df03d4c8c8015642aaa0a43eaa3daf16d9b30acd32ea3b2b7dc1b8b3e2",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-6::ART-336"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769",
+      "selected_payload_sha256": "5bd80ea92b0b5434588fbaf883aeec7d28abd5ce59e8fadd2f821458a9dfeee9",
+      "source_group_id": "SOURCEGROUP-bcf5d6022d58f07af02a66f4045c976b3cf30647762cc372e23941761cc5b976",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-348"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-2b9c3506018ef01578cfb830864e023c7d132828740ac364c56a3a46f615fac4",
+      "selected_payload_sha256": "4ee25bf22a14c01c9d3073df1152995f284821ef14c458460e2a8f561081925f",
+      "source_group_id": "SOURCEGROUP-bcf5d6022d58f07af02a66f4045c976b3cf30647762cc372e23941761cc5b976",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-348"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591",
+      "selected_payload_sha256": "7c962b78321e01dcfb69d3797bc30db7d6dffe226c3c54222b2303fce810c438",
+      "source_group_id": "SOURCEGROUP-839b88417546c81cf839852ce3b97a37d0551f91fb227fc143a89df8fc46d8b5",
+      "source_record_ids": [
+        "DOC::LUAT_27_2023_QH15::CHAP-III::SEC-1::ART-23"
+      ],
+      "training_export_eligible": false
+    },
+    {
+      "accepted_for": "SNAPSHOT_ONLY_RESEARCH_CANDIDATE_SCOPE_NOT_RELEASE",
+      "authenticated_approval": "NOT_PROVIDED",
+      "cohort": "batch1",
+      "original_candidate_id": "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9",
+      "payload_artifact": "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl",
+      "selected_payload_id": "SFTV2-REV630B-CORRECTION-d43f1594154d28d53420fc7fd8bf5f0d412d1f7f0c568421c43ce91bb0cecbc1",
+      "selected_payload_sha256": "29428d6565837e252f3c20f954d0e65c2831843f7d904a1f7987aa7170fa1db2",
+      "source_group_id": "SOURCEGROUP-5b18b7db91c37bad916c032138752caf888a97dbe1323e6829c940b9660847a6",
+      "source_record_ids": [
+        "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-4::ART-328"
+      ],
+      "training_export_eligible": false
+    }
+  ],
+  "digest_method": "SHA256 compact sorted UTF8 JSON of ordered bindings",
+  "expert_pending_outside_inventory": 1,
+  "pilot_accepted": 27,
+  "release_eligible": false,
+  "scope": [
+    "SNAPSHOT_ONLY",
+    "CANDIDATE_ONLY"
+  ],
+  "total_accepted": 70,
+  "training_export_eligible": false
+}

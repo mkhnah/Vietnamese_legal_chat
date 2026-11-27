@@ -1,0 +1,280 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Structural schema only. Runtime validateImport additionally checks unique43IDs, selected payload binding, complete saved decisions, date/timezone, checklist and no ACCEPT with ISSUE. Drafts are intentionally resumable. Manifest pins inventory payloads.",
+  "properties": {
+    "authenticated_approval_verified": {
+      "const": false
+    },
+    "batch_inventory_digest": {
+      "const": "4d9d82a38ed92a9703fc055cd19f1287f5a5b0b557b76d62335aa721751fec72"
+    },
+    "records": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "actual_review_timestamp": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "actual_reviewer_identity": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "content_checklist": {
+            "additionalProperties": false,
+            "properties": {
+              "Câu hỏi tự nhiên": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "Câu trả lời phù hợp và đủ ý": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "Không thêm nội dung ngoài nguồn": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "Đúng chủ thể": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "Đúng logic pháp lý": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "Đúng nguồn": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "Đúng phạm vi": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "Đúng số liệu và thời hạn": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "Đủ ngoại lệ": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              },
+              "Đủ điều kiện": {
+                "enum": [
+                  null,
+                  "OK",
+                  "ISSUE",
+                  "NOT_APPLICABLE"
+                ]
+              }
+            },
+            "required": [
+              "Đúng nguồn",
+              "Đúng phạm vi",
+              "Đúng chủ thể",
+              "Đủ điều kiện",
+              "Đủ ngoại lệ",
+              "Đúng số liệu và thời hạn",
+              "Đúng logic pháp lý",
+              "Không thêm nội dung ngoài nguồn",
+              "Câu hỏi tự nhiên",
+              "Câu trả lời phù hợp và đủ ý"
+            ],
+            "type": "object"
+          },
+          "decision": {
+            "enum": [
+              null,
+              "ACCEPT_AS_SCOPED",
+              "NEEDS_CORRECTION",
+              "DEFER",
+              "EXCLUDE",
+              "NEEDS_EXPERT_REVIEW"
+            ]
+          },
+          "original_candidate_id": {
+            "enum": [
+              "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d",
+              "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118",
+              "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9",
+              "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd",
+              "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25",
+              "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a",
+              "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9",
+              "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a",
+              "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec",
+              "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605",
+              "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903",
+              "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b",
+              "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6",
+              "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119",
+              "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57",
+              "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba",
+              "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c",
+              "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4",
+              "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086",
+              "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4",
+              "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb",
+              "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926",
+              "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b",
+              "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1",
+              "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb",
+              "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642",
+              "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c",
+              "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a",
+              "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95",
+              "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49",
+              "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa",
+              "SFTV2-7507dd83c30ec1d5000b2dc8227b09f98bd5ff0f7bd6442298ca770dd7ddd3f5",
+              "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8",
+              "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9",
+              "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb",
+              "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7",
+              "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9",
+              "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc",
+              "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2",
+              "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1",
+              "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769",
+              "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d",
+              "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591"
+            ]
+          },
+          "payload_selection": {
+            "enum": [
+              null,
+              "KEEP_ORIGINAL",
+              "SELECT_REVISION"
+            ]
+          },
+          "rationale": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "remaining_limitations": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "review_record_status": {
+            "enum": [
+              "DRAFT_NOT_COUNTED",
+              "DECLARED_CONTENT_REVIEW_UNAUTHENTICATED"
+            ]
+          },
+          "review_scope": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "saved": {
+            "type": "boolean"
+          },
+          "selected_payload_digest": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "selected_payload_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "actual_reviewer_identity",
+          "actual_review_timestamp",
+          "review_scope",
+          "rationale",
+          "remaining_limitations",
+          "original_candidate_id",
+          "payload_selection",
+          "selected_payload_id",
+          "selected_payload_digest",
+          "decision",
+          "saved",
+          "review_record_status",
+          "content_checklist"
+        ],
+        "type": "object"
+      },
+      "maxItems": 43,
+      "minItems": 43,
+      "type": "array"
+    },
+    "release_eligible": {
+      "const": false
+    },
+    "schema_version": {
+      "const": "task630b-review-submission-1"
+    },
+    "snapshot_scope": {
+      "const": "SNAPSHOT_ONLY"
+    },
+    "submission_kind": {
+      "const": "UNAUTHENTICATED_RESEARCHER_CONTENT_REVIEW_SUBMISSION"
+    },
+    "training_export_eligible": {
+      "const": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "batch_inventory_digest",
+    "snapshot_scope",
+    "submission_kind",
+    "authenticated_approval_verified",
+    "release_eligible",
+    "training_export_eligible",
+    "records"
+  ],
+  "title": "Batch1 researcher content review backup; not approval",
+  "type": "object"
+}

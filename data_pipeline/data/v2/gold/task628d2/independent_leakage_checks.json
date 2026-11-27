@@ -1,0 +1,52 @@
+{
+  "amendment_and_reference_checks": "See pilot_dependency_resolution.json; target explanation scope differs from identifier scope.",
+  "exact_question_duplicates": [],
+  "implementation": "Independent stdlib NFC/lower/word3 Jaccard >=0.8; no B leakage imports",
+  "independent_unseen_certified": false,
+  "near_question_matches": [],
+  "near_source_semantic_derivatives": "UNVERIFIED",
+  "normalized_source_aliases": {},
+  "parent_child_exact_fragment_pairs": [
+    [
+      "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-48",
+      "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-49"
+    ]
+  ],
+  "parent_child_minimum_words": 20,
+  "question_inventory_count": 2616,
+  "semantic_leakage": "UNVERIFIED",
+  "source_lineage_checked": [
+    {
+      "pilot": "D2-PILOT628C-ARTICLE_FULL",
+      "supersedes": "PILOT628C-ARTICLE_FULL"
+    },
+    {
+      "pilot": "D2-PILOT628C-CLAUSE_SPECIFIC",
+      "supersedes": "PILOT628C-CLAUSE_SPECIFIC"
+    },
+    {
+      "pilot": "D2-PILOT628C-POINT_SPECIFIC",
+      "supersedes": "PILOT628C-POINT_SPECIFIC"
+    },
+    {
+      "pilot": "D2-PILOT628C-MULTI_CLAUSE",
+      "supersedes": "PILOT628C-MULTI_CLAUSE"
+    },
+    {
+      "pilot": "D2-PILOT628C-CONDITIONS",
+      "supersedes": "PILOT628C-CONDITIONS"
+    },
+    {
+      "pilot": "D2-PILOT628C-EXCEPTIONS",
+      "supersedes": "PILOT628C-EXCEPTIONS"
+    },
+    {
+      "pilot": "D2-PILOT628C-RIGHTS_AND_OBLIGATIONS",
+      "supersedes": "PILOT628C-RIGHTS_AND_OBLIGATIONS"
+    },
+    {
+      "pilot": "D2-PILOT628C-PRACTICAL_APPLICATION",
+      "supersedes": "PILOT628C-PRACTICAL_APPLICATION"
+    }
+  ]
+}

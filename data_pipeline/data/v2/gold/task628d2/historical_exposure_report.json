@@ -1,0 +1,262 @@
+{
+  "external_adapter": "EXTERNAL_UNVERIFIED",
+  "historical_exposure": "DOCUMENTED",
+  "pilots": [
+    {
+      "adapter_memorization_proven": false,
+      "base_model_exposure": "UNKNOWN",
+      "benchmark_id": "PILOT628C-ARTICLE_FULL",
+      "external_exposure": "UNKNOWN",
+      "mixed_direct_dependency_exposure": true,
+      "sources": [
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_97_2023_ND_CP::ART-2",
+          "stratum": "UNSEEN_BY_DECLARED_SOURCE_ID",
+          "train_sample_ids": [],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_97_2023_ND_CP::ART-1",
+          "stratum": "UNSEEN_BY_DECLARED_SOURCE_ID",
+          "train_sample_ids": [],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": false,
+          "source_record_id": "DOC::ND_81_2021_ND_CP::CHAP-VI::ART-31",
+          "stratum": "SEEN_VALIDATION",
+          "train_sample_ids": [],
+          "validation_sample_ids": [
+            "sft_700fa4e843b1781d2740e430",
+            "sft_23837542912cdda3dac2a012"
+          ]
+        }
+      ]
+    },
+    {
+      "adapter_memorization_proven": false,
+      "base_model_exposure": "UNKNOWN",
+      "benchmark_id": "PILOT628C-CLAUSE_SPECIFIC",
+      "external_exposure": "UNKNOWN",
+      "mixed_direct_dependency_exposure": true,
+      "sources": [
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-57",
+          "stratum": "UNSEEN_BY_DECLARED_SOURCE_ID",
+          "train_sample_ids": [],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-48",
+          "stratum": "SEEN_TRAIN",
+          "train_sample_ids": [
+            "sft_2e602b8f2137f0e69037425b"
+          ],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-49",
+          "stratum": "SEEN_TRAIN",
+          "train_sample_ids": [
+            "sft_25e2975f383febc369a8dd25",
+            "sft_edbc4068844eaea4324de826",
+            "sft_ca1029d0ee63bb4a83955013",
+            "sft_2962c468d00132700b035e2f",
+            "sft_e50a370f401c4bdfbf2fbea4",
+            "sft_5dd22353c0cb69bdb8477188",
+            "sft_5698f8caf5d655a39a4f133b",
+            "sft_046a82527ca5538418d94e26",
+            "sft_7881d77c3cb5fd436e541c12",
+            "sft_e930584307e67ee5d45168e6",
+            "sft_1db083e1d7332eef6b7f45d7",
+            "sft_c99c460138cf50eb50955988"
+          ],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-50",
+          "stratum": "SEEN_TRAIN",
+          "train_sample_ids": [
+            "sft_a1d91ecb9ebb0f90cf4f9670",
+            "sft_814090f4c1d89f84fc9e31da"
+          ],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-51",
+          "stratum": "SEEN_TRAIN",
+          "train_sample_ids": [
+            "sft_244902a6fc4e2cc66bcf26db",
+            "sft_301c9b981b24d107b845d615",
+            "sft_5db504e82b67b9ec54b1c6e5"
+          ],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-52",
+          "stratum": "SEEN_TRAIN",
+          "train_sample_ids": [
+            "sft_61cb46ab83e118198be60587",
+            "sft_36d6d7ca01e14609fcb9da33",
+            "sft_e51a23161db0e674edd0dbaf"
+          ],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-53",
+          "stratum": "SEEN_TRAIN",
+          "train_sample_ids": [
+            "sft_4642e0bbe7960b56c9f1042d",
+            "sft_2838fb544c4a7cdcb990276b",
+            "sft_f1e528cf7595a1c43298fabc",
+            "sft_b0c60ed02090b35fc40b001b",
+            "sft_b895b6c3f11a78e0bc9b46d8",
+            "sft_cd5b0f0f559dbf906d1755c7",
+            "sft_47d7b3c00c034919ac29e107"
+          ],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-54",
+          "stratum": "SEEN_TRAIN",
+          "train_sample_ids": [
+            "sft_4c69dc661a2ceb8b66912832",
+            "sft_0e4c9d5bca5ccbfa5d7dc380",
+            "sft_7ee686180a3220f9a20f745a",
+            "sft_889fe94760986119850da7c5",
+            "sft_66d96079fc1eb6e253238cd5",
+            "sft_c88de18e836cbb80c352478a",
+            "sft_36afb9bf629872903fec768c"
+          ],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-55",
+          "stratum": "SEEN_TRAIN",
+          "train_sample_ids": [
+            "sft_f268de28ac1f35bd32f61f6b",
+            "sft_9e9f205412c80d1c705091cd"
+          ],
+          "validation_sample_ids": []
+        },
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-56",
+          "stratum": "SEEN_TRAIN",
+          "train_sample_ids": [
+            "sft_179fdc63cb8c30fd55547cd8"
+          ],
+          "validation_sample_ids": []
+        }
+      ]
+    },
+    {
+      "adapter_memorization_proven": false,
+      "base_model_exposure": "UNKNOWN",
+      "benchmark_id": "PILOT628C-POINT_SPECIFIC",
+      "external_exposure": "UNKNOWN",
+      "mixed_direct_dependency_exposure": false,
+      "sources": [
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ nhất::CHAP-VII::ART-107",
+          "stratum": "UNSEEN_BY_DECLARED_SOURCE_ID",
+          "train_sample_ids": [],
+          "validation_sample_ids": []
+        }
+      ]
+    },
+    {
+      "adapter_memorization_proven": false,
+      "base_model_exposure": "UNKNOWN",
+      "benchmark_id": "PILOT628C-MULTI_CLAUSE",
+      "external_exposure": "UNKNOWN",
+      "mixed_direct_dependency_exposure": false,
+      "sources": [
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_81_2021_ND_CP::CHAP-I::ART-5",
+          "stratum": "UNSEEN_BY_DECLARED_SOURCE_ID",
+          "train_sample_ids": [],
+          "validation_sample_ids": []
+        }
+      ]
+    },
+    {
+      "adapter_memorization_proven": false,
+      "base_model_exposure": "UNKNOWN",
+      "benchmark_id": "PILOT628C-CONDITIONS",
+      "external_exposure": "UNKNOWN",
+      "mixed_direct_dependency_exposure": false,
+      "sources": [
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-V::SEC-2::ART-86",
+          "stratum": "UNSEEN_BY_DECLARED_SOURCE_ID",
+          "train_sample_ids": [],
+          "validation_sample_ids": []
+        }
+      ]
+    },
+    {
+      "adapter_memorization_proven": false,
+      "base_model_exposure": "UNKNOWN",
+      "benchmark_id": "PILOT628C-EXCEPTIONS",
+      "external_exposure": "UNKNOWN",
+      "mixed_direct_dependency_exposure": false,
+      "sources": [
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::ND_74_2024_ND_CP::ART-5",
+          "stratum": "UNSEEN_BY_DECLARED_SOURCE_ID",
+          "train_sample_ids": [],
+          "validation_sample_ids": []
+        }
+      ]
+    },
+    {
+      "adapter_memorization_proven": false,
+      "base_model_exposure": "UNKNOWN",
+      "benchmark_id": "PILOT628C-RIGHTS_AND_OBLIGATIONS",
+      "external_exposure": "UNKNOWN",
+      "mixed_direct_dependency_exposure": false,
+      "sources": [
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-IX::ART-132",
+          "stratum": "UNSEEN_BY_DECLARED_SOURCE_ID",
+          "train_sample_ids": [],
+          "validation_sample_ids": []
+        }
+      ]
+    },
+    {
+      "adapter_memorization_proven": false,
+      "base_model_exposure": "UNKNOWN",
+      "benchmark_id": "PILOT628C-PRACTICAL_APPLICATION",
+      "external_exposure": "UNKNOWN",
+      "mixed_direct_dependency_exposure": false,
+      "sources": [
+        {
+          "reserved_for_future_sft_v2": true,
+          "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-XII::ART-195",
+          "stratum": "UNSEEN_BY_DECLARED_SOURCE_ID",
+          "train_sample_ids": [],
+          "validation_sample_ids": []
+        }
+      ]
+    }
+  ],
+  "reservation_erases_history": false
+}

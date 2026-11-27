@@ -1,0 +1,126 @@
+{
+  "findings": [
+    {
+      "after_behavior": "Whole-input bounded checks, explicit capabilities; no substring semantic blessing",
+      "before_behavior": "Assessor returns SUPPORTED/source_complete_candidate=true for changed subject/negation, AND→OR or extra contradicting conclusion when source substrings remain.",
+      "finding_id": "D1-001",
+      "implemented_correction": "Whole-input bounded checks, explicit capabilities; no substring semantic blessing",
+      "original_severity": "P1",
+      "remaining_limitations": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "resolution_status": "MITIGATED",
+      "root_cause": "Assessor returns SUPPORTED/source_complete_candidate=true for changed subject/negation, AND→OR or extra contradicting conclusion when source substrings remain.",
+      "test_evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ]
+    },
+    {
+      "after_behavior": "Source-first adapter rejects six mutations; D2 actual-file checks and separate review layer",
+      "before_behavior": "Core validator accepts in-memory OR→AND, missing connective, flipped local verdict, compound→atomic, wrong AMOUNT alias and clause3 question bound to clause1 evidence.",
+      "finding_id": "D1-002",
+      "implemented_correction": "Source-first adapter rejects six mutations; D2 actual-file checks and separate review layer",
+      "original_severity": "P1",
+      "remaining_limitations": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "resolution_status": "PARTIALLY_RESOLVED",
+      "root_cause": "Core validator accepts in-memory OR→AND, missing connective, flipped local verdict, compound→atomic, wrong AMOUNT alias and clause3 question bound to clause1 evidence.",
+      "test_evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ]
+    },
+    {
+      "after_behavior": "Content-only role function; all109 preserved; source relevance separate",
+      "before_behavior": "Three civil clause strings are COMPOUND when asked under BLDS450 but ATOMIC_SEMANTIC_CLAIM under BLLD101 because role depends on matched facets in asked scope.",
+      "finding_id": "D1-003",
+      "implemented_correction": "Content-only role function; all109 preserved; source relevance separate",
+      "original_severity": "P1",
+      "remaining_limitations": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "resolution_status": "MITIGATED",
+      "root_cause": "Three civil clause strings are COMPOUND when asked under BLDS450 but ATOMIC_SEMANTIC_CLAIM under BLLD101 because role depends on matched facets in asked scope.",
+      "test_evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ]
+    },
+    {
+      "after_behavior": "Scoped eight-pilot inventory, A/B proposals, versioned union and exposure",
+      "before_behavior": "Article57 who-question needs scoped office-holder references: all nine Articles48–56 are seen in train, 38 related samples, none in blocklist. Candidate ND81 Article31 target is seen in validation (2 samples), not blocklisted.",
+      "finding_id": "D1-004",
+      "implemented_correction": "Scoped eight-pilot inventory, A/B proposals, versioned union and exposure",
+      "original_severity": "P1",
+      "remaining_limitations": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "resolution_status": "REVIEW_REQUIRED",
+      "root_cause": "Article57 who-question needs scoped office-holder references: all nine Articles48–56 are seen in train, 38 related samples, none in blocklist. Candidate ND81 Article31 target is seen in validation (2 samples), not blocklisted.",
+      "test_evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ]
+    },
+    {
+      "after_behavior": "Typed exception/context/positive graph; typed-cycle policy",
+      "before_behavior": "requires_facets forms a two-node cycle between duty and exception; EXCEPTS relation exists separately. Code terminates with a visited set, but untyped positive requires can be mistaken for legal prerequisites.",
+      "finding_id": "D1-005",
+      "implemented_correction": "Typed exception/context/positive graph; typed-cycle policy",
+      "original_severity": "P2",
+      "remaining_limitations": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "resolution_status": "MITIGATED",
+      "root_cause": "requires_facets forms a two-node cycle between duty and exception; EXCEPTS relation exists separately. Code terminates with a visited set, but untyped positive requires can be mistaken for legal prerequisites.",
+      "test_evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ]
+    },
+    {
+      "after_behavior": "Seven dimensions/six facets; source relevance includes comparison; answer vs additions separated",
+      "before_behavior": "Contradictory military conclusion has source_relevance UNKNOWN despite direct exception comparison; all four foreign-source children have completeness PARTIALLY_SUPPORTED even though no asked-scope rule is aligned. Review suggestion is classified as a legal context-dependent claim.",
+      "finding_id": "D1-006",
+      "implemented_correction": "Seven dimensions/six facets; source relevance includes comparison; answer vs additions separated",
+      "original_severity": "P2",
+      "remaining_limitations": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "resolution_status": "MITIGATED",
+      "root_cause": "Contradictory military conclusion has source_relevance UNKNOWN despite direct exception comparison; all four foreign-source children have completeness PARTIALLY_SUPPORTED even though no asked-scope rule is aligned. Review suggestion is classified as a legal context-dependent claim.",
+      "test_evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ]
+    },
+    {
+      "after_behavior": "Separately authored46 finite fixtures, independent lexical leakage implementation; no blind expert oracle",
+      "before_behavior": "Tests build expected inventory via b.build() and use its facet quotes as deletion oracle. 39 deletion tests do alter answer text (not just metadata), but do not validate arbitrary actors, negation, AND/OR or unseen paraphrases. Core validator imports the same leakage implementation as builder.",
+      "finding_id": "D1-007",
+      "implemented_correction": "Separately authored46 finite fixtures, independent lexical leakage implementation; no blind expert oracle",
+      "original_severity": "P2",
+      "remaining_limitations": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "resolution_status": "PARTIALLY_RESOLVED",
+      "root_cause": "Tests build expected inventory via b.build() and use its facet quotes as deletion oracle. 39 deletion tests do alter answer text (not just metadata), but do not validate arbitrary actors, negation, AND/OR or unseen paraphrases. Core validator imports the same leakage implementation as builder.",
+      "test_evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ]
+    }
+  ],
+  "gold_data_ready": false,
+  "ready_for_task629": false,
+  "training_export": "BLOCKED"
+}

@@ -1,0 +1,1203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "actors": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "alias_resolution_status": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "answer_scope": {
+      "type": "object"
+    },
+    "answer_strategy": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "article_numbers": {
+      "items": {},
+      "type": "array"
+    },
+    "bounded_semantic_screening_status": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "candidate_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "clarification_required": {
+      "type": "boolean"
+    },
+    "clause_identifiers": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "conditions": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "contextual_evidence": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "contextual_source_lineage": {
+      "items": {},
+      "type": "array"
+    },
+    "current_law_certified": {
+      "const": false
+    },
+    "dependency_lineage": {
+      "items": {},
+      "type": "array"
+    },
+    "dependency_source_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "direct_source_lineage": {
+      "items": {},
+      "type": "array"
+    },
+    "document_numbers": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "duplicate_group_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "evidence_unit_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "exceptions": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "generation_config_digest": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "generation_provenance": {
+      "type": "object"
+    },
+    "generation_strategy": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "generator_family": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "generator_version": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "hierarchy_paths": {
+      "items": {},
+      "type": "array"
+    },
+    "historical_exposure": {
+      "type": "object"
+    },
+    "holdout_check_status": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "limitations": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "logical_relations": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "obligations": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "official_document_titles": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "optional_evidence": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "point_identifiers": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "primary_question_type": {
+      "enum": [
+        "ARTICLE_FULL",
+        "CLARIFICATION",
+        "CLAUSE_SPECIFIC",
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "MULTI_CLAUSE",
+        "POINT_SPECIFIC",
+        "PRACTICAL_APPLICATION",
+        "RIGHTS_AND_OBLIGATIONS"
+      ]
+    },
+    "proposed_answer": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "proposed_split_group": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "quantities": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "question": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "question_scope": {
+      "type": "object"
+    },
+    "release_eligible": {
+      "const": false
+    },
+    "required_content_facets": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "required_evidence": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "review_reasons": {
+      "items": {},
+      "type": "array"
+    },
+    "review_required": {
+      "const": true
+    },
+    "review_status": {
+      "const": "AI_PROPOSED_REVIEW_REQUIRED"
+    },
+    "reviewer_provenance": {
+      "type": "object"
+    },
+    "rights": {
+      "items": {
+        "properties": {
+          "clause_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "hierarchy_path": {
+            "type": "array"
+          },
+          "point_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quote": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_sha256": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source_span": {
+            "properties": {
+              "end": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "end_exclusive": {
+                "const": true
+              },
+              "start": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "unit": {
+                "const": "unicode_codepoint"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "unit",
+              "end_exclusive"
+            ],
+            "type": "object"
+          }
+        },
+        "required": [
+          "source_record_id",
+          "source_sha256",
+          "evidence_id",
+          "source_span",
+          "quote",
+          "hierarchy_path",
+          "clause_id",
+          "point_id"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "risk_level": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "risk_reasons": {
+      "items": {},
+      "type": "array"
+    },
+    "schema_version": {
+      "const": "sft-research-candidate-2.0"
+    },
+    "scope_alignment_status": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "screening_dimensions": {
+      "type": "object"
+    },
+    "secondary_question_types": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "source_binding_status": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_fingerprints": {
+      "type": "object"
+    },
+    "source_group_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "source_record_ids": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "source_spans": {
+      "items": {
+        "properties": {
+          "end": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "end_exclusive": {
+            "const": true
+          },
+          "start": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "unit": {
+            "const": "unicode_codepoint"
+          }
+        },
+        "required": [
+          "start",
+          "end",
+          "unit",
+          "end_exclusive"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "structural_validation_status": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "training_export_eligible": {
+      "const": false
+    },
+    "typed_relation_candidates": {
+      "items": {},
+      "type": "array"
+    }
+  },
+  "required": [
+    "actors",
+    "alias_resolution_status",
+    "answer_scope",
+    "answer_strategy",
+    "article_numbers",
+    "bounded_semantic_screening_status",
+    "candidate_id",
+    "clarification_required",
+    "clause_identifiers",
+    "conditions",
+    "contextual_evidence",
+    "contextual_source_lineage",
+    "current_law_certified",
+    "dependency_lineage",
+    "dependency_source_ids",
+    "direct_source_lineage",
+    "document_numbers",
+    "duplicate_group_id",
+    "evidence_unit_ids",
+    "exceptions",
+    "generation_config_digest",
+    "generation_provenance",
+    "generation_strategy",
+    "generator_family",
+    "generator_version",
+    "hierarchy_paths",
+    "historical_exposure",
+    "holdout_check_status",
+    "limitations",
+    "logical_relations",
+    "obligations",
+    "official_document_titles",
+    "optional_evidence",
+    "point_identifiers",
+    "primary_question_type",
+    "proposed_answer",
+    "proposed_split_group",
+    "quantities",
+    "question",
+    "question_scope",
+    "release_eligible",
+    "required_content_facets",
+    "required_evidence",
+    "review_reasons",
+    "review_required",
+    "review_status",
+    "reviewer_provenance",
+    "rights",
+    "risk_level",
+    "risk_reasons",
+    "schema_version",
+    "scope_alignment_status",
+    "screening_dimensions",
+    "secondary_question_types",
+    "source_binding_status",
+    "source_fingerprints",
+    "source_group_id",
+    "source_record_ids",
+    "source_spans",
+    "structural_validation_status",
+    "training_export_eligible",
+    "typed_relation_candidates"
+  ],
+  "title": "SFT research candidates; NOT approved training data",
+  "type": "object"
+}

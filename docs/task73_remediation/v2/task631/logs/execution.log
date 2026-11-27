@@ -1,0 +1,87 @@
+{
+  "build": {
+    "fixed": {
+      "chunks": 1870,
+      "seconds": 1.7914140000066254,
+      "bytes": 9748556,
+      "source_coverage": 1.0
+    },
+    "recursive": {
+      "chunks": 1890,
+      "seconds": 2.0657303750049323,
+      "bytes": 9836717,
+      "source_coverage": 1.0
+    },
+    "structure": {
+      "chunks": 1898,
+      "seconds": 2.1056503750151023,
+      "bytes": 9887957,
+      "source_coverage": 1.0
+    }
+  },
+  "runner": {
+    "E1": {
+      "OK": 0,
+      "BLOCKED": 24,
+      "FAILED": 0,
+      "RESUMED": 24
+    },
+    "E2": {
+      "OK": 0,
+      "BLOCKED": 24,
+      "FAILED": 0,
+      "RESUMED": 24
+    },
+    "E3": {
+      "OK": 0,
+      "BLOCKED": 24,
+      "FAILED": 0,
+      "RESUMED": 24
+    },
+    "E4": {
+      "OK": 0,
+      "BLOCKED": 24,
+      "FAILED": 0,
+      "RESUMED": 24
+    },
+    "E5": {
+      "OK": 0,
+      "BLOCKED": 24,
+      "FAILED": 0,
+      "RESUMED": 24
+    },
+    "E6": {
+      "OK": 0,
+      "BLOCKED": 24,
+      "FAILED": 0,
+      "RESUMED": 24
+    },
+    "E7": {
+      "OK": 0,
+      "BLOCKED": 24,
+      "FAILED": 0,
+      "RESUMED": 24
+    },
+    "E8": {
+      "OK": 0,
+      "BLOCKED": 24,
+      "FAILED": 0,
+      "RESUMED": 24
+    },
+    "E9": {
+      "OK": 0,
+      "BLOCKED": 24,
+      "FAILED": 0,
+      "RESUMED": 24
+    }
+  },
+  "guard": {
+    "historical_byte_integrity": true,
+    "registered_extension_valid": true,
+    "unexpected_violations": [],
+    "strict_original_status": "VIOLATIONS",
+    "strict_original_compatible": false,
+    "original_guard_semantics_changed": false,
+    "baseline_files_hashed": 673
+  }
+}

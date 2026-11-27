@@ -1,0 +1,97 @@
+COMMAND: core regression
+.....................................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 261 tests in 27.475s
+
+OK
+
+
+COMMAND: task628b regression
+............................
+----------------------------------------------------------------------
+Ran 28 tests in 2.017s
+
+OK
+
+
+COMMAND: task628c regression
+...........................................................................
+----------------------------------------------------------------------
+Ran 75 tests in 13.149s
+
+OK
+
+
+COMMAND: task628d2 regression
+.....................................................................
+----------------------------------------------------------------------
+Ran 69 tests in 22.000s
+
+OK
+
+
+COMMAND: task629a new final
+test_actual_generated_candidates_positive (test_sft_generator_v2.GeneratorTests.test_actual_generated_candidates_positive) ... ok
+test_alias_guard_recomputes_derivative_not_only_saved_set (test_sft_generator_v2.GeneratorTests.test_alias_guard_recomputes_derivative_not_only_saved_set) ... ok
+test_bounded_paraphrase_positive_control_review_only (test_sft_generator_v2.GeneratorTests.test_bounded_paraphrase_positive_control_review_only) ... ok
+test_clarification_positive_control (test_sft_generator_v2.GeneratorTests.test_clarification_positive_control) ... ok
+test_clause_positive_control (test_sft_generator_v2.GeneratorTests.test_clause_positive_control) ... ok
+test_corrupted_manifest_rejected (test_sft_generator_v2.GeneratorTests.test_corrupted_manifest_rejected) ... ok
+test_exact_duplicate_pair_removed (test_sft_generator_v2.GeneratorTests.test_exact_duplicate_pair_removed) ... ok
+test_false_technical_or_semantic_status_rejected (test_sft_generator_v2.GeneratorTests.test_false_technical_or_semantic_status_rejected) ... ok
+test_fresh_writer_refuses_existing_artifact (test_sft_generator_v2.GeneratorTests.test_fresh_writer_refuses_existing_artifact) ... ok
+test_fresh_writer_refuses_old_namespace (test_sft_generator_v2.GeneratorTests.test_fresh_writer_refuses_old_namespace) ... ok
+test_full_article_positive_control (test_sft_generator_v2.GeneratorTests.test_full_article_positive_control) ... ok
+test_full_builder_reproducible_bytes (test_sft_generator_v2.GeneratorTests.test_full_builder_reproducible_bytes) ... ok
+test_generation_reproducible_bytes (test_sft_generator_v2.GeneratorTests.test_generation_reproducible_bytes) ... ok
+test_historical_41_101_450_unchanged_source_controls (test_sft_generator_v2.GeneratorTests.test_historical_41_101_450_unchanged_source_controls) ... ok
+test_historical_sources_never_selected (test_sft_generator_v2.GeneratorTests.test_historical_sources_never_selected) ... ok
+test_holdout_alias_injection_rejected (test_sft_generator_v2.GeneratorTests.test_holdout_alias_injection_rejected) ... ok
+test_holdout_source_injection_rejected (test_sft_generator_v2.GeneratorTests.test_holdout_source_injection_rejected) ... ok
+test_id_collision_rejected (test_sft_generator_v2.GeneratorTests.test_id_collision_rejected) ... ok
+test_inventory_counts_reconcile (test_sft_generator_v2.GeneratorTests.test_inventory_counts_reconcile) ... ok
+test_manifest_hash_tampering_rejected (test_sft_generator_v2.GeneratorTests.test_manifest_hash_tampering_rejected) ... ok
+test_minimum423_original414_preserved (test_sft_generator_v2.GeneratorTests.test_minimum423_original414_preserved) ... ok
+test_missing_manifest_rejected (test_sft_generator_v2.GeneratorTests.test_missing_manifest_rejected) ... ok
+test_missing_parent_context_lineage_rejected (test_sft_generator_v2.GeneratorTests.test_missing_parent_context_lineage_rejected) ... ok
+test_missing_practical_facts_clarifies_not_concludes (test_sft_generator_v2.GeneratorTests.test_missing_practical_facts_clarifies_not_concludes) ... ok
+test_missing_required_dependency_rejected (test_sft_generator_v2.GeneratorTests.test_missing_required_dependency_rejected) ... ok
+test_multi_clause_positive_control (test_sft_generator_v2.GeneratorTests.test_multi_clause_positive_control) ... ok
+test_multisource_blocked_dependency_rejected (test_sft_generator_v2.GeneratorTests.test_multisource_blocked_dependency_rejected) ... ok
+test_near_duplicate_logged_not_auto_deleted (test_sft_generator_v2.GeneratorTests.test_near_duplicate_logged_not_auto_deleted) ... ok
+test_negative_fake_expert_status (test_sft_generator_v2.GeneratorTests.test_negative_fake_expert_status) ... ok
+test_negative_fake_human_status (test_sft_generator_v2.GeneratorTests.test_negative_fake_human_status) ... ok
+test_negative_fake_receipt (test_sft_generator_v2.GeneratorTests.test_negative_fake_receipt) ... ok
+test_negative_false_current_law (test_sft_generator_v2.GeneratorTests.test_negative_false_current_law) ... ok
+test_negative_false_release (test_sft_generator_v2.GeneratorTests.test_negative_false_release) ... ok
+test_negative_fingerprint (test_sft_generator_v2.GeneratorTests.test_negative_fingerprint) ... ok
+test_negative_foreign_answer (test_sft_generator_v2.GeneratorTests.test_negative_foreign_answer) ... ok
+test_negative_missing_condition (test_sft_generator_v2.GeneratorTests.test_negative_missing_condition) ... ok
+test_negative_missing_facet (test_sft_generator_v2.GeneratorTests.test_negative_missing_facet) ... ok
+test_negative_missing_lineage (test_sft_generator_v2.GeneratorTests.test_negative_missing_lineage) ... ok
+test_negative_missing_parent (test_sft_generator_v2.GeneratorTests.test_negative_missing_parent) ... ok
+test_negative_missing_schema_field (test_sft_generator_v2.GeneratorTests.test_negative_missing_schema_field) ... ok
+test_negative_span (test_sft_generator_v2.GeneratorTests.test_negative_span) ... ok
+test_negative_training_export (test_sft_generator_v2.GeneratorTests.test_negative_training_export) ... ok
+test_negative_unsupported_conclusion (test_sft_generator_v2.GeneratorTests.test_negative_unsupported_conclusion) ... ok
+test_negative_wrong_answer_scope (test_sft_generator_v2.GeneratorTests.test_negative_wrong_answer_scope) ... ok
+test_negative_wrong_article (test_sft_generator_v2.GeneratorTests.test_negative_wrong_article) ... ok
+test_negative_wrong_clause (test_sft_generator_v2.GeneratorTests.test_negative_wrong_clause) ... ok
+test_negative_wrong_hierarchy (test_sft_generator_v2.GeneratorTests.test_negative_wrong_hierarchy) ... ok
+test_negative_wrong_official_title (test_sft_generator_v2.GeneratorTests.test_negative_wrong_official_title) ... ok
+test_negative_wrong_point (test_sft_generator_v2.GeneratorTests.test_negative_wrong_point) ... ok
+test_nonexistent_source_rejected (test_sft_generator_v2.GeneratorTests.test_nonexistent_source_rejected) ... ok
+test_pilot_over25_all_sources_counted (test_sft_generator_v2.GeneratorTests.test_pilot_over25_all_sources_counted) ... ok
+test_point_parent_positive_control (test_sft_generator_v2.GeneratorTests.test_point_parent_positive_control) ... ok
+test_practical_application_deferred_without_facts (test_sft_generator_v2.GeneratorTests.test_practical_application_deferred_without_facts) ... ok
+test_read_only_build_does_not_change_preexisting (test_sft_generator_v2.GeneratorTests.test_read_only_build_does_not_change_preexisting) ... ok
+test_same_source_different_scope_kept (test_sft_generator_v2.GeneratorTests.test_same_source_different_scope_kept) ... ok
+test_selection_reproducible (test_sft_generator_v2.GeneratorTests.test_selection_reproducible) ... ok
+test_semantic_negatives_historical_actual_answers (test_sft_generator_v2.GeneratorTests.test_semantic_negatives_historical_actual_answers) ... ok
+test_source_groups_join_shared_dependencies (test_sft_generator_v2.GeneratorTests.test_source_groups_join_shared_dependencies) ... ok
+test_source_limit_includes_all_lineage_sources (test_sft_generator_v2.GeneratorTests.test_source_limit_includes_all_lineage_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 59 tests in 18.184s
+
+OK

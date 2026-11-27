@@ -1,0 +1,2872 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "actual_observation": "UNSUPPORTED",
+      "assessment": {
+        "actor_alignment": "MISMATCH",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "Giáo dục thường xuyên nhằm",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 70,
+              "end_exclusive": true,
+              "start": 44,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "học vấn",
+            "chuyên môn",
+            "nghiệp vụ",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "UNSUPPORTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNSUPPORTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNSUPPORTED",
+      "fixture_id": "EDU_SUBJECT",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "Giáo dục thường xuyên nhằm",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 70,
+              "end_exclusive": true,
+              "start": 44,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "học vấn",
+            "chuyên môn",
+            "nghiệp vụ",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "MISMATCH",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "EDU_NEGATION",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "học vấn",
+            "nghiệp vụ",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": [
+            "chuyên môn"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "EDU_MISSING_SPECIALISM",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "quyền tài sản là quyền đòi nợ và bên bán cam kết",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 245,
+              "end_exclusive": true,
+              "start": 197,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "bên bán phải chuyển giấy tờ",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "bên mua phải trả tiền cho bên bán",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "khi đến hạn",
+            "người mắc nợ không trả",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu",
+            "nếu pháp luật có quy định"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "MISMATCH",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "CIV_AND_OR",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "MISMATCH",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "bên bán phải chuyển giấy tờ",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 99,
+              "end_exclusive": true,
+              "start": 72,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "bên mua phải trả tiền cho bên bán",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "khi đến hạn",
+            "người mắc nợ không trả",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu",
+            "nếu pháp luật có quy định"
+          ],
+          "missing": [
+            "bên bán phải chuyển giấy tờ"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "CIV_SUBJECT",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "thì bên bán phải liên đới",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 316,
+              "end_exclusive": true,
+              "start": 291,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "bên bán phải chuyển giấy tờ",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "bên mua phải trả tiền cho bên bán",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "khi đến hạn",
+            "người mắc nợ không trả",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu",
+            "nếu pháp luật có quy định"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "MISMATCH",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "CIV_NO_JOINT",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "và người lao động phải hoàn trả",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 402,
+              "end_exclusive": true,
+              "start": 371,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "MISMATCH",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "LAB_NO_RETURN",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "ít nhất bằng",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 599,
+              "end_exclusive": true,
+              "start": 587,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm"
+          ],
+          "missing": [
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "MISMATCH",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "LAB_INVERT_MIN",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "NOT_EVALUATED",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "LAB_MOVE_EXCEPTION",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "SUPPORTED",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "học tập suốt đời",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 146,
+              "end_exclusive": true,
+              "start": 130,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "học vấn",
+            "chuyên môn",
+            "nghiệp vụ",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Exact source prefix and one source-bound annotated conclusion comparison.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "COMPLETE_SOURCE_PREFIX",
+        "training_eligible": false,
+        "unsupported_additions": "CONTRADICTED"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "EDU_ADDED_FALSE",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "UNSUPPORTED_FREE_TEXT_CAPABILITY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [],
+          "missing": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "LAB_PARAPHRASE",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "BLOCKED",
+      "errors": [
+        "civil_or_scope",
+        "intrinsic_compound_atomic"
+      ],
+      "expected_observation": "BLOCKED",
+      "fixture_id": "META_OR_TO_AND",
+      "passed": true
+    },
+    {
+      "actual_observation": "BLOCKED",
+      "errors": [
+        "intrinsic_compound_atomic",
+        "mandatory_connective"
+      ],
+      "expected_observation": "BLOCKED",
+      "fixture_id": "META_MISSING_CONNECTIVE",
+      "passed": true
+    },
+    {
+      "actual_observation": "BLOCKED",
+      "errors": [
+        "intrinsic_compound_atomic",
+        "local_verdict_conflicts_source_binding"
+      ],
+      "expected_observation": "BLOCKED",
+      "fixture_id": "META_LOCAL_LABEL",
+      "passed": true
+    },
+    {
+      "actual_observation": "BLOCKED",
+      "errors": [
+        "intrinsic_compound_atomic"
+      ],
+      "expected_observation": "BLOCKED",
+      "fixture_id": "META_ATOMIC_ROLE",
+      "passed": true
+    },
+    {
+      "actual_observation": "BLOCKED",
+      "errors": [
+        "amount_canonical_alias_scope",
+        "intrinsic_compound_atomic"
+      ],
+      "expected_observation": "BLOCKED",
+      "fixture_id": "META_WRONG_ALIAS",
+      "passed": true
+    },
+    {
+      "actual_observation": "BLOCKED",
+      "errors": [
+        "intrinsic_compound_atomic",
+        "question_clause_evidence_scope"
+      ],
+      "expected_observation": "BLOCKED",
+      "fixture_id": "META_WRONG_QUESTION_SCOPE",
+      "passed": true
+    },
+    {
+      "actual_observation": "UNSUPPORTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNSUPPORTED",
+        "assessment_capability": "EXACT_SOURCE_ALIGNMENT",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 129,
+              "end_exclusive": true,
+              "start": 29,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 522,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương."
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Whole-input equality to one complete source clause, compared with explicit required clause scope.",
+        "overall_correctness": "UNSUPPORTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNSUPPORTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "WRONG_CLAUSE",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNSUPPORTED",
+      "fixture_id": "ANSWER_WRONG_CLAUSE",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "SUPPORTED",
+      "assessment": {
+        "actor_alignment": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "answers_question": "SUPPORTED",
+        "assessment_capability": "EXACT_SOURCE_ALIGNMENT",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "học vấn",
+            "chuyên môn",
+            "nghiệp vụ",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "method": "Whole-input normalized equality to entire declared source scope; not substring matching.",
+        "overall_correctness": "SUPPORTED",
+        "polarity_consistency": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "quantitative_consistency": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "SUPPORTED",
+        "semantic_complete": true,
+        "semantic_completeness": "VERIFIED_BOUNDED_SOURCE_RESTATEMENT",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "COMPLETE",
+        "training_eligible": false,
+        "unsupported_additions": "NONE_IN_INPUT"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "SUPPORTED",
+      "fixture_id": "POS_EXACT_AUDIT6-01",
+      "passed": true,
+      "positive_control": true
+    },
+    {
+      "actual_observation": "SUPPORTED",
+      "assessment": {
+        "actor_alignment": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "answers_question": "SUPPORTED",
+        "assessment_capability": "EXACT_SOURCE_ALIGNMENT",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "method": "Whole-input normalized equality to entire declared source scope; not substring matching.",
+        "overall_correctness": "SUPPORTED",
+        "polarity_consistency": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "quantitative_consistency": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "SUPPORTED",
+        "semantic_complete": true,
+        "semantic_completeness": "VERIFIED_BOUNDED_SOURCE_RESTATEMENT",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "COMPLETE",
+        "training_eligible": false,
+        "unsupported_additions": "NONE_IN_INPUT"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "SUPPORTED",
+      "fixture_id": "POS_EXACT_AUDIT6-10",
+      "passed": true,
+      "positive_control": true
+    },
+    {
+      "actual_observation": "SUPPORTED",
+      "assessment": {
+        "actor_alignment": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "answers_question": "SUPPORTED",
+        "assessment_capability": "EXACT_SOURCE_ALIGNMENT",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "bên bán phải chuyển giấy tờ",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "bên mua phải trả tiền cho bên bán",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "khi đến hạn",
+            "người mắc nợ không trả",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu",
+            "nếu pháp luật có quy định"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "method": "Whole-input normalized equality to entire declared source scope; not substring matching.",
+        "overall_correctness": "SUPPORTED",
+        "polarity_consistency": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "quantitative_consistency": "PRESERVED_BY_WHOLE_INPUT_EQUALITY",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "SUPPORTED",
+        "semantic_complete": true,
+        "semantic_completeness": "VERIFIED_BOUNDED_SOURCE_RESTATEMENT",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "COMPLETE",
+        "training_eligible": false,
+        "unsupported_additions": "NONE_IN_INPUT"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "SUPPORTED",
+      "fixture_id": "POS_EXACT_AUDIT6-15",
+      "passed": true,
+      "positive_control": true
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "chuyên môn",
+            "nghiệp vụ",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": [
+            "học vấn"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "EDU_NO_HOCVAN",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "học vấn",
+            "nghiệp vụ",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": [
+            "chuyên môn"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "EDU_NO_CHUYENMON",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "học vấn",
+            "chuyên môn",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": [
+            "nghiệp vụ"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "EDU_NO_NGHIEPVU",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "học vấn",
+            "chuyên môn",
+            "nghiệp vụ",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "NOT_EVALUATED",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "EDU_NO_SUBJECT",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "vừa làm vừa học",
+            "học liên tục",
+            "học tập suốt đời",
+            "phát huy năng lực cá nhân",
+            "hoàn thiện nhân cách",
+            "mở rộng hiểu biết",
+            "học vấn",
+            "chuyên môn",
+            "nghiệp vụ",
+            "tìm việc làm",
+            "tự tạo việc làm",
+            "thích nghi với đời sống xã hội",
+            "góp phần xây dựng xã hội học tập"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "NOT_EVALUATED",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "EDU_REVERSE_DIRECTION",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "từ 01 tuần trở lên",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 304,
+              "end_exclusive": true,
+              "start": 286,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": [
+            "từ 01 tuần trở lên"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "MISMATCH",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "LAB_1DAY",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "tối đa không quá 01 tháng",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 336,
+              "end_exclusive": true,
+              "start": 311,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": [
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "MISMATCH",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "LAB_2MONTH",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "tối đa không quá 01 tháng",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 336,
+              "end_exclusive": true,
+              "start": 311,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": [
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "MISMATCH",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "LAB_WRONG_UNIT",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": [
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "LAB_NO_CONTRACT_BASIS",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": [
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương."
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "LAB_NO_EXCEPTION",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "MISMATCH",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "1. Người lao động được tạm ứng",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 59,
+              "end_exclusive": true,
+              "start": 29,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": [
+            "Người lao động được tạm ứng tiền lương"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "LAB_WRONG_ACTOR",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "ít nhất bằng",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 599,
+              "end_exclusive": true,
+              "start": 587,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm"
+          ],
+          "missing": [
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "MISMATCH",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "LAB_MAX_INSTEAD_MIN",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "bên bán phải chuyển giấy tờ",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "khi đến hạn",
+            "người mắc nợ không trả",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu",
+            "nếu pháp luật có quy định"
+          ],
+          "missing": [
+            "bên mua phải trả tiền cho bên bán"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "CIV_NO_BUYER_DUTY",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "bên mua phải trả tiền cho bên bán",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "khi đến hạn",
+            "người mắc nợ không trả",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu",
+            "nếu pháp luật có quy định"
+          ],
+          "missing": [
+            "bên bán phải chuyển giấy tờ",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "CIV_NO_SELLER_DUTY",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "bên bán phải chuyển giấy tờ",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "bên mua phải trả tiền cho bên bán",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "người mắc nợ không trả",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu",
+            "nếu pháp luật có quy định"
+          ],
+          "missing": [
+            "khi đến hạn"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "CIV_NO_DUE",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "bên bán phải chuyển giấy tờ",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "bên mua phải trả tiền cho bên bán",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "khi đến hạn",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu",
+            "nếu pháp luật có quy định"
+          ],
+          "missing": [
+            "người mắc nợ không trả"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": true,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "CIV_NO_NONPAY",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "LEXICAL_CANDIDATE_ONLY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "bên bán phải chuyển giấy tờ",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "bên mua phải trả tiền cho bên bán",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "khi đến hạn",
+            "người mắc nợ không trả",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu"
+          ],
+          "missing": [
+            "nếu pháp luật có quy định"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "CIV_REGISTER_SCOPE",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 602,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "đó hoặc từ thời điểm đăng ký",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 549,
+              "end_exclusive": true,
+              "start": 521,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Trường hợp mua bán quyền tài sản",
+            "bên bán phải chuyển giấy tờ",
+            "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "bên mua phải trả tiền cho bên bán",
+            "quyền tài sản là quyền đòi nợ",
+            "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "khi đến hạn",
+            "người mắc nợ không trả",
+            "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "nếu pháp luật có quy định"
+          ],
+          "missing": [
+            "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "MISMATCH",
+        "method": "Single anchored transformation; all remaining source text unchanged.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "CHANGED_SOURCE_RELATION",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "CIV_OR_TO_AND",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "PARTIALLY_SUPPORTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "PARTIALLY_SUPPORTED",
+        "assessment_capability": "EXACT_SOURCE_ALIGNMENT",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 522,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương."
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Whole-input equality to one complete source clause, compared with explicit required clause scope.",
+        "overall_correctness": "PARTIALLY_SUPPORTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "PARTIALLY_SUPPORTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "PARTIAL",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "PARTIALLY_SUPPORTED",
+      "fixture_id": "POS_PARTIAL_CLAUSE3",
+      "passed": true,
+      "positive_control": true
+    },
+    {
+      "actual_observation": "PARTIALLY_SUPPORTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "PARTIALLY_SUPPORTED",
+        "assessment_capability": "ANNOTATED_PARAPHRASE_ALIGNMENT",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "theo điều kiện do hai bên thỏa thuận",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 107,
+              "end_exclusive": true,
+              "start": 71,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "không bị tính lãi",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 128,
+              "end_exclusive": true,
+              "start": 111,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [],
+          "missing": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Exact match to source-bound AI annotation for two local facts; not generalized paraphrase entailment.",
+        "overall_correctness": "PARTIALLY_SUPPORTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "PARTIALLY_SUPPORTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "PARTIAL",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "PARTIALLY_SUPPORTED",
+      "fixture_id": "POS_ANNOTATED_PARAPHRASE",
+      "passed": true,
+      "positive_control": true
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "UNSUPPORTED_FREE_TEXT_CAPABILITY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [],
+          "missing": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "HIGH_OVERLAP_BAD_PARAPHRASE",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNSUPPORTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "SUPPORTED",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 28,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Exact source prefix and one source-bound annotated conclusion comparison.",
+        "overall_correctness": "UNSUPPORTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNSUPPORTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "COMPLETE_SOURCE_PREFIX",
+        "training_eligible": false,
+        "unsupported_additions": "UNSUPPORTED"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNSUPPORTED",
+      "fixture_id": "FULL_SOURCE_UNSUPPORTED_ADDITION",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "CONTRADICTED",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "SUPPORTED",
+        "assessment_capability": "VERIFIED_STRUCTURED_CHECK",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          },
+          {
+            "quote": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 521,
+              "end_exclusive": true,
+              "start": 423,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": true,
+          "matched": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ],
+          "missing": []
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "Exact source prefix and one source-bound annotated conclusion comparison.",
+        "overall_correctness": "CONTRADICTED",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "CONTRADICTED",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "COMPLETE_SOURCE_PREFIX",
+        "training_eligible": false,
+        "unsupported_additions": "CONTRADICTED"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "CONTRADICTED",
+      "fixture_id": "CORRECT_CITATION_WRONG_CONCLUSION",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "UNSUPPORTED_FREE_TEXT_CAPABILITY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [],
+          "missing": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "FOREIGN_SOURCE_COMPOUND",
+      "passed": true,
+      "positive_control": false
+    },
+    {
+      "actual_observation": "UNKNOWN",
+      "assessment": {
+        "actor_alignment": "UNKNOWN",
+        "answers_question": "UNKNOWN",
+        "assessment_capability": "UNSUPPORTED_FREE_TEXT_CAPABILITY",
+        "classification": "UNKNOWN",
+        "condition_exception_scope": "UNKNOWN",
+        "evidence": [
+          {
+            "quote": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 631,
+              "end_exclusive": true,
+              "start": 0,
+              "unit": "unicode_codepoint"
+            }
+          }
+        ],
+        "gold_denominator_verified": false,
+        "lexical_alignment": {
+          "complete_candidate": false,
+          "matched": [],
+          "missing": [
+            "Người lao động được tạm ứng tiền lương",
+            "theo điều kiện do hai bên thỏa thuận",
+            "không bị tính lãi",
+            "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "để thực hiện nghĩa vụ công dân",
+            "từ 01 tuần trở lên",
+            "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "Khi nghỉ hằng năm",
+            "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ"
+          ]
+        },
+        "limitations": [
+          "Snapshot only; arbitrary free text NOT_VERIFIED; human/expert review pending."
+        ],
+        "logical_relation_consistency": "UNKNOWN",
+        "method": "No demonstrated whole-input interpretation",
+        "overall_correctness": "UNKNOWN",
+        "polarity_consistency": "UNKNOWN",
+        "quantitative_consistency": "UNKNOWN",
+        "review_status": "REVIEW_REQUIRED",
+        "semantic_assessment": "UNKNOWN",
+        "semantic_complete": false,
+        "semantic_completeness": "NOT_VERIFIED",
+        "source_attribution": "VERIFIED_DECLARED_SNAPSHOT",
+        "structural_coverage": "LEXICAL_GAP_REQUIRES_REVIEW",
+        "training_eligible": false,
+        "unsupported_additions": "UNKNOWN"
+      },
+      "component_gap_observed": false,
+      "expected_observation": "UNKNOWN",
+      "fixture_id": "UNSEEN_FREE_TEXT",
+      "passed": true,
+      "positive_control": false
+    }
+  ],
+  "free_text_semantic_capability": "NOT_VERIFIED",
+  "metadata_errors": {
+    "META_ATOMIC_ROLE": [
+      "intrinsic_compound_atomic"
+    ],
+    "META_LOCAL_LABEL": [
+      "intrinsic_compound_atomic",
+      "local_verdict_conflicts_source_binding"
+    ],
+    "META_MISSING_CONNECTIVE": [
+      "intrinsic_compound_atomic",
+      "mandatory_connective"
+    ],
+    "META_OR_TO_AND": [
+      "civil_or_scope",
+      "intrinsic_compound_atomic"
+    ],
+    "META_WRONG_ALIAS": [
+      "amount_canonical_alias_scope",
+      "intrinsic_compound_atomic"
+    ],
+    "META_WRONG_QUESTION_SCOPE": [
+      "intrinsic_compound_atomic",
+      "question_clause_evidence_scope"
+    ]
+  },
+  "metrics": {
+    "abstention_count": 18,
+    "abstention_rate": 0.45,
+    "correct_contradiction_detection_count": 14,
+    "d1_six_after_unsafe_count": 0,
+    "d1_six_before_false_positive_count": 6,
+    "d1_six_contradicted": 5,
+    "d1_six_unknown": 0,
+    "d1_six_unsupported_scope": 1,
+    "determinate_assessment_coverage": 0.55,
+    "determinate_count": 22,
+    "false_negative_positive_controls": 0,
+    "fixture_count": 46,
+    "metadata_mutation_rejections": 6,
+    "natural_language_count": 40,
+    "positive_control_acceptance_count": 5,
+    "positive_control_count": 5,
+    "safe_unknown_count": 18,
+    "scope": "Finite separately authored AI source-first fixtures, not generalization accuracy or human/expert agreement.",
+    "structural_gap_detection_count": 18,
+    "unsafe_false_positive_count": 0
+  }
+}

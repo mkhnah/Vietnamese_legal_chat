@@ -1,0 +1,360 @@
+{
+  "version": "research-alignment-audit-1",
+  "date_local": "2026-11-27",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "research_alignment": "PASS",
+  "scope": "AUDIT_AND_DESIGN_ONLY_ROADMAP_AWAITING_REVIEW",
+  "experimental_readiness": "PARTIAL",
+  "scientific_novelty": "NOT_ESTABLISHED",
+  "git_head": "f066854eb5330c76e6ce17dce9b0f2d5739ca196",
+  "tracked_diff": "",
+  "staged_diff": "",
+  "git_diff_check": "PASS",
+  "existing_untracked_artifacts_preserved": true,
+  "preservation": {
+    "preexisting_distinct_paths_checked": 1169,
+    "missing_or_modified": [],
+    "baseline_bytes": "673/673 MATCH",
+    "external_status": "3 EXTERNAL_UNVERIFIED",
+    "strict_before": {
+      "artifact_count": 673,
+      "checked_outputs": [],
+      "exit_code": 0,
+      "external_artifacts_pending": 3,
+      "external_integrity_verified": false,
+      "files_hashed": 673,
+      "local_integrity_verified": true,
+      "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+      "overall_integrity_verified": false,
+      "schema_valid": true,
+      "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+      "violations": []
+    },
+    "strict_after": {
+      "artifact_count": 673,
+      "checked_outputs": [],
+      "exit_code": 1,
+      "external_artifacts_pending": 3,
+      "external_integrity_verified": false,
+      "files_hashed": 673,
+      "local_integrity_verified": false,
+      "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+      "overall_integrity_verified": false,
+      "schema_valid": true,
+      "status": "VIOLATIONS",
+      "violations": [
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/BENCHMARK_DESIGN.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/CHUNKING_METHOD_COMPARISON.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/EVALUATION_METRICS.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/EXPERIMENTAL_PROTOCOL.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/PAPER_OUTLINE.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/RESEARCH_GAP_MATRIX.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/RESEARCH_QUESTIONS.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/RESEARCH_ROADMAP.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/RESEARCH_SCOPE.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/START_HERE.md"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/checks.log"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/verification.json"
+        },
+        {
+          "code": "unmanifested_protected_path",
+          "path": "docs/research_alignment/verify_read_only.py"
+        }
+      ]
+    },
+    "strict_after_exit_code": 1,
+    "explanation": "Requested docs/research_alignment namespace is outside frozen guard allowlist. Only newly authorized documentation/support files flagged; no old bytes changed. Original guard/manifests unchanged."
+  },
+  "artifact_audit": {
+    "baseline": {
+      "checked": 673,
+      "mismatches": [],
+      "external_artifacts": [
+        {
+          "artifact_id": "task73_full_adapter",
+          "artifact_type": "adapter",
+          "status": "EXTERNAL_UNVERIFIED",
+          "verified": false,
+          "sha256": null,
+          "size_bytes": null,
+          "existence": "UNKNOWN",
+          "reported_location": "/content/drive/MyDrive/Legal_Chat_Backup/task73_full/adapter",
+          "location_source": "User reply during Task 6.25; historical location, not reverified",
+          "reason": "Google Drive/Colab path is not mounted or accessed in this local audit. No download/copy/move/delete/edit performed."
+        },
+        {
+          "artifact_id": "task73_full_checkpoints",
+          "artifact_type": "training_checkpoints",
+          "status": "EXTERNAL_UNVERIFIED",
+          "verified": false,
+          "sha256": null,
+          "size_bytes": null,
+          "existence": "UNKNOWN",
+          "reported_location": null,
+          "related_run_hint": "/content/drive/MyDrive/Legal_Chat_Backup/task73_full",
+          "reason": "Run hint comes from the user-reported Adapter path; exact checkpoint paths, existence and checkpoint-to-Adapter correspondence are unknown."
+        },
+        {
+          "artifact_id": "task72_qwen_tokenizer_bundle",
+          "artifact_type": "tokenizer_bundle",
+          "status": "EXTERNAL_UNVERIFIED",
+          "verified": false,
+          "sha256": null,
+          "size_bytes": null,
+          "existence": "REFERENCED_LOCAL_PATH_MISSING",
+          "reported_location": "/tmp/task72_qwen_tokenizer",
+          "reference_manifest": "docs/task72_audit/tokenizer_manifest.json",
+          "reason": "The referenced temporary bundle no longer exists. Its existing manifest is locally hashed; actual tokenizer files have not been verified. No download performed."
+        }
+      ]
+    },
+    "manifest_bindings": {
+      "distinct_files": 1161,
+      "mismatches": []
+    },
+    "projection": {
+      "count": 1540,
+      "content_hash_mismatches": []
+    },
+    "evidence": {
+      "count": 16009,
+      "types": {
+        "ARTICLE": 1521,
+        "UNNUMBERED": 7400,
+        "CLAUSE": 4282,
+        "POINT": 2787,
+        "SUPPLEMENT": 19
+      },
+      "span_hash_parent_errors": []
+    },
+    "retrieval_chunks": {
+      "count": 1815,
+      "source_records": 1545,
+      "non_admitted_source_ids": [
+        "DOC::QD_2699_QD_BCT::ART-1",
+        "DOC::QD_2699_QD_BCT::ART-2",
+        "DOC::QD_2699_QD_BCT::ART-3",
+        "DOC::QD_2699_QD_BCT::ART-4",
+        "QD_2699_QD_BCT::SUPPLEMENT::31"
+      ],
+      "non_admitted_chunks": 7,
+      "missing_admitted_source_ids": [],
+      "span_partition_or_stripped_body_errors": [],
+      "rendered_boundary_whitespace_changes": 270,
+      "levels": {
+        "article": 1442,
+        "clause_group": 235,
+        "point_group": 97,
+        "sentence_fallback": 41
+      },
+      "stored_token_counts_not_retokenized": {
+        "min": 65,
+        "max": 800,
+        "mean": 341.40275482093665,
+        "median": 299,
+        "p95_nearest_rank": 600
+      },
+      "metadata_presence": {
+        "subsection": 0,
+        "parent_evidence_id": 0,
+        "source_char_span": 1815,
+        "source_content_sha256": 1815,
+        "clause_ids": 1815,
+        "point_ids": 1815
+      }
+    },
+    "bm25_artifact": {
+      "checksum_valid": true,
+      "source_sha256_matches": true,
+      "documents_equal": true,
+      "bytes": 1899119,
+      "parameters": {
+        "b": 0.75,
+        "epsilon": 0.25,
+        "k1": 1.5
+      },
+      "tokenizer": {
+        "pyvi": "0.1.1",
+        "resources": {
+          "ViTokenizer.py": "ad11cdacf45b5b2801cd97a473f70effb3a36b94779b80c776a11cedaa18e1c1",
+          "models/pyvi3.pkl": "6cdd73aee04b6a4ad7320ca85d27d931a7ef870cfdd41beb148e86bdb8aca134",
+          "models/words.txt": "517743d27e71d43343e4b8e9e89015cdc68d84ebe1d48106449e501d918ece4a"
+        },
+        "version": "legal-pyvi-1"
+      }
+    },
+    "holdout": {
+      "counts": [
+        414,
+        423,
+        437
+      ],
+      "nested": true,
+      "closure": "SCOPED_NOT_GLOBAL_SEMANTIC"
+    },
+    "accepted": {
+      "count": 70,
+      "binding_digest_valid": true,
+      "payload_hashes_found": 70,
+      "training_export_eligible": false,
+      "expert_pending_outside_inventory": 1
+    }
+  },
+  "accepted_analyzer": {
+    "actual_accepted": 70,
+    "batch1_accepted": 43,
+    "validation": {
+      "protection_counts": {
+        "original": 414,
+        "minimum": 423,
+        "effective": 437
+      },
+      "payloads_checked": 70,
+      "evidence_spans_checked": 165,
+      "source_fingerprints_checked": 60,
+      "holdout_violations": [],
+      "group_conflicts": [],
+      "errors": []
+    },
+    "reproducibility": "PASS"
+  },
+  "executed_checks": [
+    {
+      "command": "python3 -B -m unittest tests.test_legal_evidence_v2 tests.test_corpus_projection_v2 tests.test_legal_metadata_v2 tests.test_v1_baseline",
+      "exit_code": 0,
+      "passed": 176,
+      "failed": 0,
+      "skipped": 0,
+      "timing": "before writing new namespace files"
+    },
+    {
+      "command": "python3 -B docs/task73_remediation/v2/task630b_finalization/test_finalization.py",
+      "exit_code": 0,
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "python3 -B docs/task73_remediation/v2/task630b_finalization/analyze_accepted.py --reproduce",
+      "exit_code": 0,
+      "reproduction": "BYTE_IDENTICAL"
+    },
+    {
+      "command": "python3 -B -m data_pipeline.utils.validate_gold_annotations_v2 --require-gold-ready",
+      "exit_code": 1,
+      "expected": true,
+      "error": "TRAINING_EXPORT_BLOCKED: no approved gold release; candidates are not training data",
+      "timing": "before writing new namespace files"
+    },
+    {
+      "command": "python3 -B docs/research_alignment/verify_read_only.py",
+      "exit_code": 0,
+      "repeat_stdout": "BYTE_IDENTICAL",
+      "note": "Artifact integrity checks; not strict baseline namespace guard and not live retrieval"
+    }
+  ],
+  "tests_distinct_passed": 184,
+  "runtime_environment": {
+    "python": "3.14.4",
+    "missing_modules": [
+      "pytest",
+      "pyvi",
+      "rank_bm25",
+      "transformers",
+      "qdrant_client",
+      "torch"
+    ],
+    "historical_task64_python_exists": false
+  },
+  "not_executed": [
+    "live Qdrant/model inference",
+    "index rebuild",
+    "formal E1-E9 experiments",
+    "new SFT candidate generation",
+    "training",
+    "package installation",
+    "Drive/Colab access",
+    "commit/push",
+    "main implementation edits",
+    "TODO/original roadmap edits",
+    "paper/web search"
+  ],
+  "training_export": "BLOCKED",
+  "sft_expansion": "DEFERRED",
+  "fine_tuning": "OPTIONAL_DEFERRED",
+  "local_markdown_links": "PASS",
+  "limitations": [
+    "Hashes verify local integrity, not authenticity/legal correctness/current validity.",
+    "Evidence structural coverage does not certify semantic completeness.",
+    "Historical runtime evidence not rerun in current dependency environment.",
+    "Legacy retrieval includes five non-admitted source records; no index changed.",
+    "Stored token counts summarized, not retokenized.",
+    "No new Gold or independent expert approval.",
+    "Strict baseline guard reports new namespace until narrowly scoped policy integration is approved."
+  ],
+  "artifact_sha256": {
+    "docs/research_alignment/BENCHMARK_DESIGN.md": "6bc59c420edf70a44409a3db518f25826eec94861b8c57a1569e4b5a63acb044",
+    "docs/research_alignment/CHUNKING_METHOD_COMPARISON.md": "fccd15a1bbc0d44fdbd122bf794e8431015964f32803309ef649572b799c8b71",
+    "docs/research_alignment/EVALUATION_METRICS.md": "d81ae09fd2c51aa9dad4c6a260a167ade2a06980c2998bf887b31ef0ff7a952a",
+    "docs/research_alignment/EXPERIMENTAL_PROTOCOL.md": "474c9a1578e612004ecfb401bfdc4fe780b93f63d214ad16b1983a49514e45cd",
+    "docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md": "17892dafcbf539e512dc94b3e9de84fbb5ab0b0ebd108d9f4c6d30c936846db8",
+    "docs/research_alignment/PAPER_OUTLINE.md": "d005604f429989b5269400ac411898eed59189d58b5bf531942cfc7ca6abe8d5",
+    "docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md": "95643181907de26be19c6c0ee019d272d950d6db2270481482047aac3bb152ca",
+    "docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md": "f07557af5a77a4dd599a082311afefdd35c84f86e2ce6c17c7b695ab3297a455",
+    "docs/research_alignment/RESEARCH_GAP_MATRIX.md": "c732d170fadf5f125563e46543c7ec58bd390b0f34c892d8abe8fc1f58fc87e1",
+    "docs/research_alignment/RESEARCH_QUESTIONS.md": "fb34c77717e1215e26d9d8197d15fc6eca4ee5256a8e7826afaf0d4f05ea95bb",
+    "docs/research_alignment/RESEARCH_ROADMAP.md": "34956dd85d861e88abd47988d0de0ac1d7d7057a4100e4fba867c3f4d3333762",
+    "docs/research_alignment/RESEARCH_SCOPE.md": "c5d30b7b76e3b1ce018e181fffe4edc921c47e9bbafb0c86a2a10a9792e4f67c",
+    "docs/research_alignment/START_HERE.md": "5afaf69cf5cde5c5b017c55c3e1fd90df49e251e4944901c1a18b430618dbaa6",
+    "docs/research_alignment/checks.log": "7679ab4d9b1a4981d8ac15213e0c1670e6b7c711e1ff0acc90d22ebc91b49bb9",
+    "docs/research_alignment/verify_read_only.py": "2ee2ba99fbaf0e0ef53c39df9b91139bbf53333e1222a7862a6e36b6388f2928"
+  },
+  "self_hash_excluded": true
+}

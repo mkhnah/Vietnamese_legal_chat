@@ -1,0 +1,397 @@
+COMMAND GROUP 0
+
+.....................................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 261 tests in 33.494s
+
+OK
+
+COMMAND GROUP 1
+
+............................
+----------------------------------------------------------------------
+Ran 28 tests in 2.214s
+
+OK
+
+COMMAND GROUP 2
+
+...........................................................................
+----------------------------------------------------------------------
+Ran 75 tests in 17.566s
+
+OK
+
+COMMAND GROUP 3
+
+{
+  "success": true,
+  "errors": [],
+  "counts": {
+    "annotations": 10,
+    "atomic_candidates_reviewed": 55,
+    "conclusions": 21,
+    "corrected_proposition_facets": 32,
+    "facet_candidates": 39,
+    "original_claims": 54,
+    "original_propositions": 32,
+    "pilot_drafts": 8,
+    "semantic_context_bundles": 10
+  },
+  "artifact_hashes_checked": 13,
+  "input_hashes_checked": 122,
+  "byte_identical_reproduction": true,
+  "pilot_leakage_clear": true,
+  "gold_data_ready": false,
+  "training_export_allowed": false
+}
+
+COMMAND GROUP 4
+
+{
+  "success": true,
+  "version": "task628a-gold-candidates-1",
+  "integrity_verified": true,
+  "implementation_ready": true,
+  "gold_data_ready": false,
+  "independent_review": "PENDING",
+  "semantic_coverage": "UNVERIFIED",
+  "training_export_allowed": false,
+  "counts": {
+    "annotations": 10,
+    "propositions": 32,
+    "claims": 54,
+    "conclusions": 21,
+    "benchmark_candidates": 14
+  },
+  "errors": []
+}
+{"success": false, "error": "TRAINING_EXPORT_BLOCKED: no approved gold release; candidates are not training data"}
+
+INTEGRITY GROUP 0
+
+{
+  "all_documents_approved": false,
+  "approval_scope": "snapshot_document_identity_and_observed_corpus_only",
+  "current_law_independently_verified": false,
+  "documents": [
+    {
+      "catalog_id": "BLDS_91_2015_QH13",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "91/2015/QH13",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "BLLD_45_2019_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "45/2019/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_27_2023_QH15",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "27/2023/QH15",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_34_2018_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "34/2018/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_43_2019_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "43/2019/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_12_2022_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "12/2022/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_145_2020_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "145/2020/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_38_2022_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "38/2022/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_74_2024_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "74/2024/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_81_2021_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "81/2021/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_97_2023_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "97/2023/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "declared_review_status": "NEEDS_REVIEW",
+      "disposition": "REVIEW",
+      "document_number": "2699/QĐ-BCT",
+      "errors": [],
+      "expected_review_status": "NEEDS_REVIEW"
+    },
+    {
+      "catalog_id": "TT_08_2021_TT_BGDDT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "08/2021/TT-BGDĐT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "TT_10_2016_TT_BGDDT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "10/2016/TT-BGDĐT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "TT_25_2018_TT_BCT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "25/2018/TT-BCT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    }
+  ],
+  "documents_approved": 14,
+  "documents_blocked_or_invalid": 0,
+  "documents_needing_review": 1,
+  "documents_reviewed": 15,
+  "errors": [],
+  "metadata_schema_version": "2.0",
+  "normative_content_rewritten": false,
+  "schema_valid": true,
+  "source_record_ids_modified": 0,
+  "success": true,
+  "validation_version": "task626-snapshot-identity-1"
+}
+
+INTEGRITY GROUP 1
+
+{
+  "modes": {
+    "approved-only": {
+      "current_law_independently_verified": false,
+      "errors": [],
+      "excluded_review_records": 5,
+      "expected_policy_records": 1540,
+      "mode": "approved-only",
+      "projection_records": 1540,
+      "review_records": 5,
+      "source_content_integrity_verified": true,
+      "source_id_integrity_verified": true,
+      "source_records": 1545,
+      "success": true,
+      "validation_version": "task627-corpus-projection-1"
+    },
+    "audit-all": {
+      "current_law_independently_verified": false,
+      "errors": [],
+      "excluded_review_records": 0,
+      "expected_policy_records": 1545,
+      "mode": "audit-all",
+      "projection_records": 1545,
+      "review_records": 5,
+      "source_content_integrity_verified": true,
+      "source_id_integrity_verified": true,
+      "source_records": 1545,
+      "success": true,
+      "validation_version": "task627-corpus-projection-1"
+    }
+  },
+  "success": true
+}
+
+INTEGRITY GROUP 2
+
+{
+  "success": true,
+  "modes": {
+    "approved-only": {
+      "success": true,
+      "mode": "approved-only",
+      "version": "task628-evidence-1",
+      "source_records": 1540,
+      "evidence_units": 16009,
+      "extraction_boundary_review_items": 0,
+      "evidence_integrity_verified": true,
+      "semantic_coverage": "PARTIAL",
+      "approved_only_policy": "PASS",
+      "training_ready": false,
+      "errors": []
+    },
+    "audit-all": {
+      "success": true,
+      "mode": "audit-all",
+      "version": "task628-evidence-1",
+      "source_records": 1545,
+      "evidence_units": 16018,
+      "extraction_boundary_review_items": 0,
+      "evidence_integrity_verified": true,
+      "semantic_coverage": "PARTIAL",
+      "approved_only_policy": "PASS",
+      "training_ready": false,
+      "errors": []
+    }
+  }
+}
+
+INTEGRITY GROUP 3
+
+{
+  "success": true,
+  "errors": [],
+  "counts": {
+    "annotations": 10,
+    "atomic_claim_candidates": 55,
+    "claims": 54,
+    "claims_needing_segmentation_or_scope_correction": 29,
+    "conclusions": 21,
+    "propositions": 32,
+    "propositions_needing_structural_correction": 17
+  },
+  "pilot_distribution": {
+    "ARTICLE_FULL": 1,
+    "CLAUSE_SPECIFIC": 1,
+    "POINT_SPECIFIC": 1,
+    "MULTI_CLAUSE": 1,
+    "CONDITIONS": 1,
+    "EXCEPTIONS": 1,
+    "RIGHTS_AND_OBLIGATIONS": 1,
+    "PRACTICAL_APPLICATION": 1
+  },
+  "input_hashes_checked": 98,
+  "artifact_hashes_checked": 13,
+  "byte_identical_reproduction": null,
+  "training_export_allowed": false,
+  "gold_data_ready": false
+}
+
+D2 FINAL UNIT TESTS
+
+test_META_ATOMIC_ROLE (test_semantic_remediation.SemanticRemediationTests.test_META_ATOMIC_ROLE) ... ok
+test_META_LOCAL_LABEL (test_semantic_remediation.SemanticRemediationTests.test_META_LOCAL_LABEL) ... ok
+test_META_MISSING_CONNECTIVE (test_semantic_remediation.SemanticRemediationTests.test_META_MISSING_CONNECTIVE) ... ok
+test_META_OR_TO_AND (test_semantic_remediation.SemanticRemediationTests.test_META_OR_TO_AND) ... ok
+test_META_WRONG_ALIAS (test_semantic_remediation.SemanticRemediationTests.test_META_WRONG_ALIAS) ... ok
+test_META_WRONG_QUESTION_SCOPE (test_semantic_remediation.SemanticRemediationTests.test_META_WRONG_QUESTION_SCOPE) ... ok
+test_alias_does_not_add_denominator (test_semantic_remediation.SemanticRemediationTests.test_alias_does_not_add_denominator) ... ok
+test_all109_claims_lineage (test_semantic_remediation.SemanticRemediationTests.test_all109_claims_lineage) ... ok
+test_all2452_fingerprint_domains (test_semantic_remediation.SemanticRemediationTests.test_all2452_fingerprint_domains) ... ok
+test_all_pilot_answers_null (test_semantic_remediation.SemanticRemediationTests.test_all_pilot_answers_null) ... ok
+test_blocklist_union_independent (test_semantic_remediation.SemanticRemediationTests.test_blocklist_union_independent) ... ok
+test_fixture_ANSWER_WRONG_CLAUSE (test_semantic_remediation.SemanticRemediationTests.test_fixture_ANSWER_WRONG_CLAUSE) ... ok
+test_fixture_CIV_AND_OR (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_AND_OR) ... ok
+test_fixture_CIV_NO_BUYER_DUTY (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_BUYER_DUTY) ... ok
+test_fixture_CIV_NO_DUE (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_DUE) ... ok
+test_fixture_CIV_NO_JOINT (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_JOINT) ... ok
+test_fixture_CIV_NO_NONPAY (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_NONPAY) ... ok
+test_fixture_CIV_NO_SELLER_DUTY (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_NO_SELLER_DUTY) ... ok
+test_fixture_CIV_OR_TO_AND (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_OR_TO_AND) ... ok
+test_fixture_CIV_REGISTER_SCOPE (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_REGISTER_SCOPE) ... ok
+test_fixture_CIV_SUBJECT (test_semantic_remediation.SemanticRemediationTests.test_fixture_CIV_SUBJECT) ... ok
+test_fixture_CORRECT_CITATION_WRONG_CONCLUSION (test_semantic_remediation.SemanticRemediationTests.test_fixture_CORRECT_CITATION_WRONG_CONCLUSION) ... ok
+test_fixture_EDU_ADDED_FALSE (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_ADDED_FALSE) ... ok
+test_fixture_EDU_MISSING_SPECIALISM (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_MISSING_SPECIALISM) ... ok
+test_fixture_EDU_NEGATION (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NEGATION) ... ok
+test_fixture_EDU_NO_CHUYENMON (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NO_CHUYENMON) ... ok
+test_fixture_EDU_NO_HOCVAN (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NO_HOCVAN) ... ok
+test_fixture_EDU_NO_NGHIEPVU (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NO_NGHIEPVU) ... ok
+test_fixture_EDU_NO_SUBJECT (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_NO_SUBJECT) ... ok
+test_fixture_EDU_REVERSE_DIRECTION (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_REVERSE_DIRECTION) ... ok
+test_fixture_EDU_SUBJECT (test_semantic_remediation.SemanticRemediationTests.test_fixture_EDU_SUBJECT) ... ok
+test_fixture_FOREIGN_SOURCE_COMPOUND (test_semantic_remediation.SemanticRemediationTests.test_fixture_FOREIGN_SOURCE_COMPOUND) ... ok
+test_fixture_FULL_SOURCE_UNSUPPORTED_ADDITION (test_semantic_remediation.SemanticRemediationTests.test_fixture_FULL_SOURCE_UNSUPPORTED_ADDITION) ... ok
+test_fixture_HIGH_OVERLAP_BAD_PARAPHRASE (test_semantic_remediation.SemanticRemediationTests.test_fixture_HIGH_OVERLAP_BAD_PARAPHRASE) ... ok
+test_fixture_LAB_1DAY (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_1DAY) ... ok
+test_fixture_LAB_2MONTH (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_2MONTH) ... ok
+test_fixture_LAB_INVERT_MIN (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_INVERT_MIN) ... ok
+test_fixture_LAB_MAX_INSTEAD_MIN (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_MAX_INSTEAD_MIN) ... ok
+test_fixture_LAB_MOVE_EXCEPTION (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_MOVE_EXCEPTION) ... ok
+test_fixture_LAB_NO_CONTRACT_BASIS (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_NO_CONTRACT_BASIS) ... ok
+test_fixture_LAB_NO_EXCEPTION (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_NO_EXCEPTION) ... ok
+test_fixture_LAB_NO_RETURN (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_NO_RETURN) ... ok
+test_fixture_LAB_PARAPHRASE (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_PARAPHRASE) ... ok
+test_fixture_LAB_WRONG_ACTOR (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_WRONG_ACTOR) ... ok
+test_fixture_LAB_WRONG_UNIT (test_semantic_remediation.SemanticRemediationTests.test_fixture_LAB_WRONG_UNIT) ... ok
+test_fixture_POS_ANNOTATED_PARAPHRASE (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_ANNOTATED_PARAPHRASE) ... ok
+test_fixture_POS_EXACT_AUDIT6-01 (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_EXACT_AUDIT6-01) ... ok
+test_fixture_POS_EXACT_AUDIT6-10 (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_EXACT_AUDIT6-10) ... ok
+test_fixture_POS_EXACT_AUDIT6-15 (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_EXACT_AUDIT6-15) ... ok
+test_fixture_POS_PARTIAL_CLAUSE3 (test_semantic_remediation.SemanticRemediationTests.test_fixture_POS_PARTIAL_CLAUSE3) ... ok
+test_fixture_UNSEEN_FREE_TEXT (test_semantic_remediation.SemanticRemediationTests.test_fixture_UNSEEN_FREE_TEXT) ... ok
+test_fresh_writer_refuses_old_namespace_and_existing (test_semantic_remediation.SemanticRemediationTests.test_fresh_writer_refuses_old_namespace_and_existing) ... ok
+test_graph_actual (test_semantic_remediation.SemanticRemediationTests.test_graph_actual) ... ok
+test_graph_alias_cycle (test_semantic_remediation.SemanticRemediationTests.test_graph_alias_cycle) ... ok
+test_graph_exception_not_positive_precondition (test_semantic_remediation.SemanticRemediationTests.test_graph_exception_not_positive_precondition) ... ok
+test_graph_positive_cycle (test_semantic_remediation.SemanticRemediationTests.test_graph_positive_cycle) ... ok
+test_graph_reversed_exception (test_semantic_remediation.SemanticRemediationTests.test_graph_reversed_exception) ... ok
+test_graph_span_tamper (test_semantic_remediation.SemanticRemediationTests.test_graph_span_tamper) ... ok
+test_graph_wrong_parent_scope (test_semantic_remediation.SemanticRemediationTests.test_graph_wrong_parent_scope) ... ok
+test_independent38_train2_validation_fingerprints (test_semantic_remediation.SemanticRemediationTests.test_independent38_train2_validation_fingerprints) ... ok
+test_intrinsic_role_unresolved_not_atomic_guess (test_semantic_remediation.SemanticRemediationTests.test_intrinsic_role_unresolved_not_atomic_guess) ... ok
+test_no_false_contradiction_when_bad_phrase_is_quoted (test_semantic_remediation.SemanticRemediationTests.test_no_false_contradiction_when_bad_phrase_is_quoted) ... ok
+test_pilot49_scope (test_semantic_remediation.SemanticRemediationTests.test_pilot49_scope) ... ok
+test_preserve940_files (test_semantic_remediation.SemanticRemediationTests.test_preserve940_files) ... ok
+test_preserved18_historical_ids (test_semantic_remediation.SemanticRemediationTests.test_preserved18_historical_ids) ... ok
+test_review_advice_excluded (test_semantic_remediation.SemanticRemediationTests.test_review_advice_excluded) ... ok
+test_same_foreign_compound_intrinsic_role_four_contexts (test_semantic_remediation.SemanticRemediationTests.test_same_foreign_compound_intrinsic_role_four_contexts) ... ok
+test_unknown_suffix_never_complete (test_semantic_remediation.SemanticRemediationTests.test_unknown_suffix_never_complete) ... ok
+test_unsupported_addition_does_not_erase_question_answer (test_semantic_remediation.SemanticRemediationTests.test_unsupported_addition_does_not_erase_question_answer) ... ok
+
+----------------------------------------------------------------------
+Ran 69 tests in 20.979s
+
+OK
+
+DATA REPRODUCTION
+
+{
+  "artifact_count": 16,
+  "written": false,
+  "byte_identical_data_artifact_reproduction": true,
+  "initial_manifest_reproduced": false
+}

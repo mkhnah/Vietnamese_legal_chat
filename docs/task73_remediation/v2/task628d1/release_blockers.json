@@ -1,0 +1,30 @@
+{
+  "blocking_finding_ids": [
+    "D1-001",
+    "D1-002",
+    "D1-003",
+    "D1-004"
+  ],
+  "dependency_closure": "INCOMPLETE",
+  "expert_review": "PENDING",
+  "free_text_semantic_capability": "NOT_VERIFIED",
+  "gold_data_ready": false,
+  "human_review": "PENDING",
+  "ready_for_task628d2": true,
+  "ready_for_task629": false,
+  "release_ready": false,
+  "required_next_actions": [
+    "Source-first human adjudication of semantic relations and dimensions",
+    "Versioned dependency/reservation proposal after scoped source review",
+    "Fail-closed capability reporting outside demonstrated finite assessor cases",
+    "Keep human/expert approval and export gate unchanged"
+  ],
+  "semantic_leakage": "UNVERIFIED",
+  "severity_counts": {
+    "P0": 0,
+    "P1": 4,
+    "P2": 3,
+    "P3": 0
+  },
+  "training_export": "BLOCKED"
+}

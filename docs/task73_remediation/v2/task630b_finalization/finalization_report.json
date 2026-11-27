@@ -1,0 +1,171 @@
+{
+  "authenticated_approval": "NOT_PROVIDED",
+  "authoritative_manifest_checks": {
+    "distinct_bound_files_verified": 1147,
+    "manifest_count": 9,
+    "status": "PASS"
+  },
+  "baseline_integrity": {
+    "artifact_count": 673,
+    "checked_outputs": [],
+    "exit_code": 0,
+    "external_artifacts_pending": 3,
+    "external_integrity_verified": false,
+    "files_hashed": 673,
+    "local_integrity_verified": true,
+    "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+    "overall_integrity_verified": false,
+    "schema_valid": true,
+    "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+    "violations": []
+  },
+  "batch1_accepted": 43,
+  "batch1_history_events": 44,
+  "batch1_researcher_reviewed": 43,
+  "expert_review_pending": 1,
+  "expert_sample": "pilot19",
+  "external_access_performed": false,
+  "git_commit_or_push": false,
+  "gold_data_ready": false,
+  "human_correction_rate": {
+    "all_initial_review_events": {
+      "denominator": 71,
+      "numerator": 1
+    },
+    "batch1": {
+      "denominator": 43,
+      "numerator": 1
+    },
+    "meaning": "Observed reviewer NEEDS_CORRECTION; not statistical corpus error estimate or count of AI proposals."
+  },
+  "initial_content_review_events": 71,
+  "original_batch1_inventory": 43,
+  "outstanding_corrections": 0,
+  "pending_batch1": 0,
+  "pilot_accepted": 27,
+  "preexisting_files_checked": 1154,
+  "preexisting_files_modified": [],
+  "revision_selection_rate": {
+    "accepted_pilot": {
+      "denominator": 27,
+      "numerator": 10
+    },
+    "batch1": {
+      "denominator": 43,
+      "numerator": 22
+    },
+    "combined_accepted": {
+      "denominator": 70,
+      "numerator": 32
+    }
+  },
+  "sample1_provenance": {
+    "human_decision": "ACCEPT_AS_SCOPED",
+    "identity_or_authorship_independently_authenticated": false,
+    "rationale_sha256": "c59cec85773b9db1e27bfbb2fa0fb2e2a701f4d5029f348e24fc702900ccd8fe",
+    "rationale_unchanged": true,
+    "retains_ai_draft_label": true,
+    "scope": "Declared researcher content review of submitted selected payload; no signed/authenticated approval inferred."
+  },
+  "sample37_correction": "ACCEPT_AS_SCOPED_RECORDED_FOR_EXACT_NEW_PAYLOAD_WITH_COMPLETE_DECLARED_PROVENANCE",
+  "scope": [
+    "SNAPSHOT_ONLY",
+    "CANDIDATE_ONLY"
+  ],
+  "status": "PASS",
+  "supplemental_correction_events": 1,
+  "task": "6.30B FINALIZATION",
+  "task630c_execution": "NOT_AUTHORIZED",
+  "task630c_proposal": "READY",
+  "tests": {
+    "counting_note": "Distinct cases in the listed suites; repeat executions excluded; do not add historical357.",
+    "distinct_test_cases": 244,
+    "failed": 0,
+    "passed": 244,
+    "skipped": 0,
+    "suites": [
+      {
+        "command": "python3 -B -m unittest discover -s tests -p test_v1_baseline.py -v",
+        "failed": 0,
+        "passed": 35,
+        "skipped": 0,
+        "suite": "baseline",
+        "tests": 35
+      },
+      {
+        "command": "python3 -B -m unittest discover -s tests -p test_legal_evidence_v2.py -v",
+        "failed": 0,
+        "passed": 57,
+        "skipped": 0,
+        "suite": "evidence",
+        "tests": 57
+      },
+      {
+        "command": "python3 -B -m unittest discover -s docs/task73_remediation/v2/task628d2 -p test_semantic_remediation.py -v",
+        "failed": 0,
+        "passed": 69,
+        "skipped": 0,
+        "suite": "semantic remediation",
+        "tests": 69
+      },
+      {
+        "command": "python3 -B -m unittest discover -s docs/task73_remediation/v2/task630a/review_import -p test_import_review.py -v",
+        "failed": 0,
+        "passed": 8,
+        "skipped": 0,
+        "suite": "pilot import",
+        "tests": 8
+      },
+      {
+        "command": "python3 -B -m unittest discover -s docs/task73_remediation/v2/task630a/batch1 -p test_batch.py -v",
+        "failed": 0,
+        "passed": 24,
+        "skipped": 0,
+        "suite": "batch generator",
+        "tests": 24
+      },
+      {
+        "command": "python3 -B -m unittest discover -s docs/task73_remediation/v2/task630b -p test_preparation.py -v",
+        "failed": 0,
+        "passed": 18,
+        "skipped": 0,
+        "suite": "review preparation",
+        "tests": 18
+      },
+      {
+        "command": "node --test docs/task73_remediation/v2/task630b/test_workspace.js",
+        "failed": 0,
+        "passed": 25,
+        "skipped": 0,
+        "suite": "workspace JS/DOM",
+        "tests": 25
+      },
+      {
+        "command": "python3 -B -m unittest discover -s docs/task73_remediation/v2/task630b_finalization -p test_finalization.py -v",
+        "failed": 0,
+        "passed": 8,
+        "skipped": 0,
+        "suite": "finalization",
+        "tests": 8
+      }
+    ]
+  },
+  "total_accepted": 70,
+  "training_executed": false,
+  "training_export": "BLOCKED",
+  "training_gate_exit_code": 1,
+  "training_ready_dataset_created": false,
+  "validation": {
+    "errors": [],
+    "evidence_spans_checked": 165,
+    "group_conflicts": [],
+    "holdout_violations": [],
+    "payloads_checked": 70,
+    "protection_counts": {
+      "effective": 437,
+      "minimum": 423,
+      "original": 414
+    },
+    "source_fingerprints_checked": 60
+  }
+}

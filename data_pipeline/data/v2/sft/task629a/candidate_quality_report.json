@@ -1,0 +1,65 @@
+{
+  "free_text_semantic_capability": "NOT_VERIFIED",
+  "human_review": "PENDING",
+  "missing_type_reasons": {
+    "PRACTICAL_APPLICATION": "No selected suitable source/objective, or no actual practical facts; no forced synthetic sample"
+  },
+  "semantic_approval": "NOT_GRANTED",
+  "statistics": {
+    "actual_eligible_scoped_sources": 201,
+    "approved_only_records": 1540,
+    "bounded_screening_supported": 20,
+    "contextual_distinct_extra_sources": 0,
+    "deferred_generation_requests": 1,
+    "deferred_sources": 902,
+    "distinct_source_union": 11,
+    "document_counts": {
+      "145/2020/NĐ-CP": 5,
+      "27/2023/QH15": 6,
+      "43/2019/QH14": 4,
+      "45/2019/QH14": 6,
+      "81/2021/NĐ-CP": 3,
+      "91/2015/QH13": 6
+    },
+    "domain_counts": {
+      "education": 7,
+      "housing": 12,
+      "labor": 11
+    },
+    "effective_protected_source_ids": 437,
+    "excluded_candidates": 0,
+    "excluded_sources": 442,
+    "generated_candidates": 30,
+    "historical_upper_bound_after_423": 1117,
+    "human_approved": 0,
+    "human_review_pending": 30,
+    "minimum_accepted_protection": 423,
+    "original_blocklist": 414,
+    "protected_ids_intersect_approved": 437,
+    "question_type_counts": {
+      "ARTICLE_FULL": 11,
+      "CLARIFICATION": 3,
+      "CLAUSE_SPECIFIC": 4,
+      "CONDITIONS": 4,
+      "EXCEPTIONS": 1,
+      "MULTI_CLAUSE": 1,
+      "POINT_SPECIFIC": 2,
+      "RIGHTS_AND_OBLIGATIONS": 4
+    },
+    "release_eligible": 0,
+    "required_external_dependency_sources": 0,
+    "retained_pilot_candidates": 30,
+    "risk_counts": {
+      "HIGH": 27,
+      "LOW": 3
+    },
+    "selected_primary_sources": 11,
+    "semantic_unknown": 10,
+    "structurally_valid_candidates": 30,
+    "total_corpus_records": 1545,
+    "training_export_eligible": 0,
+    "upper_bound_after_effective_protection": 1103
+  },
+  "technical_validation": "PASS",
+  "training_export": "BLOCKED"
+}

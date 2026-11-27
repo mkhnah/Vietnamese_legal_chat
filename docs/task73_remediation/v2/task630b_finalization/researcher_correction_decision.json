@@ -1,0 +1,49 @@
+{
+  "authenticated_approval": "NOT_PROVIDED",
+  "content_review_status": "RECORDED_FROM_RESEARCHER_UNAUTHENTICATED",
+  "display_number": 37,
+  "gold_data_ready": false,
+  "original_candidate_id": "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9",
+  "provenance": {
+    "assertion_of_direct_review": "USER_EXPLICIT_DECLARATION_FOR_THIS_REVISION",
+    "checklist_origin": "USER_EXPLICIT_ALL_TEN_OK_IN_FOLLOWUP",
+    "direct_review_independently_verified": false,
+    "identity_authentication": "NOT_PERFORMED",
+    "origin": "CURRENT_USER_MESSAGE_AND_EXPLICIT_FOLLOWUP",
+    "previous_decision": "NEEDS_CORRECTION",
+    "previous_decision_path": "docs/task73_remediation/v2/task630b_review_import/recorded_review_records.jsonl",
+    "previous_decision_reused": false,
+    "previous_selected_payload_id": "SFTV2-REV630B-534b83ab22b6a5075bd9a1e1a7935469c9c34d2073714ca903fd8279456d9092",
+    "rationale_and_limitations_origin": "USER_INITIAL_DECISION_PARAGRAPHS_VERBATIM",
+    "review_timestamp_origin": "USER_PROVIDED_NOT_IMPORT_TIME"
+  },
+  "researcher_review_record": {
+    "actual_review_timestamp": "2026-11-27T20:40:07+07:00",
+    "actual_reviewer_identity": "Nguyễn Minh Khánh",
+    "content_checklist": {
+      "Câu hỏi tự nhiên": "OK",
+      "Câu trả lời phù hợp và đủ ý": "OK",
+      "Không thêm nội dung ngoài nguồn": "OK",
+      "Đúng chủ thể": "OK",
+      "Đúng logic pháp lý": "OK",
+      "Đúng nguồn": "OK",
+      "Đúng phạm vi": "OK",
+      "Đúng số liệu và thời hạn": "OK",
+      "Đủ ngoại lệ": "OK",
+      "Đủ điều kiện": "OK"
+    },
+    "decision": "ACCEPT_AS_SCOPED",
+    "original_candidate_id": "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9",
+    "payload_selection": "SELECT_REVISION",
+    "rationale": "Câu hỏi sửa đổi xác định rõ ba trường hợp xử lý tài sản đặt cọc và ngoại lệ về thỏa thuận khác. Câu trả lời phù hợp với nội dung khoản 2 Điều 328 trong snapshot, bảo toàn chủ thể, điều kiện và quan hệ VÀ/HOẶC. Không phát hiện nội dung bổ sung ngoài nguồn trong phạm vi đã đối chiếu.",
+    "remaining_limitations": "SNAPSHOT_ONLY. Không xác nhận hiệu lực pháp luật hiện hành hoặc kết luận giải quyết tranh chấp cụ thể. Phạm vi ngoại lệ nếu phát sinh tranh luận cần chuyên gia pháp lý.",
+    "review_record_status": "DECLARED_CONTENT_REVIEW_UNAUTHENTICATED",
+    "review_scope": "SNAPSHOT_ONLY — khoản 2 Điều 328 Bộ luật Dân sự số 91/2015/QH13.",
+    "saved": true,
+    "selected_payload_digest": "29428d6565837e252f3c20f954d0e65c2831843f7d904a1f7987aa7170fa1db2",
+    "selected_payload_id": "SFTV2-REV630B-CORRECTION-d43f1594154d28d53420fc7fd8bf5f0d412d1f7f0c568421c43ce91bb0cecbc1"
+  },
+  "selected_payload_id": "SFTV2-REV630B-CORRECTION-d43f1594154d28d53420fc7fd8bf5f0d412d1f7f0c568421c43ce91bb0cecbc1",
+  "selected_payload_sha256": "29428d6565837e252f3c20f954d0e65c2831843f7d904a1f7987aa7170fa1db2",
+  "training_export_eligible": false
+}

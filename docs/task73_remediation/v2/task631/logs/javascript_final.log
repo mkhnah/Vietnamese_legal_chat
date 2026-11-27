@@ -1,0 +1,90 @@
+TAP version 13
+# Subtest: all 24 real payload/source/dataset hashes verified
+ok 1 - all 24 real payload/source/dataset hashes verified
+  ---
+  duration_ms: 10.549666
+  ...
+# Subtest: no reviewer identity or prechecked decisions
+ok 2 - no reviewer identity or prechecked decisions
+  ---
+  duration_ms: 0.64075
+  ...
+# Subtest: draft roundtrip import/export
+ok 3 - draft roundtrip import/export
+  ---
+  duration_ms: 1.132833
+  ...
+# Subtest: invalid selected payload digest rejected
+ok 4 - invalid selected payload digest rejected
+  ---
+  duration_ms: 0.177375
+  ...
+# Subtest: duplicate question ID rejected
+ok 5 - duplicate question ID rejected
+  ---
+  duration_ms: 0.117625
+  ...
+# Subtest: gold upgrade rejected
+ok 6 - gold upgrade rejected
+  ---
+  duration_ms: 0.090834
+  ...
+# Subtest: fake extra approval field rejected
+ok 7 - fake extra approval field rejected
+  ---
+  duration_ms: 0.096416
+  ...
+# Subtest: saved incomplete provenance rejected
+ok 8 - saved incomplete provenance rejected
+  ---
+  duration_ms: 0.242875
+  ...
+# Subtest: synthetic valid decision remains unauthenticated
+ok 9 - synthetic valid decision remains unauthenticated
+  ---
+  duration_ms: 0.464291
+  ...
+# Subtest: accept with unresolved exception rejected
+ok 10 - accept with unresolved exception rejected
+  ---
+  duration_ms: 0.19575
+  ...
+# Subtest: correction requires correction text
+ok 11 - correction requires correction text
+  ---
+  duration_ms: 0.109708
+  ...
+# Subtest: impossible dates rejected
+ok 12 - impossible dates rejected
+  ---
+  duration_ms: 0.037708
+  ...
+# Subtest: unicode codepoint highlights reconstruct exact source
+ok 13 - unicode codepoint highlights reconstruct exact source
+  ---
+  duration_ms: 0.10575
+  ...
+# Subtest: source/payload tampering detected
+ok 14 - source/payload tampering detected
+  ---
+  duration_ms: 2.39125
+  ...
+# Subtest: progress never counts drafts
+ok 15 - progress never counts drafts
+  ---
+  duration_ms: 0.118708
+  ...
+# Subtest: pending backup missing item rejected
+ok 16 - pending backup missing item rejected
+  ---
+  duration_ms: 0.099875
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 66.037125

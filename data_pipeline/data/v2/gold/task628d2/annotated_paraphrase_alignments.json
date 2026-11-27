@@ -1,0 +1,14 @@
+[
+  {
+    "annotation_status": "AI_SOURCE_CHECKED_REQUIRES_REVIEW",
+    "answer": "Việc ứng lương do hai bên thỏa thuận và không tính lãi",
+    "approved_gold": false,
+    "scope": "Two local facts; implicit actor; not full article.",
+    "source_quotes": [
+      "theo điều kiện do hai bên thỏa thuận",
+      "không bị tính lãi"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+    "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1"
+  }
+]

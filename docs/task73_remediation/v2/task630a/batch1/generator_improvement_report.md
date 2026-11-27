@@ -1,0 +1,13 @@
+# Generator improvement — version3, bounded source-objective executor
+
+Implementation6.29A preserved. New version executes AI-authored per-source objectives after reading actual raw sources, not generic synonym expansion or a general semantic model. Every objective binds source SHA/type/unit scope, targets concrete actor/threshold/condition/duty or asks source-specific missing facts. Scaling requires adding source-reviewed objective specs; automatic free-form generation remains deferred, not simulated. No model/API/dependency download.
+
+New row contract is sft-research-candidate-3.0-objective (extended provenance fields); frozen A schema2.0/validator are not modified or claimed compatible. The new executor checks its own limited technical contract; no generic semantic schema or annotation workflow is rebuilt.
+
+Questions use natural Vietnamese specific objectives; snapshot scope lives in metadata/evidence context. No production training serialization change. Extractive answers use scoped clause/point+parent or necessary whole short provision. No legal paraphrase inference engine enabled; only non-determinative clarification uses custom prose and remains UNKNOWN/full human review.
+
+Correction to prior AI root-cause prose: actual A `features()` uses word boundaries for “trừ”; BLDS564 false EXCEPTIONS is triggered by “không áp dụng” in “nếu không áp dụng ủy quyền lại...” (a condition premise), not the substring “trừ” inside “trường hợp”. Prior frozen reports are not edited. New type proposals use source-specific objectives and contextual exception guard, not a single cue. True examples in batch: “trừ trường hợp có thoả thuận khác” in BLDS279/311 and ownership exception in295. Source23/24 education are scope/point objectives, not falsely rights from lexical “được”.
+
+Risk: separates header/list indices and document citations from actual legal numbers in selected evidence; preserves original risk and proposals/rationale. No HIGH downgrade or sampling; full review all candidates. Scoped extraction/payload/evidence contracts reject altered actor/polarity/logic/quantity or missing parent, but those tests are contract violations, not claimed free-text semantic diagnoses.
+
+Learning from actual review: all28 decisions recorded,27accepted, clarification19 needs expert because checking a full sending duty may require number of copies and location of main office. No new candidate from pilot sources; new clarifications ask objective-specific gaps and avoid claiming a full legal determination. Sample19 decision unchanged, not folded into accepted. Expert/independent benchmark still pending, authenticated approval absent, training gate unchanged.

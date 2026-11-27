@@ -1,0 +1,149 @@
+{
+  "A_manifest_integrity": "PASS_ALL_INPUT_IMPLEMENTATION_ARTIFACT_PINS",
+  "actual_tests": {
+    "existing_A_regression_suite": {
+      "failed": 0,
+      "passed": 59,
+      "skipped": 0
+    },
+    "log_path": "docs/task73_remediation/v2/task629b/test_results.txt",
+    "log_sha256": "a1a26a072fb1981430005b04df5845fa4cdec2781fe36e9a7a5f4ec3122ea77e",
+    "new_review_suite": {
+      "failed": 0,
+      "passed": 28,
+      "skipped": 0
+    },
+    "total_unique_executed": 87
+  },
+  "baseline": {
+    "artifact_count": 673,
+    "checked_outputs": [],
+    "exit_code": 0,
+    "external_artifacts_pending": 3,
+    "external_integrity_verified": false,
+    "files_hashed": 673,
+    "local_integrity_verified": true,
+    "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+    "overall_integrity_verified": false,
+    "schema_valid": true,
+    "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+    "violations": []
+  },
+  "checks": {
+    "all_30_actual_pairs_reviewed": true,
+    "all_human_fields_null_or_csv_blank": true,
+    "git_diff_check_exit": 0,
+    "human_approved_items": 0,
+    "human_review_remains_100_percent": true,
+    "new_sources_or_dependencies": 0,
+    "no_dependency_install": true,
+    "no_external_drive_colab_adapter_access": true,
+    "no_new_assigned_splits": true,
+    "no_old_files_modified": true,
+    "no_original_risk_rewritten": true,
+    "no_orphan_or_missing_revisions": true,
+    "no_training_dataset_created": true,
+    "no_training_executed": true,
+    "originals_plus_revisions_not_counted_as_approved": true,
+    "protection_414_423_437_unchanged": true,
+    "revision_identity_and_claim_spans_verified": true,
+    "sixteen_dimensions_per_pair": true,
+    "source_lineage_exposure_split_preserved": true,
+    "source_union_count": 11,
+    "staged_diff_empty": true,
+    "tracked_diff_empty": true
+  },
+  "determinism": {
+    "artifacts_compared": 11,
+    "byte_identical": true
+  },
+  "gate": {
+    "actual_command": "python3 -B data_pipeline/utils/validate_gold_annotations_v2.py --require-gold-ready",
+    "actual_exit_code": 1,
+    "actual_result": "TRAINING_EXPORT_BLOCKED",
+    "output_recorded_in_test_log": true
+  },
+  "limitations": [
+    "AI source-first review is not human or expert approval",
+    "Paraphrase claim spans establish traceability, not entailment proof",
+    "FREE_TEXT_SEMANTIC_CAPABILITY_NOT_VERIFIED",
+    "SEMANTIC_LEAKAGE_UNVERIFIED",
+    "CURRENT_LAW_NOT_VERIFIED",
+    "Three external baseline groups EXTERNAL_UNVERIFIED; no external access"
+  ],
+  "manifest": {
+    "all_hash_maps_verified": true,
+    "path": "data_pipeline/data/v2/sft/task629b/task629b_manifest.json",
+    "sha256": "bc7a0eed92b94d3eb788d87808bb08e2c348db4221908d00c392c743de63a0b6"
+  },
+  "new_file_count_including_self": 17,
+  "new_file_sha256": {
+    "data_pipeline/data/v2/sft/task629b/answer_redundancy_audit.json": "c6e9615f65e73021352614b9e62e057e670bc9a44476431732bafd1765eb218b",
+    "data_pipeline/data/v2/sft/task629b/pilot_ai_review_results.jsonl": "502f037c6603e6c86a734cc87b89a7c4d988f4505067ee1fd067ee65b2355e6e",
+    "data_pipeline/data/v2/sft/task629b/pilot_revision_proposals.jsonl": "cf656ebde4efbff861175eeabf884dfb29f763233ed90ba3bb3feb09795b472d",
+    "data_pipeline/data/v2/sft/task629b/question_type_audit.json": "aeb99961f704a3f8e22fab1e7feb84697c872a93d9b22e286cb8fba6ab1ed74c",
+    "data_pipeline/data/v2/sft/task629b/review_decision_proposals.json": "7d23a1cfb66e2ddaabdcd140ef025011685a21cc65b5cac18a5d8c0a7c50d472",
+    "data_pipeline/data/v2/sft/task629b/risk_classification_audit.json": "3cda7455556a6431453279f7942fb4c7faf92e15caa379b20ebdfaac5c846dbd",
+    "data_pipeline/data/v2/sft/task629b/task629b_manifest.json": "bc7a0eed92b94d3eb788d87808bb08e2c348db4221908d00c392c743de63a0b6",
+    "docs/task73_remediation/v2/task629b/START_HERE.md": "3e9d716f232b16b8fc790f6e73b5e6feb918b0ec4bfb0dbaeea880e913de1694",
+    "docs/task73_remediation/v2/task629b/build_review_packet.py": "1110bb7004a2319265ecbc6cccced62239a87887f5fb76ddfb37befd6d31fd0e",
+    "docs/task73_remediation/v2/task629b/human_review_checklist.csv": "4d2323f32394137f738c6caf3f56f5d49c1fdb04b0a5b6ee9636dc831b874362",
+    "docs/task73_remediation/v2/task629b/human_review_packet_compact.md": "294d9b34c5f35745257fb5a9e80666b238c81f8fbefd6eaee3af8e980c14943c",
+    "docs/task73_remediation/v2/task629b/pilot_content_review_report.md": "1209b7243ee10096789ee5d8961913f93212216a13e8bc953976fe9e5b44a828",
+    "docs/task73_remediation/v2/task629b/pre_task_snapshot.json": "ce1bfeec7c51224931c32baf6ce303406d800b36cf4d1a4d573f963f36febf94",
+    "docs/task73_remediation/v2/task629b/question_answer_before_after.md": "d1b9b8c6a827f51558f8650a8879c3984a8b331d0c8eb767778351c3254f2487",
+    "docs/task73_remediation/v2/task629b/test_results.txt": "a1a26a072fb1981430005b04df5845fa4cdec2781fe36e9a7a5f4ec3122ea77e",
+    "docs/task73_remediation/v2/task629b/test_review_packet.py": "d8837841b3db76eb0f7092ee3b29ce77f455cac67a7f2af75305ac05d19442e4"
+  },
+  "preexisting_files_checked": 1022,
+  "preexisting_files_missing": 0,
+  "preexisting_files_modified": 0,
+  "preexisting_snapshot": {
+    "also_excludes": ".DS_Store, .env credential names and symlinks; external services not in snapshot",
+    "path": "docs/task73_remediation/v2/task629b/pre_task_snapshot.json",
+    "scope_excludes": [
+      ".git",
+      ".idea",
+      ".mypy_cache",
+      ".pytest_cache",
+      ".ruff_cache",
+      ".tox",
+      ".venv",
+      ".vscode",
+      "ENV",
+      "__pycache__",
+      "env",
+      "node_modules",
+      "venv"
+    ],
+    "sha256": "ce1bfeec7c51224931c32baf6ce303406d800b36cf4d1a4d573f963f36febf94"
+  },
+  "readiness": {
+    "expert_review": "PENDING",
+    "gold_data_ready": false,
+    "google_colab_fine_tuning": false,
+    "human_review": "PENDING",
+    "independent_benchmark_review": "PENDING",
+    "researcher_decisions": true,
+    "task630": false,
+    "training_export": "BLOCKED"
+  },
+  "self_hash_excluded": true,
+  "statistics": {
+    "ai_reviewed": 30,
+    "answer_redundancy_issue_pairs": 9,
+    "coverage_percent": 100.0,
+    "decisions": {
+      "ACCEPT_AS_SCOPED": 18,
+      "NEEDS_CORRECTION": 12
+    },
+    "numeric_structural_only_candidates": 12,
+    "original_candidates": 30,
+    "question_type_issues": 3,
+    "revision_proposals": 12,
+    "risk_issue_candidates": 15,
+    "risk_upgrade_proposals": 2
+  },
+  "status": "PASS_AI_ASSISTED_REVIEW_ONLY",
+  "task": "6.29B"
+}

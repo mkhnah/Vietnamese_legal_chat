@@ -1,0 +1,54 @@
+E...........E....................................E.........................................F
+======================================================================
+ERROR: setUpClass (tests.test_legal_evidence_v2.EvidenceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_legal_evidence_v2.py", line 21, in setUpClass
+    full=contract.load_annotations(contract.load_context())
+                                   ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/schemas/legal_evidence_v2.py", line 59, in load_context
+    context = load_inputs(root)
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/schemas/corpus_projection_v2.py", line 61, in load_inputs
+    manifest, baseline = baseline_preflight(root)
+                         ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/validate_metadata_v2.py", line 46, in baseline_preflight
+    raise ValueError("baseline_failed:" + json.dumps(result["violations"], ensure_ascii=False))
+ValueError: baseline_failed:[{"path": "docs/research_alignment/BENCHMARK_DESIGN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/CHUNKING_METHOD_COMPARISON.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EVALUATION_METRICS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EXPERIMENTAL_PROTOCOL.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PAPER_OUTLINE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_GAP_MATRIX.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_QUESTIONS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_ROADMAP.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_SCOPE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/START_HERE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/checks.log", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verification.json", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verify_read_only.py", "code": "unmanifested_protected_path"}]
+
+======================================================================
+ERROR: setUpClass (tests.test_corpus_projection_v2.ProjectionFixtures)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_corpus_projection_v2.py", line 21, in setUpClass
+    actual = contract.load_inputs()
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/schemas/corpus_projection_v2.py", line 61, in load_inputs
+    manifest, baseline = baseline_preflight(root)
+                         ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/validate_metadata_v2.py", line 46, in baseline_preflight
+    raise ValueError("baseline_failed:" + json.dumps(result["violations"], ensure_ascii=False))
+ValueError: baseline_failed:[{"path": "docs/research_alignment/BENCHMARK_DESIGN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/CHUNKING_METHOD_COMPARISON.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EVALUATION_METRICS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EXPERIMENTAL_PROTOCOL.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PAPER_OUTLINE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_GAP_MATRIX.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_QUESTIONS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_ROADMAP.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_SCOPE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/START_HERE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/checks.log", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verification.json", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verify_read_only.py", "code": "unmanifested_protected_path"}]
+
+======================================================================
+ERROR: test_frozen_baseline_still_passes (tests.test_legal_metadata_v2.ReadOnlyV1Regression.test_frozen_baseline_still_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_legal_metadata_v2.py", line 278, in test_frozen_baseline_still_passes
+    _, result = validator.baseline_preflight(ROOT)
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/validate_metadata_v2.py", line 46, in baseline_preflight
+    raise ValueError("baseline_failed:" + json.dumps(result["violations"], ensure_ascii=False))
+ValueError: baseline_failed:[{"path": "docs/research_alignment/BENCHMARK_DESIGN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/CHUNKING_METHOD_COMPARISON.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EVALUATION_METRICS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EXPERIMENTAL_PROTOCOL.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PAPER_OUTLINE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_GAP_MATRIX.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_QUESTIONS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_ROADMAP.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_SCOPE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/START_HERE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/checks.log", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verification.json", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verify_read_only.py", "code": "unmanifested_protected_path"}]
+
+======================================================================
+FAIL: test_real_baseline_preserved_and_repeatable (tests.test_v1_baseline.RealBaselineReadOnly.test_real_baseline_preserved_and_repeatable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_v1_baseline.py", line 280, in test_real_baseline_preserved_and_repeatable
+    self.assertTrue(first["local_integrity_verified"], first["violations"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [{'path': 'docs/research_alignment/BENCHMARK_DESIGN.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/CHUNKING_METHOD_COMPARISON.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/EVALUATION_METRICS.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/EXPERIMENTAL_PROTOCOL.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/PAPER_OUTLINE.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RESEARCH_GAP_MATRIX.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RESEARCH_QUESTIONS.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RESEARCH_ROADMAP.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RESEARCH_SCOPE.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/START_HERE.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/checks.log', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/verification.json', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/verify_read_only.py', 'code': 'unmanifested_protected_path'}]
+
+----------------------------------------------------------------------
+Ran 90 tests in 3.522s
+
+FAILED (failures=1, errors=3)

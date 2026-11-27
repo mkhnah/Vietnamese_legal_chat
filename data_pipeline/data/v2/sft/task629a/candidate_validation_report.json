@@ -1,0 +1,23 @@
+{
+  "candidate_count": 30,
+  "distinct_source_count": 11,
+  "distinct_source_union": [
+    "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-346",
+    "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-13::ART-564",
+    "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62",
+    "DOC::BLLD_45_2019_QH14::CHAP-V::SEC-3::ART-77",
+    "DOC::LUAT_27_2023_QH15::CHAP-VIII::SEC-1::ART-118",
+    "DOC::LUAT_27_2023_QH15::CHAP-X::SEC-7::ART-187",
+    "DOC::LUAT_43_2019_QH14::CHAP-III::SEC-1::ART-57",
+    "DOC::LUAT_43_2019_QH14::CHAP-VIII::SEC-2::ART-106",
+    "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-74",
+    "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-76",
+    "DOC::ND_81_2021_ND_CP::CHAP-IV::SEC-1::ART-17"
+  ],
+  "errors": [],
+  "human_review": "PENDING",
+  "schema_validation": "PASS",
+  "semantic_approval": "NOT_GRANTED",
+  "technical_validation": "PASS",
+  "training_export": "BLOCKED"
+}

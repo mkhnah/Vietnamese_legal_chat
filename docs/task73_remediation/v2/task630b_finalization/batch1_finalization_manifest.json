@@ -1,0 +1,68 @@
+{
+  "accepted_inventory_binding_digest": "063e005bc968e6d9defe35d47250def30089846c35b9ea0fe8e3d994e5636061",
+  "artifact_sha256": {
+    "docs/task73_remediation/v2/task630b_finalization/accepted_inventory.json": "74ef150851f9bb9d57ff33219177e40d692cc06b57b4d57b3390809e40f6ce90",
+    "docs/task73_remediation/v2/task630b_finalization/analyze_accepted.py": "d979f1b5b374f47c298d4c0b64f58974a5b085607b4c02d627fee09f2d8e167d",
+    "docs/task73_remediation/v2/task630b_finalization/batch1_accepted_research_candidates.jsonl": "7922a8bb5271b3cbe1cde9757926ca585b5d9f07555f08e288656e0420065bb4",
+    "docs/task73_remediation/v2/task630b_finalization/batch1_review_history.jsonl": "45da5b9b3f03ead289458d5dc92df9f7887d795377fd447341572cb7826dbf2b",
+    "docs/task73_remediation/v2/task630b_finalization/finalization_report.json": "e3f4d8ef40b637b065671d440641f20ad51a57c006a4e0c491fffc1f477f46f7",
+    "docs/task73_remediation/v2/task630b_finalization/finalization_report.md": "af8c649b3378276a2ded28f4504ad4e86d25dcd19c698d5debe7c5aa4f1fb823",
+    "docs/task73_remediation/v2/task630b_finalization/parent_manifest_validation.json": "bbcdee370729d3074d01b66d9832c0908d277b8a880847dd397d83aabc75387f",
+    "docs/task73_remediation/v2/task630b_finalization/pre_finalization_snapshot.json": "68cbad27b180ae8fc344a107f76f6a4add1e135b2e0cc81da6d470046c2bbd7f",
+    "docs/task73_remediation/v2/task630b_finalization/quality_analysis.json": "c215ddd317c609cc8d97ea15ef03585897245c05a166aea1dd46fbf215c5a7a1",
+    "docs/task73_remediation/v2/task630b_finalization/researcher_correction_decision.json": "cffff883b0f273abc9fbee5eba266cf01939e931336ecd17de6182a2ed27b5cb",
+    "docs/task73_remediation/v2/task630b_finalization/task630c_proposal.md": "77455b3720569bc8607c89ace942ddd24c5482ecfcab77f0ceadfb636eca3faa",
+    "docs/task73_remediation/v2/task630b_finalization/test_finalization.py": "f26cd5b1a353ef1bc5a1274a89c2fbce004e7b4bd9866ef1fa15e07d094ccb66",
+    "docs/task73_remediation/v2/task630b_finalization/test_results.txt": "56191d1e77b4e8f38102aedb5fe7cfd44e924619c47b32dbf6b3fad4433eeefb"
+  },
+  "authenticated_approval": "NOT_PROVIDED",
+  "authoritative_for": "FINAL_BATCH1_43_ACCEPTED_RESEARCH_SCOPE_AND_COMBINED70_BINDINGS_ONLY",
+  "gold_data_ready": false,
+  "input_sha256": {
+    "data_pipeline/data/v2/gold/task628d2/task628d2_release_manifest.json": "7fb1f030b1847c67de6dd1fd66509c50ba611a6f7b2c903a6bbd9370c5257106",
+    "data_pipeline/data/v2/sft/task629a/pilot_holdout_protection_set.json": "c889ef5101d5148998f80079690bed440af71ee533d798481895d308d63ba967",
+    "data_pipeline/data/v2/sft/task629a/task629a_manifest.json": "d710de054d23c04c083be571dd7140cbf1e66492c1fa01185f2a262c02e4c801",
+    "data_pipeline/data/v2/sft/task629b/task629b_manifest.json": "bc7a0eed92b94d3eb788d87808bb08e2c348db4221908d00c392c743de63a0b6",
+    "data_pipeline/data/v2/sft/task629b_finalization/pilot_selection_manifest.json": "18cfa6a4c0f439f2e79ad8c265659473b85711db8f0e8aaf52fde999398b44c2",
+    "data_pipeline/data/v2/sft/task630a/batch1/batch1_manifest.json": "64c7cd8eaab5899894499d4426b97780fb5c58b0f8ebc1bec4c64f92c1d521f6",
+    "data_pipeline/data/v2/sft/task630a/pilot_closure/pilot_closure_manifest.json": "8d13703136b83f7c8fe596360424b4598dc87252fb52fae867604a8a551b5a53",
+    "data_pipeline/data/v2/sft/task630a/review_import/accepted_pilot_candidates.jsonl": "d120639fe180c243bba0ca896769f7e4705c0f13fd9292b38ed1572757620d24",
+    "data_pipeline/data/v2/sft/task630a/review_import/expert_review_queue.jsonl": "2ba3422676acfee0ee022af261d683479f0064b1f172a1c9b4f8ee3fd13a195e",
+    "data_pipeline/data/v2/sft/task630a/review_import/review_import_manifest.json": "04f73de8f240878f42649e941c0bc9bc0667cb9a476cdff06b20e094a5702d64",
+    "docs/task73_remediation/v2/task630b/batch1_review_inventory.json": "e3621f4c7bfac436cab7d51ee80d017ad9b0f676b9a4770e9be77817a027f82a",
+    "docs/task73_remediation/v2/task630b/task630b_manifest.json": "d2e0f9c56b6a7f1008a4f6083a9c8fad4fcc3dc4922574343b07cd865cc3b73b",
+    "docs/task73_remediation/v2/task630b/workspace_script.js": "4eb0faf535f3894e3bea796a41a941dfd89c915b41bb72b6011fa6822c2b24e4",
+    "docs/task73_remediation/v2/task630b_review_import/accepted_research_candidates.jsonl": "1b0ba1a98f8738cc6d4854f47a4b4cc977b3e99115d3c7b6e384a04d03dc417a",
+    "docs/task73_remediation/v2/task630b_review_import/recorded_review_records.jsonl": "1dd3907999df878fe4d8cb0f8d0e11fe41039b40a8e06d189e931a1c59b59d78",
+    "docs/task73_remediation/v2/task630b_review_import/review_import_manifest.json": "203d6d804a5c4c34ba84d5a6203884573587fad72a895eb9b4651188fcc674e7",
+    "docs/task73_remediation/v2/task630b_review_import/sample37_correction_proposal.json": "ed5f550dd5892047337b8b17ad8184d9593290f83e305e7202014dd1126ab61b",
+    "docs/task73_remediation/v2/task630b_review_import/submitted_review_original.json": "7867f4fbae099a9556d2c54f6344407aa9f45faf29ab28617619da1a60df701e"
+  },
+  "payloads_rewritten": false,
+  "previous_review_import_preserved": true,
+  "scope": [
+    "SNAPSHOT_ONLY",
+    "CANDIDATE_ONLY"
+  ],
+  "self_hash_exclusions": [
+    "batch1_finalization_manifest.json",
+    "verification.json"
+  ],
+  "summary": {
+    "batch1_accepted": 43,
+    "batch1_history_events": 44,
+    "batch1_reviewed": 43,
+    "combined_accepted": 70,
+    "expert_pending_outside_accepted": 1,
+    "original_batch1": 43,
+    "outstanding_corrections": 0,
+    "pending_batch1": 0,
+    "pilot_accepted": 27
+  },
+  "task630c_execution": "NOT_AUTHORIZED",
+  "task630c_proposal": "READY",
+  "training_executed": false,
+  "training_export": "BLOCKED",
+  "verification_note": "Technical integrity only. Not a human approval receipt, legal certification or training release.",
+  "version": "task630b-final-researcher-decision-1"
+}

@@ -1,0 +1,615 @@
+{
+  "before_correction_contract": {
+    "batch1": {
+      "answer_families": {
+        "CLARIFICATION": 3,
+        "CONDITIONAL_EXPLANATION": 7,
+        "FAITHFUL_PARAPHRASE": 7,
+        "MULTI_CLAUSE_SYNTHESIS": 4,
+        "STRUCTURED_EXPLANATION": 3,
+        "VERBATIM_EXTRACTIVE": 18
+      },
+      "answer_strategy_labels": {
+        "CONDITIONAL_EXPLANATION": 7,
+        "FAITHFUL_PARAPHRASE": 7,
+        "FAITHFUL_SOURCE_EXTRACTION": 18,
+        "MULTI_CLAUSE_SYNTHESIS": 4,
+        "SOURCE_SPECIFIC_CLARIFICATION_NO_LEGAL_DETERMINATION": 3,
+        "STRUCTURED_EXPLANATION": 3
+      },
+      "candidate_document_counts": {
+        "27/2023/QH15": 1,
+        "43/2019/QH14": 14,
+        "45/2019/QH14": 15,
+        "91/2015/QH13": 12
+      },
+      "count": 42,
+      "distinct_documents": 4,
+      "distinct_source_records": 24,
+      "domains": {
+        "education": 14,
+        "housing": 13,
+        "labor": 15
+      },
+      "extractive_ratio": {
+        "denominator": 42,
+        "numerator": 18
+      },
+      "historical_exposure": {
+        "base_pretraining": "UNKNOWN",
+        "semantic_exposure": "UNKNOWN",
+        "with_both": 0,
+        "with_either": 39,
+        "with_train_exposure": 33,
+        "with_validation_exposure": 6
+      },
+      "lexical_redundancy": {
+        "automatic_deletions": 0,
+        "embedding_similarity": "NOT_USED_NO_MODEL_DOWNLOAD",
+        "exact_answer_body_pairs": 0,
+        "exact_answer_pairs": 0,
+        "exact_question_pairs": 0,
+        "history_counts": {},
+        "near_question_pairs": 0,
+        "normalization": "NFC casefold whitespace; word3 Unicode tokens; nearJaccard>=.8 or shorter containment>=.9 with>=10shared shingles; all exact comparisons independently checked",
+        "pairs": [],
+        "same_source_different_intent": "RETAIN_WITH_REVIEW; not considered duplicates solely by source",
+        "semantic_similarity": "UNVERIFIED",
+        "within_batch_exact_qa": 0
+      },
+      "practical_application_count": 0,
+      "question_types": {
+        "ARTICLE_FULL": 8,
+        "CLARIFICATION": 3,
+        "CLAUSE_SPECIFIC": 9,
+        "CONDITIONS": 6,
+        "EXCEPTIONS": 3,
+        "MULTI_CLAUSE": 5,
+        "POINT_SPECIFIC": 2,
+        "RIGHTS_AND_OBLIGATIONS": 6
+      },
+      "revision_count": 21,
+      "risk_frozen_or_existing_proposal": {
+        "HIGH": 42
+      },
+      "same_source_objective_pairs": 18,
+      "source_components": 24,
+      "source_document_counts": {
+        "27/2023/QH15": 1,
+        "43/2019/QH14": 8,
+        "45/2019/QH14": 8,
+        "91/2015/QH13": 7
+      },
+      "strict_paraphrase_ratio": {
+        "denominator": 42,
+        "numerator": 7
+      }
+    },
+    "combined": {
+      "answer_families": {
+        "CLARIFICATION": 5,
+        "CONDITIONAL_EXPLANATION": 7,
+        "FAITHFUL_PARAPHRASE": 9,
+        "MULTI_CLAUSE_SYNTHESIS": 4,
+        "STRUCTURED_EXPLANATION": 3,
+        "VERBATIM_EXTRACTIVE": 41
+      },
+      "answer_strategy_labels": {
+        "AI_PROPOSED_PARAPHRASE_WITH_CLAIM_SPANS": 2,
+        "AI_PROPOSED_SOURCE_SPECIFIC_CLARIFICATION_NO_LEGAL_DETERMINATION": 1,
+        "AI_PROPOSED_TARGETED_SOURCE_RESTATEMENT": 4,
+        "CONDITIONAL_EXPLANATION": 7,
+        "FAITHFUL_PARAPHRASE": 7,
+        "FAITHFUL_SOURCE_EXTRACTION": 35,
+        "MULTI_CLAUSE_SYNTHESIS": 4,
+        "RESEARCHER_SELECTED_COMPACT_CLARIFICATION_SNAPSHOT_ONLY": 1,
+        "SOURCE_SPECIFIC_CLARIFICATION_NO_LEGAL_DETERMINATION": 3,
+        "STRUCTURED_EXPLANATION": 3,
+        "UNCHANGED_FAITHFUL_EXTRACTION_NEW_QUESTION": 2
+      },
+      "candidate_document_counts": {
+        "145/2020/NĐ-CP": 4,
+        "27/2023/QH15": 7,
+        "43/2019/QH14": 18,
+        "45/2019/QH14": 20,
+        "81/2021/NĐ-CP": 3,
+        "91/2015/QH13": 17
+      },
+      "count": 69,
+      "distinct_documents": 6,
+      "distinct_source_records": 35,
+      "domains": {
+        "education": 21,
+        "housing": 24,
+        "labor": 24
+      },
+      "extractive_ratio": {
+        "denominator": 69,
+        "numerator": 41
+      },
+      "historical_exposure": {
+        "base_pretraining": "UNKNOWN",
+        "semantic_exposure": "UNKNOWN",
+        "with_both": 0,
+        "with_either": 66,
+        "with_train_exposure": 53,
+        "with_validation_exposure": 13
+      },
+      "lexical_redundancy": {
+        "automatic_deletions": 0,
+        "embedding_similarity": "NOT_USED_NO_MODEL_DOWNLOAD",
+        "exact_answer_body_pairs": 1,
+        "exact_answer_pairs": 1,
+        "exact_question_pairs": 0,
+        "history_counts": {},
+        "near_question_pairs": 0,
+        "normalization": "NFC casefold whitespace; word3 Unicode tokens; nearJaccard>=.8 or shorter containment>=.9 with>=10shared shingles; all exact comparisons independently checked",
+        "pairs": [
+          {
+            "action": "REVIEW_REQUIRED_NOT_SEMANTIC_DUPLICATE_VERDICT",
+            "candidate_id": "SFTV2-REV-9e3011d3be1c644e0890747d8fd497647b48d8feab57700d8426773077565252",
+            "category": "within_batch",
+            "exact_answer": true,
+            "exact_answer_body_without_snapshot_suffix": true,
+            "exact_qa": false,
+            "exact_question": false,
+            "near_question": false,
+            "other_id": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+            "shorter_containment": 0.1282051282051282,
+            "word3_jaccard": 0.05813953488372093
+          }
+        ],
+        "same_source_different_intent": "RETAIN_WITH_REVIEW; not considered duplicates solely by source",
+        "semantic_similarity": "UNVERIFIED",
+        "within_batch_exact_qa": 0
+      },
+      "practical_application_count": 0,
+      "question_types": {
+        "ARTICLE_FULL": 19,
+        "CLARIFICATION": 5,
+        "CLAUSE_SPECIFIC": 14,
+        "CONDITIONS": 11,
+        "EXCEPTIONS": 3,
+        "MULTI_CLAUSE": 6,
+        "POINT_SPECIFIC": 4,
+        "RIGHTS_AND_OBLIGATIONS": 7
+      },
+      "revision_count": 31,
+      "risk_frozen_or_existing_proposal": {
+        "HIGH": 68,
+        "LOW": 1
+      },
+      "same_source_objective_pairs": 41,
+      "source_components": 35,
+      "source_document_counts": {
+        "145/2020/NĐ-CP": 2,
+        "27/2023/QH15": 3,
+        "43/2019/QH14": 10,
+        "45/2019/QH14": 10,
+        "81/2021/NĐ-CP": 1,
+        "91/2015/QH13": 9
+      },
+      "strict_paraphrase_ratio": {
+        "denominator": 69,
+        "numerator": 9
+      }
+    },
+    "pilot": {
+      "answer_families": {
+        "CLARIFICATION": 2,
+        "FAITHFUL_PARAPHRASE": 2,
+        "VERBATIM_EXTRACTIVE": 23
+      },
+      "answer_strategy_labels": {
+        "AI_PROPOSED_PARAPHRASE_WITH_CLAIM_SPANS": 2,
+        "AI_PROPOSED_SOURCE_SPECIFIC_CLARIFICATION_NO_LEGAL_DETERMINATION": 1,
+        "AI_PROPOSED_TARGETED_SOURCE_RESTATEMENT": 4,
+        "FAITHFUL_SOURCE_EXTRACTION": 17,
+        "RESEARCHER_SELECTED_COMPACT_CLARIFICATION_SNAPSHOT_ONLY": 1,
+        "UNCHANGED_FAITHFUL_EXTRACTION_NEW_QUESTION": 2
+      },
+      "candidate_document_counts": {
+        "145/2020/NĐ-CP": 4,
+        "27/2023/QH15": 6,
+        "43/2019/QH14": 4,
+        "45/2019/QH14": 5,
+        "81/2021/NĐ-CP": 3,
+        "91/2015/QH13": 5
+      },
+      "count": 27,
+      "distinct_documents": 6,
+      "distinct_source_records": 11,
+      "domains": {
+        "education": 7,
+        "housing": 11,
+        "labor": 9
+      },
+      "extractive_ratio": {
+        "denominator": 27,
+        "numerator": 23
+      },
+      "historical_exposure": {
+        "base_pretraining": "UNKNOWN",
+        "semantic_exposure": "UNKNOWN",
+        "with_both": 0,
+        "with_either": 27,
+        "with_train_exposure": 20,
+        "with_validation_exposure": 7
+      },
+      "lexical_redundancy": {
+        "automatic_deletions": 0,
+        "embedding_similarity": "NOT_USED_NO_MODEL_DOWNLOAD",
+        "exact_answer_body_pairs": 1,
+        "exact_answer_pairs": 1,
+        "exact_question_pairs": 0,
+        "history_counts": {},
+        "near_question_pairs": 0,
+        "normalization": "NFC casefold whitespace; word3 Unicode tokens; nearJaccard>=.8 or shorter containment>=.9 with>=10shared shingles; all exact comparisons independently checked",
+        "pairs": [
+          {
+            "action": "REVIEW_REQUIRED_NOT_SEMANTIC_DUPLICATE_VERDICT",
+            "candidate_id": "SFTV2-REV-9e3011d3be1c644e0890747d8fd497647b48d8feab57700d8426773077565252",
+            "category": "within_batch",
+            "exact_answer": true,
+            "exact_answer_body_without_snapshot_suffix": true,
+            "exact_qa": false,
+            "exact_question": false,
+            "near_question": false,
+            "other_id": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+            "shorter_containment": 0.1282051282051282,
+            "word3_jaccard": 0.05813953488372093
+          }
+        ],
+        "same_source_different_intent": "RETAIN_WITH_REVIEW; not considered duplicates solely by source",
+        "semantic_similarity": "UNVERIFIED",
+        "within_batch_exact_qa": 0
+      },
+      "practical_application_count": 0,
+      "question_types": {
+        "ARTICLE_FULL": 11,
+        "CLARIFICATION": 2,
+        "CLAUSE_SPECIFIC": 5,
+        "CONDITIONS": 5,
+        "MULTI_CLAUSE": 1,
+        "POINT_SPECIFIC": 2,
+        "RIGHTS_AND_OBLIGATIONS": 1
+      },
+      "revision_count": 10,
+      "risk_frozen_or_existing_proposal": {
+        "HIGH": 26,
+        "LOW": 1
+      },
+      "same_source_objective_pairs": 23,
+      "source_components": 11,
+      "source_document_counts": {
+        "145/2020/NĐ-CP": 2,
+        "27/2023/QH15": 2,
+        "43/2019/QH14": 2,
+        "45/2019/QH14": 2,
+        "81/2021/NĐ-CP": 1,
+        "91/2015/QH13": 2
+      },
+      "strict_paraphrase_ratio": {
+        "denominator": 27,
+        "numerator": 2
+      }
+    }
+  },
+  "final_accepted": {
+    "batch1": {
+      "answer_families": {
+        "CLARIFICATION": 3,
+        "CONDITIONAL_EXPLANATION": 8,
+        "FAITHFUL_PARAPHRASE": 7,
+        "MULTI_CLAUSE_SYNTHESIS": 4,
+        "STRUCTURED_EXPLANATION": 3,
+        "VERBATIM_EXTRACTIVE": 18
+      },
+      "answer_strategy_labels": {
+        "CONDITIONAL_EXPLANATION": 8,
+        "FAITHFUL_PARAPHRASE": 7,
+        "FAITHFUL_SOURCE_EXTRACTION": 18,
+        "MULTI_CLAUSE_SYNTHESIS": 4,
+        "SOURCE_SPECIFIC_CLARIFICATION_NO_LEGAL_DETERMINATION": 3,
+        "STRUCTURED_EXPLANATION": 3
+      },
+      "candidate_document_counts": {
+        "27/2023/QH15": 1,
+        "43/2019/QH14": 14,
+        "45/2019/QH14": 15,
+        "91/2015/QH13": 13
+      },
+      "count": 43,
+      "distinct_documents": 4,
+      "distinct_source_records": 24,
+      "domains": {
+        "education": 14,
+        "housing": 14,
+        "labor": 15
+      },
+      "extractive_ratio": {
+        "denominator": 43,
+        "numerator": 18
+      },
+      "historical_exposure": {
+        "base_pretraining": "UNKNOWN",
+        "semantic_exposure": "UNKNOWN",
+        "with_both": 0,
+        "with_either": 40,
+        "with_train_exposure": 34,
+        "with_validation_exposure": 6
+      },
+      "lexical_redundancy": {
+        "automatic_deletions": 0,
+        "embedding_similarity": "NOT_USED_NO_MODEL_DOWNLOAD",
+        "exact_answer_body_pairs": 0,
+        "exact_answer_pairs": 0,
+        "exact_question_pairs": 0,
+        "history_counts": {},
+        "near_question_pairs": 0,
+        "normalization": "NFC casefold whitespace; word3 Unicode tokens; nearJaccard>=.8 or shorter containment>=.9 with>=10shared shingles; all exact comparisons independently checked",
+        "pairs": [],
+        "same_source_different_intent": "RETAIN_WITH_REVIEW; not considered duplicates solely by source",
+        "semantic_similarity": "UNVERIFIED",
+        "within_batch_exact_qa": 0
+      },
+      "practical_application_count": 0,
+      "question_types": {
+        "ARTICLE_FULL": 8,
+        "CLARIFICATION": 3,
+        "CLAUSE_SPECIFIC": 9,
+        "CONDITIONS": 7,
+        "EXCEPTIONS": 3,
+        "MULTI_CLAUSE": 5,
+        "POINT_SPECIFIC": 2,
+        "RIGHTS_AND_OBLIGATIONS": 6
+      },
+      "revision_count": 22,
+      "risk_frozen_or_existing_proposal": {
+        "HIGH": 43
+      },
+      "same_source_objective_pairs": 19,
+      "source_components": 24,
+      "source_document_counts": {
+        "27/2023/QH15": 1,
+        "43/2019/QH14": 8,
+        "45/2019/QH14": 8,
+        "91/2015/QH13": 7
+      },
+      "strict_paraphrase_ratio": {
+        "denominator": 43,
+        "numerator": 7
+      }
+    },
+    "combined": {
+      "answer_families": {
+        "CLARIFICATION": 5,
+        "CONDITIONAL_EXPLANATION": 8,
+        "FAITHFUL_PARAPHRASE": 9,
+        "MULTI_CLAUSE_SYNTHESIS": 4,
+        "STRUCTURED_EXPLANATION": 3,
+        "VERBATIM_EXTRACTIVE": 41
+      },
+      "answer_strategy_labels": {
+        "AI_PROPOSED_PARAPHRASE_WITH_CLAIM_SPANS": 2,
+        "AI_PROPOSED_SOURCE_SPECIFIC_CLARIFICATION_NO_LEGAL_DETERMINATION": 1,
+        "AI_PROPOSED_TARGETED_SOURCE_RESTATEMENT": 4,
+        "CONDITIONAL_EXPLANATION": 8,
+        "FAITHFUL_PARAPHRASE": 7,
+        "FAITHFUL_SOURCE_EXTRACTION": 35,
+        "MULTI_CLAUSE_SYNTHESIS": 4,
+        "RESEARCHER_SELECTED_COMPACT_CLARIFICATION_SNAPSHOT_ONLY": 1,
+        "SOURCE_SPECIFIC_CLARIFICATION_NO_LEGAL_DETERMINATION": 3,
+        "STRUCTURED_EXPLANATION": 3,
+        "UNCHANGED_FAITHFUL_EXTRACTION_NEW_QUESTION": 2
+      },
+      "candidate_document_counts": {
+        "145/2020/NĐ-CP": 4,
+        "27/2023/QH15": 7,
+        "43/2019/QH14": 18,
+        "45/2019/QH14": 20,
+        "81/2021/NĐ-CP": 3,
+        "91/2015/QH13": 18
+      },
+      "count": 70,
+      "distinct_documents": 6,
+      "distinct_source_records": 35,
+      "domains": {
+        "education": 21,
+        "housing": 25,
+        "labor": 24
+      },
+      "extractive_ratio": {
+        "denominator": 70,
+        "numerator": 41
+      },
+      "historical_exposure": {
+        "base_pretraining": "UNKNOWN",
+        "semantic_exposure": "UNKNOWN",
+        "with_both": 0,
+        "with_either": 67,
+        "with_train_exposure": 54,
+        "with_validation_exposure": 13
+      },
+      "lexical_redundancy": {
+        "automatic_deletions": 0,
+        "embedding_similarity": "NOT_USED_NO_MODEL_DOWNLOAD",
+        "exact_answer_body_pairs": 1,
+        "exact_answer_pairs": 1,
+        "exact_question_pairs": 0,
+        "history_counts": {},
+        "near_question_pairs": 0,
+        "normalization": "NFC casefold whitespace; word3 Unicode tokens; nearJaccard>=.8 or shorter containment>=.9 with>=10shared shingles; all exact comparisons independently checked",
+        "pairs": [
+          {
+            "action": "REVIEW_REQUIRED_NOT_SEMANTIC_DUPLICATE_VERDICT",
+            "candidate_id": "SFTV2-REV-9e3011d3be1c644e0890747d8fd497647b48d8feab57700d8426773077565252",
+            "category": "within_batch",
+            "exact_answer": true,
+            "exact_answer_body_without_snapshot_suffix": true,
+            "exact_qa": false,
+            "exact_question": false,
+            "near_question": false,
+            "other_id": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+            "shorter_containment": 0.1282051282051282,
+            "word3_jaccard": 0.05813953488372093
+          }
+        ],
+        "same_source_different_intent": "RETAIN_WITH_REVIEW; not considered duplicates solely by source",
+        "semantic_similarity": "UNVERIFIED",
+        "within_batch_exact_qa": 0
+      },
+      "practical_application_count": 0,
+      "question_types": {
+        "ARTICLE_FULL": 19,
+        "CLARIFICATION": 5,
+        "CLAUSE_SPECIFIC": 14,
+        "CONDITIONS": 12,
+        "EXCEPTIONS": 3,
+        "MULTI_CLAUSE": 6,
+        "POINT_SPECIFIC": 4,
+        "RIGHTS_AND_OBLIGATIONS": 7
+      },
+      "revision_count": 32,
+      "risk_frozen_or_existing_proposal": {
+        "HIGH": 69,
+        "LOW": 1
+      },
+      "same_source_objective_pairs": 42,
+      "source_components": 35,
+      "source_document_counts": {
+        "145/2020/NĐ-CP": 2,
+        "27/2023/QH15": 3,
+        "43/2019/QH14": 10,
+        "45/2019/QH14": 10,
+        "81/2021/NĐ-CP": 1,
+        "91/2015/QH13": 9
+      },
+      "strict_paraphrase_ratio": {
+        "denominator": 70,
+        "numerator": 9
+      }
+    },
+    "pilot": {
+      "answer_families": {
+        "CLARIFICATION": 2,
+        "FAITHFUL_PARAPHRASE": 2,
+        "VERBATIM_EXTRACTIVE": 23
+      },
+      "answer_strategy_labels": {
+        "AI_PROPOSED_PARAPHRASE_WITH_CLAIM_SPANS": 2,
+        "AI_PROPOSED_SOURCE_SPECIFIC_CLARIFICATION_NO_LEGAL_DETERMINATION": 1,
+        "AI_PROPOSED_TARGETED_SOURCE_RESTATEMENT": 4,
+        "FAITHFUL_SOURCE_EXTRACTION": 17,
+        "RESEARCHER_SELECTED_COMPACT_CLARIFICATION_SNAPSHOT_ONLY": 1,
+        "UNCHANGED_FAITHFUL_EXTRACTION_NEW_QUESTION": 2
+      },
+      "candidate_document_counts": {
+        "145/2020/NĐ-CP": 4,
+        "27/2023/QH15": 6,
+        "43/2019/QH14": 4,
+        "45/2019/QH14": 5,
+        "81/2021/NĐ-CP": 3,
+        "91/2015/QH13": 5
+      },
+      "count": 27,
+      "distinct_documents": 6,
+      "distinct_source_records": 11,
+      "domains": {
+        "education": 7,
+        "housing": 11,
+        "labor": 9
+      },
+      "extractive_ratio": {
+        "denominator": 27,
+        "numerator": 23
+      },
+      "historical_exposure": {
+        "base_pretraining": "UNKNOWN",
+        "semantic_exposure": "UNKNOWN",
+        "with_both": 0,
+        "with_either": 27,
+        "with_train_exposure": 20,
+        "with_validation_exposure": 7
+      },
+      "lexical_redundancy": {
+        "automatic_deletions": 0,
+        "embedding_similarity": "NOT_USED_NO_MODEL_DOWNLOAD",
+        "exact_answer_body_pairs": 1,
+        "exact_answer_pairs": 1,
+        "exact_question_pairs": 0,
+        "history_counts": {},
+        "near_question_pairs": 0,
+        "normalization": "NFC casefold whitespace; word3 Unicode tokens; nearJaccard>=.8 or shorter containment>=.9 with>=10shared shingles; all exact comparisons independently checked",
+        "pairs": [
+          {
+            "action": "REVIEW_REQUIRED_NOT_SEMANTIC_DUPLICATE_VERDICT",
+            "candidate_id": "SFTV2-REV-9e3011d3be1c644e0890747d8fd497647b48d8feab57700d8426773077565252",
+            "category": "within_batch",
+            "exact_answer": true,
+            "exact_answer_body_without_snapshot_suffix": true,
+            "exact_qa": false,
+            "exact_question": false,
+            "near_question": false,
+            "other_id": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+            "shorter_containment": 0.1282051282051282,
+            "word3_jaccard": 0.05813953488372093
+          }
+        ],
+        "same_source_different_intent": "RETAIN_WITH_REVIEW; not considered duplicates solely by source",
+        "semantic_similarity": "UNVERIFIED",
+        "within_batch_exact_qa": 0
+      },
+      "practical_application_count": 0,
+      "question_types": {
+        "ARTICLE_FULL": 11,
+        "CLARIFICATION": 2,
+        "CLAUSE_SPECIFIC": 5,
+        "CONDITIONS": 5,
+        "MULTI_CLAUSE": 1,
+        "POINT_SPECIFIC": 2,
+        "RIGHTS_AND_OBLIGATIONS": 1
+      },
+      "revision_count": 10,
+      "risk_frozen_or_existing_proposal": {
+        "HIGH": 26,
+        "LOW": 1
+      },
+      "same_source_objective_pairs": 23,
+      "source_components": 11,
+      "source_document_counts": {
+        "145/2020/NĐ-CP": 2,
+        "27/2023/QH15": 2,
+        "43/2019/QH14": 2,
+        "45/2019/QH14": 2,
+        "81/2021/NĐ-CP": 1,
+        "91/2015/QH13": 2
+      },
+      "strict_paraphrase_ratio": {
+        "denominator": 27,
+        "numerator": 2
+      }
+    }
+  },
+  "normalization_notes": [
+    "Pilot domain/type/risk from frozen selected wrapper; revision payloads use a different schema. No metadata invented.",
+    "Four pilot AI_PROPOSED_TARGETED_SOURCE_RESTATEMENT answer bodies are literal normalized source substrings and counted extractive, not paraphrase.",
+    "Strategy families are reporting categories; source payloads unchanged. Structured/conditional/synthesis labels describe presentation, not independent semantic certification.",
+    "No embedding similarity used; exact QA and word-3 lexical candidates are not a semantic duplicate verdict.",
+    "Frozen payloads retain historical PENDING/AI metadata; current content decisions are authoritative only through the new bound external review records. No payload rewritten."
+  ],
+  "status": "FINAL_ACCEPTED_RESEARCH_SCOPE_NOT_RELEASE",
+  "validation": {
+    "errors": [],
+    "evidence_spans_checked": 165,
+    "group_conflicts": [],
+    "holdout_violations": [],
+    "payloads_checked": 70,
+    "protection_counts": {
+      "effective": 437,
+      "minimum": 423,
+      "original": 414
+    },
+    "source_fingerprints_checked": 60
+  }
+}

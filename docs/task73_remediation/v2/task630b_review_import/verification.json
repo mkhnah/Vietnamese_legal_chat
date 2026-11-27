@@ -1,0 +1,19 @@
+{
+  "status": "PASS_IMPORT_WITH_CORRECTION_PENDING",
+  "manifest_sha256": "203d6d804a5c4c34ba84d5a6203884573587fad72a895eb9b4651188fcc674e7",
+  "reviewed_records": 43,
+  "accepted": 42,
+  "needs_correction": 1,
+  "new_revision_approved": false,
+  "exact_review_text_and_decisions_preserved": true,
+  "archived_submission_byte_identical": true,
+  "preexisting_files_checked": 1143,
+  "preexisting_files_modified": 0,
+  "manifest_validation": "PASS",
+  "baseline_local": "673/673",
+  "baseline_external_groups_unverified": 3,
+  "actual_gate_exit_code": 1,
+  "training_export": "BLOCKED",
+  "authenticated_approval": "NOT_PROVIDED",
+  "stage630c_executed": false
+}

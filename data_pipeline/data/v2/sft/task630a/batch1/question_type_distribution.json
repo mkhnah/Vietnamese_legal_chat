@@ -1,0 +1,48 @@
+{
+  "actual": {
+    "ARTICLE_FULL": 8,
+    "CLARIFICATION": 3,
+    "CLAUSE_SPECIFIC": 9,
+    "CONDITIONS": 7,
+    "EXCEPTIONS": 3,
+    "MULTI_CLAUSE": 5,
+    "POINT_SPECIFIC": 2,
+    "PRACTICAL_APPLICATION": 0,
+    "RIGHTS_AND_OBLIGATIONS": 6
+  },
+  "excess_over_soft_target": {
+    "ARTICLE_FULL": 0,
+    "CLARIFICATION": 0,
+    "CLAUSE_SPECIFIC": 0,
+    "CONDITIONS": 0,
+    "EXCEPTIONS": 0,
+    "MULTI_CLAUSE": 0,
+    "POINT_SPECIFIC": 0,
+    "PRACTICAL_APPLICATION": 0,
+    "RIGHTS_AND_OBLIGATIONS": 0
+  },
+  "quota_not_forced": true,
+  "shortage": {
+    "ARTICLE_FULL": 7,
+    "CLARIFICATION": 2,
+    "CLAUSE_SPECIFIC": 6,
+    "CONDITIONS": 8,
+    "EXCEPTIONS": 7,
+    "MULTI_CLAUSE": 5,
+    "POINT_SPECIFIC": 8,
+    "PRACTICAL_APPLICATION": 5,
+    "RIGHTS_AND_OBLIGATIONS": 9
+  },
+  "shortage_rationale": "First controlled batch43 curated objectives/24sources; other sources lack source-reviewed objective specs in this version, not necessarily source errors. Practical facts/general paraphrase not established. No expansion into deferred902 or unsupported type to fill100.",
+  "soft_targets": {
+    "ARTICLE_FULL": 15,
+    "CLARIFICATION": 5,
+    "CLAUSE_SPECIFIC": 15,
+    "CONDITIONS": 15,
+    "EXCEPTIONS": 10,
+    "MULTI_CLAUSE": 10,
+    "POINT_SPECIFIC": 10,
+    "PRACTICAL_APPLICATION": 5,
+    "RIGHTS_AND_OBLIGATIONS": 15
+  }
+}

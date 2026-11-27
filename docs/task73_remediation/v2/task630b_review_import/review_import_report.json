@@ -1,0 +1,57 @@
+{
+  "accepted_research_candidate_count": 42,
+  "all43_ID_digest_bindings_valid": true,
+  "all43_identity_timezone_scope_rationale_checklist_present": true,
+  "authenticated_approval": "NOT_PROVIDED",
+  "baseline": {
+    "artifact_count": 673,
+    "checked_outputs": [],
+    "exit_code": 0,
+    "external_artifacts_pending": 3,
+    "external_integrity_verified": false,
+    "files_hashed": 673,
+    "local_integrity_verified": true,
+    "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+    "overall_integrity_verified": false,
+    "schema_valid": true,
+    "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+    "violations": []
+  },
+  "batch_inventory_digest": "4d9d82a38ed92a9703fc055cd19f1287f5a5b0b557b76d62335aa721751fec72",
+  "batch_review_closure": "BLOCKED_UNRESOLVED_CORRECTION_1",
+  "correction_item_number": 37,
+  "correction_proposal_status": "PENDING_HUMAN_REVIEW",
+  "gold_data_ready": false,
+  "new_candidate_slots": 0,
+  "new_source_records": 0,
+  "original_and_prior_revision_lineage": "PRESERVED",
+  "pilot27_and_pilot19": "UNCHANGED_NOT_PART_OF_BATCH43",
+  "ready_for_colab": false,
+  "ready_for_task630c": false,
+  "retained_AI_draft_markers": [
+    {
+      "decision": "ACCEPT_AS_SCOPED",
+      "display_number": 1,
+      "field": "rationale"
+    }
+  ],
+  "retained_AI_marker_interpretation": "Preserved supplied rationale; marker alone does not override explicit declared decision or establish independent review.",
+  "review_provenance": "USER_PROVIDED_FILE_DECLARATION; not independent authentication",
+  "reviewer_words_or_decisions_changed": false,
+  "selected_original": 21,
+  "selected_revision": 22,
+  "source_sha256": "7867f4fbae099a9556d2c54f6344407aa9f45faf29ab28617619da1a60df701e",
+  "status": "IMPORTED_VALID_DECLARED_RESEARCHER_REVIEW",
+  "summary": {
+    "ACCEPT_AS_SCOPED": 42,
+    "DEFER": 0,
+    "EXCLUDE": 0,
+    "NEEDS_CORRECTION": 1,
+    "NEEDS_EXPERT_REVIEW": 0,
+    "pending": 0,
+    "reviewed": 43,
+    "total": 43
+  },
+  "training_executed": false,
+  "training_export": "BLOCKED"
+}

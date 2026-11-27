@@ -1,0 +1,82 @@
+{
+  "actual_human_content_reviewed": 0,
+  "assigned_splits": 0,
+  "authenticated_approval": "NOT_PROVIDED",
+  "authenticated_approval_is_dataset_release": false,
+  "authenticated_approvals": 0,
+  "content_accepted_verified": 0,
+  "deduplication": {
+    "automatic_exclusions": 0,
+    "candidate_count": 28,
+    "distinct_raw_answers": 27,
+    "near_method": "word3 Unicode shingles; Jaccard>=0.8 OR shorter containment>=0.9; no embeddings or semantic equivalence claim",
+    "near_question_candidate_pairs": 0,
+    "normalization": "NFC/casefold/collapse whitespace; citation retained",
+    "normalized_exact_answer_pairs": 1,
+    "normalized_exact_qa_pairs": 0,
+    "normalized_exact_question_pairs": 0,
+    "pairs": [
+      {
+        "a": "SFTV2-REV-9e3011d3be1c644e0890747d8fd497647b48d8feab57700d8426773077565252",
+        "a_original_id": "SFTV2-f0a100a028e904c550f1856ae15025d144aea30db110d2414af4ede1e7ffa72c",
+        "b": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+        "b_original_id": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+        "finding": "REVIEW_REQUIRED_NO_AUTOMATIC_EXCLUSION",
+        "near_question_candidate": false,
+        "normalized_exact_answer": true,
+        "normalized_exact_qa": false,
+        "normalized_exact_question": false,
+        "note": "Same answer/source does not prove duplicate objective. These are lexical candidates, not semantic findings.",
+        "raw_exact_answer": true,
+        "shorter_containment": 0.1282051282051282,
+        "word3_jaccard": 0.05813953488372093
+      }
+    ],
+    "possible_unordered_pairs": 378,
+    "raw_answer_repeated_occurrences_beyond_first": 1,
+    "semantic_leakage": "UNVERIFIED"
+  },
+  "domain_distribution": {
+    "education": 7,
+    "housing": 11,
+    "labor": 10
+  },
+  "excluded_original_numbers": [
+    6,
+    10
+  ],
+  "expert_review": "PENDING",
+  "generator_improvement": "PLAN_ONLY_NOT_IMPLEMENTED",
+  "holdout_protection": "UNCHANGED_414_423_437_DECLARED_SCOPE",
+  "human_content_review_is_authenticated_approval": false,
+  "human_review_pending": 28,
+  "independent_benchmark_review": "PENDING",
+  "new_expansion_candidates_generated": 0,
+  "new_expansion_source_records": 0,
+  "outstanding_selection_conditions": 0,
+  "proposed_risk_distribution": {
+    "HIGH": 27,
+    "LOW": 1
+  },
+  "question_type_distribution": {
+    "ARTICLE_FULL": 11,
+    "CLARIFICATION": 3,
+    "CLAUSE_SPECIFIC": 5,
+    "CONDITIONS": 5,
+    "MULTI_CLAUSE": 1,
+    "POINT_SPECIFIC": 2,
+    "RIGHTS_AND_OBLIGATIONS": 1
+  },
+  "sample12_selection": "CONFIRMED",
+  "selected_originals": 17,
+  "selected_pilot_candidates": 28,
+  "selected_revisions": 11,
+  "semantic_leakage": "UNVERIFIED",
+  "source_group_count": 11,
+  "source_union_count": 11,
+  "stage": "I_PREPARATION_ONLY",
+  "stage_II_execution": "BLOCKED_PENDING_PILOT_REVIEW",
+  "training_dataset_created": false,
+  "training_executed": false,
+  "training_export": "BLOCKED"
+}

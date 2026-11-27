@@ -1,0 +1,86 @@
+Actual import suite8PASS; initial test helper call signature corrected before final rerun.
+test_accept_with_issue_rejected (test_import_review.ImportTests.test_accept_with_issue_rejected) ... ok
+test_actual_submission_complete_and_digest_bound (test_import_review.ImportTests.test_actual_submission_complete_and_digest_bound) ... ok
+test_duplicate_record_rejected (test_import_review.ImportTests.test_duplicate_record_rejected) ... ok
+test_incomplete_checklist_and_unsaved_rejected (test_import_review.ImportTests.test_incomplete_checklist_and_unsaved_rejected) ... ok
+test_missing_identity_scope_timezone_rejected (test_import_review.ImportTests.test_missing_identity_scope_timezone_rejected) ... ok
+test_missing_record_rejected (test_import_review.ImportTests.test_missing_record_rejected) ... ok
+test_original_preserved_expert_excluded_no_approval (test_import_review.ImportTests.test_original_preserved_expert_excluded_no_approval) ... ok
+test_stale_payload_rejected (test_import_review.ImportTests.test_stale_payload_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.745s
+
+OK
+
+REPRODUCE
+{
+  "import_status": "PASS",
+  "original_submission_sha256": "2b74415f1ae80c8ffffe91a0b7cb2d43185c3835815a6a4e2a9c0a57a16d0d88",
+  "source_file_unchanged": true,
+  "inventory_digest": "81b352f8346bde6ccfca095523032d7b84b22de59d1c758c7663a1abd1f4ad00",
+  "reviewed": 28,
+  "expected": 28,
+  "decision_counts": {
+    "ACCEPT_AS_SCOPED": 27,
+    "NEEDS_CORRECTION": 0,
+    "DEFER": 0,
+    "EXCLUDE": 0,
+    "NEEDS_EXPERT_REVIEW": 1,
+    "PENDING": 0
+  },
+  "accepted_count": 27,
+  "expert_queue_count": 1,
+  "validation_errors": [],
+  "completion_contract": "SATISFIED_FOR_ACCEPTED_SCOPE; all28 decisions recorded, expert disposition excluded from27accepted. No unresolved correction or pending decision. Expert case remains pending outside accepted scope.",
+  "stage_I": "COMPLETE_FOR_27_ACCEPTED_RESEARCH_CANDIDATES",
+  "stage_II_checkpoint_satisfied": true,
+  "stage_II_authorization": "CURRENT_USER_MESSAGE explicit conditional authorization; workspace stage2_execution_authorized=false is not a grant or revocation of that separate user instruction.",
+  "actual_review_is_not_authenticated_approval": true,
+  "authenticated_approval": "NOT_PROVIDED",
+  "expert_review": "PENDING_FOR_SAMPLE19",
+  "independent_benchmark_review": "PENDING",
+  "gold_data_ready": false,
+  "training_export": "BLOCKED",
+  "no_decision_modified": true,
+  "researcher_identity_values": [
+    "Nguyễn Minh Khánh"
+  ]
+}
+
+BASELINE
+{
+  "artifact_count": 673,
+  "checked_outputs": [],
+  "exit_code": 0,
+  "external_artifacts_pending": 3,
+  "external_integrity_verified": false,
+  "files_hashed": 673,
+  "local_integrity_verified": true,
+  "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+  "overall_integrity_verified": false,
+  "schema_valid": true,
+  "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+  "violations": []
+}
+
+ACTUAL GATE exit1
+{
+  "success": true,
+  "version": "task628a-gold-candidates-1",
+  "integrity_verified": true,
+  "implementation_ready": true,
+  "gold_data_ready": false,
+  "independent_review": "PENDING",
+  "semantic_coverage": "UNVERIFIED",
+  "training_export_allowed": false,
+  "counts": {
+    "annotations": 10,
+    "propositions": 32,
+    "claims": 54,
+    "conclusions": 21,
+    "benchmark_candidates": 14
+  },
+  "errors": []
+}
+{"success": false, "error": "TRAINING_EXPORT_BLOCKED: no approved gold release; candidates are not training data"}

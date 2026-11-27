@@ -1,0 +1,37 @@
+{
+  "artifact_sha256": {
+    "docs/task73_remediation/v2/task630b_review_import/accepted_research_candidates.jsonl": "1b0ba1a98f8738cc6d4854f47a4b4cc977b3e99115d3c7b6e384a04d03dc417a",
+    "docs/task73_remediation/v2/task630b_review_import/correction_queue.jsonl": "91179dede5b76964af1bad280593c8b4a18f23870e22c409b9e7d46d3940f30e",
+    "docs/task73_remediation/v2/task630b_review_import/pre_import_snapshot.json": "c013bca0c37d615d05df87bca70f0db1cbe95d95cc5d802b1a09a9bba9edc570",
+    "docs/task73_remediation/v2/task630b_review_import/recorded_review_records.jsonl": "1dd3907999df878fe4d8cb0f8d0e11fe41039b40a8e06d189e931a1c59b59d78",
+    "docs/task73_remediation/v2/task630b_review_import/review_import_report.json": "6b1fb6242bdf526c4e8eea71866654915824a5c76b9506f55c9b6ab76acdc7de",
+    "docs/task73_remediation/v2/task630b_review_import/review_import_report.md": "7e011f103d50cb6671b04cc2a9f4a4c37e885768a5c0c8af38a676e63d69dc31",
+    "docs/task73_remediation/v2/task630b_review_import/sample37_correction_proposal.json": "ed5f550dd5892047337b8b17ad8184d9593290f83e305e7202014dd1126ab61b",
+    "docs/task73_remediation/v2/task630b_review_import/sample37_correction_proposal.md": "89ffc63377b9e8dd1f3dcbbfb4e292efb79f13df90c29425b67e165a05e7fb31",
+    "docs/task73_remediation/v2/task630b_review_import/submitted_review_original.json": "7867f4fbae099a9556d2c54f6344407aa9f45faf29ab28617619da1a60df701e"
+  },
+  "authenticated_approval": "NOT_PROVIDED",
+  "correction_payload": {
+    "id": "SFTV2-REV630B-CORRECTION-d43f1594154d28d53420fc7fd8bf5f0d412d1f7f0c568421c43ce91bb0cecbc1",
+    "sha256": "29428d6565837e252f3c20f954d0e65c2831843f7d904a1f7987aa7170fa1db2",
+    "status": "PENDING_HUMAN_REVIEW"
+  },
+  "inventory_digest": "4d9d82a38ed92a9703fc055cd19f1287f5a5b0b557b76d62335aa721751fec72",
+  "parent_manifest_sha256": "d2e0f9c56b6a7f1008a4f6083a9c8fad4fcc3dc4922574343b07cd865cc3b73b",
+  "preexisting_files_verified_unchanged": 1143,
+  "ready_for_task630c": false,
+  "schema_version": "task630b-researcher-review-import-1",
+  "self_hash_excluded": true,
+  "submission_sha256": "7867f4fbae099a9556d2c54f6344407aa9f45faf29ab28617619da1a60df701e",
+  "summary": {
+    "ACCEPT_AS_SCOPED": 42,
+    "DEFER": 0,
+    "EXCLUDE": 0,
+    "NEEDS_CORRECTION": 1,
+    "NEEDS_EXPERT_REVIEW": 0,
+    "pending": 0,
+    "reviewed": 43,
+    "total": 43
+  },
+  "training_export": "BLOCKED"
+}

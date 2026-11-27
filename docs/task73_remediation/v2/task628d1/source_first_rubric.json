@@ -1,0 +1,625 @@
+{
+  "current_law_certified": false,
+  "expert_review": "PENDING",
+  "granularity_diagnostics": {
+    "alias_records": [
+      "C628C-PROP-CANDIDATE-0e5d23a252d5888437b54c3a"
+    ],
+    "cycles_semantic_validity": "UNRESOLVED_UNTYPED_CONTEXT_VS_PREREQUISITE_NOT_A_PROVEN_INFINITE_LOOP",
+    "facet_source_bindings_verified": 39,
+    "orphan_facets": [],
+    "requires_facets_cycles": [
+      [
+        "L2_DUTY",
+        "L2_EXCEPTION"
+      ]
+    ],
+    "structural_completeness_not_semantic_completeness": true
+  },
+  "human_review": "PENDING",
+  "method": "AI source-first technical cross-check, not blinded human/independent expert annotation",
+  "questions": [
+    {
+      "full_source": "Điều 41. Mục tiêu của giáo dục thường xuyên\nGiáo dục thường xuyên nhằm tạo điều kiện cho mọi người vừa làm vừa học, học liên tục, học tập suốt đời nhằm phát huy năng lực cá nhân, hoàn thiện nhân cách, mở rộng hiểu biết, nâng cao trình độ học vấn, chuyên môn, nghiệp vụ để tìm việc làm, tự tạo việc làm và thích nghi với đời sống xã hội; góp phần xây dựng xã hội học tập.",
+      "gold_denominator": null,
+      "logical_reading": [
+        "GDTX là chủ thể, mọi người là người được tạo điều kiện; không biến nhóm mục tiêu thành nghĩa vụ đạt kết quả.",
+        "Hình thức học → nhằm phát triển năng lực/nhân cách/hiểu biết/trình độ → để tìm/tự tạo việc làm và thích nghi; góp phần xây dựng xã hội học tập.",
+        "Nâng cao trình độ giữ đủ học vấn, chuyên môn, nghiệp vụ."
+      ],
+      "mandatory_components": [
+        {
+          "audit_component_id": "AUDIT6-01-R1",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "vừa làm vừa học",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 114,
+              "end_exclusive": true,
+              "start": 99,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R2",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "học liên tục",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 128,
+              "end_exclusive": true,
+              "start": 116,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R3",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "học tập suốt đời",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 146,
+              "end_exclusive": true,
+              "start": 130,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R4",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "phát huy năng lực cá nhân",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 177,
+              "end_exclusive": true,
+              "start": 152,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R5",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "hoàn thiện nhân cách",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 199,
+              "end_exclusive": true,
+              "start": 179,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R6",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "mở rộng hiểu biết",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 218,
+              "end_exclusive": true,
+              "start": 201,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R7",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "học vấn",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 245,
+              "end_exclusive": true,
+              "start": 238,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R8",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "chuyên môn",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 257,
+              "end_exclusive": true,
+              "start": 247,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R9",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "nghiệp vụ",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 268,
+              "end_exclusive": true,
+              "start": 259,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R10",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "tìm việc làm",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 284,
+              "end_exclusive": true,
+              "start": 272,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R11",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "tự tạo việc làm",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 301,
+              "end_exclusive": true,
+              "start": 286,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R12",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "thích nghi với đời sống xã hội",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 335,
+              "end_exclusive": true,
+              "start": 305,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-01-R13",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "góp phần xây dựng xã hội học tập",
+            "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+            "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+            "source_span": {
+              "end": 369,
+              "end_exclusive": true,
+              "start": 337,
+              "unit": "unicode_codepoint"
+            }
+          }
+        }
+      ],
+      "question": "Điều 41 Luật Giáo dục số 43/2019/QH14 quy định đầy đủ những mục tiêu nào của giáo dục thường xuyên theo snapshot?",
+      "question_id": "AUDIT6-01",
+      "scope": "FULL_ARTICLE_SNAPSHOT",
+      "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41"
+    },
+    {
+      "full_source": "Điều 101. Tạm ứng tiền lương\n1. Người lao động được tạm ứng tiền lương theo điều kiện do hai bên thỏa thuận và không bị tính lãi.\n2. Người sử dụng lao động phải cho người lao động tạm ứng tiền lương tương ứng với số ngày người lao động tạm thời nghỉ việc để thực hiện nghĩa vụ công dân từ 01 tuần trở lên nhưng tối đa không quá 01 tháng tiền lương theo hợp đồng lao động và người lao động phải hoàn trả số tiền đã tạm ứng.\nNgười lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.\n3. Khi nghỉ hằng năm, người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ.",
+      "gold_denominator": null,
+      "logical_reading": [
+        "Khoản 1: NLĐ là người hưởng quyền, thỏa thuận là điều kiện, không lãi là đặc tính.",
+        "Khoản 2: NSDLĐ phải cho ứng tương ứng ngày nghỉ nghĩa vụ công dân; ngưỡng nghỉ >=1 tuần, trần <=1 tháng lương hợp đồng; NLĐ hoàn trả, không có hạn trả cụ thể ở snapshot.",
+        "Câu nhập ngũ thuộc khoản 2; nguồn không đủ để xác nhận phạm vi ngoài khoản 2. Ngoại lệ không phải một positive prerequisite của nghĩa vụ.",
+        "Khoản 3: nghỉ năm là điều kiện, NLĐ hưởng ít nhất tiền lương những ngày nghỉ; actor/điều kiện/mức không thay thế lẫn nhau."
+      ],
+      "mandatory_components": [
+        {
+          "audit_component_id": "AUDIT6-10-R1",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "Người lao động được tạm ứng tiền lương",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 70,
+              "end_exclusive": true,
+              "start": 32,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R2",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "theo điều kiện do hai bên thỏa thuận",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 107,
+              "end_exclusive": true,
+              "start": 71,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R3",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "không bị tính lãi",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 128,
+              "end_exclusive": true,
+              "start": 111,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R4",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "Người sử dụng lao động phải cho người lao động tạm ứng tiền lương",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 198,
+              "end_exclusive": true,
+              "start": 133,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R5",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "tương ứng với số ngày người lao động tạm thời nghỉ việc",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 254,
+              "end_exclusive": true,
+              "start": 199,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R6",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "để thực hiện nghĩa vụ công dân",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 285,
+              "end_exclusive": true,
+              "start": 255,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R7",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "từ 01 tuần trở lên",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 304,
+              "end_exclusive": true,
+              "start": 286,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R8",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "tối đa không quá 01 tháng tiền lương theo hợp đồng lao động",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 370,
+              "end_exclusive": true,
+              "start": 311,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R9",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "người lao động phải hoàn trả số tiền đã tạm ứng",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 421,
+              "end_exclusive": true,
+              "start": 374,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R10",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 521,
+              "end_exclusive": true,
+              "start": 423,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R11",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "Khi nghỉ hằng năm",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 542,
+              "end_exclusive": true,
+              "start": 525,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-10-R12",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "người lao động được tạm ứng một khoản tiền ít nhất bằng tiền lương của những ngày nghỉ",
+            "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+            "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+            "source_span": {
+              "end": 630,
+              "end_exclusive": true,
+              "start": 544,
+              "unit": "unicode_codepoint"
+            }
+          }
+        }
+      ],
+      "question": "Trình bày toàn bộ Điều 101 Bộ luật Lao động số 45/2019/QH14 về tạm ứng tiền lương, gồm điều kiện, giới hạn, hoàn trả và ngoại lệ theo snapshot.",
+      "question_id": "AUDIT6-10",
+      "scope": "FULL_ARTICLE_SNAPSHOT",
+      "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101"
+    },
+    {
+      "full_source": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+      "gold_denominator": null,
+      "logical_reading": [
+        "Bên bán chuyển giấy tờ VÀ làm thủ tục; bên mua trả tiền. Chủ thể gắn từng hành động.",
+        "Quyền đòi nợ VÀ bên bán cam kết bảo đảm VÀ đến hạn VÀ người mắc nợ không trả → bên bán chịu liên đới.",
+        "Hai nhánh thời điểm nối OR; nhánh đăng ký gắn nếu pháp luật có quy định, không tự suy thêm luật ngoài snapshot."
+      ],
+      "mandatory_components": [
+        {
+          "audit_component_id": "AUDIT6-15-R1",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "Trường hợp mua bán quyền tài sản",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 67,
+              "end_exclusive": true,
+              "start": 35,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R2",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "bên bán phải chuyển giấy tờ",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 99,
+              "end_exclusive": true,
+              "start": 72,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R3",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "làm thủ tục chuyển quyền sở hữu cho bên mua",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 146,
+              "end_exclusive": true,
+              "start": 103,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R4",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "bên mua phải trả tiền cho bên bán",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 181,
+              "end_exclusive": true,
+              "start": 148,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R5",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "quyền tài sản là quyền đòi nợ",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 226,
+              "end_exclusive": true,
+              "start": 197,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R6",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 290,
+              "end_exclusive": true,
+              "start": 230,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R7",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "bên bán phải liên đới chịu trách nhiệm thanh toán",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 344,
+              "end_exclusive": true,
+              "start": 295,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R8",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "khi đến hạn",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 361,
+              "end_exclusive": true,
+              "start": 350,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R9",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "người mắc nợ không trả",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 387,
+              "end_exclusive": true,
+              "start": 365,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R10",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 523,
+              "end_exclusive": true,
+              "start": 447,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R11",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 574,
+              "end_exclusive": true,
+              "start": 524,
+              "unit": "unicode_codepoint"
+            }
+          }
+        },
+        {
+          "audit_component_id": "AUDIT6-15-R12",
+          "source": {
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+            "quote": "nếu pháp luật có quy định",
+            "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+            "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+            "source_span": {
+              "end": 601,
+              "end_exclusive": true,
+              "start": 576,
+              "unit": "unicode_codepoint"
+            }
+          }
+        }
+      ],
+      "question": "Trình bày toàn bộ nội dung Điều 450 Bộ luật Dân sự số 91/2015/QH13 về mua bán quyền tài sản theo snapshot.",
+      "question_id": "AUDIT6-15",
+      "scope": "FULL_ARTICLE_SNAPSHOT",
+      "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450"
+    }
+  ],
+  "scope_notes": "The same assistant has prior task context. Independence means a separately reasoned source rubric and adversarial cross-check, not a new human reviewer or inter-annotator agreement."
+}

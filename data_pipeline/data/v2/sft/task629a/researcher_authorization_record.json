@@ -1,0 +1,34 @@
+{
+  "authenticated_receipts": [],
+  "authorized_at": null,
+  "decisions": {
+    "ND12_ART57": "A",
+    "ND97_ART2": "IDENTIFY",
+    "bounded_assessor_screening_only": true,
+    "conditional_level_b_policy_direction_accepted": true,
+    "expert_available": false,
+    "independent_benchmark_reviewer_available": false,
+    "intended_use": "SNAPSHOT_ONLY",
+    "minimum_protection_ids_accepted": 423,
+    "pilot_distinct_source_limit": 25,
+    "researcher_direct_review": true,
+    "task629a_candidate_generation_authorized": true
+  },
+  "not_authorized": [
+    "PER_ITEM_HUMAN_APPROVAL",
+    "EXPERT_APPROVAL",
+    "GOLD_RELEASE",
+    "TRAINING_EXPORT",
+    "FINE_TUNING",
+    "ADAPTER_MODIFICATION",
+    "AUTOMATIC_TASK629B_OR_630"
+  ],
+  "per_item_219_d3_approval_granted": false,
+  "provenance_note": "Direction authorization is the actual user request; does not authenticate reviewer identity or approve any item. No time/identity fabricated.",
+  "researcher_identity_authenticated": false,
+  "reviewer_signatures": [],
+  "scope": "CANDIDATE_ONLY_SNAPSHOT_ONLY",
+  "source": "USER_PROVIDED_TASK629A_ATTACHMENT_EXPLICIT_SECTION_II",
+  "source_attachment_path": "/Users/minhkhanhnguyen/.codex/attachments/56dd90d9-3a33-4790-99ea-b32eab37c8fc/Pasted text.txt",
+  "source_attachment_sha256": "213c00d6a96c14947c083b2f5a9a8e66e70138f8a40b6f4c5eccec4de1487c02"
+}

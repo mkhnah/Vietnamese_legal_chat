@@ -1,0 +1,135 @@
+{
+  "baseline": {
+    "checked": 673,
+    "mismatches": [],
+    "external_artifacts": [
+      {
+        "artifact_id": "task73_full_adapter",
+        "artifact_type": "adapter",
+        "status": "EXTERNAL_UNVERIFIED",
+        "verified": false,
+        "sha256": null,
+        "size_bytes": null,
+        "existence": "UNKNOWN",
+        "reported_location": "/content/drive/MyDrive/Legal_Chat_Backup/task73_full/adapter",
+        "location_source": "User reply during Task 6.25; historical location, not reverified",
+        "reason": "Google Drive/Colab path is not mounted or accessed in this local audit. No download/copy/move/delete/edit performed."
+      },
+      {
+        "artifact_id": "task73_full_checkpoints",
+        "artifact_type": "training_checkpoints",
+        "status": "EXTERNAL_UNVERIFIED",
+        "verified": false,
+        "sha256": null,
+        "size_bytes": null,
+        "existence": "UNKNOWN",
+        "reported_location": null,
+        "related_run_hint": "/content/drive/MyDrive/Legal_Chat_Backup/task73_full",
+        "reason": "Run hint comes from the user-reported Adapter path; exact checkpoint paths, existence and checkpoint-to-Adapter correspondence are unknown."
+      },
+      {
+        "artifact_id": "task72_qwen_tokenizer_bundle",
+        "artifact_type": "tokenizer_bundle",
+        "status": "EXTERNAL_UNVERIFIED",
+        "verified": false,
+        "sha256": null,
+        "size_bytes": null,
+        "existence": "REFERENCED_LOCAL_PATH_MISSING",
+        "reported_location": "/tmp/task72_qwen_tokenizer",
+        "reference_manifest": "docs/task72_audit/tokenizer_manifest.json",
+        "reason": "The referenced temporary bundle no longer exists. Its existing manifest is locally hashed; actual tokenizer files have not been verified. No download performed."
+      }
+    ]
+  },
+  "manifest_bindings": {
+    "distinct_files": 1161,
+    "mismatches": []
+  },
+  "projection": {
+    "count": 1540,
+    "content_hash_mismatches": []
+  },
+  "evidence": {
+    "count": 16009,
+    "types": {
+      "ARTICLE": 1521,
+      "UNNUMBERED": 7400,
+      "CLAUSE": 4282,
+      "POINT": 2787,
+      "SUPPLEMENT": 19
+    },
+    "span_hash_parent_errors": []
+  },
+  "retrieval_chunks": {
+    "count": 1815,
+    "source_records": 1545,
+    "non_admitted_source_ids": [
+      "DOC::QD_2699_QD_BCT::ART-1",
+      "DOC::QD_2699_QD_BCT::ART-2",
+      "DOC::QD_2699_QD_BCT::ART-3",
+      "DOC::QD_2699_QD_BCT::ART-4",
+      "QD_2699_QD_BCT::SUPPLEMENT::31"
+    ],
+    "non_admitted_chunks": 7,
+    "missing_admitted_source_ids": [],
+    "span_partition_or_stripped_body_errors": [],
+    "rendered_boundary_whitespace_changes": 270,
+    "levels": {
+      "article": 1442,
+      "clause_group": 235,
+      "point_group": 97,
+      "sentence_fallback": 41
+    },
+    "stored_token_counts_not_retokenized": {
+      "min": 65,
+      "max": 800,
+      "mean": 341.40275482093665,
+      "median": 299,
+      "p95_nearest_rank": 600
+    },
+    "metadata_presence": {
+      "subsection": 0,
+      "parent_evidence_id": 0,
+      "source_char_span": 1815,
+      "source_content_sha256": 1815,
+      "clause_ids": 1815,
+      "point_ids": 1815
+    }
+  },
+  "bm25_artifact": {
+    "checksum_valid": true,
+    "source_sha256_matches": true,
+    "documents_equal": true,
+    "bytes": 1899119,
+    "parameters": {
+      "b": 0.75,
+      "epsilon": 0.25,
+      "k1": 1.5
+    },
+    "tokenizer": {
+      "pyvi": "0.1.1",
+      "resources": {
+        "ViTokenizer.py": "ad11cdacf45b5b2801cd97a473f70effb3a36b94779b80c776a11cedaa18e1c1",
+        "models/pyvi3.pkl": "6cdd73aee04b6a4ad7320ca85d27d931a7ef870cfdd41beb148e86bdb8aca134",
+        "models/words.txt": "517743d27e71d43343e4b8e9e89015cdc68d84ebe1d48106449e501d918ece4a"
+      },
+      "version": "legal-pyvi-1"
+    }
+  },
+  "holdout": {
+    "counts": [
+      414,
+      423,
+      437
+    ],
+    "nested": true,
+    "closure": "SCOPED_NOT_GLOBAL_SEMANTIC"
+  },
+  "accepted": {
+    "count": 70,
+    "binding_digest_valid": true,
+    "payload_hashes_found": 70,
+    "training_export_eligible": false,
+    "expert_pending_outside_inventory": 1
+  }
+}

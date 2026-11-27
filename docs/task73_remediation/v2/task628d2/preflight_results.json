@@ -1,0 +1,115 @@
+{
+  "authoritative_manifest_validation": "Baseline pinned manifest + D1 pinned verification/maps + B/C validators + metadata/projection/evidence validators; input/output hashes verified. See command logs.",
+  "baseline_local": {
+    "external_integrity_verified": false,
+    "external_pending_groups": 3,
+    "verified": 673
+  },
+  "d1_reports_read": 14,
+  "d1_reproduction": [
+    {
+      "before": "FALSE_POSITIVE_COMPLETE",
+      "id": "EDU_SUBJECT",
+      "reproduced": true
+    },
+    {
+      "before": "FALSE_POSITIVE_COMPLETE",
+      "id": "EDU_NEGATION",
+      "reproduced": true
+    },
+    {
+      "before": "DETECTED_COMPONENT_GAP",
+      "id": "EDU_MISSING_SPECIALISM",
+      "reproduced": true
+    },
+    {
+      "before": "FALSE_POSITIVE_COMPLETE",
+      "id": "CIV_AND_OR",
+      "reproduced": true
+    },
+    {
+      "before": "DETECTED_GAP_WITHOUT_SEMANTIC_DIAGNOSIS",
+      "id": "CIV_SUBJECT",
+      "reproduced": true
+    },
+    {
+      "before": "FALSE_POSITIVE_COMPLETE",
+      "id": "CIV_NO_JOINT",
+      "reproduced": true
+    },
+    {
+      "before": "FALSE_POSITIVE_COMPLETE",
+      "id": "LAB_NO_RETURN",
+      "reproduced": true
+    },
+    {
+      "before": "DETECTED_GAP_WITHOUT_SEMANTIC_DIAGNOSIS",
+      "id": "LAB_INVERT_MIN",
+      "reproduced": true
+    },
+    {
+      "before": "DETECTED_GAP_WITHOUT_SEMANTIC_DIAGNOSIS",
+      "id": "LAB_MOVE_EXCEPTION",
+      "reproduced": true
+    },
+    {
+      "before": "FALSE_POSITIVE_COMPLETE",
+      "id": "EDU_ADDED_FALSE",
+      "reproduced": true
+    },
+    {
+      "before": "SAFE_UNKNOWN_UNSUPPORTED_CAPABILITY",
+      "id": "LAB_PARAPHRASE",
+      "reproduced": true
+    },
+    {
+      "before": "NOT_EVALUATED",
+      "id": "ANSWER_WRONG_CLAUSE",
+      "reproduced": true
+    },
+    {
+      "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR",
+      "id": "META_OR_TO_AND",
+      "reproduced": true
+    },
+    {
+      "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR",
+      "id": "META_MISSING_CONNECTIVE",
+      "reproduced": true
+    },
+    {
+      "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR",
+      "id": "META_LOCAL_LABEL",
+      "reproduced": true
+    },
+    {
+      "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR",
+      "id": "META_ATOMIC_ROLE",
+      "reproduced": true
+    },
+    {
+      "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR",
+      "id": "META_WRONG_ALIAS",
+      "reproduced": true
+    },
+    {
+      "before": "SEMANTIC_MUTATION_ACCEPTED_BY_CORE_VALIDATOR",
+      "id": "META_WRONG_QUESTION_SCOPE",
+      "reproduced": true
+    }
+  ],
+  "d1_verification_sha256": "1274f9c8bb1d0c0e684ee1b884b3900dcc26e99d03baf2bb59ae42ada462016c",
+  "environment": "Existing Python/std-library only; no installs, models, APIs, Docker, Drive or GPU",
+  "git_before": "14 untracked D1 report files; no tracked/staged diff",
+  "hash_contracts": {
+    "evidence": "SHA256(raw UTF-8 full_content bytes)",
+    "mixed_hash_domains": false,
+    "sft_samples_checked": 2452,
+    "sft_v1": "SHA256(JSON string of NFC(full_content).strip(), ensure_ascii=False, sort_keys=True, compact separators)"
+  },
+  "head": "f066854eb5330c76e6ce17dce9b0f2d5739ca196",
+  "old_blocklist_count": 414,
+  "pre_d1_files_verified": 926,
+  "preexisting_file_count": 940,
+  "preexisting_files_modified": []
+}

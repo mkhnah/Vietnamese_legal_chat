@@ -1,0 +1,33 @@
+{
+  "accepted_count": 27,
+  "actual_review_is_not_authenticated_approval": true,
+  "authenticated_approval": "NOT_PROVIDED",
+  "completion_contract": "SATISFIED_FOR_ACCEPTED_SCOPE; all28 decisions recorded, expert disposition excluded from27accepted. No unresolved correction or pending decision. Expert case remains pending outside accepted scope.",
+  "decision_counts": {
+    "ACCEPT_AS_SCOPED": 27,
+    "DEFER": 0,
+    "EXCLUDE": 0,
+    "NEEDS_CORRECTION": 0,
+    "NEEDS_EXPERT_REVIEW": 1,
+    "PENDING": 0
+  },
+  "expected": 28,
+  "expert_queue_count": 1,
+  "expert_review": "PENDING_FOR_SAMPLE19",
+  "gold_data_ready": false,
+  "import_status": "PASS",
+  "independent_benchmark_review": "PENDING",
+  "inventory_digest": "81b352f8346bde6ccfca095523032d7b84b22de59d1c758c7663a1abd1f4ad00",
+  "no_decision_modified": true,
+  "original_submission_sha256": "2b74415f1ae80c8ffffe91a0b7cb2d43185c3835815a6a4e2a9c0a57a16d0d88",
+  "researcher_identity_values": [
+    "Nguyễn Minh Khánh"
+  ],
+  "reviewed": 28,
+  "source_file_unchanged": true,
+  "stage_I": "COMPLETE_FOR_27_ACCEPTED_RESEARCH_CANDIDATES",
+  "stage_II_authorization": "CURRENT_USER_MESSAGE explicit conditional authorization; workspace stage2_execution_authorized=false is not a grant or revocation of that separate user instruction.",
+  "stage_II_checkpoint_satisfied": true,
+  "training_export": "BLOCKED",
+  "validation_errors": []
+}

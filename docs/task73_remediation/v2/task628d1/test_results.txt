@@ -1,0 +1,329 @@
+$ python3 -B llm_finetuning_serving/tools/verify_v1_baseline.py --manifest-sha256 7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36
+{
+  "artifact_count": 673,
+  "checked_outputs": [],
+  "exit_code": 0,
+  "external_artifacts_pending": 3,
+  "external_integrity_verified": false,
+  "files_hashed": 673,
+  "local_integrity_verified": true,
+  "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+  "overall_integrity_verified": false,
+  "schema_valid": true,
+  "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+  "violations": []
+}
+
+EXIT 0
+$ python3 -B data_pipeline/utils/validate_metadata_v2.py
+{
+  "all_documents_approved": false,
+  "approval_scope": "snapshot_document_identity_and_observed_corpus_only",
+  "current_law_independently_verified": false,
+  "documents": [
+    {
+      "catalog_id": "BLDS_91_2015_QH13",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "91/2015/QH13",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "BLLD_45_2019_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "45/2019/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_27_2023_QH15",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "27/2023/QH15",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_34_2018_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "34/2018/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "LUAT_43_2019_QH14",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "43/2019/QH14",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_12_2022_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "12/2022/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_145_2020_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "145/2020/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_38_2022_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "38/2022/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_74_2024_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "74/2024/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_81_2021_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "81/2021/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "ND_97_2023_ND_CP",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "97/2023/NĐ-CP",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "QD_2699_QD_BCT",
+      "declared_review_status": "NEEDS_REVIEW",
+      "disposition": "REVIEW",
+      "document_number": "2699/QĐ-BCT",
+      "errors": [],
+      "expected_review_status": "NEEDS_REVIEW"
+    },
+    {
+      "catalog_id": "TT_08_2021_TT_BGDDT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "08/2021/TT-BGDĐT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "TT_10_2016_TT_BGDDT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "10/2016/TT-BGDĐT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    },
+    {
+      "catalog_id": "TT_25_2018_TT_BCT",
+      "declared_review_status": "APPROVED",
+      "disposition": "PASS",
+      "document_number": "25/2018/TT-BCT",
+      "errors": [],
+      "expected_review_status": "APPROVED"
+    }
+  ],
+  "documents_approved": 14,
+  "documents_blocked_or_invalid": 0,
+  "documents_needing_review": 1,
+  "documents_reviewed": 15,
+  "errors": [],
+  "metadata_schema_version": "2.0",
+  "normative_content_rewritten": false,
+  "schema_valid": true,
+  "source_record_ids_modified": 0,
+  "success": true,
+  "validation_version": "task626-snapshot-identity-1"
+}
+
+EXIT 0
+$ python3 -B data_pipeline/utils/validate_corpus_projection_v2.py --mode both
+{
+  "modes": {
+    "approved-only": {
+      "current_law_independently_verified": false,
+      "errors": [],
+      "excluded_review_records": 5,
+      "expected_policy_records": 1540,
+      "mode": "approved-only",
+      "projection_records": 1540,
+      "review_records": 5,
+      "source_content_integrity_verified": true,
+      "source_id_integrity_verified": true,
+      "source_records": 1545,
+      "success": true,
+      "validation_version": "task627-corpus-projection-1"
+    },
+    "audit-all": {
+      "current_law_independently_verified": false,
+      "errors": [],
+      "excluded_review_records": 0,
+      "expected_policy_records": 1545,
+      "mode": "audit-all",
+      "projection_records": 1545,
+      "review_records": 5,
+      "source_content_integrity_verified": true,
+      "source_id_integrity_verified": true,
+      "source_records": 1545,
+      "success": true,
+      "validation_version": "task627-corpus-projection-1"
+    }
+  },
+  "success": true
+}
+
+EXIT 0
+$ python3 -B data_pipeline/utils/validate_legal_evidence_v2.py --mode both
+{
+  "success": true,
+  "modes": {
+    "approved-only": {
+      "success": true,
+      "mode": "approved-only",
+      "version": "task628-evidence-1",
+      "source_records": 1540,
+      "evidence_units": 16009,
+      "extraction_boundary_review_items": 0,
+      "evidence_integrity_verified": true,
+      "semantic_coverage": "PARTIAL",
+      "approved_only_policy": "PASS",
+      "training_ready": false,
+      "errors": []
+    },
+    "audit-all": {
+      "success": true,
+      "mode": "audit-all",
+      "version": "task628-evidence-1",
+      "source_records": 1545,
+      "evidence_units": 16018,
+      "extraction_boundary_review_items": 0,
+      "evidence_integrity_verified": true,
+      "semantic_coverage": "PARTIAL",
+      "approved_only_policy": "PASS",
+      "training_ready": false,
+      "errors": []
+    }
+  }
+}
+
+EXIT 0
+$ python3 -B data_pipeline/utils/validate_gold_annotations_v2.py --require-gold-ready
+{
+  "success": true,
+  "version": "task628a-gold-candidates-1",
+  "integrity_verified": true,
+  "implementation_ready": true,
+  "gold_data_ready": false,
+  "independent_review": "PENDING",
+  "semantic_coverage": "UNVERIFIED",
+  "training_export_allowed": false,
+  "counts": {
+    "annotations": 10,
+    "propositions": 32,
+    "claims": 54,
+    "conclusions": 21,
+    "benchmark_candidates": 14
+  },
+  "errors": []
+}
+{"success": false, "error": "TRAINING_EXPORT_BLOCKED: no approved gold release; candidates are not training data"}
+
+EXIT 1
+$ python3 -B docs/task73_remediation/v2/task628b/validate_packet.py
+{
+  "success": true,
+  "errors": [],
+  "counts": {
+    "annotations": 10,
+    "atomic_claim_candidates": 55,
+    "claims": 54,
+    "claims_needing_segmentation_or_scope_correction": 29,
+    "conclusions": 21,
+    "propositions": 32,
+    "propositions_needing_structural_correction": 17
+  },
+  "pilot_distribution": {
+    "ARTICLE_FULL": 1,
+    "CLAUSE_SPECIFIC": 1,
+    "POINT_SPECIFIC": 1,
+    "MULTI_CLAUSE": 1,
+    "CONDITIONS": 1,
+    "EXCEPTIONS": 1,
+    "RIGHTS_AND_OBLIGATIONS": 1,
+    "PRACTICAL_APPLICATION": 1
+  },
+  "input_hashes_checked": 98,
+  "artifact_hashes_checked": 13,
+  "byte_identical_reproduction": null,
+  "training_export_allowed": false,
+  "gold_data_ready": false
+}
+
+EXIT 0
+$ python3 -B docs/task73_remediation/v2/task628c/validate_candidates.py --reproduce
+{
+  "success": true,
+  "errors": [],
+  "counts": {
+    "annotations": 10,
+    "atomic_candidates_reviewed": 55,
+    "conclusions": 21,
+    "corrected_proposition_facets": 32,
+    "facet_candidates": 39,
+    "original_claims": 54,
+    "original_propositions": 32,
+    "pilot_drafts": 8,
+    "semantic_context_bundles": 10
+  },
+  "artifact_hashes_checked": 13,
+  "input_hashes_checked": 122,
+  "byte_identical_reproduction": true,
+  "pilot_leakage_clear": true,
+  "gold_data_ready": false,
+  "training_export_allowed": false
+}
+
+EXIT 0
+$ python3 -B -m unittest tests.test_gold_annotation_v2 tests.test_legal_evidence_v2 tests.test_corpus_projection_v2 tests.test_legal_metadata_v2 tests.test_v1_baseline
+.....................................................................................................................................................................................................................................................................
+----------------------------------------------------------------------
+Ran 261 tests in 27.369s
+
+OK
+
+EXIT 0
+$ python3 -B -m unittest discover -s docs/task73_remediation/v2/task628b -p test_*.py
+............................
+----------------------------------------------------------------------
+Ran 28 tests in 1.700s
+
+OK
+
+EXIT 0
+$ python3 -B -m unittest discover -s docs/task73_remediation/v2/task628c -p test_remediation.py
+...........................................................................
+----------------------------------------------------------------------
+Ran 75 tests in 10.592s
+
+OK
+
+EXIT 0

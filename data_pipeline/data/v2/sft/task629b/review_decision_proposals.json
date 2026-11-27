@@ -1,0 +1,292 @@
+{
+  "advisory_comparison": "Independently reached 18/12 after actual source review; previous advisory supplied no per-ID map, so per-ID agreement cannot be established. This is not human approval.",
+  "human_approved_items": 0,
+  "items": [
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-14a01ee70aec7bb97785ec97f49f76c657f57ae9e47027c4640b707412d74550",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Nhãn quyền/nghĩa vụ không mô tả đúng vai trò; thu hẹp vào chủ thể thành lập và chức năng tư vấn, bỏ phần tổ chức/hoạt động ngoài câu hỏi.",
+      "candidate_id": "SFTV2-289da7695df3c09fb343776b4b894a739fc2779897734144db45bb6e02c66f41",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-28bea2d40ec6bc064b7ce5446a505d8989d4192458dc0773f8dc48b398c48c00",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Nguồn nêu trường hợp được phép và giới hạn; “trừ” trong “trường hợp” kích hoạt EXCEPTIONS sai. Không đặt tiền đề có ngoại lệ.",
+      "candidate_id": "SFTV2-28d7619dc770aab3661f86b418ca472b78c5713244f05bea123d5ad75ef8bf87",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-2a2eb654e5385177ef2b610d8edd8ca1514fde42a34b2aada5709ad3be187882",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-2e0a5bafd97f7b38d0f6407dd1625e7c48d65d71aaefb0f6aa901d5c95ee6f5f",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-42bafb34a5cf778fbf9a4a615a78dfd33b79b6c67f950102ea0bb220508ad57d",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-4a3ab842dbfacfb91afe036c6d8fa89df89e1405a01fae24674d80fdd25eaa66",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-4bbdc8fa21542a40cdd6064d6ea39abb8f500e7e611ee389cee51918b5b747ba",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Có quyền chiếm giữ có điều kiện, nhưng không có danh sách mọi nghĩa vụ. Câu hỏi mới xác định đúng chủ thể và quyền giới hạn.",
+      "candidate_id": "SFTV2-4d32278b6ea0c041e048be7978ae4d53efc6232ffae58c0d0c153b8ef69945b1",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Thay lời dẫn chung bằng cơ chế, nhóm người học và thẩm quyền; giữ yêu cầu công bố sự kiện và mức độ/phạm vi thiệt hại.",
+      "candidate_id": "SFTV2-504ea1568d97c1170796c73d4d8f58749bbc19d7d80fd25c907e55661a4bb21b",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Bổ sung các khoảng trống riêng của nguồn, không dùng cùng một đáp án làm rõ cho mọi điều luật.",
+      "candidate_id": "SFTV2-6716ba61d1bc7af0156743a771050f08dbfa94b48dd57e99ad088770500ee8f1",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-6ac3bd64b61f90ecb7526a44fbf646a03f319e3ad51fe9fd3867f4fc78f518bd",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-6c4f750d7b60c33a4aa0083322585d7b049cd0062396f5c0b58febeba69a1266",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Giữ enum CONDITIONS; tách mục tiêu điều kiện khỏi câu quyền của cùng nguồn. Nguồn ngắn nên cùng đáp án đầy đủ có thể hợp lý, cần researcher quyết định giữ cả hai.",
+      "candidate_id": "SFTV2-73e8ce7ab76a3130c0a41cd98da3303ccecab75ebe23b4b30b2435eb77917206",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Enum phù hợp nghĩa vụ nhưng câu gốc gom quyền/được phép quá rộng; hỏi trực tiếp số bản, mốc thời hạn, cơ quan nhận.",
+      "candidate_id": "SFTV2-77bda4d363d1c184e82dbdbf02693b2fe4e2b0d8194dc9aef3d3d1435dedb3d0",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-79fa02434d17c943abde2be239741fdf6eb57d06e9cb1565bf961545510ff643",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-7a86eb8daf827a91fe95aa3b728e5cadebe10e0f4b57fc7876988efd5d724b8d",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Hỏi vai trò, đã ký hay chưa, ngày ký/ngày gửi hoặc thời điểm đang hỏi; không tự kết luận trễ hạn.",
+      "candidate_id": "SFTV2-7b672f12a1a92fbc1691ad0cda07718c017ea07dfe188c248450e4b8c7956265",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-7c8feb20686128b3a45063e46295f9ff8a0cab163644f1d77fc1ed259e460961",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-88ae2eb848cbe4ea43c859d9e26a0df5f2c69b30d7ffb3fdc295263d401385df",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-9d3f6074952cf7a86ab945aa601f2223b58add3e7a0c6b07da47d1a7ed70aaaf",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-9d4074b9114037b6b1e52669a5b6e4152e3c9fd3d56a437daaa01c5991e418a5",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Hỏi nhóm nội dung quản lý/sử dụng thay cho chủ thể/thời điểm chung chung không cần thiết.",
+      "candidate_id": "SFTV2-ac5a7d61e7ef75d508c714f081d7caa8cb6c040d88f25b8b28844d3c3008ad46",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-b7c0ca3d932df5e2abc488f4e0b558f3c9bbf73cc9942f6a0952753935f3f073",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-c4fa74a20487c075f6807e2d1aaefec4e553b292091274ef3574115dc984a02e",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Nhắm vào theo phần và giữ cả giới hạn quyền lợi lẫn nghĩa vụ thông báo; không lặp toàn bộ khoản 1 đã có mẫu tra cứu riêng.",
+      "candidate_id": "SFTV2-cc7caaaddb3b50e05dd7fe62140a6c5f2f66568a6338e2cdd6de09ec33631131",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Câu hỏi mới có mục tiêu ngưỡng cụ thể. Giữ toàn bộ ba trường hợp và phần dẫn vì tất cả đều cần cho câu hỏi này; trùng đáp án với ARTICLE_FULL không tự động là lỗi.",
+      "candidate_id": "SFTV2-f0a100a028e904c550f1856ae15025d144aea30db110d2414af4ede1e7ffa72c",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "NEEDS_CORRECTION",
+      "ai_proposed_rationale": "Reclassify sang tra cứu định nghĩa, không suy nghĩa vụ xây phòng. Nội dung đầy đủ cần thiết nhưng trùng ARTICLE_FULL cùng nguồn: researcher cân nhắc chọn một cách hỏi.",
+      "candidate_id": "SFTV2-f9bba0f04f3b2fdda50965d4806905faa8694a8211a757441aed99fc71b7fe13",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    },
+    {
+      "ai_proposed_decision": "ACCEPT_AS_SCOPED",
+      "ai_proposed_rationale": "Giữ theo mục tiêu tra cứu có phạm vi rõ; đáp án đủ phần được hỏi và ngữ cảnh cha. Đây là đề xuất AI, chưa phê duyệt.",
+      "candidate_id": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+      "human_decision": null,
+      "human_rationale": null,
+      "human_review_timestamp": null,
+      "human_reviewer_identity": null
+    }
+  ],
+  "statistics": {
+    "ai_reviewed": 30,
+    "answer_redundancy_issue_pairs": 9,
+    "coverage_percent": 100.0,
+    "decisions": {
+      "ACCEPT_AS_SCOPED": 18,
+      "NEEDS_CORRECTION": 12
+    },
+    "numeric_structural_only_candidates": 12,
+    "original_candidates": 30,
+    "question_type_issues": 3,
+    "revision_proposals": 12,
+    "risk_issue_candidates": 15,
+    "risk_upgrade_proposals": 2
+  },
+  "training_export": "BLOCKED"
+}

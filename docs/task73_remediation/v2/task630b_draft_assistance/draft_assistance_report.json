@@ -1,0 +1,14 @@
+{
+  "mode": "AI_ASSISTED_DRAFT_ONLY",
+  "batch_inventory_digest": "4d9d82a38ed92a9703fc055cd19f1287f5a5b0b557b76d62335aa721751fec72",
+  "records": 43,
+  "ai_drafts_filled": 43,
+  "existing_researcher_records_preserved": 0,
+  "new_human_decisions_created": 0,
+  "identity_or_review_timestamp_generated": false,
+  "all_generated_checklists_blank": true,
+  "original_browser_backup_sha256": "386baaa34ba71b9af0b5a3d9de4be84dcb2df95d76acf39d1c91902b14a4f08b",
+  "training_export": "BLOCKED",
+  "authenticated_approval": "NOT_PROVIDED",
+  "frozen_task630b_files_modified": false
+}

@@ -1,0 +1,5 @@
+# Review budget — proposal, not observed review time
+
+Full human review of every actual pair. Group by source to read each raw provision once, then each scoped Q/A and evidence. No low-risk sampling authorized. Planning estimate (unmeasured):3–6minutes/pair plus2–5minutes/source reading; recalibrate after first few actual decisions. Do not turn this estimate into claimed review duration or per-item approval. High-risk condition/exception/multi-clause/point/time/quantity and all clarification proposals need explicit scope check. Critical error: quarantine affected source/objective family before expanding, correct in new revision and re-review. Separate training candidate review from independent benchmark gold review.
+
+Return CSV or a digest-bound decision JSON after actual review. Identity/time/scope/rationale/limitations must be real; typed identity is not authenticated approval. NEEDS_CORRECTION must be resolved and reviewed again. Do not accept uncertain legal interpretations just to finish quota.

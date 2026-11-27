@@ -1,0 +1,62 @@
+{
+  "adapter_modified": false,
+  "baseline_local_verified": 673,
+  "blocklist_candidate_count": 423,
+  "data_artifact_reproduction": {
+    "byte_identical": true,
+    "initial_manifest_reproduced": false,
+    "reason": "Final QA edits change code/test hashes. Initial candidate manifest retained for history; new authoritative release manifest pins final code, all artifacts and initial manifest. No pre-D2 files were changed."
+  },
+  "dependency_closure": "PARTIAL",
+  "expert_review": "PENDING",
+  "gold_data_ready": false,
+  "historical_exposure": "DOCUMENTED",
+  "human_review": "PENDING",
+  "implementation": "PARTIAL",
+  "initial_qa_failures": {
+    "error": 1,
+    "failure": 1,
+    "preserved_log": "docs/task73_remediation/v2/task628d2/initial_qa_results.txt",
+    "resolution": "Corrected test expectations for fresh-writer ValueError and a legacy lexical denominator lacking the subject. Semantic UNKNOWN expectations unchanged."
+  },
+  "metrics": {
+    "abstention_count": 18,
+    "abstention_rate": 0.45,
+    "correct_contradiction_detection_count": 14,
+    "d1_six_after_unsafe_count": 0,
+    "d1_six_before_false_positive_count": 6,
+    "d1_six_contradicted": 5,
+    "d1_six_unknown": 0,
+    "d1_six_unsupported_scope": 1,
+    "determinate_assessment_coverage": 0.55,
+    "determinate_count": 22,
+    "false_negative_positive_controls": 0,
+    "fixture_count": 46,
+    "metadata_mutation_rejections": 6,
+    "natural_language_count": 40,
+    "positive_control_acceptance_count": 5,
+    "positive_control_count": 5,
+    "safe_unknown_count": 18,
+    "scope": "Finite separately authored AI source-first fixtures, not generalization accuracy or human/expert agreement.",
+    "structural_gap_detection_count": 18,
+    "unsafe_false_positive_count": 0
+  },
+  "new_tests_passed": 69,
+  "old_regression_suites": {
+    "core": 261,
+    "task628b": 28,
+    "task628c": 75
+  },
+  "preexisting_files_checked": 940,
+  "preexisting_files_modified": 0,
+  "rag_index_modified": false,
+  "ready_for_task628d3": true,
+  "ready_for_task629": false,
+  "semantic_leakage": "UNVERIFIED",
+  "sft_dataset_modified": false,
+  "task": "6.28D.2",
+  "test_count_method": "Parsed actual unittest output, no predicted PASS count",
+  "total_tests_passed": 433,
+  "training_executed": false,
+  "training_export": "BLOCKED_EXPECTED_EXIT_1"
+}

@@ -1,0 +1,502 @@
+[
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "349182fbc866c8e49bf7e4e7e1b99519b2ad19878787082c6b18881cf51fa60d",
+    "kind": "RIGHTS_AND_OBLIGATIONS",
+    "question": "Người sử dụng lao động có thể tuyển dụng trực tiếp hay thông qua những tổ chức nào theo Điều 11 Bộ luật Lao động?",
+    "question_objective": "Người sử dụng lao động có thể tuyển dụng trực tiếp hay thông qua những tổ chức nào theo Điều 11 Bộ luật Lao động?",
+    "scope": [
+      "1"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-II::ART-11",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "349182fbc866c8e49bf7e4e7e1b99519b2ad19878787082c6b18881cf51fa60d",
+    "kind": "CLAUSE_SPECIFIC",
+    "question": "Người lao động có phải trả chi phí tuyển dụng theo khoản 2 Điều 11 Bộ luật Lao động không?",
+    "question_objective": "Người lao động có phải trả chi phí tuyển dụng theo khoản 2 Điều 11 Bộ luật Lao động không?",
+    "scope": [
+      "2"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-II::ART-11",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "316b5fc8779cb81e75dd7d750d245322392662ca73359bbffd7615e2510bcfe0",
+    "kind": "CONDITIONS",
+    "question": "Theo khoản 1 Điều 13 Bộ luật Lao động, thỏa thuận mang tên gọi khác được coi là hợp đồng lao động khi có nội dung gì?",
+    "question_objective": "Theo khoản 1 Điều 13 Bộ luật Lao động, thỏa thuận mang tên gọi khác được coi là hợp đồng lao động khi có nội dung gì?",
+    "scope": [
+      "1"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-13",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "316b5fc8779cb81e75dd7d750d245322392662ca73359bbffd7615e2510bcfe0",
+    "kind": "RIGHTS_AND_OBLIGATIONS",
+    "question": "Người sử dụng lao động phải giao kết hợp đồng lao động trước hay sau khi nhận người lao động vào làm việc theo khoản 2 Điều 13?",
+    "question_objective": "Người sử dụng lao động phải giao kết hợp đồng lao động trước hay sau khi nhận người lao động vào làm việc theo khoản 2 Điều 13?",
+    "scope": [
+      "2"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-13",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "467d764e9ba06bfb6cbe56622414dcadeb6631936006f376d15e4e0a9bd34f5d",
+    "kind": "ARTICLE_FULL",
+    "question": "Điều 17 Bộ luật Lao động nghiêm cấm người sử dụng lao động làm những gì khi giao kết, thực hiện hợp đồng lao động?",
+    "question_objective": "Điều 17 Bộ luật Lao động nghiêm cấm người sử dụng lao động làm những gì khi giao kết, thực hiện hợp đồng lao động?",
+    "scope": [],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-17",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "467d764e9ba06bfb6cbe56622414dcadeb6631936006f376d15e4e0a9bd34f5d",
+    "kind": "CLAUSE_SPECIFIC",
+    "question": "Khoản 1 Điều 17 Bộ luật Lao động nêu hành vi giữ những giấy tờ bản chính nào là hành vi người sử dụng lao động không được làm?",
+    "question_objective": "Khoản 1 Điều 17 Bộ luật Lao động nêu hành vi giữ những giấy tờ bản chính nào là hành vi người sử dụng lao động không được làm?",
+    "scope": [
+      "1"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-17",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "41de4976b6c92997e2a5fe04ce9eaf3b04e1b5e35ea03a19b00c3bd82b4c8af5",
+    "kind": "RIGHTS_AND_OBLIGATIONS",
+    "question": "Tiền lương thử việc do ai thỏa thuận và ít nhất bằng bao nhiêu phần trăm mức lương của công việc theo Điều 26 Bộ luật Lao động?",
+    "question_objective": "Tiền lương thử việc do ai thỏa thuận và ít nhất bằng bao nhiêu phần trăm mức lương của công việc theo Điều 26 Bộ luật Lao động?",
+    "scope": [],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-26",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "c0c09ba5b9f1f2f0c1be8fa4d91ddc8a649b1c01139b59fe4bf6b50d9161183e",
+    "kind": "CONDITIONS",
+    "question": "Khi kết thúc thử việc, người sử dụng lao động phải thông báo và xử lý hợp đồng thế nào nếu thử việc đạt hoặc không đạt yêu cầu theo khoản 1 Điều 27?",
+    "question_objective": "Khi kết thúc thử việc, người sử dụng lao động phải thông báo và xử lý hợp đồng thế nào nếu thử việc đạt hoặc không đạt yêu cầu theo khoản 1 Điều 27?",
+    "scope": [
+      "1"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-27",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "c0c09ba5b9f1f2f0c1be8fa4d91ddc8a649b1c01139b59fe4bf6b50d9161183e",
+    "kind": "RIGHTS_AND_OBLIGATIONS",
+    "question": "Trong thời gian thử việc, quyền hủy bỏ hợp đồng của mỗi bên gắn với yêu cầu báo trước và bồi thường như thế nào theo khoản 2 Điều 27?",
+    "question_objective": "Trong thời gian thử việc, quyền hủy bỏ hợp đồng của mỗi bên gắn với yêu cầu báo trước và bồi thường như thế nào theo khoản 2 Điều 27?",
+    "scope": [
+      "2"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-27",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "1601d516417d8495714d0a190d974699f6243664d178aa2c22eeb527ea0f3862",
+    "kind": "MULTI_CLAUSE",
+    "question": "Theo hai khoản của Điều 60 Bộ luật Lao động, người sử dụng lao động có trách nhiệm gì về kế hoạch, kinh phí đào tạo và thông báo kết quả hằng năm?",
+    "question_objective": "Theo hai khoản của Điều 60 Bộ luật Lao động, người sử dụng lao động có trách nhiệm gì về kế hoạch, kinh phí đào tạo và thông báo kết quả hằng năm?",
+    "scope": [
+      "1",
+      "2"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-60",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "1601d516417d8495714d0a190d974699f6243664d178aa2c22eeb527ea0f3862",
+    "kind": "CLAUSE_SPECIFIC",
+    "question": "Hằng năm người sử dụng lao động phải thông báo kết quả đào tạo, bồi dưỡng, nâng cao kỹ năng nghề cho cơ quan nào theo khoản 2 Điều 60?",
+    "question_objective": "Hằng năm người sử dụng lao động phải thông báo kết quả đào tạo, bồi dưỡng, nâng cao kỹ năng nghề cho cơ quan nào theo khoản 2 Điều 60?",
+    "scope": [
+      "2"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-60",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "8a7192cecb03309b9773b2c601dde848e5bfb83367956801d2586d0f6fe93aa2",
+    "kind": "ARTICLE_FULL",
+    "question": "Theo Điều 155 Bộ luật Lao động, giấy phép lao động có thời hạn tối đa bao lâu, được gia hạn mấy lần và mỗi lần tối đa bao lâu?",
+    "question_objective": "Theo Điều 155 Bộ luật Lao động, giấy phép lao động có thời hạn tối đa bao lâu, được gia hạn mấy lần và mỗi lần tối đa bao lâu?",
+    "scope": [],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-XI::SEC-3::ART-155",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": "Bạn đang hỏi về lần cấp giấy phép hay việc gia hạn? Giấy phép và hồ sơ hiện có ghi ngày cấp, ngày hết hạn hoặc thời hạn nào? Giấy phép đã được gia hạn lần nào chưa; nếu có, thời hạn ghi cho lần gia hạn là gì? Chỉ cần thông tin đang có, không cần tên, số hộ chiếu hoặc mã giấy phép. Chưa đủ dữ kiện để kết luận thời hạn của trường hợp cụ thể; chỉ đối chiếu nguồn snapshot.",
+    "expected_source_sha256": "8a7192cecb03309b9773b2c601dde848e5bfb83367956801d2586d0f6fe93aa2",
+    "kind": "CLARIFICATION",
+    "question": "Tôi muốn đối chiếu thời hạn giấy phép lao động và việc gia hạn theo Điều 155 nhưng chưa nêu trường hợp cụ thể. Cần làm rõ gì?",
+    "question_objective": "Tôi muốn đối chiếu thời hạn giấy phép lao động và việc gia hạn theo Điều 155 nhưng chưa nêu trường hợp cụ thể. Cần làm rõ gì?",
+    "scope": [],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-XI::SEC-3::ART-155",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "2304660adb5065e2a1f3b801c92fd4496e607e9ce88ee2b47a9cc6dec78d403a",
+    "kind": "MULTI_CLAUSE",
+    "question": "Điều 194 Bộ luật Lao động quy định thời hiệu yêu cầu hòa giải viên, Hội đồng trọng tài và Tòa án giải quyết tranh chấp lao động tập thể về quyền như thế nào, tính từ mốc nào?",
+    "question_objective": "Điều 194 Bộ luật Lao động quy định thời hiệu yêu cầu hòa giải viên, Hội đồng trọng tài và Tòa án giải quyết tranh chấp lao động tập thể về quyền như thế nào, tính từ mốc nào?",
+    "scope": [
+      "1",
+      "2",
+      "3"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-XIV::SEC-3::ART-194",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "2304660adb5065e2a1f3b801c92fd4496e607e9ce88ee2b47a9cc6dec78d403a",
+    "kind": "CLAUSE_SPECIFIC",
+    "question": "Thời hiệu yêu cầu Tòa án giải quyết tranh chấp lao động tập thể về quyền là bao lâu và tính từ khi nào theo khoản 3 Điều 194?",
+    "question_objective": "Thời hiệu yêu cầu Tòa án giải quyết tranh chấp lao động tập thể về quyền là bao lâu và tính từ khi nào theo khoản 3 Điều 194?",
+    "scope": [
+      "3"
+    ],
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-XIV::SEC-3::ART-194",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "72f90b592f4d4f0aea1d153bd534672f8a677b145c48681f2a97baa155426a09",
+    "kind": "CLAUSE_SPECIFIC",
+    "question": "Khoản 1 Điều 14 Luật Giáo dục xác định cấp học nào là giáo dục bắt buộc và Nhà nước thực hiện phổ cập những cấp học nào?",
+    "question_objective": "Khoản 1 Điều 14 Luật Giáo dục xác định cấp học nào là giáo dục bắt buộc và Nhà nước thực hiện phổ cập những cấp học nào?",
+    "scope": [
+      "1"
+    ],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-I::ART-14",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "72f90b592f4d4f0aea1d153bd534672f8a677b145c48681f2a97baa155426a09",
+    "kind": "MULTI_CLAUSE",
+    "question": "Theo khoản 2 và khoản 4 Điều 14 Luật Giáo dục, Nhà nước và gia đình hoặc người giám hộ có trách nhiệm gì trong thực hiện phổ cập, giáo dục bắt buộc?",
+    "question_objective": "Theo khoản 2 và khoản 4 Điều 14 Luật Giáo dục, Nhà nước và gia đình hoặc người giám hộ có trách nhiệm gì trong thực hiện phổ cập, giáo dục bắt buộc?",
+    "scope": [
+      "2",
+      "4"
+    ],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-I::ART-14",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "ff90c6185554ae23619f6884e4188a0cd0a93b0f842626f0b4dcb0ae2869e24f",
+    "kind": "ARTICLE_FULL",
+    "question": "Những hành vi nào bị nghiêm cấm trong cơ sở giáo dục theo đầy đủ Điều 22 Luật Giáo dục?",
+    "question_objective": "Những hành vi nào bị nghiêm cấm trong cơ sở giáo dục theo đầy đủ Điều 22 Luật Giáo dục?",
+    "scope": [],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-I::ART-22",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "ff90c6185554ae23619f6884e4188a0cd0a93b0f842626f0b4dcb0ae2869e24f",
+    "kind": "CLAUSE_SPECIFIC",
+    "question": "Điều 22 Luật Giáo dục quy định thế nào về hành vi ép buộc học sinh học thêm để thu tiền tại khoản 5?",
+    "question_objective": "Điều 22 Luật Giáo dục quy định thế nào về hành vi ép buộc học sinh học thêm để thu tiền tại khoản 5?",
+    "scope": [
+      "5"
+    ],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-I::ART-22",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "1399db49876a9c86939a7a6d64bb8b273b7dbd369cb62d27827e9c58800cb1ad",
+    "kind": "CLAUSE_SPECIFIC",
+    "question": "Theo khoản 1 Điều 23 Luật Giáo dục, giáo dục mầm non có vị trí nào và thực hiện nuôi dưỡng, chăm sóc, giáo dục trẻ trong khoảng tuổi nào?",
+    "question_objective": "Theo khoản 1 Điều 23 Luật Giáo dục, giáo dục mầm non có vị trí nào và thực hiện nuôi dưỡng, chăm sóc, giáo dục trẻ trong khoảng tuổi nào?",
+    "scope": [
+      "1"
+    ],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-23",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "1399db49876a9c86939a7a6d64bb8b273b7dbd369cb62d27827e9c58800cb1ad",
+    "kind": "CLAUSE_SPECIFIC",
+    "question": "Khoản 2 Điều 23 Luật Giáo dục nêu những mục tiêu phát triển và chuẩn bị gì cho trẻ em ở giáo dục mầm non?",
+    "question_objective": "Khoản 2 Điều 23 Luật Giáo dục nêu những mục tiêu phát triển và chuẩn bị gì cho trẻ em ở giáo dục mầm non?",
+    "scope": [
+      "2"
+    ],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-23",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "86ac09cc1be10066dc3f4eca48e0e993f3f53d6b91d5df4f078b6cddaabca474",
+    "kind": "POINT_SPECIFIC",
+    "question": "Điểm a khoản 2 Điều 24 Luật Giáo dục yêu cầu phương pháp giáo dục nhà trẻ tạo điều kiện cho trẻ hoạt động và phát triển như thế nào?",
+    "question_objective": "Điểm a khoản 2 Điều 24 Luật Giáo dục yêu cầu phương pháp giáo dục nhà trẻ tạo điều kiện cho trẻ hoạt động và phát triển như thế nào?",
+    "scope": [
+      "2",
+      "a"
+    ],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-24",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "86ac09cc1be10066dc3f4eca48e0e993f3f53d6b91d5df4f078b6cddaabca474",
+    "kind": "POINT_SPECIFIC",
+    "question": "Phương pháp giáo dục mẫu giáo tại điểm b khoản 2 Điều 24 Luật Giáo dục phải tạo điều kiện vui chơi, trải nghiệm, khám phá ra sao?",
+    "question_objective": "Phương pháp giáo dục mẫu giáo tại điểm b khoản 2 Điều 24 Luật Giáo dục phải tạo điều kiện vui chơi, trải nghiệm, khám phá ra sao?",
+    "scope": [
+      "2",
+      "b"
+    ],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-24",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "d574b79250415eb5e485f4c2817ef45ad39a5468a2b8d3ca40fff0db6e4e622a",
+    "kind": "ARTICLE_FULL",
+    "question": "Điều 26 Luật Giáo dục liệt kê những loại cơ sở giáo dục mầm non nào và khoảng tuổi trẻ em mà từng loại tiếp nhận?",
+    "question_objective": "Điều 26 Luật Giáo dục liệt kê những loại cơ sở giáo dục mầm non nào và khoảng tuổi trẻ em mà từng loại tiếp nhận?",
+    "scope": [],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-26",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": "Bạn đang hỏi về nhà trẻ/nhóm trẻ độc lập, trường mẫu giáo/lớp mẫu giáo độc lập hay trường mầm non/lớp mầm non độc lập? Trẻ ở độ tuổi bao nhiêu, tính theo tháng hay năm? Bạn muốn tra cứu khoảng tuổi chung hay đối chiếu một loại cơ sở cụ thể? Không cần họ tên, ngày sinh đầy đủ hoặc thông tin định danh của trẻ. Chưa kết luận trường hợp cụ thể được tiếp nhận; chỉ làm rõ dữ kiện để đối chiếu snapshot.",
+    "expected_source_sha256": "d574b79250415eb5e485f4c2817ef45ad39a5468a2b8d3ca40fff0db6e4e622a",
+    "kind": "CLARIFICATION",
+    "question": "Tôi muốn tìm hiểu loại cơ sở giáo dục mầm non theo Điều 26 Luật Giáo dục nhưng chưa nêu độ tuổi hoặc loại cơ sở. Cần cho biết thêm gì?",
+    "question_objective": "Tôi muốn tìm hiểu loại cơ sở giáo dục mầm non theo Điều 26 Luật Giáo dục nhưng chưa nêu độ tuổi hoặc loại cơ sở. Cần cho biết thêm gì?",
+    "scope": [],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-26",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "c80a9fad0f8013be32b37c68d23050fcb654df1ec4d8932087e8d7455e4b6165",
+    "kind": "ARTICLE_FULL",
+    "question": "Những loại trường nào là cơ sở giáo dục phổ thông theo Điều 33 Luật Giáo dục?",
+    "question_objective": "Những loại trường nào là cơ sở giáo dục phổ thông theo Điều 33 Luật Giáo dục?",
+    "scope": [],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-2::ART-33",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "d9c4855826f9086d2353a4c9dbfbecc54d6c94cdc9a28a97658662589a71b17f",
+    "kind": "ARTICLE_FULL",
+    "question": "Giáo dục đại học gồm những trình độ đào tạo nào theo Điều 38 Luật Giáo dục?",
+    "question_objective": "Giáo dục đại học gồm những trình độ đào tạo nào theo Điều 38 Luật Giáo dục?",
+    "scope": [],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-4::ART-38",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "9ed78bf5eb2b5c8242db2724d02f1799cc134d70e2c63d60f1010393c67c7c87",
+    "kind": "MULTI_CLAUSE",
+    "question": "Theo cả hai khoản Điều 90 Luật Giáo dục, cha mẹ, người giám hộ và các thành viên gia đình có những trách nhiệm giáo dục nào?",
+    "question_objective": "Theo cả hai khoản Điều 90 Luật Giáo dục, cha mẹ, người giám hộ và các thành viên gia đình có những trách nhiệm giáo dục nào?",
+    "scope": [
+      "1",
+      "2"
+    ],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-VI::ART-90",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "9ed78bf5eb2b5c8242db2724d02f1799cc134d70e2c63d60f1010393c67c7c87",
+    "kind": "CLAUSE_SPECIFIC",
+    "question": "Cha mẹ hoặc người giám hộ có trách nhiệm gì với việc học tập, rèn luyện và việc tôn trọng nhà giáo theo khoản 1 Điều 90 Luật Giáo dục?",
+    "question_objective": "Cha mẹ hoặc người giám hộ có trách nhiệm gì với việc học tập, rèn luyện và việc tôn trọng nhà giáo theo khoản 1 Điều 90 Luật Giáo dục?",
+    "scope": [
+      "1"
+    ],
+    "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-VI::ART-90",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "314f5681cc0e244f53ce80cc5a9f198c6f353f492b4d2b0fab38aa5811856b87",
+    "kind": "CONDITIONS",
+    "question": "Khoản 2 Điều 279 Bộ luật Dân sự quy định giao vật đặc định, vật cùng loại và vật đồng bộ phải đáp ứng những yêu cầu nào?",
+    "question_objective": "Khoản 2 Điều 279 Bộ luật Dân sự quy định giao vật đặc định, vật cùng loại và vật đồng bộ phải đáp ứng những yêu cầu nào?",
+    "scope": [
+      "2"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-2::ART-279",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "314f5681cc0e244f53ce80cc5a9f198c6f353f492b4d2b0fab38aa5811856b87",
+    "kind": "EXCEPTIONS",
+    "question": "Ai chịu chi phí giao vật và trường hợp có thỏa thuận khác được nêu thế nào tại khoản 3 Điều 279 Bộ luật Dân sự?",
+    "question_objective": "Ai chịu chi phí giao vật và trường hợp có thỏa thuận khác được nêu thế nào tại khoản 3 Điều 279 Bộ luật Dân sự?",
+    "scope": [
+      "3"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-2::ART-279",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "c5985fa5f87d0098e3724c69fa14fb48459680fd9c1738ac0bdf1bc457fb8730",
+    "kind": "CONDITIONS",
+    "question": "Theo Điều 283 Bộ luật Dân sự, thực hiện nghĩa vụ qua người thứ ba cần sự đồng ý của ai và bên có nghĩa vụ còn chịu trách nhiệm khi nào?",
+    "question_objective": "Theo Điều 283 Bộ luật Dân sự, thực hiện nghĩa vụ qua người thứ ba cần sự đồng ý của ai và bên có nghĩa vụ còn chịu trách nhiệm khi nào?",
+    "scope": [],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-2::ART-283",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "e21a5ce9cc26cbf2b82a8a9962b50b740cb5c97c71068b32fb39ac7f8e8dd211",
+    "kind": "ARTICLE_FULL",
+    "question": "Điều 295 Bộ luật Dân sự quy định những yêu cầu và khả năng nào về quyền sở hữu, mô tả, thời điểm hình thành và giá trị tài sản bảo đảm?",
+    "question_objective": "Điều 295 Bộ luật Dân sự quy định những yêu cầu và khả năng nào về quyền sở hữu, mô tả, thời điểm hình thành và giá trị tài sản bảo đảm?",
+    "scope": [],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-1::ART-295",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "e21a5ce9cc26cbf2b82a8a9962b50b740cb5c97c71068b32fb39ac7f8e8dd211",
+    "kind": "EXCEPTIONS",
+    "question": "Khoản 1 Điều 295 Bộ luật Dân sự nêu nguyên tắc tài sản bảo đảm thuộc quyền sở hữu của bên bảo đảm và những trường hợp ngoại lệ nào?",
+    "question_objective": "Khoản 1 Điều 295 Bộ luật Dân sự nêu nguyên tắc tài sản bảo đảm thuộc quyền sở hữu của bên bảo đảm và những trường hợp ngoại lệ nào?",
+    "scope": [
+      "1"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-1::ART-295",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "020a6ba3443d9143a73946f2f29089449bc5ebc3e2f89d312ed2b918f4b7a10a",
+    "kind": "RIGHTS_AND_OBLIGATIONS",
+    "question": "Nếu bên cầm cố không thông báo quyền của người thứ ba đối với tài sản, bên nhận cầm cố có những lựa chọn nào theo khoản 2 Điều 311 Bộ luật Dân sự?",
+    "question_objective": "Nếu bên cầm cố không thông báo quyền của người thứ ba đối với tài sản, bên nhận cầm cố có những lựa chọn nào theo khoản 2 Điều 311 Bộ luật Dân sự?",
+    "scope": [
+      "2"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-2::ART-311",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "020a6ba3443d9143a73946f2f29089449bc5ebc3e2f89d312ed2b918f4b7a10a",
+    "kind": "EXCEPTIONS",
+    "question": "Theo khoản 3 Điều 311 Bộ luật Dân sự, việc thanh toán chi phí bảo quản tài sản cầm cố được quy định ra sao và có ngoại lệ thỏa thuận khác không?",
+    "question_objective": "Theo khoản 3 Điều 311 Bộ luật Dân sự, việc thanh toán chi phí bảo quản tài sản cầm cố được quy định ra sao và có ngoại lệ thỏa thuận khác không?",
+    "scope": [
+      "3"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-2::ART-311",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "efa1b03bff07a80b9d3d76c12d652b638781c030f0c6db43c945113accb3acdd",
+    "kind": "CONDITIONS",
+    "question": "Khoản 2 Điều 328 Bộ luật Dân sự quy định xử lý tài sản đặt cọc thế nào khi hợp đồng được thực hiện hoặc một bên từ chối giao kết, thực hiện, và có thể thỏa thuận khác không?",
+    "question_objective": "Khoản 2 Điều 328 Bộ luật Dân sự quy định xử lý tài sản đặt cọc thế nào khi hợp đồng được thực hiện hoặc một bên từ chối giao kết, thực hiện, và có thể thỏa thuận khác không?",
+    "scope": [
+      "2"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-4::ART-328",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": "Bạn là bên đặt cọc hay bên nhận đặt cọc? Việc đặt cọc nhằm bảo đảm giao kết hay thực hiện hợp đồng? Hợp đồng đã được giao kết, thực hiện hay bên nào từ chối việc giao kết, thực hiện? Các bên có thỏa thuận khác về xử lý tài sản đặt cọc không; nếu có, nội dung đang có là gì? Không cần tên hoặc giấy tờ định danh. Chưa đủ dữ kiện để kết luận ai được giữ hoặc phải trả tài sản; chỉ làm rõ thông tin theo snapshot, không đánh giá hiệu lực thỏa thuận ngoài nguồn.",
+    "expected_source_sha256": "efa1b03bff07a80b9d3d76c12d652b638781c030f0c6db43c945113accb3acdd",
+    "kind": "CLARIFICATION",
+    "question": "Tôi muốn hỏi về xử lý tài sản đặt cọc theo Điều 328 nhưng chưa nêu thỏa thuận và tình trạng hợp đồng. Cần làm rõ gì?",
+    "question_objective": "Tôi muốn hỏi về xử lý tài sản đặt cọc theo Điều 328 nhưng chưa nêu thỏa thuận và tình trạng hợp đồng. Cần làm rõ gì?",
+    "scope": [],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-4::ART-328",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "87f3afa0362d9dd613cf7ced8c4005f84831e0c96e0bfbdfe34e9c10b009cca9",
+    "kind": "MULTI_CLAUSE",
+    "question": "Theo khoản 1 và khoản 2 Điều 336 Bộ luật Dân sự, bên bảo lãnh có thể cam kết bao nhiêu phần nghĩa vụ và phạm vi bảo lãnh bao gồm những khoản nào?",
+    "question_objective": "Theo khoản 1 và khoản 2 Điều 336 Bộ luật Dân sự, bên bảo lãnh có thể cam kết bao nhiêu phần nghĩa vụ và phạm vi bảo lãnh bao gồm những khoản nào?",
+    "scope": [
+      "1",
+      "2"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-6::ART-336",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "87f3afa0362d9dd613cf7ced8c4005f84831e0c96e0bfbdfe34e9c10b009cca9",
+    "kind": "CONDITIONS",
+    "question": "Bảo lãnh đối với nghĩa vụ phát sinh trong tương lai có giới hạn nào khi bên bảo lãnh chết hoặc pháp nhân bảo lãnh chấm dứt tồn tại theo khoản 4 Điều 336 Bộ luật Dân sự?",
+    "question_objective": "Bảo lãnh đối với nghĩa vụ phát sinh trong tương lai có giới hạn nào khi bên bảo lãnh chết hoặc pháp nhân bảo lãnh chấm dứt tồn tại theo khoản 4 Điều 336 Bộ luật Dân sự?",
+    "scope": [
+      "4"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-6::ART-336",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "507f11b6a11ecab314d0e6b3ab5ec5e26b88a90d49f3faabe5a88ef3a9e843f7",
+    "kind": "RIGHTS_AND_OBLIGATIONS",
+    "question": "Điều 348 Bộ luật Dân sự nêu những quyền nào của bên cầm giữ, kể cả điều kiện khai thác tài sản và việc bù trừ giá trị?",
+    "question_objective": "Điều 348 Bộ luật Dân sự nêu những quyền nào của bên cầm giữ, kể cả điều kiện khai thác tài sản và việc bù trừ giá trị?",
+    "scope": [
+      "1",
+      "2",
+      "3"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-348",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "507f11b6a11ecab314d0e6b3ab5ec5e26b88a90d49f3faabe5a88ef3a9e843f7",
+    "kind": "CONDITIONS",
+    "question": "Theo khoản 3 Điều 348 Bộ luật Dân sự, bên cầm giữ được khai thác tài sản khi có sự đồng ý của ai và giá trị khai thác được bù trừ thế nào?",
+    "question_objective": "Theo khoản 3 Điều 348 Bộ luật Dân sự, bên cầm giữ được khai thác tài sản khi có sự đồng ý của ai và giá trị khai thác được bù trừ thế nào?",
+    "scope": [
+      "3"
+    ],
+    "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-348",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  },
+  {
+    "clarification_answer": null,
+    "expected_source_sha256": "4e1c5fa846d1a314e807785b8039ab68632cf53edb3dd12b92fd6f24bea4440f",
+    "kind": "ARTICLE_FULL",
+    "question": "Theo Điều 23 Luật Nhà ở, Chiến lược phát triển nhà ở quốc gia được xây dựng trên những căn cứ nào?",
+    "question_objective": "Theo Điều 23 Luật Nhà ở, Chiến lược phát triển nhà ở quốc gia được xây dựng trên những căn cứ nào?",
+    "scope": [],
+    "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-III::SEC-1::ART-23",
+    "type_proposal_basis": "AI source-first scoped objective review; not inferred from one keyword or human approved"
+  }
+]

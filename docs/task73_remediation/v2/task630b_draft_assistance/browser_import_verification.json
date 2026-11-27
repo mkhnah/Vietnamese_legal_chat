@@ -1,0 +1,18 @@
+{
+  "status": "PASS_AI_DRAFT_ASSISTANCE_ONLY",
+  "actual_browser_import": "SUCCESS",
+  "actual_browser_export_roundtrip": "EXACT43_RECORD_MATCH",
+  "actual_reload_resume": "OBSERVED_SUCCESS",
+  "drafts": 43,
+  "choices": {
+    "KEEP_ORIGINAL": 21,
+    "SELECT_REVISION": 22
+  },
+  "human_reviewed": 0,
+  "human_pending": 43,
+  "reviewer_identity_or_timestamp_generated": false,
+  "checklists_or_decisions_fabricated": false,
+  "frozen_task630b_hashes": "UNCHANGED",
+  "browser_export_sha256": "f91afe2b86a86b079aad7e48f1de359cdd0db95b17ae2f16d651e28248cbbb86",
+  "training_gate_changed": false
+}

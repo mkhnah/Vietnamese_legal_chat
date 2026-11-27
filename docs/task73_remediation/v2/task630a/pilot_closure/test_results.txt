@@ -1,0 +1,303 @@
+Task6.30A Stage I only — actual execution
+14 new Python closure tests +7 Node workspace data tests +59 A +28 B +29 finalization regressions =137 unique executed PASS, failed0 skipped0.
+No StageII generator rules implemented or counted.
+Reproduction12 deterministic content artifacts byte-identical. Baseline exit0 673local; final gate actual exit1 TRAINING_EXPORT_BLOCKED.
+Native Chrome offline file smoke: initial0/28, blank form fields; navigate to sample12, exact compact answer and raw source rendered; screenshot visually inspected. No human decisions entered; no approval or browser download submitted. JSON creation/import validated by Node pure-data tests.
+Git tracked/staged diff empty; diff/check and cached check exit0; no commit/push.
+
+===== 630_tests.txt =====
+test_all_other_27_payloads_unchanged (test_pilot_closure.ClosureTests.test_all_other_27_payloads_unchanged) ... ok
+test_bound_span_corruption_rejected (test_pilot_closure.ClosureTests.test_bound_span_corruption_rejected) ... ok
+test_content_review_cannot_be_fabricated (test_pilot_closure.ClosureTests.test_content_review_cannot_be_fabricated) ... ok
+test_exact_compact_wording_and_four_groups (test_pilot_closure.ClosureTests.test_exact_compact_wording_and_four_groups) ... ok
+test_export_flag_injection_rejected (test_pilot_closure.ClosureTests.test_export_flag_injection_rejected) ... ok
+test_freeze_28_versions_17_original_11_revision (test_pilot_closure.ClosureTests.test_freeze_28_versions_17_original_11_revision) ... ok
+test_human_csv_fields_and_checklist_blank (test_pilot_closure.ClosureTests.test_human_csv_fields_and_checklist_blank) ... ok
+test_lineage_focused_and_B_parent_present (test_pilot_closure.ClosureTests.test_lineage_focused_and_B_parent_present) ... ok
+test_no_original_revision_both_selected (test_pilot_closure.ClosureTests.test_no_original_revision_both_selected) ... ok
+test_no_stage2_training_or_external_assets (test_pilot_closure.ClosureTests.test_no_stage2_training_or_external_assets) ... ok
+test_old_namespace_writer_refused (test_pilot_closure.ClosureTests.test_old_namespace_writer_refused) ... ok
+test_packet_and_html_include_all_selected_exact_qa_sources (test_pilot_closure.ClosureTests.test_packet_and_html_include_all_selected_exact_qa_sources) ... ok
+test_reproduction_and_preexisting_integrity (test_pilot_closure.ClosureTests.test_reproduction_and_preexisting_integrity) ... ok
+test_wording_mutation_with_fresh_digest_rejected (test_pilot_closure.ClosureTests.test_wording_mutation_with_fresh_digest_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 5.061s
+
+OK
+
+===== 630_js_tests.txt =====
+TAP version 13
+# Subtest: 28 blank defaults, no saved/approved reviews
+ok 1 - 28 blank defaults, no saved/approved reviews
+  ---
+  duration_ms: 4.559916
+  ...
+# Subtest: blank decisions fail completion validation
+ok 2 - blank decisions fail completion validation
+  ---
+  duration_ms: 0.188916
+  ...
+# Subtest: pending JSON backup roundtrips inventory and payload digests
+ok 3 - pending JSON backup roundtrips inventory and payload digests
+  ---
+  duration_ms: 0.597333
+  ...
+# Subtest: stale viewed payload digest rejected
+ok 4 - stale viewed payload digest rejected
+  ---
+  duration_ms: 1.63875
+  ...
+# Subtest: duplicate IDs and wrong inventory rejected
+ok 5 - duplicate IDs and wrong inventory rejected
+  ---
+  duration_ms: 0.240125
+  ...
+# Subtest: authenticated approval and export injection rejected
+ok 6 - authenticated approval and export injection rejected
+  ---
+  duration_ms: 0.428791
+  ...
+# Subtest: timestamp without timezone and unsaved decisions not counted
+ok 7 - timestamp without timezone and unsaved decisions not counted
+  ---
+  duration_ms: 0.994833
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 102.883375
+
+===== 630_a_tests.txt =====
+test_actual_generated_candidates_positive (test_sft_generator_v2.GeneratorTests.test_actual_generated_candidates_positive) ... ok
+test_alias_guard_recomputes_derivative_not_only_saved_set (test_sft_generator_v2.GeneratorTests.test_alias_guard_recomputes_derivative_not_only_saved_set) ... ok
+test_bounded_paraphrase_positive_control_review_only (test_sft_generator_v2.GeneratorTests.test_bounded_paraphrase_positive_control_review_only) ... ok
+test_clarification_positive_control (test_sft_generator_v2.GeneratorTests.test_clarification_positive_control) ... ok
+test_clause_positive_control (test_sft_generator_v2.GeneratorTests.test_clause_positive_control) ... ok
+test_corrupted_manifest_rejected (test_sft_generator_v2.GeneratorTests.test_corrupted_manifest_rejected) ... ok
+test_exact_duplicate_pair_removed (test_sft_generator_v2.GeneratorTests.test_exact_duplicate_pair_removed) ... ok
+test_false_technical_or_semantic_status_rejected (test_sft_generator_v2.GeneratorTests.test_false_technical_or_semantic_status_rejected) ... ok
+test_fresh_writer_refuses_existing_artifact (test_sft_generator_v2.GeneratorTests.test_fresh_writer_refuses_existing_artifact) ... ok
+test_fresh_writer_refuses_old_namespace (test_sft_generator_v2.GeneratorTests.test_fresh_writer_refuses_old_namespace) ... ok
+test_full_article_positive_control (test_sft_generator_v2.GeneratorTests.test_full_article_positive_control) ... ok
+test_full_builder_reproducible_bytes (test_sft_generator_v2.GeneratorTests.test_full_builder_reproducible_bytes) ... ok
+test_generation_reproducible_bytes (test_sft_generator_v2.GeneratorTests.test_generation_reproducible_bytes) ... ok
+test_historical_41_101_450_unchanged_source_controls (test_sft_generator_v2.GeneratorTests.test_historical_41_101_450_unchanged_source_controls) ... ok
+test_historical_sources_never_selected (test_sft_generator_v2.GeneratorTests.test_historical_sources_never_selected) ... ok
+test_holdout_alias_injection_rejected (test_sft_generator_v2.GeneratorTests.test_holdout_alias_injection_rejected) ... ok
+test_holdout_source_injection_rejected (test_sft_generator_v2.GeneratorTests.test_holdout_source_injection_rejected) ... ok
+test_id_collision_rejected (test_sft_generator_v2.GeneratorTests.test_id_collision_rejected) ... ok
+test_inventory_counts_reconcile (test_sft_generator_v2.GeneratorTests.test_inventory_counts_reconcile) ... ok
+test_manifest_hash_tampering_rejected (test_sft_generator_v2.GeneratorTests.test_manifest_hash_tampering_rejected) ... ok
+test_minimum423_original414_preserved (test_sft_generator_v2.GeneratorTests.test_minimum423_original414_preserved) ... ok
+test_missing_manifest_rejected (test_sft_generator_v2.GeneratorTests.test_missing_manifest_rejected) ... ok
+test_missing_parent_context_lineage_rejected (test_sft_generator_v2.GeneratorTests.test_missing_parent_context_lineage_rejected) ... ok
+test_missing_practical_facts_clarifies_not_concludes (test_sft_generator_v2.GeneratorTests.test_missing_practical_facts_clarifies_not_concludes) ... ok
+test_missing_required_dependency_rejected (test_sft_generator_v2.GeneratorTests.test_missing_required_dependency_rejected) ... ok
+test_multi_clause_positive_control (test_sft_generator_v2.GeneratorTests.test_multi_clause_positive_control) ... ok
+test_multisource_blocked_dependency_rejected (test_sft_generator_v2.GeneratorTests.test_multisource_blocked_dependency_rejected) ... ok
+test_near_duplicate_logged_not_auto_deleted (test_sft_generator_v2.GeneratorTests.test_near_duplicate_logged_not_auto_deleted) ... ok
+test_negative_fake_expert_status (test_sft_generator_v2.GeneratorTests.test_negative_fake_expert_status) ... ok
+test_negative_fake_human_status (test_sft_generator_v2.GeneratorTests.test_negative_fake_human_status) ... ok
+test_negative_fake_receipt (test_sft_generator_v2.GeneratorTests.test_negative_fake_receipt) ... ok
+test_negative_false_current_law (test_sft_generator_v2.GeneratorTests.test_negative_false_current_law) ... ok
+test_negative_false_release (test_sft_generator_v2.GeneratorTests.test_negative_false_release) ... ok
+test_negative_fingerprint (test_sft_generator_v2.GeneratorTests.test_negative_fingerprint) ... ok
+test_negative_foreign_answer (test_sft_generator_v2.GeneratorTests.test_negative_foreign_answer) ... ok
+test_negative_missing_condition (test_sft_generator_v2.GeneratorTests.test_negative_missing_condition) ... ok
+test_negative_missing_facet (test_sft_generator_v2.GeneratorTests.test_negative_missing_facet) ... ok
+test_negative_missing_lineage (test_sft_generator_v2.GeneratorTests.test_negative_missing_lineage) ... ok
+test_negative_missing_parent (test_sft_generator_v2.GeneratorTests.test_negative_missing_parent) ... ok
+test_negative_missing_schema_field (test_sft_generator_v2.GeneratorTests.test_negative_missing_schema_field) ... ok
+test_negative_span (test_sft_generator_v2.GeneratorTests.test_negative_span) ... ok
+test_negative_training_export (test_sft_generator_v2.GeneratorTests.test_negative_training_export) ... ok
+test_negative_unsupported_conclusion (test_sft_generator_v2.GeneratorTests.test_negative_unsupported_conclusion) ... ok
+test_negative_wrong_answer_scope (test_sft_generator_v2.GeneratorTests.test_negative_wrong_answer_scope) ... ok
+test_negative_wrong_article (test_sft_generator_v2.GeneratorTests.test_negative_wrong_article) ... ok
+test_negative_wrong_clause (test_sft_generator_v2.GeneratorTests.test_negative_wrong_clause) ... ok
+test_negative_wrong_hierarchy (test_sft_generator_v2.GeneratorTests.test_negative_wrong_hierarchy) ... ok
+test_negative_wrong_official_title (test_sft_generator_v2.GeneratorTests.test_negative_wrong_official_title) ... ok
+test_negative_wrong_point (test_sft_generator_v2.GeneratorTests.test_negative_wrong_point) ... ok
+test_nonexistent_source_rejected (test_sft_generator_v2.GeneratorTests.test_nonexistent_source_rejected) ... ok
+test_pilot_over25_all_sources_counted (test_sft_generator_v2.GeneratorTests.test_pilot_over25_all_sources_counted) ... ok
+test_point_parent_positive_control (test_sft_generator_v2.GeneratorTests.test_point_parent_positive_control) ... ok
+test_practical_application_deferred_without_facts (test_sft_generator_v2.GeneratorTests.test_practical_application_deferred_without_facts) ... ok
+test_read_only_build_does_not_change_preexisting (test_sft_generator_v2.GeneratorTests.test_read_only_build_does_not_change_preexisting) ... ok
+test_same_source_different_scope_kept (test_sft_generator_v2.GeneratorTests.test_same_source_different_scope_kept) ... ok
+test_selection_reproducible (test_sft_generator_v2.GeneratorTests.test_selection_reproducible) ... ok
+test_semantic_negatives_historical_actual_answers (test_sft_generator_v2.GeneratorTests.test_semantic_negatives_historical_actual_answers) ... ok
+test_source_groups_join_shared_dependencies (test_sft_generator_v2.GeneratorTests.test_source_groups_join_shared_dependencies) ... ok
+test_source_limit_includes_all_lineage_sources (test_sft_generator_v2.GeneratorTests.test_source_limit_includes_all_lineage_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 59 tests in 18.567s
+
+OK
+
+===== 630_b_tests.txt =====
+test_blank_human_and_no_export (test_review_packet.ReviewTests.test_blank_human_and_no_export) ... ok
+test_changed_answer_requires_new_identity (test_review_packet.ReviewTests.test_changed_answer_requires_new_identity) ... ok
+test_claim_span_integrity (test_review_packet.ReviewTests.test_claim_span_integrity) ... ok
+test_clarifications_are_distinct_and_no_legal_claims (test_review_packet.ReviewTests.test_clarifications_are_distinct_and_no_legal_claims) ... ok
+test_dependency_expansion_rejected (test_review_packet.ReviewTests.test_dependency_expansion_rejected) ... ok
+test_determinism (test_review_packet.ReviewTests.test_determinism) ... ok
+test_duplicate_review_rejected (test_review_packet.ReviewTests.test_duplicate_review_rejected) ... ok
+test_forged_approval_rejected (test_review_packet.ReviewTests.test_forged_approval_rejected) ... ok
+test_fresh_write_refuses_original_and_traversal (test_review_packet.ReviewTests.test_fresh_write_refuses_original_and_traversal) ... ok
+test_fresh_write_refuses_overwrite (test_review_packet.ReviewTests.test_fresh_write_refuses_overwrite) ... ok
+test_fresh_write_refuses_symlink (test_review_packet.ReviewTests.test_fresh_write_refuses_symlink) ... ok
+test_full_coverage_unique_ids (test_review_packet.ReviewTests.test_full_coverage_unique_ids) ... ok
+test_human_csv_blank (test_review_packet.ReviewTests.test_human_csv_blank) ... ok
+test_legitimate_shared_answer_not_auto_rejected (test_review_packet.ReviewTests.test_legitimate_shared_answer_not_auto_rejected) ... ok
+test_lineage_exposure_split_preserved (test_review_packet.ReviewTests.test_lineage_exposure_split_preserved) ... ok
+test_missing_claim_not_hidden_by_new_digest (test_review_packet.ReviewTests.test_missing_claim_not_hidden_by_new_digest) ... ok
+test_missing_review_rejected (test_review_packet.ReviewTests.test_missing_review_rejected) ... ok
+test_missing_revision_rejected (test_review_packet.ReviewTests.test_missing_revision_rejected) ... ok
+test_no_automatic_semantic_support_for_revisions (test_review_packet.ReviewTests.test_no_automatic_semantic_support_for_revisions) ... ok
+test_no_training_filenames (test_review_packet.ReviewTests.test_no_training_filenames) ... ok
+test_numeric_risk_separates_structural_and_quantities (test_review_packet.ReviewTests.test_numeric_risk_separates_structural_and_quantities) ... ok
+test_orphan_revision_rejected (test_review_packet.ReviewTests.test_orphan_revision_rejected) ... ok
+test_packet_contains_all_q_a_and_raw_sources (test_review_packet.ReviewTests.test_packet_contains_all_q_a_and_raw_sources) ... ok
+test_preexisting_snapshot_unchanged (test_review_packet.ReviewTests.test_preexisting_snapshot_unchanged) ... ok
+test_raw_pair_denominators_recomputed (test_review_packet.ReviewTests.test_raw_pair_denominators_recomputed) ... ok
+test_role_errors_not_inferred_from_keywords (test_review_packet.ReviewTests.test_role_errors_not_inferred_from_keywords) ... ok
+test_sixteen_dimensions_each (test_review_packet.ReviewTests.test_sixteen_dimensions_each) ... ok
+test_source_expansion_rejected (test_review_packet.ReviewTests.test_source_expansion_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 3.959s
+
+OK
+
+===== 630_f_tests.txt =====
+test_actual_30_decisions_and_28_selections (test_finalize_pilot.SelectionTests.test_actual_30_decisions_and_28_selections) ... ok
+test_actual_distributions_not_forced_all_enums (test_finalize_pilot.SelectionTests.test_actual_distributions_not_forced_all_enums) ... ok
+test_all_preexisting_files_unchanged (test_finalize_pilot.SelectionTests.test_all_preexisting_files_unchanged) ... ok
+test_both_original_revision_rejected (test_finalize_pilot.SelectionTests.test_both_original_revision_rejected) ... ok
+test_cannot_silently_select_new_proposal (test_finalize_pilot.SelectionTests.test_cannot_silently_select_new_proposal) ... ok
+test_csv_retains_recorded_selection_not_content_approval (test_finalize_pilot.SelectionTests.test_csv_retains_recorded_selection_not_content_approval) ... ok
+test_deterministic_outputs (test_finalize_pilot.SelectionTests.test_deterministic_outputs) ... ok
+test_duplicate_decision_rejected (test_finalize_pilot.SelectionTests.test_duplicate_decision_rejected) ... ok
+test_exact_near_methods_find_in_memory_actual_qa_mutations (test_finalize_pilot.SelectionTests.test_exact_near_methods_find_in_memory_actual_qa_mutations) ... ok
+test_exact_user_groups_and_stable_identity_mapping (test_finalize_pilot.SelectionTests.test_exact_user_groups_and_stable_identity_mapping) ... ok
+test_exclusions_only_06_10_not_legal_error (test_finalize_pilot.SelectionTests.test_exclusions_only_06_10_not_legal_error) ... ok
+test_fabricated_content_approval_rejected (test_finalize_pilot.SelectionTests.test_fabricated_content_approval_rejected) ... ok
+test_fabricated_receipt_rejected (test_finalize_pilot.SelectionTests.test_fabricated_receipt_rejected) ... ok
+test_focused_packet_contains_full_three_versions_and_source (test_finalize_pilot.SelectionTests.test_focused_packet_contains_full_three_versions_and_source) ... ok
+test_fresh_writer_blocks_old_namespace_and_traversal (test_finalize_pilot.SelectionTests.test_fresh_writer_blocks_old_namespace_and_traversal) ... ok
+test_fresh_writer_blocks_overwrite (test_finalize_pilot.SelectionTests.test_fresh_writer_blocks_overwrite) ... ok
+test_lineage_sources_dependencies_split_preserved (test_finalize_pilot.SelectionTests.test_lineage_sources_dependencies_split_preserved) ... ok
+test_missing_decision_rejected (test_finalize_pilot.SelectionTests.test_missing_decision_rejected) ... ok
+test_new_source_rejected (test_finalize_pilot.SelectionTests.test_new_source_rejected) ... ok
+test_no_fake_review_time_identity_or_export (test_finalize_pilot.SelectionTests.test_no_fake_review_time_identity_or_export) ... ok
+test_no_training_filenames_or_approval_states_changed (test_finalize_pilot.SelectionTests.test_no_training_filenames_or_approval_states_changed) ... ok
+test_original_revision_records_unchanged (test_finalize_pilot.SelectionTests.test_original_revision_records_unchanged) ... ok
+test_payload_hash_not_candidate_identity_hash (test_finalize_pilot.SelectionTests.test_payload_hash_not_candidate_identity_hash) ... ok
+test_sample12_gap_scope_and_no_pii (test_finalize_pilot.SelectionTests.test_sample12_gap_scope_and_no_pii) ... ok
+test_sample12_span_corruption_with_fresh_digest_rejected (test_finalize_pilot.SelectionTests.test_sample12_span_corruption_with_fresh_digest_rejected) ... ok
+test_sample12_stays_conditional_b_revision (test_finalize_pilot.SelectionTests.test_sample12_stays_conditional_b_revision) ... ok
+test_wrong_number_mapping_rejected (test_finalize_pilot.SelectionTests.test_wrong_number_mapping_rejected) ... ok
+test_wrong_payload_digest_rejected (test_finalize_pilot.SelectionTests.test_wrong_payload_digest_rejected) ... ok
+test_wrong_selected_version_rejected (test_finalize_pilot.SelectionTests.test_wrong_selected_version_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 5.160s
+
+OK
+
+===== 630_reproduce.txt =====
+{
+  "status": "PASS_STAGE_I_ONLY",
+  "deterministic_artifacts": 12,
+  "stage": "I_PREPARATION_ONLY",
+  "selected_pilot_candidates": 28,
+  "selected_originals": 17,
+  "selected_revisions": 11,
+  "excluded_original_numbers": [
+    6,
+    10
+  ],
+  "outstanding_selection_conditions": 0,
+  "sample12_selection": "CONFIRMED",
+  "actual_human_content_reviewed": 0,
+  "human_review_pending": 28,
+  "content_accepted_verified": 0,
+  "authenticated_approvals": 0,
+  "authenticated_approval": "NOT_PROVIDED",
+  "expert_review": "PENDING",
+  "independent_benchmark_review": "PENDING",
+  "stage_II_execution": "BLOCKED_PENDING_PILOT_REVIEW",
+  "new_expansion_candidates_generated": 0,
+  "new_expansion_source_records": 0,
+  "generator_improvement": "PLAN_ONLY_NOT_IMPLEMENTED",
+  "training_export": "BLOCKED",
+  "training_dataset_created": false,
+  "training_executed": false,
+  "question_type_distribution": {
+    "ARTICLE_FULL": 11,
+    "CLAUSE_SPECIFIC": 5,
+    "CONDITIONS": 5,
+    "CLARIFICATION": 3,
+    "POINT_SPECIFIC": 2,
+    "RIGHTS_AND_OBLIGATIONS": 1,
+    "MULTI_CLAUSE": 1
+  },
+  "domain_distribution": {
+    "labor": 10,
+    "education": 7,
+    "housing": 11
+  },
+  "proposed_risk_distribution": {
+    "HIGH": 27,
+    "LOW": 1
+  },
+  "human_content_review_is_authenticated_approval": false,
+  "authenticated_approval_is_dataset_release": false,
+  "semantic_leakage": "UNVERIFIED",
+  "source_union_count": 11,
+  "holdout_protection": "UNCHANGED_414_423_437_DECLARED_SCOPE",
+  "source_group_count": 11,
+  "assigned_splits": 0
+}
+
+===== 630_baseline_final.txt =====
+{
+  "artifact_count": 673,
+  "checked_outputs": [],
+  "exit_code": 0,
+  "external_artifacts_pending": 3,
+  "external_integrity_verified": false,
+  "files_hashed": 673,
+  "local_integrity_verified": true,
+  "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+  "overall_integrity_verified": false,
+  "schema_valid": true,
+  "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+  "violations": []
+}
+
+===== 630_gate_final.txt =====
+{
+  "success": true,
+  "version": "task628a-gold-candidates-1",
+  "integrity_verified": true,
+  "implementation_ready": true,
+  "gold_data_ready": false,
+  "independent_review": "PENDING",
+  "semantic_coverage": "UNVERIFIED",
+  "training_export_allowed": false,
+  "counts": {
+    "annotations": 10,
+    "propositions": 32,
+    "claims": 54,
+    "conclusions": 21,
+    "benchmark_candidates": 14
+  },
+  "errors": []
+}
+{"success": false, "error": "TRAINING_EXPORT_BLOCKED: no approved gold release; candidates are not training data"}

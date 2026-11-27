@@ -1,0 +1,60 @@
+{
+  "all_new_human_fields_blank": true,
+  "gold_data_ready": false,
+  "human_review": "PENDING_ALL_NEW_PAIRS",
+  "quality_dimensions": {
+    "answer_quality": "Scoped exact units preserve actual text, actors/polarity/AND-OR/conditions/exceptions/quantities; clarity/relevance/completeness reviewed by human next",
+    "question_quality": "Source-specific objectives manually authored by AI after full source reading, type proposed by context/scope, natural wording, no mandatory snapshot suffix, no automatic semantic classifier",
+    "research_integrity": "437guard plus pilot alias screening; legacy exposure preserved, semantic leakage/current-law validity/base exposure UNVERIFIED",
+    "source_grounding": "Pinned approved identity, citations, literal span/hash and locally resolved parent context; explicit required crossreferences deferred; amendment metadata retained with original-text-only scope, current/consolidated intents deferred"
+  },
+  "semantic_capability": "BOUNDED_ONLY; source spans/contract invariance not relevance/entailment proof",
+  "statistics": {
+    "bounded_screening": {
+      "SUPPORTED": 14,
+      "UNKNOWN": 29
+    },
+    "contextual_extra_distinct_sources": 0,
+    "deferred_requests": 2,
+    "distinct_new_source_union": 24,
+    "documents": {
+      "27/2023/QH15": 1,
+      "43/2019/QH14": 14,
+      "45/2019/QH14": 15,
+      "91/2015/QH13": 13
+    },
+    "domains": {
+      "education": 14,
+      "housing": 14,
+      "labor": 15
+    },
+    "full_article_quote_bodies": 10,
+    "full_quote_count_method": "raw count exact body string; normalized count NFC/casefold/whitespace collapsed, both include heading and exclude only citation suffix; not a usefulness or completeness score",
+    "generated_candidates": 43,
+    "holdout_violations": 0,
+    "human_approved_new_batch": 0,
+    "human_review_pending_new_batch": 43,
+    "normalized_full_source_quote_bodies": 14,
+    "pilot_accepted": 27,
+    "pilot_needs_expert": 1,
+    "pilot_reviewed": 28,
+    "question_types": {
+      "ARTICLE_FULL": 8,
+      "CLARIFICATION": 3,
+      "CLAUSE_SPECIFIC": 9,
+      "CONDITIONS": 7,
+      "EXCEPTIONS": 3,
+      "MULTI_CLAUSE": 5,
+      "POINT_SPECIFIC": 2,
+      "RIGHTS_AND_OBLIGATIONS": 6
+    },
+    "required_dependency_sources": 0,
+    "retained_candidates": 43,
+    "risk": {
+      "HIGH": 43
+    },
+    "unresolved_lineage": 0
+  },
+  "technical_validation": "PASS_SCOPED_EXTRACTION_CONTRACT",
+  "training_export": "BLOCKED"
+}

@@ -1,0 +1,152 @@
+{
+  "actual_gate": {
+    "actual_exit_code": 1,
+    "result": "TRAINING_EXPORT_BLOCKED"
+  },
+  "authenticated_approval": "NOT_PROVIDED",
+  "baseline": {
+    "artifact_count": 673,
+    "checked_outputs": [],
+    "exit_code": 0,
+    "external_artifacts_pending": 3,
+    "external_integrity_verified": false,
+    "files_hashed": 673,
+    "local_integrity_verified": true,
+    "manifest_sha256": "7040934cd00eb92995be9695cb9349c028b851c1ca0ed3c4c3df04dd22c03c36",
+    "overall_integrity_verified": false,
+    "schema_valid": true,
+    "status": "LOCAL_VERIFIED_EXTERNAL_PENDING",
+    "violations": []
+  },
+  "checks": {
+    "all43_human_fields_blank": true,
+    "all_new_paths_task630b_only": true,
+    "frozen43_originals_unchanged": true,
+    "gold_registry_schema_workflow_unchanged": true,
+    "holdout_414_423_437_preserved": true,
+    "holdout_violations": 0,
+    "new_untracked_file_diff_whitespace_checks": "PASS",
+    "no_commit_push_install_Drive_Colab_training": true,
+    "no_generator_V3_changes": true,
+    "no_new_sources_or_generation_batch": true,
+    "no_v1_adapter_RAG_index_changes": true,
+    "original_review_JSON_external_sha256_unchanged": true,
+    "pilot19_needs_expert_preserved": true,
+    "pilot27_accepted_preserved": true,
+    "preexisting_files_checked": 1116,
+    "preexisting_files_missing": 0,
+    "preexisting_files_modified": 0,
+    "source_fingerprints_spans_parent_context": "PASS",
+    "tracked_staged_diff_empty": true,
+    "training_gate_unchanged": true,
+    "unresolved_lineage": 0
+  },
+  "gold_data_ready": false,
+  "human_review": "PENDING_ALL43",
+  "limitations": [
+    "AI review and exact spans are not expert semantic certification.",
+    "Current law validity and global semantic leakage unverified; original snapshots only.",
+    "No factual practical-application QA generated or evaluated.",
+    "External baseline3groups remain EXTERNAL_UNVERIFIED."
+  ],
+  "manifest": {
+    "input_artifact_implementation_hashes": "PASS",
+    "path": "docs/task73_remediation/v2/task630b/task630b_manifest.json",
+    "sha256": "d2e0f9c56b6a7f1008a4f6083a9c8fad4fcc3dc4922574343b07cd865cc3b73b"
+  },
+  "new_file_count_including_self": 23,
+  "new_file_sha256": {
+    "docs/task73_remediation/v2/task630b/START_HERE.md": "b857fe9e1e5438f84bea4c6e881b6fa3eed1b15e5470750a0e75fd05ca54e6bd",
+    "docs/task73_remediation/v2/task630b/acceptance_report.md": "3fb7f3ecafc17723d3b45d9533e9e3abda8b4facfe6ac8d1dfe83aa17dbcc507",
+    "docs/task73_remediation/v2/task630b/ai_review_specs.json": "051709663553ce6939fb4b203bc8e8a28d18f5c2f22cdc35ed7da78977403010",
+    "docs/task73_remediation/v2/task630b/batch1_ai_review_results.jsonl": "6a3914cbcf0875fc35ce103dc7cfa17e6644088a69c44169638c3d72163ecb2b",
+    "docs/task73_remediation/v2/task630b/batch1_distribution_report.json": "eeb6b0871ac47665d8af10c25afca133c16eeab75aa040ba9670e984e1457483",
+    "docs/task73_remediation/v2/task630b/batch1_quality_audit.md": "8ad426a184a009a25f640d4c7798c3f06563f4c957556fd59d5a550a62b1730e",
+    "docs/task73_remediation/v2/task630b/batch1_review_export_schema.json": "2f073946f712f23d86530301a27764566c0320544428ebf0b95f0c110ac756f2",
+    "docs/task73_remediation/v2/task630b/batch1_review_inventory.json": "e3621f4c7bfac436cab7d51ee80d017ad9b0f676b9a4770e9be77817a027f82a",
+    "docs/task73_remediation/v2/task630b/batch1_review_workspace.html": "fbc95ade34e9b4690df4045626f5d36cabf92481c54a88cbd237c8fbaeee247e",
+    "docs/task73_remediation/v2/task630b/batch1_revision_candidates.jsonl": "25bca893b8afceb0e2e78a0d3502e8ed03ddd0d75c1ffc9dcf72c270efeb78d9",
+    "docs/task73_remediation/v2/task630b/batch1_revision_comparison.md": "fd2c3dc019838088f9a8d1299a38280b3717c7dd45809bdbcba9c893c8d34346",
+    "docs/task73_remediation/v2/task630b/batch1_risk_analysis.md": "11f43bbe9d2bb1e213447d106c78dee495944692718f2a90c1bcadef893253ee",
+    "docs/task73_remediation/v2/task630b/generator_improvement_recommendations.md": "8e10cff7b20c82e89635211480dd626bf4c5870c2b92337ebfb2e3f384b1f1af",
+    "docs/task73_remediation/v2/task630b/pre_task_snapshot.json": "787374436b865a574f5cee8d3e446e8a62d2d093d8bb58ea1d7ac839eed7c10c",
+    "docs/task73_remediation/v2/task630b/prepare_review.py": "25f2350d165175ca5d28cd3293537c2fb2bdf17e7b4b4f8261acc73e402f3fb5",
+    "docs/task73_remediation/v2/task630b/task630b_manifest.json": "d2e0f9c56b6a7f1008a4f6083a9c8fad4fcc3dc4922574343b07cd865cc3b73b",
+    "docs/task73_remediation/v2/task630b/task630c_expansion_readiness_plan.md": "7c751c699d5969db6c86d9c1fe98fe1ec702870e805382a631c26b523055c71f",
+    "docs/task73_remediation/v2/task630b/test_preparation.py": "8f53029a8397e9f42a2724a715f7286ceb5bda1c01dae2f75945f53864d151ee",
+    "docs/task73_remediation/v2/task630b/test_results.txt": "62f64abba7cf72c177248248e8c7c51418189979b00aec9ee14cfa75184ebe3c",
+    "docs/task73_remediation/v2/task630b/test_workspace.js": "4cc7f6951873127c67fe357bb5208055019039d2aa640227c0e1eb2e86f84629",
+    "docs/task73_remediation/v2/task630b/workspace_script.js": "4eb0faf535f3894e3bea796a41a941dfd89c915b41bb72b6011fa6822c2b24e4",
+    "docs/task73_remediation/v2/task630b/workspace_template.html": "2dbec898da04521a720ecc3ef3bf4e1f79a6eae85d9d2b12c4689b2656bc6a8b"
+  },
+  "readiness": {
+    "google_colab_fine_tuning": false,
+    "human_review": true,
+    "task630c": false
+  },
+  "reproducibility": {
+    "artifacts_byte_compared": 12,
+    "byte_identical": true,
+    "command": "python3 -B docs/task73_remediation/v2/task630b/prepare_review.py --reproduce"
+  },
+  "scope": [
+    "SNAPSHOT_ONLY",
+    "CANDIDATE_ONLY",
+    "AI_ASSISTED_REVIEW",
+    "HUMAN_REVIEW_REQUIRED"
+  ],
+  "self_hash_excluded": true,
+  "statistics": {
+    "ai_reviewed": 43,
+    "alternative_revision_payloads": 22,
+    "defer_proposals": 0,
+    "dimensions_per_item": 17,
+    "distinct_original_sources": 24,
+    "exclude_proposals": 0,
+    "expert_proposals": 0,
+    "human_review_pending": 43,
+    "human_reviewed_new_batch": 0,
+    "keep_original_proposals": 21,
+    "new_candidate_slots": 0,
+    "new_sources": 0,
+    "original_inventory": 43,
+    "pilot19": "NEEDS_EXPERT_REVIEW_UNCHANGED",
+    "pilot_accepted_unchanged": 27,
+    "revision_proposals": 22
+  },
+  "status": "PASS_PREPARATION_ONLY",
+  "task": "6.30B",
+  "tests": {
+    "executed": 357,
+    "failed": 0,
+    "passed": 357,
+    "skipped": 0,
+    "suite_passed": {
+      "actual_pilot_import_regression": 8,
+      "batch1_generator_regression": 24,
+      "core_metadata_corpus_evidence_gold_baseline": 261,
+      "new_preparation_tests": 18,
+      "new_workspace_js_and_DOM": 25,
+      "old_workspace_js_regression": 7,
+      "pilot_closure_regression": 14
+    }
+  },
+  "training_executed": false,
+  "training_export": "BLOCKED",
+  "workspace": {
+    "JSON_roundtrip_csv_autosave_resume": "PASS_25_JS_TESTS_INCLUDING_DOM_EVENT_HARNESS",
+    "browser_file_download_upload_not_exercised": true,
+    "final_DOM_regression_passed": true,
+    "human_fields_entered_in_browser": false,
+    "nonvisual_role_metadata_report_clarifications_after_browser_check": true,
+    "observed": [
+      "43navigation entries",
+      "0/43reviewed/allblank",
+      "sourcehighlight and originalQA",
+      "revision panel onBatch1item2"
+    ],
+    "real_browser": "CHROME_NATIVE_CUA_LOAD_RENDER_NAVIGATION_PASS",
+    "source": "Adapted existing pilot workspace template and helpers; no backend or external assets",
+    "status": "READY_OFFLINE"
+  }
+}

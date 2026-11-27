@@ -1,0 +1,87 @@
+{
+  "adapter_modified": false,
+  "all_pilot_pairs_human_pending": true,
+  "deterministic_artifacts_compared_twice": true,
+  "failed": 0,
+  "gold_data_ready": false,
+  "implementation": "PASS",
+  "new_tests_actually_executed": 59,
+  "old_regression_counts_actually_executed": [
+    261,
+    28,
+    75,
+    69
+  ],
+  "positive_controls": {
+    "generic_paraphrase_generation_claimed": false,
+    "historical_source_controls": 3,
+    "named_candidate_controls_passed": 6
+  },
+  "preexisting_files_before_task": 987,
+  "rag_modified": false,
+  "ready_for_task629b": "REVIEW_ONLY",
+  "ready_for_task630": false,
+  "semantic_negative_strings_checked_in_one_test": 11,
+  "skipped": 0,
+  "statistics": {
+    "actual_eligible_scoped_sources": 201,
+    "approved_only_records": 1540,
+    "bounded_screening_supported": 20,
+    "contextual_distinct_extra_sources": 0,
+    "deferred_generation_requests": 1,
+    "deferred_sources": 902,
+    "distinct_source_union": 11,
+    "document_counts": {
+      "145/2020/NĐ-CP": 5,
+      "27/2023/QH15": 6,
+      "43/2019/QH14": 4,
+      "45/2019/QH14": 6,
+      "81/2021/NĐ-CP": 3,
+      "91/2015/QH13": 6
+    },
+    "domain_counts": {
+      "education": 7,
+      "housing": 12,
+      "labor": 11
+    },
+    "effective_protected_source_ids": 437,
+    "excluded_candidates": 0,
+    "excluded_sources": 442,
+    "generated_candidates": 30,
+    "historical_upper_bound_after_423": 1117,
+    "human_approved": 0,
+    "human_review_pending": 30,
+    "minimum_accepted_protection": 423,
+    "original_blocklist": 414,
+    "protected_ids_intersect_approved": 437,
+    "question_type_counts": {
+      "ARTICLE_FULL": 11,
+      "CLARIFICATION": 3,
+      "CLAUSE_SPECIFIC": 4,
+      "CONDITIONS": 4,
+      "EXCEPTIONS": 1,
+      "MULTI_CLAUSE": 1,
+      "POINT_SPECIFIC": 2,
+      "RIGHTS_AND_OBLIGATIONS": 4
+    },
+    "release_eligible": 0,
+    "required_external_dependency_sources": 0,
+    "retained_pilot_candidates": 30,
+    "risk_counts": {
+      "HIGH": 27,
+      "LOW": 3
+    },
+    "selected_primary_sources": 11,
+    "semantic_unknown": 10,
+    "structurally_valid_candidates": 30,
+    "total_corpus_records": 1545,
+    "training_export_eligible": 0,
+    "upper_bound_after_effective_protection": 1103
+  },
+  "task": "6.29A",
+  "total_unique_tests_actually_executed": 492,
+  "training_executed": false,
+  "training_export": "BLOCKED",
+  "training_ready_dataset_created": false,
+  "v1_sft_modified": false
+}

@@ -1,0 +1,277 @@
+{
+  "annotation_count": 10,
+  "comparisons_are_not_human_inter_annotator_agreement": true,
+  "conclusion_count": 21,
+  "corrected_claim_count": 55,
+  "findings": [
+    {
+      "artifact_path": "docs/task73_remediation/v2/task628c/remediate_candidates.py:115-161",
+      "expected_behavior": "Do not equate phrase presence with preserved actor, polarity, modality or logical relations; outside supported finite cases abstain or route review.",
+      "finding_id": "D1-001",
+      "human_approval": false,
+      "observed_behavior": "Assessor returns SUPPORTED/source_complete_candidate=true for changed subject/negation, AND→OR or extra contradicting conclusion when source substrings remain.",
+      "proposed_correction": "D.2: distinguish lexical alignment from semantic assessment; add polarity/actor/relation checks with independent annotations; fail closed outside demonstrated capability.",
+      "record_id": "assess: full-facet answer mutations",
+      "reproduction_or_method": "adversarial_audit_results.json natural-language mutations; actual call assess(answer,qid,facets), source IDs and whole mutated answer recorded.",
+      "review_status": "AI_AUDIT_FINDING_REQUIRES_HUMAN_REVIEW",
+      "severity": "P1",
+      "source_evidence": [
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "Giáo dục thường xuyên nhằm tạo điều kiện",
+          "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+          "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+          "source_span": {
+            "end": 84,
+            "end_exclusive": true,
+            "start": 44,
+            "unit": "unicode_codepoint"
+          }
+        },
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ",
+          "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+          "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+          "source_span": {
+            "end": 290,
+            "end_exclusive": true,
+            "start": 197,
+            "unit": "unicode_codepoint"
+          }
+        }
+      ]
+    },
+    {
+      "artifact_path": "docs/task73_remediation/v2/task628c/validate_candidates.py:38-153",
+      "expected_behavior": "Validate relationship/source scope and typed metadata or explicitly report NOT_EVALUATED; semantic enums/valid IDs alone are insufficient.",
+      "finding_id": "D1-002",
+      "human_approval": false,
+      "observed_behavior": "Core validator accepts in-memory OR→AND, missing connective, flipped local verdict, compound→atomic, wrong AMOUNT alias and clause3 question bound to clause1 evidence.",
+      "proposed_correction": "D.2: verify OR/if bindings, mandatory connective/context, question-evidence scope, alias equivalence and semantic role; keep immutable hashes and semantic checks as distinct results.",
+      "record_id": "validate(data,old) semantic payload checks",
+      "reproduction_or_method": "Six metadata mutations in adversarial_audit_results.json. Core validate returns []; no source artifacts/manifest hashes rewritten, no CLI hash-bypass claim.",
+      "review_status": "AI_AUDIT_FINDING_REQUIRES_HUMAN_REVIEW",
+      "severity": "P1",
+      "source_evidence": [
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định",
+          "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+          "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+          "source_span": {
+            "end": 601,
+            "end_exclusive": true,
+            "start": 524,
+            "unit": "unicode_codepoint"
+          }
+        },
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "Giáo dục thường xuyên nhằm",
+          "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+          "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+          "source_span": {
+            "end": 70,
+            "end_exclusive": true,
+            "start": 44,
+            "unit": "unicode_codepoint"
+          }
+        }
+      ]
+    },
+    {
+      "artifact_path": "data_pipeline/data/v2/gold/task628c/corrected_claim_candidates.jsonl",
+      "expected_behavior": "Intrinsic claim granularity should not change with source relevance. Wrong-scope content retains its compound structure.",
+      "finding_id": "D1-003",
+      "human_approval": false,
+      "observed_behavior": "Three civil clause strings are COMPOUND when asked under BLDS450 but ATOMIC_SEMANTIC_CLAIM under BLLD101 because role depends on matched facets in asked scope.",
+      "proposed_correction": "D.2: separate semantic decomposition from entailment/relevance; mark foreign content compound and independently source-irrelevant, then human-adjudicate granularity.",
+      "record_id": "three FOREIGN-SOURCE clause candidates",
+      "reproduction_or_method": "Compare exact shared claim_text across BLDS FULL-SOURCE and BLLD FOREIGN-SOURCE; three differing roles and spans are in claim_assessment_comparison.jsonl.",
+      "review_status": "AI_AUDIT_FINDING_REQUIRES_HUMAN_REVIEW",
+      "severity": "P1",
+      "source_evidence": [
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "Điều 450. Mua bán quyền tài sản\n1. Trường hợp mua bán quyền tài sản thì bên bán phải chuyển giấy tờ và làm thủ tục chuyển quyền sở hữu cho bên mua, bên mua phải trả tiền cho bên bán.\n2. Trường hợp quyền tài sản là quyền đòi nợ và bên bán cam kết bảo đảm khả năng thanh toán của người mắc nợ thì bên bán phải liên đới chịu trách nhiệm thanh toán, nếu khi đến hạn mà người mắc nợ không trả.\n3. Thời điểm chuyển quyền sở hữu đối với quyền tài sản là thời điểm bên mua nhận được giấy tờ về quyền sở hữu đối với quyền tài sản đó hoặc từ thời điểm đăng ký việc chuyển quyền sở hữu, nếu pháp luật có quy định.",
+          "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-1::ART-450",
+          "source_sha256": "35ec6e65f718d49b21321633fc67a2361c2ca300962213866ca5b40848e2711f",
+          "source_span": {
+            "end": 602,
+            "end_exclusive": true,
+            "start": 0,
+            "unit": "unicode_codepoint"
+          }
+        }
+      ]
+    },
+    {
+      "artifact_path": "data_pipeline/data/v2/gold/task628c/pilot_dependency_leakage_report.json",
+      "expected_behavior": "Minimal answer dependency closure and exposure classification must precede independent benchmark release; current direct-source lexical-clear result cannot certify semantic independence.",
+      "finding_id": "D1-004",
+      "human_approval": false,
+      "observed_behavior": "Article57 who-question needs scoped office-holder references: all nine Articles48–56 are seen in train, 38 related samples, none in blocklist. Candidate ND81 Article31 target is seen in validation (2 samples), not blocklisted.",
+      "proposed_correction": "D.2: review exact Article49 clauses2/3 and amendment-target context; propose new versioned closure or narrow the question. Do not edit current 414 IDs in D.1.",
+      "record_id": "PILOT628C-CLAUSE_SPECIFIC; PILOT628C-ARTICLE_FULL",
+      "reproduction_or_method": "pilot_dependency_inventory.json contains full local referenced text, source hashes, source IDs, actual train/val sample IDs and reservation membership.",
+      "review_status": "AI_AUDIT_FINDING_REQUIRES_HUMAN_REVIEW",
+      "severity": "P1",
+      "source_evidence": [
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "Người có thẩm quyền xử phạt quy định tại Điều 48; khoản 2, 3 Điều 49; các điều 50, 51, 52, 53, 54, 55 và 56 Nghị định này",
+          "source_record_id": "DOC::ND_12_2022_ND_CP::CHAP-V::SEC-1::ART-57",
+          "source_sha256": "d01ba60aaf750aa9a7e1bae71bf5bc90476780163444702ba04673225b73c299",
+          "source_span": {
+            "end": 152,
+            "end_exclusive": true,
+            "start": 31,
+            "unit": "unicode_codepoint"
+          }
+        },
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "Điều 31. Tổ chức thực hiện",
+          "source_record_id": "DOC::ND_81_2021_ND_CP::CHAP-VI::ART-31",
+          "source_sha256": "d48b1dde870abfdf9ba431fe331641920335019a8705a2e64b92b54e83b3ca45",
+          "source_span": {
+            "end": 26,
+            "end_exclusive": true,
+            "start": 0,
+            "unit": "unicode_codepoint"
+          }
+        }
+      ]
+    },
+    {
+      "artifact_path": "data_pipeline/data/v2/gold/task628c/semantic_requirement_candidates.json",
+      "expected_behavior": "Distinguish coverage context dependencies, EXCEPTS guards and substantive preconditions; cycles need an explicit admissibility policy, not an inferred legal obligation.",
+      "finding_id": "D1-005",
+      "human_approval": false,
+      "observed_behavior": "requires_facets forms a two-node cycle between duty and exception; EXCEPTS relation exists separately. Code terminates with a visited set, but untyped positive requires can be mistaken for legal prerequisites.",
+      "proposed_correction": "D.2: type edges and define legal/coverage semantics, preserve paired exception context; do not automatically call every context cycle invalid law.",
+      "record_id": "L2_DUTY ↔ L2_EXCEPTION",
+      "reproduction_or_method": "dependency cycles recomputed from all 39 facet requires_facets; SCC stored in source_first_rubric.json audit diagnostics.",
+      "review_status": "AI_AUDIT_FINDING_REQUIRES_HUMAN_REVIEW",
+      "severity": "P2",
+      "source_evidence": [
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+          "source_span": {
+            "end": 521,
+            "end_exclusive": true,
+            "start": 423,
+            "unit": "unicode_codepoint"
+          }
+        }
+      ]
+    },
+    {
+      "artifact_path": "data_pipeline/data/v2/gold/task628c/corrected_claim_candidates.jsonl",
+      "expected_behavior": "Relevance does not equal support; zero pertinent answer content is not partial fulfillment. Procedural review advice should be outside legal factual claim inventory.",
+      "finding_id": "D1-006",
+      "human_approval": false,
+      "observed_behavior": "Contradictory military conclusion has source_relevance UNKNOWN despite direct exception comparison; all four foreign-source children have completeness PARTIALLY_SUPPORTED even though no asked-scope rule is aligned. Review suggestion is classified as a legal context-dependent claim.",
+      "proposed_correction": "D.2: define dimension scope, include comparison evidence in relevance, separate procedural suggestions and distinguish structural coverage from semantic completeness.",
+      "record_id": "source_relevance and completeness dimension semantics",
+      "reproduction_or_method": "Every one of 55 candidates and 54 originals has a seven-dimension comparison; unresolved dimensions are explicit, not fabricated decisions.",
+      "review_status": "AI_AUDIT_FINDING_REQUIRES_HUMAN_REVIEW",
+      "severity": "P2",
+      "source_evidence": [
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "Người lao động nhập ngũ theo quy định của Luật Nghĩa vụ quân sự thì không được tạm ứng tiền lương.",
+          "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+          "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+          "source_span": {
+            "end": 521,
+            "end_exclusive": true,
+            "start": 423,
+            "unit": "unicode_codepoint"
+          }
+        }
+      ]
+    },
+    {
+      "artifact_path": "docs/task73_remediation/v2/task628c/test_remediation.py:16-136",
+      "expected_behavior": "Report these as structural/literal regression checks, supplement with source-first externally adjudicated semantic cases; reproduction is not semantic correctness.",
+      "finding_id": "D1-007",
+      "human_approval": false,
+      "observed_behavior": "Tests build expected inventory via b.build() and use its facet quotes as deletion oracle. 39 deletion tests do alter answer text (not just metadata), but do not validate arbitrary actors, negation, AND/OR or unseen paraphrases. Core validator imports the same leakage implementation as builder.",
+      "proposed_correction": "D.2: add independently authored adversarial and positive paraphrase annotations, internal-object and relation tests; do not claim verified free-text semantic coverage from existing PASS counts.",
+      "record_id": "test oracle independence and facet-level deletion coverage",
+      "reproduction_or_method": "Read builder/validator/tests; internal deletion controls for học vấn/chuyên môn/nghiệp vụ all produce an E7 alignment gap, but not a component-level semantic diagnosis.",
+      "review_status": "AI_AUDIT_FINDING_REQUIRES_HUMAN_REVIEW",
+      "severity": "P2",
+      "source_evidence": [
+        {
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl",
+          "quote": "nâng cao trình độ học vấn, chuyên môn, nghiệp vụ",
+          "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-2::ART-41",
+          "source_sha256": "0c336cd3fcb7bec98e26aa9dbbc2d964f46bf1a80725a2854fa35a9b811a5b75",
+          "source_span": {
+            "end": 268,
+            "end_exclusive": true,
+            "start": 220,
+            "unit": "unicode_codepoint"
+          }
+        }
+      ]
+    }
+  ],
+  "method_scope": "READ_ONLY_AI_TECHNICAL_AUDIT_NOT_HUMAN_APPROVAL",
+  "original_and_corrected_proposition_count": 32,
+  "original_claim_count": 54,
+  "pilot_count": 8,
+  "release": {
+    "blocking_finding_ids": [
+      "D1-001",
+      "D1-002",
+      "D1-003",
+      "D1-004"
+    ],
+    "dependency_closure": "INCOMPLETE",
+    "expert_review": "PENDING",
+    "free_text_semantic_capability": "NOT_VERIFIED",
+    "gold_data_ready": false,
+    "human_review": "PENDING",
+    "ready_for_task628d2": true,
+    "ready_for_task629": false,
+    "release_ready": false,
+    "required_next_actions": [
+      "Source-first human adjudication of semantic relations and dimensions",
+      "Versioned dependency/reservation proposal after scoped source review",
+      "Fail-closed capability reporting outside demonstrated finite assessor cases",
+      "Keep human/expert approval and export gate unchanged"
+    ],
+    "semantic_leakage": "UNVERIFIED",
+    "severity_counts": {
+      "P0": 0,
+      "P1": 4,
+      "P2": 3,
+      "P3": 0
+    },
+    "training_export": "BLOCKED"
+  },
+  "role_comparison": {
+    "independent_proposal": {
+      "ATOMIC_SEMANTIC_CLAIM": 2,
+      "COMPOUND_CLAIM": 32,
+      "CONTEXT_DEPENDENT_CLAIM": 18,
+      "NON_LEGAL_REVIEW_SUGGESTION": 1,
+      "SEMANTIC_FACET": 1,
+      "UNRESOLVED_GRANULARITY": 1
+    },
+    "task628c": {
+      "ATOMIC_SEMANTIC_CLAIM": 5,
+      "COMPOUND_CLAIM": 30,
+      "CONTEXT_DEPENDENT_CLAIM": 19,
+      "SEMANTIC_FACET": 1
+    }
+  },
+  "semantic_facet_count": 39
+}

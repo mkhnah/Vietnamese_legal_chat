@@ -1,0 +1,99 @@
+[
+  {
+    "alias_id": "C628C-PROP-CANDIDATE-0e5d23a252d5888437b54c3a",
+    "canonical_facet_id": "L3_MIN",
+    "canonical_proposition_id": "C628C-PROP-CANDIDATE-0b8b86f970f33b477cb638d7",
+    "condition_scope": "ANNUAL_LEAVE_CLAUSE_3",
+    "coverage_increment": 0,
+    "lineage": {
+      "alias_of_corrected_proposition_id": "C628C-PROP-CANDIDATE-0b8b86f970f33b477cb638d7",
+      "approval_receipts": [],
+      "bundle_ids": [
+        "AUDIT6-10-SEMANTIC-BUNDLE-3"
+      ],
+      "corrected_proposition_id": "C628C-PROP-CANDIDATE-0e5d23a252d5888437b54c3a",
+      "correction_rationale": "Mức ít nhất thuộc facet L3_MIN, đã nằm trong quyền khoản 3; không cộng thành yêu cầu độc lập lần hai.",
+      "counting_policy": "Count unique facet_id in context, never sum proposition fragments or enclosing bundles.",
+      "facet_ids": [
+        "L3_MIN"
+      ],
+      "human_decision": null,
+      "independent_rule": false,
+      "original_proposition": {
+        "action": null,
+        "annotation_id": "ANNO-CANDIDATE-AUDIT6-10",
+        "condition": null,
+        "dependency": [
+          "PROP-CANDIDATE-0b8b86f970f33b477cb638d7"
+        ],
+        "evidence_id": "EV2-02f01a89bb157cb9058f5aa3ed2a8197ea3dc693c0d373e4e0375d79a6bb83ae",
+        "exception": null,
+        "limitation": {
+          "review_status": "AI_PROPOSED",
+          "source_span": {
+            "end": 631,
+            "end_exclusive": true,
+            "start": 587,
+            "unit": "unicode_codepoint"
+          },
+          "text": "ít nhất bằng tiền lương của những ngày nghỉ."
+        },
+        "proposition_id": "PROP-CANDIDATE-0e5d23a252d5888437b54c3a",
+        "proposition_type": "AMOUNT",
+        "provenance": {
+          "approval_receipts": [],
+          "evidence_source_location": {
+            "line": 1401,
+            "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+          },
+          "origin": "AI_PROPOSAL",
+          "source_record_fingerprint": "04b01b89b49c407c1d72901ed8c562d9e2fbdeb482226066e5135c13c252ae8f"
+        },
+        "review_status": "AI_PROPOSED",
+        "source_binding_status": "SOURCE_CHECKED",
+        "source_content_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+        "source_span": {
+          "end": 631,
+          "end_exclusive": true,
+          "start": 587,
+          "unit": "unicode_codepoint"
+        },
+        "subject": null,
+        "text": "ít nhất bằng tiền lương của những ngày nghỉ.",
+        "unavailable_fields": [
+          "subject",
+          "action",
+          "condition",
+          "exception"
+        ]
+      },
+      "proposition_type": "AMOUNT",
+      "review_status": "AI_PROPOSED",
+      "semantic_role": "SEMANTIC_FACET_ALIAS",
+      "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+      "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+      "source_span": {
+        "end": 631,
+        "end_exclusive": true,
+        "start": 587,
+        "unit": "unicode_codepoint"
+      },
+      "text": "ít nhất bằng tiền lương của những ngày nghỉ."
+    },
+    "quantity_basis": "WAGE_OF_ANNUAL_LEAVE_DAYS",
+    "quantity_operator": "MINIMUM",
+    "quote": "ít nhất bằng tiền lương của những ngày nghỉ.",
+    "review_status": "REVIEW_REQUIRED",
+    "semantic_role": "SEMANTIC_FACET_ALIAS",
+    "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-VI::ART-101",
+    "source_sha256": "38b3ec88b4e3fba41b1aa9e6084c6dea328ad6debef6b03b82abd0ff4bdcead1",
+    "source_span": {
+      "end": 631,
+      "end_exclusive": true,
+      "start": 587,
+      "unit": "unicode_codepoint"
+    },
+    "type": "ALIAS_OF"
+  }
+]

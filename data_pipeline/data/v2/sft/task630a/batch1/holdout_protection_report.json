@@ -1,0 +1,137 @@
+{
+  "accepted_count": 423,
+  "affected_sources_deferred": {},
+  "amendment_metadata_checked": {
+    "DOC::LUAT_27_2023_QH15::CHAP-III::SEC-1::ART-23": {
+      "declared_relationships": [
+        {
+          "document_number": "43/2024/QH15",
+          "effective_from": "2024-08-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "effective_date_amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211201"
+        }
+      ],
+      "mode": "ORIGINAL_TEXT_ONLY; related documents not used as evidence; current/consolidated use DEFERRED",
+      "target_validity_independently_verified": false
+    },
+    "DOC::LUAT_43_2019_QH14::CHAP-I::ART-14": {
+      "declared_relationships": [
+        {
+          "document_number": "123/2025/QH15",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504"
+        }
+      ],
+      "mode": "ORIGINAL_TEXT_ONLY; related documents not used as evidence; current/consolidated use DEFERRED",
+      "target_validity_independently_verified": false
+    },
+    "DOC::LUAT_43_2019_QH14::CHAP-I::ART-22": {
+      "declared_relationships": [
+        {
+          "document_number": "123/2025/QH15",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504"
+        }
+      ],
+      "mode": "ORIGINAL_TEXT_ONLY; related documents not used as evidence; current/consolidated use DEFERRED",
+      "target_validity_independently_verified": false
+    },
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-23": {
+      "declared_relationships": [
+        {
+          "document_number": "123/2025/QH15",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504"
+        }
+      ],
+      "mode": "ORIGINAL_TEXT_ONLY; related documents not used as evidence; current/consolidated use DEFERRED",
+      "target_validity_independently_verified": false
+    },
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-24": {
+      "declared_relationships": [
+        {
+          "document_number": "123/2025/QH15",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504"
+        }
+      ],
+      "mode": "ORIGINAL_TEXT_ONLY; related documents not used as evidence; current/consolidated use DEFERRED",
+      "target_validity_independently_verified": false
+    },
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-26": {
+      "declared_relationships": [
+        {
+          "document_number": "123/2025/QH15",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504"
+        }
+      ],
+      "mode": "ORIGINAL_TEXT_ONLY; related documents not used as evidence; current/consolidated use DEFERRED",
+      "target_validity_independently_verified": false
+    },
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-2::ART-33": {
+      "declared_relationships": [
+        {
+          "document_number": "123/2025/QH15",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504"
+        }
+      ],
+      "mode": "ORIGINAL_TEXT_ONLY; related documents not used as evidence; current/consolidated use DEFERRED",
+      "target_validity_independently_verified": false
+    },
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-4::ART-38": {
+      "declared_relationships": [
+        {
+          "document_number": "123/2025/QH15",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504"
+        }
+      ],
+      "mode": "ORIGINAL_TEXT_ONLY; related documents not used as evidence; current/consolidated use DEFERRED",
+      "target_validity_independently_verified": false
+    },
+    "DOC::LUAT_43_2019_QH14::CHAP-VI::ART-90": {
+      "declared_relationships": [
+        {
+          "document_number": "123/2025/QH15",
+          "effective_from": "2026-01-01",
+          "qualification": "Original provision and transition rules must be checked; not a consolidated version.",
+          "relationship": "amended_by",
+          "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216504"
+        }
+      ],
+      "mode": "ORIGINAL_TEXT_ONLY; related documents not used as evidence; current/consolidated use DEFERRED",
+      "target_validity_independently_verified": false
+    }
+  },
+  "direct_context_dependency_source_check": "PASS",
+  "effective_count": 437,
+  "exact_near_alias_derivative_index": "reused A conservative guard recomputed across approved source pool; no global semantic closure claim",
+  "frozen_effective_437_preserved": true,
+  "historical_exposure_counts": {
+    "base_pretraining": "UNKNOWN",
+    "with_train_exposure": 34,
+    "with_validation_exposure": 6
+  },
+  "new_additional_alias_findings": [],
+  "original_414_sha256": "c889ef5101d5148998f80079690bed440af71ee533d798481895d308d63ba967",
+  "original_count": 414,
+  "pilot_sources_not_regenerated": true,
+  "semantic_closure": "UNVERIFIED"
+}

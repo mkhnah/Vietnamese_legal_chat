@@ -1,0 +1,849 @@
+{
+  "SFTV2-14a01ee70aec7bb97785ec97f49f76c657f57ae9e47027c4640b707412d74550": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "c4b43d8d299eb66410735d10ace5ef2b3963df2c47ee47d0aab01da65e6fdab8",
+        "raw_utf8_sha256": "d93e83aeb58e6d4c30801c4cda1da6eeb2f52d117ec657aa3dfe89d1354abda6",
+        "source_location": {
+          "line": 1377,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-V::SEC-3::ART-77"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_461be49398e121363f0dea63"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-e6678d50ab3083eceb252a9879cf2b9a18f44d1c510cdfc2a2a1bf314ce696b2"
+  },
+  "SFTV2-289da7695df3c09fb343776b4b894a739fc2779897734144db45bb6e02c66f41": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "5431ee8b082ce1200447e4f03d584a1f3607ec129b728af924828952db268ad1",
+        "raw_utf8_sha256": "309961c1b34c6d4c86b9e1d9ff65c80ad0d84b7b996de6b440409a27e8310779",
+        "source_location": {
+          "line": 111,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-III::SEC-1::ART-57"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_7507c21803fe8830be7b751f"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-5d457e5610194bc5758763c51b8f915c972d37d2f450affa84d8387df83bbff2"
+  },
+  "SFTV2-28bea2d40ec6bc064b7ce5446a505d8989d4192458dc0773f8dc48b398c48c00": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "42f14797ceccd943c17d6630e1e8ef0c557e3fa7e5414516260745e7a43d52f5",
+        "raw_utf8_sha256": "2bdc2051243c25cb35e39c320a1a1d82bad30238b138f943e6407b24557ad6f2",
+        "source_location": {
+          "line": 973,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-13::ART-564"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [],
+      "validation_sample_ids": [
+        "sft_24c43ea15c6bb089572af8c9"
+      ]
+    },
+    "source_group_id": "SOURCEGROUP-27b826850edcf4acaa462fe72171be0b8dea490bac228f8bef25f10b2e13dd63"
+  },
+  "SFTV2-28d7619dc770aab3661f86b418ca472b78c5713244f05bea123d5ad75ef8bf87": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "42f14797ceccd943c17d6630e1e8ef0c557e3fa7e5414516260745e7a43d52f5",
+        "raw_utf8_sha256": "2bdc2051243c25cb35e39c320a1a1d82bad30238b138f943e6407b24557ad6f2",
+        "source_location": {
+          "line": 973,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-13::ART-564"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [],
+      "validation_sample_ids": [
+        "sft_24c43ea15c6bb089572af8c9"
+      ]
+    },
+    "source_group_id": "SOURCEGROUP-27b826850edcf4acaa462fe72171be0b8dea490bac228f8bef25f10b2e13dd63"
+  },
+  "SFTV2-2a2eb654e5385177ef2b610d8edd8ca1514fde42a34b2aada5709ad3be187882": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "f8d443295adead1f3c8f24ff6b368b973017e2667cad8b080a9b80b3471462d1",
+        "raw_utf8_sha256": "c7229b626ed4ff00f71ef1e1ba17f639933b72d000ff97404051028e35b99c63",
+        "source_location": {
+          "line": 160,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-VIII::SEC-2::ART-106"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_61ab78c5208a89a459fd6aa7"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-b0aa09ef11a96371cbbc844ec697e2e798e144885819bbd9aa2c98e94b206580"
+  },
+  "SFTV2-2e0a5bafd97f7b38d0f6407dd1625e7c48d65d71aaefb0f6aa901d5c95ee6f5f": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "17e224945f5ba74f08d88d42e6235cd431abc76c152a613453276368f2dbb51b",
+        "raw_utf8_sha256": "f0be3364adc2bafbe63eef8f568ba55d6adaa2ba9a9ba191b40edddcd300b575",
+        "source_location": {
+          "line": 1238,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-76"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [],
+      "validation_sample_ids": [
+        "sft_1fbcc80744a94a4102159653"
+      ]
+    },
+    "source_group_id": "SOURCEGROUP-3221642de7a9311d34f7fcc90e71b03e90d7aa3fa30b695fb21011bc144ce887"
+  },
+  "SFTV2-42bafb34a5cf778fbf9a4a615a78dfd33b79b6c67f950102ea0bb220508ad57d": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "384a469eff17aeb8392a50d2276824f35ab56161e9f695a0b56f48f7707eeac3",
+        "raw_utf8_sha256": "8ee1e4b400f69753843557b4df2da52664989db6125db9c0e40fe027d10061cb",
+        "source_location": {
+          "line": 755,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-346"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_f1002151d3ff5cd9f6cc151d"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-de9af9df181690bf994ce8f2153c968bd8f466ae190b47e46e120c4710fdb258"
+  },
+  "SFTV2-4a3ab842dbfacfb91afe036c6d8fa89df89e1405a01fae24674d80fdd25eaa66": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "f7da248fd04e0b47dc4056146cf0cca4a123edc627940fe06874da3c228ac645",
+        "raw_utf8_sha256": "58de1e19d6338e0cc0d0993b1d56175828daa2bacccbceb0d297c2daabdd240d",
+        "source_location": {
+          "line": 1362,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [],
+      "validation_sample_ids": [
+        "sft_42ae7163a8458b9aeb075b28"
+      ]
+    },
+    "source_group_id": "SOURCEGROUP-a7165761df8a96b2967f814ae7ccbbf43712928f7bdcc05c9712d9e840298115"
+  },
+  "SFTV2-4bbdc8fa21542a40cdd6064d6ea39abb8f500e7e611ee389cee51918b5b747ba": {
+    "contextual_source_lineage": [
+      {
+        "evidence_id": "EV2-f7dbfe3322842821cae06167c1c1809eb7e5df0dc4a7a8745868fa9b049bd53c",
+        "source_record_id": "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-74",
+        "source_span": {
+          "end": 178,
+          "end_exclusive": true,
+          "start": 0,
+          "unit": "unicode_codepoint"
+        }
+      }
+    ],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "aa058d6bce9497e27ef7a61226c4227046e5877a826377188e5168c143cd167c",
+        "raw_utf8_sha256": "3d291c6444bc0c9ce349305294834c8f9ac5177b9c5b867bddfa8f40d5fa082f",
+        "source_location": {
+          "line": 1236,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-74"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_5e768b85df59df5a5731bd70"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-5b5facc1b2a56b43714f3d8fc454daf251215778adf5b4c968241bfeb82760b3"
+  },
+  "SFTV2-4d32278b6ea0c041e048be7978ae4d53efc6232ffae58c0d0c153b8ef69945b1": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "384a469eff17aeb8392a50d2276824f35ab56161e9f695a0b56f48f7707eeac3",
+        "raw_utf8_sha256": "8ee1e4b400f69753843557b4df2da52664989db6125db9c0e40fe027d10061cb",
+        "source_location": {
+          "line": 755,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-346"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_f1002151d3ff5cd9f6cc151d"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-de9af9df181690bf994ce8f2153c968bd8f466ae190b47e46e120c4710fdb258"
+  },
+  "SFTV2-504ea1568d97c1170796c73d4d8f58749bbc19d7d80fd25c907e55661a4bb21b": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "7e10ae163e59324fa55af8f14a2cb8f4e33f14a385154c87782645169b227d18",
+        "raw_utf8_sha256": "db139156c6cc3159f40474523ff566dc02cc739561f52095c9d5997c29e0e196",
+        "source_location": {
+          "line": 186,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::ND_81_2021_ND_CP::CHAP-IV::SEC-1::ART-17"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_0c6d999e39c4544f299d6ba2"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-c4960dc43390da7e816aac795cfeb3dc5d59ac6c2da8a1c364471f01c14eedce"
+  },
+  "SFTV2-6716ba61d1bc7af0156743a771050f08dbfa94b48dd57e99ad088770500ee8f1": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "7e10ae163e59324fa55af8f14a2cb8f4e33f14a385154c87782645169b227d18",
+        "raw_utf8_sha256": "db139156c6cc3159f40474523ff566dc02cc739561f52095c9d5997c29e0e196",
+        "source_location": {
+          "line": 186,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::ND_81_2021_ND_CP::CHAP-IV::SEC-1::ART-17"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_0c6d999e39c4544f299d6ba2"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-c4960dc43390da7e816aac795cfeb3dc5d59ac6c2da8a1c364471f01c14eedce"
+  },
+  "SFTV2-6ac3bd64b61f90ecb7526a44fbf646a03f319e3ad51fe9fd3867f4fc78f518bd": {
+    "contextual_source_lineage": [
+      {
+        "evidence_id": "EV2-303dc1676e078f5b3c25eb95280587cea2d57fdfe4a9a8b424e265f383eb9862",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-13::ART-564",
+        "source_span": {
+          "end": 22,
+          "end_exclusive": true,
+          "start": 0,
+          "unit": "unicode_codepoint"
+        }
+      },
+      {
+        "evidence_id": "EV2-2426987916a39b847b590da75d87ea7b482a93ae73a219f3d7207a1f9f8a26c5",
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-13::ART-564",
+        "source_span": {
+          "end": 102,
+          "end_exclusive": true,
+          "start": 23,
+          "unit": "unicode_codepoint"
+        }
+      }
+    ],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "42f14797ceccd943c17d6630e1e8ef0c557e3fa7e5414516260745e7a43d52f5",
+        "raw_utf8_sha256": "2bdc2051243c25cb35e39c320a1a1d82bad30238b138f943e6407b24557ad6f2",
+        "source_location": {
+          "line": 973,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XVI::SEC-13::ART-564"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [],
+      "validation_sample_ids": [
+        "sft_24c43ea15c6bb089572af8c9"
+      ]
+    },
+    "source_group_id": "SOURCEGROUP-27b826850edcf4acaa462fe72171be0b8dea490bac228f8bef25f10b2e13dd63"
+  },
+  "SFTV2-6c4f750d7b60c33a4aa0083322585d7b049cd0062396f5c0b58febeba69a1266": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "5431ee8b082ce1200447e4f03d584a1f3607ec129b728af924828952db268ad1",
+        "raw_utf8_sha256": "309961c1b34c6d4c86b9e1d9ff65c80ad0d84b7b996de6b440409a27e8310779",
+        "source_location": {
+          "line": 111,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-III::SEC-1::ART-57"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_7507c21803fe8830be7b751f"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-5d457e5610194bc5758763c51b8f915c972d37d2f450affa84d8387df83bbff2"
+  },
+  "SFTV2-73e8ce7ab76a3130c0a41cd98da3303ccecab75ebe23b4b30b2435eb77917206": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "384a469eff17aeb8392a50d2276824f35ab56161e9f695a0b56f48f7707eeac3",
+        "raw_utf8_sha256": "8ee1e4b400f69753843557b4df2da52664989db6125db9c0e40fe027d10061cb",
+        "source_location": {
+          "line": 755,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-346"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_f1002151d3ff5cd9f6cc151d"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-de9af9df181690bf994ce8f2153c968bd8f466ae190b47e46e120c4710fdb258"
+  },
+  "SFTV2-77bda4d363d1c184e82dbdbf02693b2fe4e2b0d8194dc9aef3d3d1435dedb3d0": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "c4b43d8d299eb66410735d10ace5ef2b3963df2c47ee47d0aab01da65e6fdab8",
+        "raw_utf8_sha256": "d93e83aeb58e6d4c30801c4cda1da6eeb2f52d117ec657aa3dfe89d1354abda6",
+        "source_location": {
+          "line": 1377,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-V::SEC-3::ART-77"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_461be49398e121363f0dea63"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-e6678d50ab3083eceb252a9879cf2b9a18f44d1c510cdfc2a2a1bf314ce696b2"
+  },
+  "SFTV2-79fa02434d17c943abde2be239741fdf6eb57d06e9cb1565bf961545510ff643": {
+    "contextual_source_lineage": [
+      {
+        "evidence_id": "EV2-1a0a81746c792984565ba89b0a2a3146dc0a89a8b84fb25960be17f3cd3309b1",
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-III::SEC-1::ART-57",
+        "source_span": {
+          "end": 41,
+          "end_exclusive": true,
+          "start": 0,
+          "unit": "unicode_codepoint"
+        }
+      }
+    ],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "5431ee8b082ce1200447e4f03d584a1f3607ec129b728af924828952db268ad1",
+        "raw_utf8_sha256": "309961c1b34c6d4c86b9e1d9ff65c80ad0d84b7b996de6b440409a27e8310779",
+        "source_location": {
+          "line": 111,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_43_2019_QH14::CHAP-III::SEC-1::ART-57"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_7507c21803fe8830be7b751f"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-5d457e5610194bc5758763c51b8f915c972d37d2f450affa84d8387df83bbff2"
+  },
+  "SFTV2-7a86eb8daf827a91fe95aa3b728e5cadebe10e0f4b57fc7876988efd5d724b8d": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "98b316a020d5b537b7a7c1924729a5b45a25e1e98673ec4d8bff2581b8f3e2ce",
+        "raw_utf8_sha256": "18c77d0cfb9c2b4f00d98d495fcc0f60f401718f4c2fa4634ea02937bcef7563",
+        "source_location": {
+          "line": 398,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-X::SEC-7::ART-187"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_66187b0f6115b470233d0fa1"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-6f7adb3bfcf1d1d7a9492bd50166115846921a42df942720b54783b39f806eab"
+  },
+  "SFTV2-7b672f12a1a92fbc1691ad0cda07718c017ea07dfe188c248450e4b8c7956265": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "c4b43d8d299eb66410735d10ace5ef2b3963df2c47ee47d0aab01da65e6fdab8",
+        "raw_utf8_sha256": "d93e83aeb58e6d4c30801c4cda1da6eeb2f52d117ec657aa3dfe89d1354abda6",
+        "source_location": {
+          "line": 1377,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-V::SEC-3::ART-77"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_461be49398e121363f0dea63"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-e6678d50ab3083eceb252a9879cf2b9a18f44d1c510cdfc2a2a1bf314ce696b2"
+  },
+  "SFTV2-7c8feb20686128b3a45063e46295f9ff8a0cab163644f1d77fc1ed259e460961": {
+    "contextual_source_lineage": [
+      {
+        "evidence_id": "EV2-b3a60c29562118929789f041f5e12462626459840bbff6476a3c945670b92255",
+        "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-X::SEC-7::ART-187",
+        "source_span": {
+          "end": 51,
+          "end_exclusive": true,
+          "start": 0,
+          "unit": "unicode_codepoint"
+        }
+      }
+    ],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "98b316a020d5b537b7a7c1924729a5b45a25e1e98673ec4d8bff2581b8f3e2ce",
+        "raw_utf8_sha256": "18c77d0cfb9c2b4f00d98d495fcc0f60f401718f4c2fa4634ea02937bcef7563",
+        "source_location": {
+          "line": 398,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-X::SEC-7::ART-187"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_66187b0f6115b470233d0fa1"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-6f7adb3bfcf1d1d7a9492bd50166115846921a42df942720b54783b39f806eab"
+  },
+  "SFTV2-88ae2eb848cbe4ea43c859d9e26a0df5f2c69b30d7ffb3fdc295263d401385df": {
+    "contextual_source_lineage": [
+      {
+        "evidence_id": "EV2-476b7ab9e600ae2a97f498fe0f0701b889fc01042fd695b35c59c01cffa59e3d",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62",
+        "source_span": {
+          "end": 98,
+          "end_exclusive": true,
+          "start": 0,
+          "unit": "unicode_codepoint"
+        }
+      }
+    ],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "f7da248fd04e0b47dc4056146cf0cca4a123edc627940fe06874da3c228ac645",
+        "raw_utf8_sha256": "58de1e19d6338e0cc0d0993b1d56175828daa2bacccbceb0d297c2daabdd240d",
+        "source_location": {
+          "line": 1362,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [],
+      "validation_sample_ids": [
+        "sft_42ae7163a8458b9aeb075b28"
+      ]
+    },
+    "source_group_id": "SOURCEGROUP-a7165761df8a96b2967f814ae7ccbbf43712928f7bdcc05c9712d9e840298115"
+  },
+  "SFTV2-9d3f6074952cf7a86ab945aa601f2223b58add3e7a0c6b07da47d1a7ed70aaaf": {
+    "contextual_source_lineage": [
+      {
+        "evidence_id": "EV2-9a20de3e0d296cabbd24ee28cbd0b7747885b4487b98710d8e86bee90a6288eb",
+        "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-VIII::SEC-1::ART-118",
+        "source_span": {
+          "end": 41,
+          "end_exclusive": true,
+          "start": 0,
+          "unit": "unicode_codepoint"
+        }
+      }
+    ],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "154bb9abb414f76a97aba199b5b3217344fb482ffd5bed1d9d883585967f0e23",
+        "raw_utf8_sha256": "f2e8d848d3e40bc53bef2e83ad8214c9293ade92c7ca43275d404138d3818dd8",
+        "source_location": {
+          "line": 329,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-VIII::SEC-1::ART-118"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_4ff2f28ddcfa56fc22b6196b"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-bda5182f1cbbf27187b7c14bf08d85130190abe22451218a3e7360ba700b5cbd"
+  },
+  "SFTV2-9d4074b9114037b6b1e52669a5b6e4152e3c9fd3d56a437daaa01c5991e418a5": {
+    "contextual_source_lineage": [
+      {
+        "evidence_id": "EV2-476b7ab9e600ae2a97f498fe0f0701b889fc01042fd695b35c59c01cffa59e3d",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62",
+        "source_span": {
+          "end": 98,
+          "end_exclusive": true,
+          "start": 0,
+          "unit": "unicode_codepoint"
+        }
+      },
+      {
+        "evidence_id": "EV2-7d6f6a163874e709be4190782c190c530a1f623f2d0f0c6e47d48b80abf25147",
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62",
+        "source_span": {
+          "end": 492,
+          "end_exclusive": true,
+          "start": 430,
+          "unit": "unicode_codepoint"
+        }
+      }
+    ],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "f7da248fd04e0b47dc4056146cf0cca4a123edc627940fe06874da3c228ac645",
+        "raw_utf8_sha256": "58de1e19d6338e0cc0d0993b1d56175828daa2bacccbceb0d297c2daabdd240d",
+        "source_location": {
+          "line": 1362,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-62"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [],
+      "validation_sample_ids": [
+        "sft_42ae7163a8458b9aeb075b28"
+      ]
+    },
+    "source_group_id": "SOURCEGROUP-a7165761df8a96b2967f814ae7ccbbf43712928f7bdcc05c9712d9e840298115"
+  },
+  "SFTV2-ac5a7d61e7ef75d508c714f081d7caa8cb6c040d88f25b8b28844d3c3008ad46": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "154bb9abb414f76a97aba199b5b3217344fb482ffd5bed1d9d883585967f0e23",
+        "raw_utf8_sha256": "f2e8d848d3e40bc53bef2e83ad8214c9293ade92c7ca43275d404138d3818dd8",
+        "source_location": {
+          "line": 329,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-VIII::SEC-1::ART-118"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_4ff2f28ddcfa56fc22b6196b"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-bda5182f1cbbf27187b7c14bf08d85130190abe22451218a3e7360ba700b5cbd"
+  },
+  "SFTV2-b7c0ca3d932df5e2abc488f4e0b558f3c9bbf73cc9942f6a0952753935f3f073": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "154bb9abb414f76a97aba199b5b3217344fb482ffd5bed1d9d883585967f0e23",
+        "raw_utf8_sha256": "f2e8d848d3e40bc53bef2e83ad8214c9293ade92c7ca43275d404138d3818dd8",
+        "source_location": {
+          "line": 329,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-VIII::SEC-1::ART-118"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_4ff2f28ddcfa56fc22b6196b"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-bda5182f1cbbf27187b7c14bf08d85130190abe22451218a3e7360ba700b5cbd"
+  },
+  "SFTV2-c4fa74a20487c075f6807e2d1aaefec4e553b292091274ef3574115dc984a02e": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "7e10ae163e59324fa55af8f14a2cb8f4e33f14a385154c87782645169b227d18",
+        "raw_utf8_sha256": "db139156c6cc3159f40474523ff566dc02cc739561f52095c9d5997c29e0e196",
+        "source_location": {
+          "line": 186,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::ND_81_2021_ND_CP::CHAP-IV::SEC-1::ART-17"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_0c6d999e39c4544f299d6ba2"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-c4960dc43390da7e816aac795cfeb3dc5d59ac6c2da8a1c364471f01c14eedce"
+  },
+  "SFTV2-cc7caaaddb3b50e05dd7fe62140a6c5f2f66568a6338e2cdd6de09ec33631131": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "98b316a020d5b537b7a7c1924729a5b45a25e1e98673ec4d8bff2581b8f3e2ce",
+        "raw_utf8_sha256": "18c77d0cfb9c2b4f00d98d495fcc0f60f401718f4c2fa4634ea02937bcef7563",
+        "source_location": {
+          "line": 398,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::LUAT_27_2023_QH15::CHAP-X::SEC-7::ART-187"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_66187b0f6115b470233d0fa1"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-6f7adb3bfcf1d1d7a9492bd50166115846921a42df942720b54783b39f806eab"
+  },
+  "SFTV2-f0a100a028e904c550f1856ae15025d144aea30db110d2414af4ede1e7ffa72c": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "aa058d6bce9497e27ef7a61226c4227046e5877a826377188e5168c143cd167c",
+        "raw_utf8_sha256": "3d291c6444bc0c9ce349305294834c8f9ac5177b9c5b867bddfa8f40d5fa082f",
+        "source_location": {
+          "line": 1236,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-74"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_5e768b85df59df5a5731bd70"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-5b5facc1b2a56b43714f3d8fc454daf251215778adf5b4c968241bfeb82760b3"
+  },
+  "SFTV2-f9bba0f04f3b2fdda50965d4806905faa8694a8211a757441aed99fc71b7fe13": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "17e224945f5ba74f08d88d42e6235cd431abc76c152a613453276368f2dbb51b",
+        "raw_utf8_sha256": "f0be3364adc2bafbe63eef8f568ba55d6adaa2ba9a9ba191b40edddcd300b575",
+        "source_location": {
+          "line": 1238,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-76"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [],
+      "validation_sample_ids": [
+        "sft_1fbcc80744a94a4102159653"
+      ]
+    },
+    "source_group_id": "SOURCEGROUP-3221642de7a9311d34f7fcc90e71b03e90d7aa3fa30b695fb21011bc144ce887"
+  },
+  "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4": {
+    "contextual_source_lineage": [],
+    "dependency_lineage": [],
+    "direct_source_lineage": [
+      {
+        "projection_record_sha256": "aa058d6bce9497e27ef7a61226c4227046e5877a826377188e5168c143cd167c",
+        "raw_utf8_sha256": "3d291c6444bc0c9ce349305294834c8f9ac5177b9c5b867bddfa8f40d5fa082f",
+        "source_location": {
+          "line": 1236,
+          "path": "data_pipeline/data/02_cleaned/parsed_legal_articles.jsonl"
+        },
+        "source_record_id": "DOC::ND_145_2020_ND_CP::CHAP-IX::SEC-1::ART-74"
+      }
+    ],
+    "historical_exposure": {
+      "base_model_pretraining_exposure": "UNKNOWN",
+      "memorization_proven": false,
+      "semantic_exposure": "UNKNOWN",
+      "train_sample_ids": [
+        "sft_5e768b85df59df5a5731bd70"
+      ],
+      "validation_sample_ids": []
+    },
+    "source_group_id": "SOURCEGROUP-5b5facc1b2a56b43714f3d8fc454daf251215778adf5b4c968241bfeb82760b3"
+  }
+}

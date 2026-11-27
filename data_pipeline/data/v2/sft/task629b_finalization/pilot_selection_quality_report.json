@@ -1,0 +1,156 @@
+{
+  "authenticated_approval": "NOT_PROVIDED",
+  "deduplication": {
+    "automatic_exclusions": 0,
+    "candidate_count": 28,
+    "distinct_raw_answers": 27,
+    "near_method": "word3 Unicode shingles; Jaccard>=0.8 OR shorter containment>=0.9; no embeddings or semantic equivalence claim",
+    "near_question_candidate_pairs": 0,
+    "normalization": "NFC/casefold/collapse whitespace; citation retained",
+    "normalized_exact_answer_pairs": 1,
+    "normalized_exact_qa_pairs": 0,
+    "normalized_exact_question_pairs": 0,
+    "pairs": [
+      {
+        "a": "SFTV2-REV-9e3011d3be1c644e0890747d8fd497647b48d8feab57700d8426773077565252",
+        "a_original_id": "SFTV2-f0a100a028e904c550f1856ae15025d144aea30db110d2414af4ede1e7ffa72c",
+        "b": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+        "b_original_id": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+        "finding": "REVIEW_REQUIRED_NO_AUTOMATIC_EXCLUSION",
+        "near_question_candidate": false,
+        "normalized_exact_answer": true,
+        "normalized_exact_qa": false,
+        "normalized_exact_question": false,
+        "note": "Same answer/source does not prove duplicate objective. These are lexical candidates, not semantic findings.",
+        "raw_exact_answer": true,
+        "shorter_containment": 0.1282051282051282,
+        "word3_jaccard": 0.05813953488372093
+      }
+    ],
+    "possible_unordered_pairs": 378,
+    "raw_answer_repeated_occurrences_beyond_first": 1,
+    "semantic_leakage": "UNVERIFIED"
+  },
+  "document_distribution": {
+    "145/2020/NĐ-CP": 4,
+    "27/2023/QH15": 6,
+    "43/2019/QH14": 4,
+    "45/2019/QH14": 6,
+    "81/2021/NĐ-CP": 3,
+    "91/2015/QH13": 5
+  },
+  "domain_distribution": {
+    "education": 7,
+    "housing": 11,
+    "labor": 10
+  },
+  "expert_review": "PENDING",
+  "human_content_review": "NOT_VERIFIED_BY_THIS_REQUEST",
+  "independent_benchmark_review": "PENDING",
+  "new_findings": "Sample12 gap additions require human confirmation; duplicate candidates remain REVIEW_REQUIRED, no exclusions beyond06/10.",
+  "original_A_risk_distribution": {
+    "HIGH": 27,
+    "LOW": 3
+  },
+  "original_document_distribution": {
+    "145/2020/NĐ-CP": 5,
+    "27/2023/QH15": 6,
+    "43/2019/QH14": 4,
+    "45/2019/QH14": 6,
+    "81/2021/NĐ-CP": 3,
+    "91/2015/QH13": 6
+  },
+  "original_domain_distribution": {
+    "education": 7,
+    "housing": 12,
+    "labor": 11
+  },
+  "proposed_risk_distribution": {
+    "HIGH": 27,
+    "LOW": 1
+  },
+  "protection": {
+    "accepted": 423,
+    "effective": 437,
+    "new_dependencies": 0,
+    "new_sources": 0,
+    "original": 414,
+    "scope": "declared pilot lexical/source guard only; semantic leakage UNVERIFIED",
+    "unchanged": true,
+    "violations": 0
+  },
+  "question_type_distribution": {
+    "original": {
+      "ARTICLE_FULL": 11,
+      "CLARIFICATION": 3,
+      "CLAUSE_SPECIFIC": 4,
+      "CONDITIONS": 4,
+      "EXCEPTIONS": 1,
+      "MULTI_CLAUSE": 1,
+      "POINT_SPECIFIC": 2,
+      "PRACTICAL_APPLICATION": 0,
+      "RIGHTS_AND_OBLIGATIONS": 4
+    },
+    "selected_including_conditional": {
+      "ARTICLE_FULL": 11,
+      "CLARIFICATION": 3,
+      "CLAUSE_SPECIFIC": 5,
+      "CONDITIONS": 5,
+      "EXCEPTIONS": 0,
+      "MULTI_CLAUSE": 1,
+      "POINT_SPECIFIC": 2,
+      "PRACTICAL_APPLICATION": 0,
+      "RIGHTS_AND_OBLIGATIONS": 1
+    },
+    "selected_without_selection_condition": {
+      "ARTICLE_FULL": 11,
+      "CLARIFICATION": 2,
+      "CLAUSE_SPECIFIC": 5,
+      "CONDITIONS": 5,
+      "EXCEPTIONS": 0,
+      "MULTI_CLAUSE": 1,
+      "POINT_SPECIFIC": 2,
+      "PRACTICAL_APPLICATION": 0,
+      "RIGHTS_AND_OBLIGATIONS": 1
+    }
+  },
+  "release_eligible": false,
+  "scope": "SNAPSHOT_ONLY_CANDIDATE_ONLY",
+  "scope_logic_review": "Previously reviewed A/B pair-specific dimensions retained; selected payload hashes unchanged. Sample12 source-first focused gap review adds unselected proposal. Traceability is not a semantic entailment proof.",
+  "selected_is_not_training_ready": true,
+  "semantic_free_text_capability": "NOT_VERIFIED",
+  "source_span_evidence_checks": "PASS_EXACT_SLICES_HASHES_AND_PINNED_EVIDENCE_IDS",
+  "split_group_integrity": {
+    "assigned_splits": 0,
+    "groups": {
+      "SOURCEGROUP-27b826850edcf4acaa462fe72171be0b8dea490bac228f8bef25f10b2e13dd63": 3,
+      "SOURCEGROUP-3221642de7a9311d34f7fcc90e71b03e90d7aa3fa30b695fb21011bc144ce887": 1,
+      "SOURCEGROUP-5b5facc1b2a56b43714f3d8fc454daf251215778adf5b4c968241bfeb82760b3": 3,
+      "SOURCEGROUP-5d457e5610194bc5758763c51b8f915c972d37d2f450affa84d8387df83bbff2": 3,
+      "SOURCEGROUP-6f7adb3bfcf1d1d7a9492bd50166115846921a42df942720b54783b39f806eab": 3,
+      "SOURCEGROUP-a7165761df8a96b2967f814ae7ccbbf43712928f7bdcc05c9712d9e840298115": 3,
+      "SOURCEGROUP-b0aa09ef11a96371cbbc844ec697e2e798e144885819bbd9aa2c98e94b206580": 1,
+      "SOURCEGROUP-bda5182f1cbbf27187b7c14bf08d85130190abe22451218a3e7360ba700b5cbd": 3,
+      "SOURCEGROUP-c4960dc43390da7e816aac795cfeb3dc5d59ac6c2da8a1c364471f01c14eedce": 3,
+      "SOURCEGROUP-de9af9df181690bf994ce8f2153c968bd8f466ae190b47e46e120c4710fdb258": 2,
+      "SOURCEGROUP-e6678d50ab3083eceb252a9879cf2b9a18f44d1c510cdfc2a2a1bf314ce696b2": 3
+    },
+    "preserved": true
+  },
+  "statistics": {
+    "authenticated_approvals": 0,
+    "conditional_selection": 1,
+    "distinct_selected_sources": 11,
+    "excluded": 2,
+    "human_content_approved_verified": 0,
+    "keep_original": 17,
+    "new_revision_proposals_not_selected": 1,
+    "original_inventory": 30,
+    "select_revision_unconditional": 10,
+    "selected_original_versions": 17,
+    "selected_revision_versions_including_conditional": 11,
+    "selected_without_outstanding_selection_condition": 27,
+    "total_selected_including_conditional": 28
+  },
+  "training_export": "BLOCKED"
+}

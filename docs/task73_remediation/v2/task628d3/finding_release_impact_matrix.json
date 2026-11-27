@@ -1,0 +1,162 @@
+{
+  "findings": [
+    {
+      "actual_decision": null,
+      "correction": "Whole-input bounded checks, explicit capabilities; no substring semantic blessing",
+      "d2_resolution_status": "MITIGATED",
+      "evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ],
+      "finding_id": "D1-001",
+      "intended_use_restriction": "Assessor screening only; all semantic approvals from actual scoped review. No automatic SFT or gold acceptance.",
+      "original_severity": "P1",
+      "proposed_release_condition": "Accept bounded capability limits and route every UNKNOWN/changed relation to reviewer; no free-text claim.",
+      "release_impact": [
+        "TRAINING_DATA_RISK",
+        "CONTROLLED_LIMITATION",
+        "FUTURE_RESEARCH"
+      ],
+      "remaining_limitation": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "root_cause": "Assessor returns SUPPORTED/source_complete_candidate=true for changed subject/negation, AND→OR or extra contradicting conclusion when source substrings remain."
+    },
+    {
+      "actual_decision": null,
+      "correction": "Source-first adapter rejects six mutations; D2 actual-file checks and separate review layer",
+      "d2_resolution_status": "PARTIALLY_RESOLVED",
+      "evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ],
+      "finding_id": "D1-002",
+      "intended_use_restriction": "Valid enum/schema/hash never authorizes content release.",
+      "original_severity": "P1",
+      "proposed_release_condition": "Authenticated content review/proof binding before any release; keep six mutation guards and review-blocking verdicts.",
+      "release_impact": [
+        "RELEASE_BLOCKER",
+        "TRAINING_DATA_RISK"
+      ],
+      "remaining_limitation": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "root_cause": "Core validator accepts in-memory OR→AND, missing connective, flipped local verdict, compound→atomic, wrong AMOUNT alias and clause3 question bound to clause1 evidence."
+    },
+    {
+      "actual_decision": null,
+      "correction": "Content-only role function; all109 preserved; source relevance separate",
+      "d2_resolution_status": "MITIGATED",
+      "evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ],
+      "finding_id": "D1-003",
+      "intended_use_restriction": "Granularity proposals assist review; never count compound children as independent rules without adjudication.",
+      "original_severity": "P1",
+      "proposed_release_condition": "Confirm unresolved roles and condition/parent boundaries; keep foreign-source relevance separate.",
+      "release_impact": [
+        "TRAINING_DATA_RISK",
+        "CONTROLLED_LIMITATION"
+      ],
+      "remaining_limitation": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "root_cause": "Three civil clause strings are COMPOUND when asked under BLDS450 but ATOMIC_SEMANTIC_CLAIM under BLLD101 because role depends on matched facets in asked scope."
+    },
+    {
+      "actual_decision": null,
+      "correction": "Scoped eight-pilot inventory, A/B proposals, versioned union and exposure",
+      "d2_resolution_status": "REVIEW_REQUIRED",
+      "evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ],
+      "finding_id": "D1-004",
+      "intended_use_restriction": "No unseen-by-ID claim for option A with seen train dependencies; no released benchmark before scope/closure choice.",
+      "original_severity": "P1",
+      "proposed_release_condition": "Researcher selects A/B and IDENTIFY/EXPLAIN; freeze required closure, exposure strata and independent reference answer.",
+      "release_impact": [
+        "RELEASE_BLOCKER",
+        "BENCHMARK_VALIDITY_RISK"
+      ],
+      "remaining_limitation": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "root_cause": "Article57 who-question needs scoped office-holder references: all nine Articles48–56 are seen in train, 38 related samples, none in blocklist. Candidate ND81 Article31 target is seen in validation (2 samples), not blocklisted."
+    },
+    {
+      "actual_decision": null,
+      "correction": "Typed exception/context/positive graph; typed-cycle policy",
+      "d2_resolution_status": "MITIGATED",
+      "evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ],
+      "finding_id": "D1-005",
+      "intended_use_restriction": "Typed graph is annotation proposal, not legal authority or positive inference of exception.",
+      "original_severity": "P2",
+      "proposed_release_condition": "Confirm EXCEPTS clause2, context pairing, AND/OR and canonical aliases; abstain outside source scope.",
+      "release_impact": [
+        "TRAINING_DATA_RISK",
+        "CONTROLLED_LIMITATION"
+      ],
+      "remaining_limitation": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "root_cause": "requires_facets forms a two-node cycle between duty and exception; EXCEPTS relation exists separately. Code terminates with a visited set, but untyped positive requires can be mistaken for legal prerequisites."
+    },
+    {
+      "actual_decision": null,
+      "correction": "Seven dimensions/six facets; source relevance includes comparison; answer vs additions separated",
+      "d2_resolution_status": "MITIGATED",
+      "evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ],
+      "finding_id": "D1-006",
+      "intended_use_restriction": "Claim correctness, whole-answer completeness and review advice remain separate; no aggregate proxy approvals.",
+      "original_severity": "P2",
+      "proposed_release_condition": "Review all21 cases/109 claims, especially incomplete/extra-claim/foreign/parent-error cases.",
+      "release_impact": [
+        "TRAINING_DATA_RISK",
+        "CONTROLLED_LIMITATION"
+      ],
+      "remaining_limitation": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "root_cause": "Contradictory military conclusion has source_relevance UNKNOWN despite direct exception comparison; all four foreign-source children have completeness PARTIALLY_SUPPORTED even though no asked-scope rule is aligned. Review suggestion is classified as a legal context-dependent claim."
+    },
+    {
+      "actual_decision": null,
+      "correction": "Separately authored46 finite fixtures, independent lexical leakage implementation; no blind expert oracle",
+      "d2_resolution_status": "PARTIALLY_RESOLVED",
+      "evidence": [
+        "data_pipeline/data/v2/gold/task628d2/adversarial_regression_results.json",
+        "docs/task73_remediation/v2/task628d2/test_results.txt"
+      ],
+      "finding_id": "D1-007",
+      "intended_use_restriction": "Finite fixtures validate known checks; not generalization accuracy, independent human gold or 150-question benchmark.",
+      "original_severity": "P2",
+      "proposed_release_condition": "Independent human reference answers and rubrics for benchmark; a research pilot need not wait for a general semantic engine.",
+      "release_impact": [
+        "BENCHMARK_VALIDITY_RISK",
+        "FUTURE_RESEARCH"
+      ],
+      "remaining_limitation": [
+        "No independently adjudicated semantic gold; arbitrary free text NOT_VERIFIED.",
+        "Human/expert decisions and A/B benchmark scope approval pending."
+      ],
+      "root_cause": "Tests build expected inventory via b.build() and use its facet quotes as deletion oracle. 39 deletion tests do alter answer text (not just metadata), but do not validate arbitrary actors, negation, AND/OR or unseen paraphrases. Core validator imports the same leakage implementation as builder."
+    }
+  ],
+  "release_decision": null,
+  "review_origin": "AI_RESEARCH_PREPARATION_NOT_HUMAN_APPROVAL",
+  "training_export": "BLOCKED"
+}

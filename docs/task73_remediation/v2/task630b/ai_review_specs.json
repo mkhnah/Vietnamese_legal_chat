@@ -1,0 +1,520 @@
+[
+  {
+    "display_number": 1,
+    "original_candidate_id": "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d",
+    "objective": "Kênh tuyển dụng",
+    "must_preserve": "Giữ quyền tuyển trực tiếp HOẶC qua tổ chức dịch vụ việc làm/doanh nghiệp cho thuê lại, theo nhu cầu người sử dụng lao động.",
+    "content_assessment": "Trích khoản 1 đúng trọng tâm; tên hai kênh trung gian không bị đồng nhất.",
+    "remaining_limitations": "Tra cứu kênh tuyển dụng, không suy ra điều kiện cấp phép cho trung gian.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 2,
+    "original_candidate_id": "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118",
+    "objective": "Chi phí tuyển dụng",
+    "must_preserve": "Người lao động KHÔNG phải trả chi phí tuyển dụng.",
+    "content_assessment": "Câu hỏi yes/no nhưng đáp án mở bằng tiêu đề và số khoản; có thể trả lời Không ngay.",
+    "remaining_limitations": "Không mở rộng thành mọi khoản phí trong quan hệ lao động.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Người lao động có phải trả chi phí tuyển dụng không?",
+      "answer_body": "Không. Người lao động không phải trả chi phí cho việc tuyển dụng lao động.",
+      "answer_strategy": "FAITHFUL_PARAPHRASE"
+    }
+  },
+  {
+    "display_number": 3,
+    "original_candidate_id": "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9",
+    "objective": "Tên gọi hợp đồng",
+    "must_preserve": "Tên khác nhưng có việc làm có trả công, tiền lương VÀ sự quản lý, điều hành, giám sát của một bên thì được coi là hợp đồng lao động.",
+    "content_assessment": "Đáp án chép thêm định nghĩa ở đoạn đầu khoản 1; câu hỏi chỉ cần đoạn nhận diện thỏa thuận mang tên khác.",
+    "remaining_limitations": "Không xác định một hợp đồng thực tế khi chưa có nội dung và quan hệ các bên.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Thỏa thuận mang tên gọi khác có thể vẫn được coi là hợp đồng lao động trong trường hợp nào theo khoản 1 Điều 13 Bộ luật Lao động?",
+      "answer_body": "Dù mang tên gọi khác, thỏa thuận giữa hai bên được coi là hợp đồng lao động nếu có nội dung thể hiện về việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên.",
+      "answer_strategy": "CONDITIONAL_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 4,
+    "original_candidate_id": "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd",
+    "objective": "Thời điểm giao kết",
+    "must_preserve": "Người sử dụng lao động phải giao kết với người lao động TRƯỚC khi nhận vào làm việc.",
+    "content_assessment": "Một mệnh đề đủ, đúng đối tượng và trước/sau; không cần tạo revision chỉ để bỏ tiêu đề.",
+    "remaining_limitations": "Không suy ra ngoại lệ, chế tài hay thời hạn ký cụ thể ngoài nguồn.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 5,
+    "original_candidate_id": "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25",
+    "objective": "Ba hành vi bị cấm",
+    "must_preserve": "Đủ 3 hành vi: giữ bản chính; yêu cầu bảo đảm tiền/tài sản; buộc làm việc trả nợ; chủ thể là người sử dụng lao động.",
+    "content_assessment": "Tiêu đề cung cấp chủ thể và ngữ nghĩa cấm cho danh sách; toàn Điều 17 phù hợp yêu cầu.",
+    "remaining_limitations": "Không thêm chế tài hoặc ngoại lệ không có trong Điều 17.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 6,
+    "original_candidate_id": "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a",
+    "objective": "Giấy tờ bản chính",
+    "must_preserve": "Người sử dụng lao động không được giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động khi giao kết/thực hiện hợp đồng.",
+    "content_assessment": "Câu hỏi lặp hành vi hai lần; đáp án là cụm động từ phải đọc cùng tiêu đề mới thấy chủ thể/cấm.",
+    "remaining_limitations": "Giữ giới hạn bản chính; không suy diễn việc xử lý bản sao.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Khi giao kết, thực hiện hợp đồng lao động, người sử dụng lao động không được giữ bản chính những giấy tờ nào của người lao động?",
+      "answer_body": "Người sử dụng lao động không được giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động khi giao kết, thực hiện hợp đồng lao động.",
+      "answer_strategy": "FAITHFUL_PARAPHRASE"
+    }
+  },
+  {
+    "display_number": 7,
+    "original_candidate_id": "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9",
+    "objective": "Lương thử việc",
+    "must_preserve": "Hai bên thỏa thuận; ít nhất 85% mức lương của công việc đó.",
+    "content_assessment": "Đã đủ chủ thể thỏa thuận và cận dưới, mẫu ngắn; giữ nguyên hỗ trợ tra cứu tỷ lệ.",
+    "remaining_limitations": "Chưa tính tiền theo một tình huống, không biến 85% thành mức cố định.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 8,
+    "original_candidate_id": "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a",
+    "objective": "Kết thúc thử việc",
+    "must_preserve": "Phải thông báo; đạt: tiếp tục HĐLĐ có thỏa thuận thử việc HOẶC giao kết HĐLĐ khi trước đó HĐ thử việc; không đạt: chấm dứt HĐ đã giao kết/HĐ thử việc.",
+    "content_assessment": "Đoạn dài có hai loại hợp đồng và hai kết quả; chia nhánh giúp tránh bỏ nhánh đạt tương ứng loại hợp đồng.",
+    "remaining_limitations": "Không đưa quyền hủy trong thời gian thử việc ở khoản 2 vào câu hỏi kết thúc thử việc.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Kết thúc thử việc, người sử dụng lao động phải thông báo kết quả và xử lý hợp đồng ra sao theo khoản 1 Điều 27 Bộ luật Lao động?",
+      "answer_body": "Người sử dụng lao động phải thông báo kết quả thử việc cho người lao động khi kết thúc thời gian thử việc.\n\n- Nếu đạt yêu cầu: tiếp tục thực hiện hợp đồng lao động đã giao kết khi thỏa thuận thử việc nằm trong hợp đồng lao động; hoặc phải giao kết hợp đồng lao động khi trước đó giao kết hợp đồng thử việc.\n- Nếu không đạt yêu cầu: chấm dứt hợp đồng lao động đã giao kết hoặc hợp đồng thử việc.",
+      "answer_strategy": "CONDITIONAL_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 9,
+    "original_candidate_id": "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec",
+    "objective": "Hủy trong thử việc",
+    "must_preserve": "Mỗi bên có quyền hủy HĐ thử việc HOẶC HĐLĐ đã giao kết TRONG thời gian thử việc; không báo trước VÀ không bồi thường.",
+    "content_assessment": "Cụm gắn với yêu cầu nghe máy móc; có thể hỏi thẳng có cần báo trước và bồi thường không.",
+    "remaining_limitations": "Không áp dụng kết luận này sau khi thời gian thử việc đã kết thúc.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Trong thời gian thử việc, mỗi bên có quyền hủy hợp đồng mà không cần báo trước và không phải bồi thường không?",
+      "answer_body": "Có. Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường.",
+      "answer_strategy": "FAITHFUL_PARAPHRASE"
+    }
+  },
+  {
+    "display_number": 10,
+    "original_candidate_id": "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605",
+    "objective": "Đào tạo hằng năm",
+    "must_preserve": "Người sử dụng lao động: kế hoạch hằng năm + kinh phí + đào tạo trước chuyển nghề; báo kết quả hằng năm cho cơ quan chuyên môn lao động thuộc UBND tỉnh.",
+    "content_assessment": "Hai khoản dài; gom thành nghĩa vụ đào tạo và nghĩa vụ báo cáo, giữ đào tạo trước chuyển nghề thường dễ bị bỏ.",
+    "remaining_limitations": "Không suy ra mẫu báo cáo, hạn ngày cụ thể hoặc tên cơ quan hiện tại.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Người sử dụng lao động phải tổ chức đào tạo và báo cáo kết quả hằng năm như thế nào theo Điều 60 Bộ luật Lao động?",
+      "answer_body": "Người sử dụng lao động có hai nhóm trách nhiệm:\n\n- Đào tạo: xây dựng kế hoạch hằng năm và dành kinh phí cho đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề, phát triển kỹ năng nghề cho người lao động đang làm việc cho mình; đào tạo người lao động trước khi chuyển làm nghề khác cho mình.\n- Thông báo kết quả: hằng năm thông báo kết quả đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề cho cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh.",
+      "answer_strategy": "MULTI_CLAUSE_SYNTHESIS"
+    }
+  },
+  {
+    "display_number": 11,
+    "original_candidate_id": "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903",
+    "objective": "Nơi nhận thông báo đào tạo",
+    "must_preserve": "Hằng năm người sử dụng lao động thông báo kết quả đào tạo/bồi dưỡng/nâng cao trình độ kỹ năng nghề cho cơ quan chuyên môn về lao động thuộc UBND cấp tỉnh.",
+    "content_assessment": "Tiêu đề rất dài so với câu hỏi chỉ hỏi cơ quan nhận; có thể trả lời bằng tên cơ quan rồi chu kỳ.",
+    "remaining_limitations": "Chỉ tên cơ quan trong snapshot; chưa xác minh tổ chức bộ máy hiện tại.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Cơ quan nào nhận thông báo kết quả đào tạo, bồi dưỡng, nâng cao kỹ năng nghề hằng năm của người sử dụng lao động theo khoản 2 Điều 60?",
+      "answer_body": "Cơ quan chuyên môn về lao động thuộc Ủy ban nhân dân cấp tỉnh. Người sử dụng lao động phải thông báo hằng năm kết quả đào tạo, bồi dưỡng, nâng cao trình độ, kỹ năng nghề cho cơ quan này.",
+      "answer_strategy": "FAITHFUL_PARAPHRASE"
+    }
+  },
+  {
+    "display_number": 12,
+    "original_candidate_id": "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b",
+    "objective": "Thời hạn giấy phép",
+    "must_preserve": "Tối đa 02 năm; chỉ gia hạn MỘT lần; thời hạn gia hạn tối đa 02 năm.",
+    "content_assessment": "Câu hỏi mỗi lần dễ gợi nhiều lần; đổi thành lần gia hạn, tách ba giới hạn rõ ràng.",
+    "remaining_limitations": "Không cộng thành quyền đương nhiên làm việc 4 năm hoặc đủ điều kiện gia hạn.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Giấy phép lao động có thời hạn tối đa bao lâu, được gia hạn mấy lần và thời hạn gia hạn tối đa là bao lâu theo Điều 155 Bộ luật Lao động?",
+      "answer_body": "- Thời hạn giấy phép lao động: tối đa 02 năm.\n- Số lần gia hạn: chỉ một lần.\n- Thời hạn của lần gia hạn: tối đa 02 năm.",
+      "answer_strategy": "STRUCTURED_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 13,
+    "original_candidate_id": "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6",
+    "objective": "Làm rõ giấy phép",
+    "must_preserve": "Phân biệt cấp/gia hạn; thời hạn/ngày hồ sơ; lần gia hạn trước; không kết luận trường hợp cụ thể; không cần thông tin định danh.",
+    "content_assessment": "Hỏi thêm dữ kiện đúng nhu cầu đối chiếu trường hợp; câu bảo vệ riêng tư là hướng dẫn hội thoại, không phải quy định tại Điều 155.",
+    "remaining_limitations": "Không tự tính hạn, điều kiện cấp/gia hạn cần căn cứ khác ngoài Điều 155.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 14,
+    "original_candidate_id": "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119",
+    "objective": "Ba thời hiệu",
+    "must_preserve": "Tranh chấp lao động tập thể VỀ QUYỀN: hòa giải viên 06 tháng; trọng tài 09 tháng; Tòa 01 năm; cùng mốc phát hiện hành vi mà bên tranh chấp cho rằng quyền hợp pháp bị vi phạm.",
+    "content_assessment": "Ba lần lặp cùng mốc dài; có thể nêu mốc chung một lần rồi liệt kê đúng từng cơ chế.",
+    "remaining_limitations": "Không thay mốc phát hiện bằng ngày hành vi xảy ra; không đổi thời hiệu thành thời hạn cơ quan xử lý.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Thời hiệu yêu cầu giải quyết tranh chấp lao động tập thể về quyền tại hòa giải viên, Hội đồng trọng tài và Tòa án khác nhau thế nào theo Điều 194 Bộ luật Lao động?",
+      "answer_body": "Đối với tranh chấp lao động tập thể về quyền:\n\n- Yêu cầu hòa giải viên lao động thực hiện hòa giải: 06 tháng.\n- Yêu cầu Hội đồng trọng tài lao động giải quyết: 09 tháng.\n- Yêu cầu Tòa án giải quyết: 01 năm.\n\nCả ba thời hiệu đều tính kể từ ngày phát hiện ra hành vi mà bên tranh chấp cho rằng quyền hợp pháp của mình bị vi phạm.",
+      "answer_strategy": "MULTI_CLAUSE_SYNTHESIS"
+    }
+  },
+  {
+    "display_number": 15,
+    "original_candidate_id": "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57",
+    "objective": "Thời hiệu Tòa án",
+    "must_preserve": "01 năm kể từ ngày phát hiện hành vi mà bên tranh chấp cho rằng quyền hợp pháp của mình bị vi phạm; tranh chấp tập thể về quyền.",
+    "content_assessment": "Khoản 3 riêng đủ trả lời; cùng nguồn với mẫu 14 nhưng mục tiêu một cơ chế nên giữ.",
+    "remaining_limitations": "Không coi mốc này là ngày phát sinh tranh chấp hoặc thời gian Tòa giải quyết.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 16,
+    "original_candidate_id": "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba",
+    "objective": "Bắt buộc và phổ cập",
+    "must_preserve": "Tiểu học bắt buộc; Nhà nước phổ cập mầm non cho trẻ 05 tuổi VÀ trung học cơ sở.",
+    "content_assessment": "Hai khái niệm dễ nhập làm một; trình bày thành hai dòng để bảo toàn khác biệt.",
+    "remaining_limitations": "Không suy ra mọi cấp phổ cập đều bắt buộc hoặc dùng nội dung sửa đổi chưa có.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Theo khoản 1 Điều 14 Luật Giáo dục, giáo dục bắt buộc và phổ cập giáo dục được quy định khác nhau thế nào?",
+      "answer_body": "- Giáo dục bắt buộc: giáo dục tiểu học.\n- Nhà nước thực hiện phổ cập giáo dục mầm non cho trẻ em 05 tuổi và phổ cập giáo dục trung học cơ sở.",
+      "answer_strategy": "STRUCTURED_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 17,
+    "original_candidate_id": "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c",
+    "objective": "Trách nhiệm hai nhóm",
+    "must_preserve": "Khoản 2: Nhà nước thực hiện bắt buộc toàn quốc, quyết định kế hoạch/bảo đảm điều kiện phổ cập; khoản 4: gia đình/người giám hộ tạo điều kiện cho thành viên đúng độ tuổi học phổ cập VÀ hoàn thành bắt buộc.",
+    "content_assessment": "Câu gia đình hoặc người giám hộ cần giữ hai nhóm trách nhiệm; phân nhãn mỗi nhóm dễ đọc hơn.",
+    "remaining_limitations": "Không biến mẫu thành trả lời toàn Điều 14: không hỏi khoản 1,3; không bỏ điều kiện độ tuổi.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Nhà nước và gia đình, người giám hộ có trách nhiệm gì về phổ cập và giáo dục bắt buộc theo khoản 2, khoản 4 Điều 14 Luật Giáo dục?",
+      "answer_body": "- Nhà nước: chịu trách nhiệm thực hiện giáo dục bắt buộc trong cả nước; quyết định kế hoạch, bảo đảm các điều kiện để thực hiện phổ cập giáo dục.\n- Gia đình, người giám hộ: tạo điều kiện cho các thành viên của gia đình trong độ tuổi quy định được học tập để thực hiện phổ cập giáo dục và hoàn thành giáo dục bắt buộc.",
+      "answer_strategy": "MULTI_CLAUSE_SYNTHESIS"
+    }
+  },
+  {
+    "display_number": 18,
+    "original_candidate_id": "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4",
+    "objective": "Sáu hành vi giáo dục",
+    "must_preserve": "Giữ đủ 6 nhóm cấm trong cơ sở giáo dục, bao gồm ép học thêm thu tiền và lợi dụng tài trợ ép đóng góp.",
+    "content_assessment": "Toàn điều có cấu trúc liệt kê rõ, không cần diễn giải dài thêm để tạo diversity.",
+    "remaining_limitations": "Không quy kết vi phạm cho tình huống chưa rõ hành vi/địa điểm.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 19,
+    "original_candidate_id": "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086",
+    "objective": "Ép học thêm thu tiền",
+    "must_preserve": "Trong cơ sở giáo dục, ép buộc học sinh học thêm để thu tiền là hành vi bị nghiêm cấm.",
+    "content_assessment": "Đáp án cụm danh từ chỉ có ngữ nghĩa cấm nhờ tiêu đề; câu hỏi quy định thế nào hơi vòng.",
+    "remaining_limitations": "Không mở rộng cấm sang mọi hoạt động học thêm tự nguyện.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Ép buộc học sinh học thêm để thu tiền trong cơ sở giáo dục có phải là hành vi bị nghiêm cấm theo khoản 5 Điều 22 Luật Giáo dục không?",
+      "answer_body": "Có. Ép buộc học sinh học thêm để thu tiền là hành vi bị nghiêm cấm trong cơ sở giáo dục.",
+      "answer_strategy": "FAITHFUL_PARAPHRASE"
+    }
+  },
+  {
+    "display_number": 20,
+    "original_candidate_id": "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4",
+    "objective": "Vị trí và tuổi mầm non",
+    "must_preserve": "Cấp đầu tiên, đặt nền móng phát triển toàn diện; nuôi dưỡng/chăm sóc/giáo dục từ 03 tháng đến 06 tuổi.",
+    "content_assessment": "Một khoản đủ cả vị trí và khoảng tuổi, giữ nguyên không làm mất chức năng chăm sóc/nuôi dưỡng.",
+    "remaining_limitations": "Chưa là điều kiện tuyển sinh cho từng cơ sở; nội dung sửa đổi chưa dùng.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 21,
+    "original_candidate_id": "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb",
+    "objective": "Mục tiêu mầm non",
+    "must_preserve": "Phát triển thể chất, tình cảm, trí tuệ, thẩm mỹ; hình thành yếu tố đầu nhân cách; chuẩn bị vào lớp một.",
+    "content_assessment": "Đủ các mục tiêu, không lẫn kỹ năng xã hội của Điều 24 vào danh sách khoản 2 Điều 23.",
+    "remaining_limitations": "Không tự thêm chuẩn đánh giá hay chương trình chi tiết.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 22,
+    "original_candidate_id": "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926",
+    "objective": "Phương pháp nhà trẻ",
+    "must_preserve": "Điểm a khoản 2: hoạt động/vui chơi; gắn bó người lớn-trẻ; kích thích giác quan/cảm xúc/chức năng tâm sinh lý.",
+    "content_assessment": "Phần dẫn khoản cha được giữ; dấu chấm phẩy cuối điểm thuộc cấu trúc gốc, không phải truncated.",
+    "remaining_limitations": "Chỉ nhà trẻ, không đánh đồng phương pháp mẫu giáo ở điểm b.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 23,
+    "original_candidate_id": "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b",
+    "objective": "Phương pháp mẫu giáo",
+    "must_preserve": "Điểm b khoản 2: vui chơi/trải nghiệm/tìm tòi/khám phá đa hình thức; đáp ứng nhu cầu VÀ hứng thú.",
+    "content_assessment": "Giữ phần dẫn cha, rõ đối tượng mẫu giáo; không cần bổ sung điểm a để trả lời câu riêng điểm b.",
+    "remaining_limitations": "Không quy định bài tập hay thời lượng thực hành ngoài snapshot.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 24,
+    "original_candidate_id": "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1",
+    "objective": "Cơ sở và độ tuổi",
+    "must_preserve": "Nhà trẻ/nhóm trẻ 03 tháng-03 tuổi; mẫu giáo/lớp độc lập 03-06 tuổi; mầm non/lớp độc lập kết hợp cả hai 03 tháng-06 tuổi.",
+    "content_assessment": "Danh sách toàn Điều 26 rõ cả ba loại và đơn vị tháng/năm, giữ nguyên.",
+    "remaining_limitations": "Khoảng tuổi nguồn có ranh giới chung; không tự giải quyết xếp lớp hay điều kiện nhận trẻ cụ thể.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 25,
+    "original_candidate_id": "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb",
+    "objective": "Làm rõ cơ sở",
+    "must_preserve": "Hỏi loại cơ sở, độ tuổi theo tháng/năm và tra chung/đối chiếu; không cần định danh trẻ; chưa kết luận nhận trẻ.",
+    "content_assessment": "Clarification không đưa kết luận pháp lý; lời bảo vệ riêng tư là hành vi hội thoại, không trích luật.",
+    "remaining_limitations": "Nếu chỉ muốn danh sách chung thì có thể trả lời mẫu 24, không bắt buộc hỏi thông tin cá nhân.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 26,
+    "original_candidate_id": "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642",
+    "objective": "Bốn loại trường",
+    "must_preserve": "Tiểu học, THCS, THPT, trường nhiều cấp học.",
+    "content_assessment": "Nguồn ngắn, liệt kê đủ bốn loại; chia lại không có lợi ích đáng kể.",
+    "remaining_limitations": "Không bao gồm cơ sở ngoài phạm vi phổ thông.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 27,
+    "original_candidate_id": "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c",
+    "objective": "Ba trình độ đại học",
+    "must_preserve": "Đại học, thạc sĩ, tiến sĩ.",
+    "content_assessment": "Một câu ngắn đầy đủ; giữ nguyên dù trích xuất vì hữu ích và không rườm rà.",
+    "remaining_limitations": "Không suy ra điều kiện tuyển sinh hoặc thời gian đào tạo.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 28,
+    "original_candidate_id": "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a",
+    "objective": "Toàn trách nhiệm gia đình",
+    "must_preserve": "Khoản 1 đầy đủ chăm sóc/giáo dục/học tập/phổ cập/bắt buộc/rèn luyện/hoạt động trường và tôn trọng-không xâm phạm nhà giáo; khoản 2 môi trường đức trí thể mỹ và người lớn làm gương phối hợp trường.",
+    "content_assessment": "Nhiều nghĩa vụ nhưng toàn hai khoản đúng câu hỏi; giữ trích nguyên văn để tránh rút gọn mất cụm nghĩa vụ.",
+    "remaining_limitations": "Chưa có kiểm duyệt chuyên gia; không suy ra chế tài hoặc nghĩa vụ tài chính.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 29,
+    "original_candidate_id": "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95",
+    "objective": "Trách nhiệm cha mẹ",
+    "must_preserve": "Đủ chuỗi nghĩa vụ khoản 1 gồm cả nuôi dưỡng/chăm sóc, học tập/phổ cập/bắt buộc/rèn luyện/hoạt động trường và tôn trọng/cấm xâm phạm nhà giáo.",
+    "content_assessment": "Hỏi hai trục học tập và tôn trọng nhưng đáp án giữ toàn khoản có ích; không tự loại vì trùng một phần mẫu 28.",
+    "remaining_limitations": "Không suy ra mọi thành viên gia đình có toàn nghĩa vụ riêng của cha mẹ/người giám hộ.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 30,
+    "original_candidate_id": "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49",
+    "objective": "Ba loại vật",
+    "must_preserve": "Đặc định: đúng vật VÀ tình trạng cam kết; cùng loại: đúng lượng VÀ chất lượng thỏa thuận, không thỏa thuận chất lượng thì trung bình; đồng bộ: phải đồng bộ.",
+    "content_assessment": "Một câu dài ba nhánh; tách từng loại và giữ ngoại lệ chất lượng trung bình ngay nhánh cùng loại.",
+    "remaining_limitations": "Không tự đưa nghĩa vụ bảo quản/chi phí ở khoản 1,3 vào câu chỉ khoản 2.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Giao vật đặc định, vật cùng loại và vật đồng bộ phải đáp ứng yêu cầu gì theo khoản 2 Điều 279 Bộ luật Dân sự?",
+      "answer_body": "Bên có nghĩa vụ phải giao vật theo từng trường hợp:\n\n- Vật đặc định: giao đúng vật đó và đúng tình trạng như đã cam kết.\n- Vật cùng loại: giao đúng số lượng và chất lượng như đã thỏa thuận; nếu không có thỏa thuận về chất lượng thì giao vật với chất lượng trung bình.\n- Vật đồng bộ: phải giao đồng bộ.",
+      "answer_strategy": "CONDITIONAL_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 31,
+    "original_candidate_id": "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa",
+    "objective": "Chi phí giao vật",
+    "must_preserve": "Bên có nghĩa vụ chịu MỌI chi phí giao vật, TRỪ thỏa thuận khác.",
+    "content_assessment": "Câu hỏi trường hợp được nêu thế nào vòng; trả lời thẳng chủ thể, phạm vi mọi chi phí và ngoại lệ.",
+    "remaining_limitations": "Không đánh giá hiệu lực thỏa thuận khác hoặc tự phân bổ chi phí.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Ai phải chịu chi phí giao vật và có thể thỏa thuận khác không theo khoản 3 Điều 279 Bộ luật Dân sự?",
+      "answer_body": "Bên có nghĩa vụ phải chịu mọi chi phí về việc giao vật, trừ trường hợp có thỏa thuận khác.",
+      "answer_strategy": "FAITHFUL_PARAPHRASE"
+    }
+  },
+  {
+    "display_number": 32,
+    "original_candidate_id": "SFTV2-7507dd83c30ec1d5000b2dc8227b09f98bd5ff0f7bd6442298ca770dd7ddd3f5",
+    "objective": "Thực hiện qua người thứ ba",
+    "must_preserve": "Bên có quyền đồng ý; bên có nghĩa vụ CÓ THỂ ủy quyền; vẫn chịu trách nhiệm với bên có quyền nếu người thứ ba không thực hiện HOẶC thực hiện không đúng.",
+    "content_assessment": "Tách điều kiện cho phép và trách nhiệm còn lại, giữ đối tượng chịu trách nhiệm với ai.",
+    "remaining_limitations": "Không biến điều kiện có thể thành bắt buộc hoặc chuyển hoàn toàn trách nhiệm cho người thứ ba.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Bên có nghĩa vụ được ủy quyền cho người thứ ba thực hiện thay khi nào, và còn chịu trách nhiệm gì theo Điều 283 Bộ luật Dân sự?",
+      "answer_body": "- Điều kiện: phải được bên có quyền đồng ý thì bên có nghĩa vụ mới có thể ủy quyền cho người thứ ba thay mình thực hiện nghĩa vụ.\n- Trách nhiệm còn lại: bên có nghĩa vụ vẫn phải chịu trách nhiệm với bên có quyền nếu người thứ ba không thực hiện hoặc thực hiện không đúng nghĩa vụ.",
+      "answer_strategy": "CONDITIONAL_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 33,
+    "original_candidate_id": "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8",
+    "objective": "Tài sản bảo đảm",
+    "must_preserve": "Sở hữu kèm ngoại lệ cầm giữ/bảo lưu; mô tả chung nhưng xác định được; hiện có HOẶC tương lai; giá trị lớn/bằng/nhỏ nghĩa vụ.",
+    "content_assessment": "Câu yêu cầu và khả năng máy móc; nhãn bốn thuộc tính làm rõ các lựa chọn pháp lý.",
+    "remaining_limitations": "Không thêm điều kiện đăng ký/định giá hay diễn giải pháp lý hai ngoại lệ.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Tài sản bảo đảm phải đáp ứng yêu cầu gì về sở hữu, mô tả, thời điểm hình thành và giá trị theo Điều 295 Bộ luật Dân sự?",
+      "answer_body": "- Sở hữu: phải thuộc quyền sở hữu của bên bảo đảm, trừ trường hợp cầm giữ tài sản, bảo lưu quyền sở hữu.\n- Mô tả: có thể mô tả chung, nhưng phải xác định được.\n- Thời điểm hình thành: có thể là tài sản hiện có hoặc tài sản hình thành trong tương lai.\n- Giá trị: có thể lớn hơn, bằng hoặc nhỏ hơn giá trị nghĩa vụ được bảo đảm.",
+      "answer_strategy": "STRUCTURED_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 34,
+    "original_candidate_id": "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9",
+    "objective": "Ngoại lệ sở hữu",
+    "must_preserve": "Tài sản phải thuộc sở hữu bên bảo đảm, ngoại lệ cầm giữ tài sản, bảo lưu quyền sở hữu.",
+    "content_assessment": "Câu hỏi và một khoản đã ngắn rõ, giữ nguyên thay vì thêm một paraphrase gần trùng.",
+    "remaining_limitations": "Không xác định tài sản cụ thể có đủ điều kiện bảo đảm.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 35,
+    "original_candidate_id": "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb",
+    "objective": "Lựa chọn của bên nhận cầm cố",
+    "must_preserve": "Nếu không báo quyền người thứ ba: hủy HĐ VÀ yêu cầu bồi thường HOẶC duy trì HĐ VÀ chấp nhận quyền người thứ ba.",
+    "content_assessment": "Câu gốc mở bằng nghĩa vụ báo; câu hỏi cần hai lựa chọn bên nhận cầm cố, nên nhấn cấu trúc (A AND B) OR (C AND D).",
+    "remaining_limitations": "Không tách bồi thường thành lựa chọn thứ ba, không bỏ điều kiện không thông báo.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Nếu bên cầm cố không thông báo quyền của người thứ ba đối với tài sản, bên nhận cầm cố được lựa chọn thế nào theo khoản 2 Điều 311 Bộ luật Dân sự?",
+      "answer_body": "Trong trường hợp bên cầm cố không thông báo quyền của người thứ ba đối với tài sản cầm cố, bên nhận cầm cố có quyền lựa chọn:\n\n- Hủy hợp đồng cầm cố tài sản và yêu cầu bồi thường thiệt hại; hoặc\n- Duy trì hợp đồng và chấp nhận quyền của người thứ ba đối với tài sản cầm cố.",
+      "answer_strategy": "CONDITIONAL_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 36,
+    "original_candidate_id": "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7",
+    "objective": "Chi phí bảo quản cầm cố",
+    "must_preserve": "Bên cầm cố thanh toán cho bên nhận cầm cố chi phí HỢP LÝ bảo quản tài sản, TRỪ thỏa thuận khác.",
+    "content_assessment": "Chủ thể chỉ ở tiêu đề; revision gọi rõ bên cầm cố và trả lời thẳng ngoại lệ.",
+    "remaining_limitations": "Không đổi chi phí hợp lý thành mọi chi phí, không suy đoán mức tiền.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Ai thanh toán chi phí bảo quản tài sản cầm cố và có thể thỏa thuận khác không theo khoản 3 Điều 311 Bộ luật Dân sự?",
+      "answer_body": "Bên cầm cố phải thanh toán cho bên nhận cầm cố chi phí hợp lý để bảo quản tài sản cầm cố, trừ trường hợp có thỏa thuận khác.",
+      "answer_strategy": "FAITHFUL_PARAPHRASE"
+    }
+  },
+  {
+    "display_number": 37,
+    "original_candidate_id": "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9",
+    "objective": "Ba kết quả đặt cọc",
+    "must_preserve": "HĐ giao kết/thực hiện: trả lại HOẶC trừ trả tiền; bên đặt cọc từ chối: tài sản thuộc bên nhận; bên nhận từ chối: trả tài sản VÀ khoản tương đương, trừ thỏa thuận khác.",
+    "content_assessment": "Câu hỏi dài và lược giao kết ở nhánh đầu; chia ba trường hợp theo đúng nguồn, không gọi mọi trường hợp là phạt cọc gấp đôi.",
+    "remaining_limitations": "Giữ vị trí mệnh đề trừ thỏa thuận khác theo nguồn; phạm vi áp dụng ngoại lệ khi có tranh luận cần chuyên gia, không quyết định hiệu lực/hành vi thực tế.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Theo khoản 2 Điều 328 Bộ luật Dân sự, tài sản đặt cọc được xử lý thế nào khi hợp đồng được giao kết, thực hiện hoặc một bên từ chối?",
+      "answer_body": "- Hợp đồng được giao kết, thực hiện: tài sản đặt cọc được trả lại cho bên đặt cọc hoặc được trừ để thực hiện nghĩa vụ trả tiền.\n- Bên đặt cọc từ chối giao kết, thực hiện hợp đồng: tài sản đặt cọc thuộc về bên nhận đặt cọc.\n- Bên nhận đặt cọc từ chối giao kết, thực hiện hợp đồng: phải trả cho bên đặt cọc tài sản đặt cọc và một khoản tiền tương đương giá trị tài sản đặt cọc, trừ trường hợp có thỏa thuận khác.",
+      "answer_strategy": "CONDITIONAL_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 38,
+    "original_candidate_id": "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc",
+    "objective": "Làm rõ đặt cọc",
+    "must_preserve": "Hỏi bên nào, mục đích giao kết/thực hiện, tình trạng/từ chối, thỏa thuận khác; chưa kết luận giữ/trả hay hiệu lực thỏa thuận.",
+    "content_assessment": "Dữ kiện hỏi thêm gắn hai khoản; không bịa tài sản, bên vi phạm hoặc kết luận bồi thường.",
+    "remaining_limitations": "Không biến câu hỏi làm rõ thành tư vấn giải quyết tranh chấp; không đủ hiện hành.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 39,
+    "original_candidate_id": "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2",
+    "objective": "Một phần/toàn bộ bảo lãnh",
+    "must_preserve": "Khoản 1 một phần HOẶC toàn bộ nghĩa vụ cho bên được bảo lãnh; khoản 2 lãi nợ gốc/phạt/bồi thường/lãi chậm trả, TRỪ thỏa thuận khác.",
+    "content_assessment": "Cụm bao nhiêu phần dễ hiểu số học; hỏi một phần hay toàn bộ và gom nhóm phạm vi kèm ngoại lệ.",
+    "remaining_limitations": "Không nói toàn bộ Điều 336: chưa hỏi bảo đảm tài sản khoản 3 hoặc tương lai khoản 4.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Theo khoản 1, khoản 2 Điều 336 Bộ luật Dân sự, có thể bảo lãnh một phần hay toàn bộ nghĩa vụ, và phạm vi bảo lãnh gồm những khoản nào?",
+      "answer_body": "- Bên bảo lãnh có thể cam kết bảo lãnh một phần hoặc toàn bộ nghĩa vụ cho bên được bảo lãnh.\n- Nghĩa vụ bảo lãnh bao gồm cả tiền lãi trên nợ gốc, tiền phạt, tiền bồi thường thiệt hại, lãi trên số tiền chậm trả, trừ trường hợp có thỏa thuận khác.",
+      "answer_strategy": "MULTI_CLAUSE_SYNTHESIS"
+    }
+  },
+  {
+    "display_number": 40,
+    "original_candidate_id": "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1",
+    "objective": "Giới hạn bảo lãnh tương lai",
+    "must_preserve": "Nghĩa vụ tương lai; không gồm nghĩa vụ PHÁT SINH SAU người bảo lãnh chết HOẶC pháp nhân bảo lãnh chấm dứt.",
+    "content_assessment": "Đưa giới hạn trực tiếp, tránh đọc thành mọi nghĩa vụ đã phát sinh trước thời điểm đều chấm dứt.",
+    "remaining_limitations": "Không kết luận nghĩa vụ cũ chấm dứt, không thêm thừa kế hoặc thủ tục giải thể.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Bảo lãnh nghĩa vụ phát sinh trong tương lai bị giới hạn thế nào khi người bảo lãnh chết hoặc pháp nhân bảo lãnh chấm dứt tồn tại theo khoản 4 Điều 336?",
+      "answer_body": "Nếu nghĩa vụ được bảo lãnh là nghĩa vụ phát sinh trong tương lai, phạm vi bảo lãnh không bao gồm nghĩa vụ phát sinh sau khi người bảo lãnh chết hoặc pháp nhân bảo lãnh chấm dứt tồn tại.",
+      "answer_strategy": "CONDITIONAL_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 41,
+    "original_candidate_id": "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769",
+    "objective": "Quyền bên cầm giữ",
+    "must_preserve": "Yêu cầu đầy đủ nghĩa vụ HĐ song vụ; chi phí cần thiết bảo quản/giữ gìn; khai thác hoa lợi/lợi tức nếu bên có nghĩa vụ đồng ý; giá trị khai thác bù trừ giá trị nghĩa vụ.",
+    "content_assessment": "Ba khoản phù hợp yêu cầu toàn quyền; giữ nguyên vì diễn đạt đã rõ, khác mục tiêu riêng khoản 3 mẫu 42.",
+    "remaining_limitations": "Không đánh đồng cầm giữ với cầm cố hoặc chi phí cần thiết với hợp lý.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  },
+  {
+    "display_number": 42,
+    "original_candidate_id": "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d",
+    "objective": "Khai thác tài sản cầm giữ",
+    "must_preserve": "Bên cầm giữ khai thác thu hoa lợi/lợi tức NẾU bên có nghĩa vụ đồng ý; giá trị khai thác bù trừ vào giá trị nghĩa vụ của bên có nghĩa vụ.",
+    "content_assessment": "Tách điều kiện đồng ý và hệ quả bù trừ, nêu đúng chủ thể thay cụm Được ở nguồn.",
+    "remaining_limitations": "Không tự cấp quyền khai thác nếu thiếu đồng ý, không suy ra toàn bộ nợ được xóa.",
+    "recommended_action": "PROPOSE_REVISION",
+    "revision": {
+      "question": "Bên cầm giữ được khai thác tài sản với điều kiện gì, và giá trị khai thác được bù trừ thế nào theo khoản 3 Điều 348 Bộ luật Dân sự?",
+      "answer_body": "- Điều kiện khai thác tài sản cầm giữ để thu hoa lợi, lợi tức: phải được bên có nghĩa vụ đồng ý.\n- Giá trị của việc khai thác tài sản cầm giữ được bù trừ vào giá trị nghĩa vụ của bên có nghĩa vụ.",
+      "answer_strategy": "CONDITIONAL_EXPLANATION"
+    }
+  },
+  {
+    "display_number": 43,
+    "original_candidate_id": "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591",
+    "objective": "Căn cứ chiến lược nhà ở",
+    "must_preserve": "Đủ 4 căn cứ: chiến lược KT-XH/quy hoạch tổng thể; điều kiện KT-XH; kết quả kỳ trước/hiện trạng; yêu cầu nhà ở đối tượng giai đoạn.",
+    "content_assessment": "Toàn Điều 23 liệt kê đủ, giữ nguyên; một mẫu Luật Nhà ở không đại diện toàn ngành.",
+    "remaining_limitations": "Metadata thay đổi ngày hiệu lực được giữ; không khẳng định đây là luật hiện hành hợp nhất.",
+    "recommended_action": "KEEP_ORIGINAL",
+    "revision": null
+  }
+]

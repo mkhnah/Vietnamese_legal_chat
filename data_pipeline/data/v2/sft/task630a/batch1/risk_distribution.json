@@ -1,0 +1,2600 @@
+{
+  "counts": {
+    "HIGH": 43
+  },
+  "items": [
+    {
+      "candidate_id": "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 11. Tuyển dụng lao động\n1. ",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "11"
+        },
+        {
+          "context": " 11. Tuyển dụng lao động\n1. Người sử dụng lao động ",
+          "end": 30,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 29,
+          "token": "1"
+        },
+        {
+          "context": " người sử dụng lao động.\n2. Người lao động không ph",
+          "end": 225,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 224,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "RETAIN_HIGH_FOR_FULL_REVIEW_SCOPE_NOT_NUMERIC_CLAIM"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 11. Tuyển dụng lao động\n1. ",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "11"
+        },
+        {
+          "context": " 11. Tuyển dụng lao động\n1. Người sử dụng lao động ",
+          "end": 30,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 29,
+          "token": "1"
+        },
+        {
+          "context": " người sử dụng lao động.\n2. Người lao động không ph",
+          "end": 225,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 224,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "RETAIN_HIGH_FOR_FULL_REVIEW_SCOPE_NOT_NUMERIC_CLAIM"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 13. Hợp đồng lao động\n1. Hợ",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "13"
+        },
+        {
+          "context": "ều 13. Hợp đồng lao động\n1. Hợp đồng lao động là sự",
+          "end": 28,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 27,
+          "token": "1"
+        },
+        {
+          "context": "oi là hợp đồng lao động.\n2. Trước khi nhận người la",
+          "end": 416,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 415,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 13. Hợp đồng lao động\n1. Hợ",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "13"
+        },
+        {
+          "context": "ều 13. Hợp đồng lao động\n1. Hợp đồng lao động là sự",
+          "end": 28,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 27,
+          "token": "1"
+        },
+        {
+          "context": "oi là hợp đồng lao động.\n2. Trước khi nhận người la",
+          "end": 416,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 415,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 17. Hành vi người sử dụng l",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "17"
+        },
+        {
+          "context": "c hiện hợp đồng lao động\n1. Giữ bản chính giấy tờ t",
+          "end": 98,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 97,
+          "token": "1"
+        },
+        {
+          "context": " chỉ của người lao động.\n2. Yêu cầu người lao động ",
+          "end": 173,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 172,
+          "token": "2"
+        },
+        {
+          "context": " hiện hợp đồng lao động.\n3. Buộc người lao động thự",
+          "end": 298,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 297,
+          "token": "3"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC",
+        "MULTI_CLAUSE_COVERAGE"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 17. Hành vi người sử dụng l",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "17"
+        },
+        {
+          "context": "c hiện hợp đồng lao động\n1. Giữ bản chính giấy tờ t",
+          "end": 98,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 97,
+          "token": "1"
+        },
+        {
+          "context": " chỉ của người lao động.\n2. Yêu cầu người lao động ",
+          "end": 173,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 172,
+          "token": "2"
+        },
+        {
+          "context": " hiện hợp đồng lao động.\n3. Buộc người lao động thự",
+          "end": 298,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 297,
+          "token": "3"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [
+        {
+          "context": " nhưng ít nhất phải bằng 85% mức lương của công việc ",
+          "end": 133,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 130,
+          "token": "85%"
+        }
+      ],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 26. Tiền lương thử việc\nTiề",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "26"
+        },
+        {
+          "context": " nhưng ít nhất phải bằng 85% mức lương của công việc ",
+          "end": 133,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 130,
+          "token": "85%"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "SOURCE_BOUND_LEGAL_NUMBER_NOT_STRUCTURAL_INDEX"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 27. Kết thúc thời gian thử ",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "27"
+        },
+        {
+          "context": " thúc thời gian thử việc\n1. Khi kết thúc thời gian ",
+          "end": 38,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 37,
+          "token": "1"
+        },
+        {
+          "context": " hoặc hợp đồng thử việc.\n2. Trong thời gian thử việ",
+          "end": 509,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 508,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 27. Kết thúc thời gian thử ",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "27"
+        },
+        {
+          "context": " thúc thời gian thử việc\n1. Khi kết thúc thời gian ",
+          "end": 38,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 37,
+          "token": "1"
+        },
+        {
+          "context": " hoặc hợp đồng thử việc.\n2. Trong thời gian thử việ",
+          "end": 509,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 508,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "RETAIN_HIGH_FOR_FULL_REVIEW_SCOPE_NOT_NUMERIC_CLAIM"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 60. Trách nhiệm của người s",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "60"
+        },
+        {
+          "context": "o trình độ, kỹ năng nghề\n1. Người sử dụng lao động ",
+          "end": 104,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 103,
+          "token": "1"
+        },
+        {
+          "context": " làm nghề khác cho mình.\n2. Hằng năm, người sử dụng",
+          "end": 371,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 370,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 60. Trách nhiệm của người s",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "60"
+        },
+        {
+          "context": "o trình độ, kỹ năng nghề\n1. Người sử dụng lao động ",
+          "end": 104,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 103,
+          "token": "1"
+        },
+        {
+          "context": " làm nghề khác cho mình.\n2. Hằng năm, người sử dụng",
+          "end": 371,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 370,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [
+        {
+          "context": " phép lao động tối đa là 02 năm, trường hợp gia hạn ",
+          "end": 86,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 84,
+          "token": "02"
+        },
+        {
+          "context": "n với thời hạn tối đa là 02 năm.",
+          "end": 165,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 163,
+          "token": "02"
+        }
+      ],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 155. Thời hạn của giấy phép ",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "155"
+        },
+        {
+          "context": " phép lao động tối đa là 02 năm, trường hợp gia hạn ",
+          "end": 86,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 84,
+          "token": "02"
+        },
+        {
+          "context": "n với thời hạn tối đa là 02 năm.",
+          "end": 165,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 163,
+          "token": "02"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "SOURCE_BOUND_LEGAL_NUMBER_NOT_STRUCTURAL_INDEX",
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [
+        {
+          "context": " phép lao động tối đa là 02 năm, trường hợp gia hạn ",
+          "end": 86,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 84,
+          "token": "02"
+        },
+        {
+          "context": "n với thời hạn tối đa là 02 năm.",
+          "end": 165,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 163,
+          "token": "02"
+        }
+      ],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 155. Thời hạn của giấy phép ",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "155"
+        },
+        {
+          "context": " phép lao động tối đa là 02 năm, trường hợp gia hạn ",
+          "end": 86,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 84,
+          "token": "02"
+        },
+        {
+          "context": "n với thời hạn tối đa là 02 năm.",
+          "end": 165,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 163,
+          "token": "02"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "SOURCE_BOUND_LEGAL_NUMBER_NOT_STRUCTURAL_INDEX",
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [
+        {
+          "context": "động tập thể về quyền là 06 tháng kể từ ngày phát hi",
+          "end": 181,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 179,
+          "token": "06"
+        },
+        {
+          "context": "động tập thể về quyền là 09 tháng kể từ ngày phát hi",
+          "end": 385,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 383,
+          "token": "09"
+        },
+        {
+          "context": "động tập thể về quyền là 01 năm kể từ ngày phát hiện",
+          "end": 568,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 566,
+          "token": "01"
+        }
+      ],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 194. Thời hiệu yêu cầu giải ",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "194"
+        },
+        {
+          "context": "ao động tập thể về quyền\n1. Thời hiệu yêu cầu hòa g",
+          "end": 77,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 76,
+          "token": "1"
+        },
+        {
+          "context": "động tập thể về quyền là 06 tháng kể từ ngày phát hi",
+          "end": 181,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 179,
+          "token": "06"
+        },
+        {
+          "context": "háp của mình bị vi phạm.\n2. Thời hiệu yêu cầu Hội đ",
+          "end": 284,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 283,
+          "token": "2"
+        },
+        {
+          "context": "động tập thể về quyền là 09 tháng kể từ ngày phát hi",
+          "end": 385,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 383,
+          "token": "09"
+        },
+        {
+          "context": "háp của mình bị vi phạm.\n3. Thời hiệu yêu cầu Tòa á",
+          "end": 488,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 487,
+          "token": "3"
+        },
+        {
+          "context": "động tập thể về quyền là 01 năm kể từ ngày phát hiện",
+          "end": 568,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 566,
+          "token": "01"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "SOURCE_BOUND_LEGAL_NUMBER_NOT_STRUCTURAL_INDEX",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [
+        {
+          "context": "động tập thể về quyền là 01 năm kể từ ngày phát hiện",
+          "end": 568,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 566,
+          "token": "01"
+        }
+      ],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 194. Thời hiệu yêu cầu giải ",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "194"
+        },
+        {
+          "context": "ao động tập thể về quyền\n1. Thời hiệu yêu cầu hòa g",
+          "end": 77,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 76,
+          "token": "1"
+        },
+        {
+          "context": "động tập thể về quyền là 06 tháng kể từ ngày phát hi",
+          "end": 181,
+          "in_selected_evidence": false,
+          "kind": "LEGAL_NUMBER",
+          "start": 179,
+          "token": "06"
+        },
+        {
+          "context": "háp của mình bị vi phạm.\n2. Thời hiệu yêu cầu Hội đ",
+          "end": 284,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 283,
+          "token": "2"
+        },
+        {
+          "context": "động tập thể về quyền là 09 tháng kể từ ngày phát hi",
+          "end": 385,
+          "in_selected_evidence": false,
+          "kind": "LEGAL_NUMBER",
+          "start": 383,
+          "token": "09"
+        },
+        {
+          "context": "háp của mình bị vi phạm.\n3. Thời hiệu yêu cầu Tòa á",
+          "end": 488,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 487,
+          "token": "3"
+        },
+        {
+          "context": "động tập thể về quyền là 01 năm kể từ ngày phát hiện",
+          "end": 568,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 566,
+          "token": "01"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "SOURCE_BOUND_LEGAL_NUMBER_NOT_STRUCTURAL_INDEX",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [
+        {
+          "context": "o dục mầm non cho trẻ em 05 tuổi và phổ cập giáo dục",
+          "end": 147,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 145,
+          "token": "05"
+        }
+      ],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 14. Phổ cập giáo dục và giá",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "14"
+        },
+        {
+          "context": "dục và giáo dục bắt buộc\n1. Giáo dục tiểu học là gi",
+          "end": 48,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 47,
+          "token": "1"
+        },
+        {
+          "context": "o dục mầm non cho trẻ em 05 tuổi và phổ cập giáo dục",
+          "end": 147,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 145,
+          "token": "05"
+        },
+        {
+          "context": "iáo dục trung học cơ sở.\n2. Nhà nước chịu trách nhi",
+          "end": 191,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 190,
+          "token": "2"
+        },
+        {
+          "context": "c hiện phổ cập giáo dục.\n3. Mọi công dân trong độ t",
+          "end": 337,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 336,
+          "token": "3"
+        },
+        {
+          "context": "thành giáo dục bắt buộc.\n4. Gia đình, người giám hộ",
+          "end": 459,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 458,
+          "token": "4"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "SOURCE_BOUND_LEGAL_NUMBER_NOT_STRUCTURAL_INDEX",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "SOURCE_QUANTITY_OUTSIDE_SELECTED_SCOPE",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 14. Phổ cập giáo dục và giá",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "14"
+        },
+        {
+          "context": "dục và giáo dục bắt buộc\n1. Giáo dục tiểu học là gi",
+          "end": 48,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 47,
+          "token": "1"
+        },
+        {
+          "context": "o dục mầm non cho trẻ em 05 tuổi và phổ cập giáo dục",
+          "end": 147,
+          "in_selected_evidence": false,
+          "kind": "LEGAL_NUMBER",
+          "start": 145,
+          "token": "05"
+        },
+        {
+          "context": "iáo dục trung học cơ sở.\n2. Nhà nước chịu trách nhi",
+          "end": 191,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 190,
+          "token": "2"
+        },
+        {
+          "context": "c hiện phổ cập giáo dục.\n3. Mọi công dân trong độ t",
+          "end": 337,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 336,
+          "token": "3"
+        },
+        {
+          "context": "thành giáo dục bắt buộc.\n4. Gia đình, người giám hộ",
+          "end": 459,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 458,
+          "token": "4"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 22. Các hành vi bị nghiêm c",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "22"
+        },
+        {
+          "context": "cấm trong cơ sở giáo dục\n1. Xúc phạm nhân phẩm, dan",
+          "end": 57,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 56,
+          "token": "1"
+        },
+        {
+          "context": "ở giáo dục và người học.\n2. Xuyên tạc nội dung giáo",
+          "end": 173,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 172,
+          "token": "2"
+        },
+        {
+          "context": "n tạc nội dung giáo dục.\n3. Gian lận trong học tập,",
+          "end": 205,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 204,
+          "token": "3"
+        },
+        {
+          "context": "ểm tra, thi, tuyển sinh.\n4. Hút thuốc; uống rượu, b",
+          "end": 259,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 258,
+          "token": "4"
+        },
+        {
+          "context": "ây rối an ninh, trật tự.\n5. Ép buộc học sinh học th",
+          "end": 315,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 314,
+          "token": "5"
+        },
+        {
+          "context": "nh học thêm để thu tiền.\n6. Lợi dụng việc tài trợ, ",
+          "end": 357,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 356,
+          "token": "6"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC",
+        "MULTI_CLAUSE_COVERAGE"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 22. Các hành vi bị nghiêm c",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "22"
+        },
+        {
+          "context": "cấm trong cơ sở giáo dục\n1. Xúc phạm nhân phẩm, dan",
+          "end": 57,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 56,
+          "token": "1"
+        },
+        {
+          "context": "ở giáo dục và người học.\n2. Xuyên tạc nội dung giáo",
+          "end": 173,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 172,
+          "token": "2"
+        },
+        {
+          "context": "n tạc nội dung giáo dục.\n3. Gian lận trong học tập,",
+          "end": 205,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 204,
+          "token": "3"
+        },
+        {
+          "context": "ểm tra, thi, tuyển sinh.\n4. Hút thuốc; uống rượu, b",
+          "end": 259,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 258,
+          "token": "4"
+        },
+        {
+          "context": "ây rối an ninh, trật tự.\n5. Ép buộc học sinh học th",
+          "end": 315,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 314,
+          "token": "5"
+        },
+        {
+          "context": "nh học thêm để thu tiền.\n6. Lợi dụng việc tài trợ, ",
+          "end": 357,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 356,
+          "token": "6"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [
+        {
+          "context": " sóc, giáo dục trẻ em từ 03 tháng tuổi đến 06 tuổi.\n",
+          "end": 251,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 249,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 06 tuổi.\n2. Giáo dục mầm no",
+          "end": 269,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 267,
+          "token": "06"
+        }
+      ],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 23. Vị trí, vai trò và mục ",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "23"
+        },
+        {
+          "context": "iêu của giáo dục mầm non\n1. Giáo dục mầm non là cấp",
+          "end": 59,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 58,
+          "token": "1"
+        },
+        {
+          "context": " sóc, giáo dục trẻ em từ 03 tháng tuổi đến 06 tuổi.\n",
+          "end": 251,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 249,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 06 tuổi.\n2. Giáo dục mầm no",
+          "end": 269,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 267,
+          "token": "06"
+        },
+        {
+          "context": " tháng tuổi đến 06 tuổi.\n2. Giáo dục mầm non nhằm p",
+          "end": 277,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 276,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "SOURCE_BOUND_LEGAL_NUMBER_NOT_STRUCTURAL_INDEX",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "SOURCE_QUANTITY_OUTSIDE_SELECTED_SCOPE",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 23. Vị trí, vai trò và mục ",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "23"
+        },
+        {
+          "context": "iêu của giáo dục mầm non\n1. Giáo dục mầm non là cấp",
+          "end": 59,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 58,
+          "token": "1"
+        },
+        {
+          "context": " sóc, giáo dục trẻ em từ 03 tháng tuổi đến 06 tuổi.\n",
+          "end": 251,
+          "in_selected_evidence": false,
+          "kind": "LEGAL_NUMBER",
+          "start": 249,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 06 tuổi.\n2. Giáo dục mầm no",
+          "end": 269,
+          "in_selected_evidence": false,
+          "kind": "LEGAL_NUMBER",
+          "start": 267,
+          "token": "06"
+        },
+        {
+          "context": " tháng tuổi đến 06 tuổi.\n2. Giáo dục mầm non nhằm p",
+          "end": 277,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 276,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 24. Yêu cầu về nội dung, ph",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "24"
+        },
+        {
+          "context": "ng pháp giáo dục mầm non\n1. Nội dung giáo dục mầm n",
+          "end": 60,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 59,
+          "token": "1"
+        },
+        {
+          "context": "g với giáo dục tiểu học.\n2. Phương pháp giáo dục mầ",
+          "end": 378,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 377,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 24. Yêu cầu về nội dung, ph",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "24"
+        },
+        {
+          "context": "ng pháp giáo dục mầm non\n1. Nội dung giáo dục mầm n",
+          "end": 60,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 59,
+          "token": "1"
+        },
+        {
+          "context": "g với giáo dục tiểu học.\n2. Phương pháp giáo dục mầ",
+          "end": 378,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 377,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [
+        {
+          "context": "ẻ độc lập nhận trẻ em từ 03 tháng tuổi đến 03 tuổi;\n",
+          "end": 110,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 108,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 03 tuổi;\n2. Trường mẫu giáo",
+          "end": 128,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 126,
+          "token": "03"
+        },
+        {
+          "context": "o độc lập nhận trẻ em từ 03 tuổi đến 06 tuổi;\n3. Trư",
+          "end": 193,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 191,
+          "token": "03"
+        },
+        {
+          "context": "ận trẻ em từ 03 tuổi đến 06 tuổi;\n3. Trường mầm non,",
+          "end": 205,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 203,
+          "token": "06"
+        },
+        {
+          "context": "mẫu giáo, nhận trẻ em từ 03 tháng tuổi đến 06 tuổi.",
+          "end": 315,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 313,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 06 tuổi.",
+          "end": 333,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 331,
+          "token": "06"
+        }
+      ],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 26. Cơ sở giáo dục mầm non\n",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "26"
+        },
+        {
+          "context": "iáo dục mầm non bao gồm:\n1. Nhà trẻ, nhóm trẻ độc l",
+          "end": 65,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 64,
+          "token": "1"
+        },
+        {
+          "context": "ẻ độc lập nhận trẻ em từ 03 tháng tuổi đến 03 tuổi;\n",
+          "end": 110,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 108,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 03 tuổi;\n2. Trường mẫu giáo",
+          "end": 128,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 126,
+          "token": "03"
+        },
+        {
+          "context": " tháng tuổi đến 03 tuổi;\n2. Trường mẫu giáo, lớp mẫ",
+          "end": 136,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 135,
+          "token": "2"
+        },
+        {
+          "context": "o độc lập nhận trẻ em từ 03 tuổi đến 06 tuổi;\n3. Trư",
+          "end": 193,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 191,
+          "token": "03"
+        },
+        {
+          "context": "ận trẻ em từ 03 tuổi đến 06 tuổi;\n3. Trường mầm non,",
+          "end": 205,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 203,
+          "token": "06"
+        },
+        {
+          "context": " từ 03 tuổi đến 06 tuổi;\n3. Trường mầm non, lớp mầm",
+          "end": 213,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 212,
+          "token": "3"
+        },
+        {
+          "context": "mẫu giáo, nhận trẻ em từ 03 tháng tuổi đến 06 tuổi.",
+          "end": 315,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 313,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 06 tuổi.",
+          "end": 333,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 331,
+          "token": "06"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC",
+        "MULTI_CLAUSE_COVERAGE"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "SOURCE_BOUND_LEGAL_NUMBER_NOT_STRUCTURAL_INDEX",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [
+        {
+          "context": "ẻ độc lập nhận trẻ em từ 03 tháng tuổi đến 03 tuổi;\n",
+          "end": 110,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 108,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 03 tuổi;\n2. Trường mẫu giáo",
+          "end": 128,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 126,
+          "token": "03"
+        },
+        {
+          "context": "o độc lập nhận trẻ em từ 03 tuổi đến 06 tuổi;\n3. Trư",
+          "end": 193,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 191,
+          "token": "03"
+        },
+        {
+          "context": "ận trẻ em từ 03 tuổi đến 06 tuổi;\n3. Trường mầm non,",
+          "end": 205,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 203,
+          "token": "06"
+        },
+        {
+          "context": "mẫu giáo, nhận trẻ em từ 03 tháng tuổi đến 06 tuổi.",
+          "end": 315,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 313,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 06 tuổi.",
+          "end": 333,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 331,
+          "token": "06"
+        }
+      ],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 26. Cơ sở giáo dục mầm non\n",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "26"
+        },
+        {
+          "context": "iáo dục mầm non bao gồm:\n1. Nhà trẻ, nhóm trẻ độc l",
+          "end": 65,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 64,
+          "token": "1"
+        },
+        {
+          "context": "ẻ độc lập nhận trẻ em từ 03 tháng tuổi đến 03 tuổi;\n",
+          "end": 110,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 108,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 03 tuổi;\n2. Trường mẫu giáo",
+          "end": 128,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 126,
+          "token": "03"
+        },
+        {
+          "context": " tháng tuổi đến 03 tuổi;\n2. Trường mẫu giáo, lớp mẫ",
+          "end": 136,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 135,
+          "token": "2"
+        },
+        {
+          "context": "o độc lập nhận trẻ em từ 03 tuổi đến 06 tuổi;\n3. Trư",
+          "end": 193,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 191,
+          "token": "03"
+        },
+        {
+          "context": "ận trẻ em từ 03 tuổi đến 06 tuổi;\n3. Trường mầm non,",
+          "end": 205,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 203,
+          "token": "06"
+        },
+        {
+          "context": " từ 03 tuổi đến 06 tuổi;\n3. Trường mầm non, lớp mầm",
+          "end": 213,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 212,
+          "token": "3"
+        },
+        {
+          "context": "mẫu giáo, nhận trẻ em từ 03 tháng tuổi đến 06 tuổi.",
+          "end": 315,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 313,
+          "token": "03"
+        },
+        {
+          "context": " em từ 03 tháng tuổi đến 06 tuổi.",
+          "end": 333,
+          "in_selected_evidence": true,
+          "kind": "LEGAL_NUMBER",
+          "start": 331,
+          "token": "06"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "SOURCE_BOUND_LEGAL_NUMBER_NOT_STRUCTURAL_INDEX",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 33. Cơ sở giáo dục phổ thôn",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "33"
+        },
+        {
+          "context": "o dục phổ thông bao gồm:\n1. Trường tiểu học;\n2. Trư",
+          "end": 69,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 68,
+          "token": "1"
+        },
+        {
+          "context": "gồm:\n1. Trường tiểu học;\n2. Trường trung học cơ sở;",
+          "end": 89,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 88,
+          "token": "2"
+        },
+        {
+          "context": " Trường trung học cơ sở;\n3. Trường trung học phổ th",
+          "end": 116,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 115,
+          "token": "3"
+        },
+        {
+          "context": "ờng trung học phổ thông;\n4. Trường phổ thông có nhi",
+          "end": 147,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 146,
+          "token": "4"
+        }
+      ],
+      "original_reasons": [
+        "NUMERIC",
+        "MULTI_CLAUSE_COVERAGE"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 38. Các trình độ đào tạo gi",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "38"
+        }
+      ],
+      "original_reasons": [
+        "BOUNDED_DIRECT_RESTATEMENT_OR_NONLEGAL_CLARIFICATION"
+      ],
+      "original_risk": "LOW",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 90. Trách nhiệm của gia đìn",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "90"
+        },
+        {
+          "context": "Trách nhiệm của gia đình\n1. Cha mẹ hoặc người giám ",
+          "end": 35,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 34,
+          "token": "1"
+        },
+        {
+          "context": " phạm thân thể nhà giáo.\n2. Các thành viên trong gi",
+          "end": 369,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 368,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 90. Trách nhiệm của gia đìn",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "90"
+        },
+        {
+          "context": "Trách nhiệm của gia đình\n1. Cha mẹ hoặc người giám ",
+          "end": 35,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 34,
+          "token": "1"
+        },
+        {
+          "context": " phạm thân thể nhà giáo.\n2. Các thành viên trong gi",
+          "end": 369,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 368,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 279. Thực hiện nghĩa vụ giao",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "279"
+        },
+        {
+          "context": "c hiện nghĩa vụ giao vật\n1. Bên có nghĩa vụ giao vậ",
+          "end": 39,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 38,
+          "token": "1"
+        },
+        {
+          "context": "ìn vật cho đến khi giao.\n2. Khi vật phải giao là vậ",
+          "end": 112,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 111,
+          "token": "2"
+        },
+        {
+          "context": "ộ thì phải giao đồng bộ.\n3. Bên có nghĩa vụ phải ch",
+          "end": 436,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 435,
+          "token": "3"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 279. Thực hiện nghĩa vụ giao",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "279"
+        },
+        {
+          "context": "c hiện nghĩa vụ giao vật\n1. Bên có nghĩa vụ giao vậ",
+          "end": 39,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 38,
+          "token": "1"
+        },
+        {
+          "context": "ìn vật cho đến khi giao.\n2. Khi vật phải giao là vậ",
+          "end": 112,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 111,
+          "token": "2"
+        },
+        {
+          "context": "ộ thì phải giao đồng bộ.\n3. Bên có nghĩa vụ phải ch",
+          "end": 436,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 435,
+          "token": "3"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "EXPLICIT_EXCEPTION_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-7507dd83c30ec1d5000b2dc8227b09f98bd5ff0f7bd6442298ca770dd7ddd3f5",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": null,
+      "numeric_reason_removed": false,
+      "numeric_tokens": [
+        {
+          "context": "Điều 283. Thực hiện nghĩa vụ thôn",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "283"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": false
+    },
+    {
+      "candidate_id": "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 295. Tài sản bảo đảm\n1. Tài ",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "295"
+        },
+        {
+          "context": "iều 295. Tài sản bảo đảm\n1. Tài sản bảo đảm phải th",
+          "end": 27,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 26,
+          "token": "1"
+        },
+        {
+          "context": "n, bảo lưu quyền sở hữu.\n2. Tài sản bảo đảm có thể ",
+          "end": 141,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 140,
+          "token": "2"
+        },
+        {
+          "context": "hưng phải xác định được.\n3. Tài sản bảo đảm có thể ",
+          "end": 211,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 210,
+          "token": "3"
+        },
+        {
+          "context": "h thành trong tương lai.\n4. Giá trị của tài sản bảo",
+          "end": 297,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 296,
+          "token": "4"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC",
+        "MULTI_CLAUSE_COVERAGE"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "EXPLICIT_EXCEPTION_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 295. Tài sản bảo đảm\n1. Tài ",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "295"
+        },
+        {
+          "context": "iều 295. Tài sản bảo đảm\n1. Tài sản bảo đảm phải th",
+          "end": 27,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 26,
+          "token": "1"
+        },
+        {
+          "context": "n, bảo lưu quyền sở hữu.\n2. Tài sản bảo đảm có thể ",
+          "end": 141,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 140,
+          "token": "2"
+        },
+        {
+          "context": "hưng phải xác định được.\n3. Tài sản bảo đảm có thể ",
+          "end": 211,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 210,
+          "token": "3"
+        },
+        {
+          "context": "h thành trong tương lai.\n4. Giá trị của tài sản bảo",
+          "end": 297,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 296,
+          "token": "4"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "EXPLICIT_EXCEPTION_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 311. Nghĩa vụ của bên cầm cố",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "311"
+        },
+        {
+          "context": " Nghĩa vụ của bên cầm cố\n1. Giao tài sản cầm cố cho",
+          "end": 35,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 34,
+          "token": "1"
+        },
+        {
+          "context": "cố theo đúng thoả thuận.\n2. Báo cho bên nhận cầm cố",
+          "end": 100,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 99,
+          "token": "2"
+        },
+        {
+          "context": " đối với tài sản cầm cố.\n3. Thanh toán cho bên nhận",
+          "end": 383,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 382,
+          "token": "3"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 311. Nghĩa vụ của bên cầm cố",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "311"
+        },
+        {
+          "context": " Nghĩa vụ của bên cầm cố\n1. Giao tài sản cầm cố cho",
+          "end": 35,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 34,
+          "token": "1"
+        },
+        {
+          "context": "cố theo đúng thoả thuận.\n2. Báo cho bên nhận cầm cố",
+          "end": 100,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 99,
+          "token": "2"
+        },
+        {
+          "context": " đối với tài sản cầm cố.\n3. Thanh toán cho bên nhận",
+          "end": 383,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 382,
+          "token": "3"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "EXPLICIT_EXCEPTION_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 328. Đặt cọc\n1. Đặt cọc là v",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "328"
+        },
+        {
+          "context": "Điều 328. Đặt cọc\n1. Đặt cọc là việc một bên",
+          "end": 19,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 18,
+          "token": "1"
+        },
+        {
+          "context": "hoặc thực hiện hợp đồng.\n2. Trường hợp hợp đồng đượ",
+          "end": 294,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 293,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "EXPLICIT_EXCEPTION_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 328. Đặt cọc\n1. Đặt cọc là v",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "328"
+        },
+        {
+          "context": "Điều 328. Đặt cọc\n1. Đặt cọc là việc một bên",
+          "end": 19,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 18,
+          "token": "1"
+        },
+        {
+          "context": "hoặc thực hiện hợp đồng.\n2. Trường hợp hợp đồng đượ",
+          "end": 294,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 293,
+          "token": "2"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "EXPLICIT_EXCEPTION_CONTEXT_REVIEW",
+        "TIME_AGE_OR_QUANTITY_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 336. Phạm vi bảo lãnh\n1. Bên",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "336"
+        },
+        {
+          "context": "ều 336. Phạm vi bảo lãnh\n1. Bên bảo lãnh có thể cam",
+          "end": 28,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 27,
+          "token": "1"
+        },
+        {
+          "context": "ụ cho bên được bảo lãnh.\n2. Nghĩa vụ bảo lãnh bao g",
+          "end": 122,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 121,
+          "token": "2"
+        },
+        {
+          "context": " hợp có thoả thuận khác.\n3. Các bên có thể thỏa thu",
+          "end": 276,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 275,
+          "token": "3"
+        },
+        {
+          "context": " hiện nghĩa vụ bảo lãnh.\n4. Trường hợp nghĩa vụ đượ",
+          "end": 384,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 383,
+          "token": "4"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW",
+        "EXPLICIT_EXCEPTION_CONTEXT_REVIEW",
+        "SCOPE_CONTEXT_OR_INFORMATION_GAPS"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 336. Phạm vi bảo lãnh\n1. Bên",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "336"
+        },
+        {
+          "context": "ều 336. Phạm vi bảo lãnh\n1. Bên bảo lãnh có thể cam",
+          "end": 28,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 27,
+          "token": "1"
+        },
+        {
+          "context": "ụ cho bên được bảo lãnh.\n2. Nghĩa vụ bảo lãnh bao g",
+          "end": 122,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 121,
+          "token": "2"
+        },
+        {
+          "context": " hợp có thoả thuận khác.\n3. Các bên có thể thỏa thu",
+          "end": 276,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 275,
+          "token": "3"
+        },
+        {
+          "context": " hiện nghĩa vụ bảo lãnh.\n4. Trường hợp nghĩa vụ đượ",
+          "end": 384,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 383,
+          "token": "4"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 348. Quyền của bên cầm giữ\n1",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "348"
+        },
+        {
+          "context": "8. Quyền của bên cầm giữ\n1. Yêu cầu bên có nghĩa vụ",
+          "end": 33,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 32,
+          "token": "1"
+        },
+        {
+          "context": "inh từ hợp đồng song vụ.\n2. Yêu cầu bên có nghĩa vụ",
+          "end": 122,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 121,
+          "token": "2"
+        },
+        {
+          "context": "giữ gìn tài sản cầm giữ.\n3. Được khai thác tài sản ",
+          "end": 227,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 226,
+          "token": "3"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 348. Quyền của bên cầm giữ\n1",
+          "end": 8,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "348"
+        },
+        {
+          "context": "8. Quyền của bên cầm giữ\n1. Yêu cầu bên có nghĩa vụ",
+          "end": 33,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 32,
+          "token": "1"
+        },
+        {
+          "context": "inh từ hợp đồng song vụ.\n2. Yêu cầu bên có nghĩa vụ",
+          "end": 122,
+          "in_selected_evidence": false,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 121,
+          "token": "2"
+        },
+        {
+          "context": "giữ gìn tài sản cầm giữ.\n3. Được khai thác tài sản ",
+          "end": 227,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 226,
+          "token": "3"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "EXCEPTIONS",
+        "NUMERIC",
+        "COMPLEX_SCOPE_OR_CONTEXT"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    },
+    {
+      "candidate_id": "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591",
+      "human_review": "PENDING",
+      "legal_numeric_in_selected_evidence": [],
+      "numeric_false_positive_basis": "STRUCTURAL_INDICES_ONLY",
+      "numeric_reason_removed": true,
+      "numeric_tokens": [
+        {
+          "context": "Điều 23. Căn cứ xây dựng Chiến l",
+          "end": 7,
+          "in_selected_evidence": true,
+          "kind": "ARTICLE_NUMBER",
+          "start": 5,
+          "token": "23"
+        },
+        {
+          "context": "hát triển nhà ở quốc gia\n1. Chiến lược phát triển k",
+          "end": 63,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 62,
+          "token": "1"
+        },
+        {
+          "context": "hoạch tổng thể quốc gia.\n2. Điều kiện phát triển ki",
+          "end": 148,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 147,
+          "token": "2"
+        },
+        {
+          "context": "ế - xã hội của đất nước.\n3. Kết quả thực hiện Chiến",
+          "end": 203,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 202,
+          "token": "3"
+        },
+        {
+          "context": "trước; hiện trạng nhà ở.\n4. Yêu cầu về phát triển n",
+          "end": 289,
+          "in_selected_evidence": true,
+          "kind": "CLAUSE_OR_LIST_INDEX",
+          "start": 288,
+          "token": "4"
+        }
+      ],
+      "original_reasons": [
+        "CONDITIONS",
+        "NUMERIC",
+        "MULTI_CLAUSE_COVERAGE"
+      ],
+      "original_risk": "HIGH",
+      "proposed_reasons": [
+        "AMENDMENT_METADATA_PRESENT_ORIGINAL_TEXT_ONLY_REVIEW",
+        "CONDITIONAL_CONTEXT_REVIEW"
+      ],
+      "proposed_risk": "HIGH",
+      "rationale": "Source indices/document numbers are not quantities; selected evidence scope checked. No HIGH downgrade or reduction in human review.",
+      "structural_numeric_false_positive_removed": true
+    }
+  ]
+}

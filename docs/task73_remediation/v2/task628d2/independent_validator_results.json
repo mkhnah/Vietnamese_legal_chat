@@ -1,0 +1,10 @@
+{
+  "errors": [],
+  "hash_integrity": "PASS",
+  "referential_integrity": "PASS",
+  "schema_validation": "PASS",
+  "semantic_review_status": "REVIEW_REQUIRED",
+  "semantic_verdict_proof_scope": "Exact whole-input positives and typed/source-span constraints only; arbitrary verdicts require human review",
+  "structural_semantic_constraints": "PASS",
+  "training_export": "BLOCKED"
+}

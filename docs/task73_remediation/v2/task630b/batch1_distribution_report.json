@@ -1,0 +1,1257 @@
+{
+  "actual_split_assignments": null,
+  "answer_length": {
+    "character_max": 748,
+    "character_min": 166,
+    "max": 167,
+    "mean": 81.16,
+    "min": 35,
+    "per_candidate": {
+      "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb": {
+        "characters": 299,
+        "words": 66
+      },
+      "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9": {
+        "characters": 223,
+        "words": 46
+      },
+      "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a": {
+        "characters": 243,
+        "words": 51
+      },
+      "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c": {
+        "characters": 452,
+        "words": 97
+      },
+      "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa": {
+        "characters": 202,
+        "words": 43
+      },
+      "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119": {
+        "characters": 748,
+        "words": 167
+      },
+      "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec": {
+        "characters": 263,
+        "words": 56
+      },
+      "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1": {
+        "characters": 398,
+        "words": 93
+      },
+      "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb": {
+        "characters": 387,
+        "words": 88
+      },
+      "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6": {
+        "characters": 434,
+        "words": 96
+      },
+      "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2": {
+        "characters": 349,
+        "words": 76
+      },
+      "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769": {
+        "characters": 492,
+        "words": 113
+      },
+      "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d": {
+        "characters": 295,
+        "words": 62
+      },
+      "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1": {
+        "characters": 296,
+        "words": 63
+      },
+      "SFTV2-7507dd83c30ec1d5000b2dc8227b09f98bd5ff0f7bd6442298ca770dd7ddd3f5": {
+        "characters": 339,
+        "words": 72
+      },
+      "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4": {
+        "characters": 344,
+        "words": 75
+      },
+      "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57": {
+        "characters": 329,
+        "words": 72
+      },
+      "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a": {
+        "characters": 579,
+        "words": 124
+      },
+      "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd": {
+        "characters": 223,
+        "words": 47
+      },
+      "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49": {
+        "characters": 432,
+        "words": 95
+      },
+      "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a": {
+        "characters": 721,
+        "words": 150
+      },
+      "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95": {
+        "characters": 436,
+        "words": 90
+      },
+      "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb": {
+        "characters": 458,
+        "words": 99
+      },
+      "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc": {
+        "characters": 519,
+        "words": 114
+      },
+      "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b": {
+        "characters": 370,
+        "words": 78
+      },
+      "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605": {
+        "characters": 618,
+        "words": 132
+      },
+      "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7": {
+        "characters": 216,
+        "words": 48
+      },
+      "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25": {
+        "characters": 447,
+        "words": 96
+      },
+      "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4": {
+        "characters": 496,
+        "words": 109
+      },
+      "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591": {
+        "characters": 455,
+        "words": 99
+      },
+      "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118": {
+        "characters": 171,
+        "words": 35
+      },
+      "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903": {
+        "characters": 347,
+        "words": 74
+      },
+      "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086": {
+        "characters": 166,
+        "words": 36
+      },
+      "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9": {
+        "characters": 534,
+        "words": 118
+      },
+      "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9": {
+        "characters": 210,
+        "words": 46
+      },
+      "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c": {
+        "characters": 184,
+        "words": 40
+      },
+      "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d": {
+        "characters": 290,
+        "words": 66
+      },
+      "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b": {
+        "characters": 233,
+        "words": 52
+      },
+      "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9": {
+        "characters": 486,
+        "words": 106
+      },
+      "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba": {
+        "characters": 258,
+        "words": 58
+      },
+      "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926": {
+        "characters": 405,
+        "words": 88
+      },
+      "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8": {
+        "characters": 452,
+        "words": 103
+      },
+      "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642": {
+        "characters": 242,
+        "words": 51
+      }
+    },
+    "unit": "Unicode word tokens, not model tokens"
+  },
+  "counterfactual_all_revision_selected_strategy": {
+    "CLARIFICATION": 3,
+    "CONDITIONAL_EXPLANATION": 8,
+    "FAITHFUL_PARAPHRASE": 7,
+    "MULTI_CLAUSE_SYNTHESIS": 4,
+    "STRUCTURED_EXPLANATION": 3,
+    "VERBATIM_EXTRACTIVE": 18
+  },
+  "counterfactual_only_not_human_selection": true,
+  "distinct_source_records": 24,
+  "documents": {
+    "27/2023/QH15": 1,
+    "43/2019/QH14": 14,
+    "45/2019/QH14": 15,
+    "91/2015/QH13": 13
+  },
+  "domains": {
+    "education": 14,
+    "housing": 14,
+    "labor": 15
+  },
+  "extractive_original_count": 40,
+  "extractive_percent_of_all": 93.02,
+  "extractive_percent_of_nonclarification": 100,
+  "historical_exposure": {
+    "per_candidate": {
+      "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_41c8d104ea7292fe3eeff3eb",
+          "sft_dcd7837bc750683281d5f1ef"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [],
+        "validation_sample_ids": []
+      },
+      "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [],
+        "validation_sample_ids": []
+      },
+      "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_0cec1304b83cba7a543831df",
+          "sft_1cbfd6c17120cb63e95508c7",
+          "sft_1bd114ac4705c14eb0caa413"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [],
+        "validation_sample_ids": [
+          "sft_142ac0f15a8b7adea43f7df9",
+          "sft_395de1cf1404f03e72769639",
+          "sft_01f00637775cbdbf0a96063d"
+        ]
+      },
+      "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [],
+        "validation_sample_ids": [
+          "sft_c9651cc1c01519bcbe48d300",
+          "sft_bd1af79bc5a80f2487bf516c"
+        ]
+      },
+      "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [],
+        "validation_sample_ids": [
+          "sft_1fafc6e6386d0a0c135ed457",
+          "sft_42c071b06a77e9fcda74a45c"
+        ]
+      },
+      "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_b301adeef5578be4be2d3e82"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_519bf35338502f9a18fe684f"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_7e9d2632652c4e3d5855ba89"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_c731d8d0e4053215d736ff06"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_cb41884e96697d223d17cc7d",
+          "sft_57ec75ec066ba9ba6f1362ce",
+          "sft_be3b5575b9bc13a319b47df2"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_2d0323fa8c5f62ed8bc5e78f"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_c731d8d0e4053215d736ff06"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-7507dd83c30ec1d5000b2dc8227b09f98bd5ff0f7bd6442298ca770dd7ddd3f5": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_5ce45acd050d22f8c0fbfa3d"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_41c8d104ea7292fe3eeff3eb",
+          "sft_dcd7837bc750683281d5f1ef"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [],
+        "validation_sample_ids": [
+          "sft_c9651cc1c01519bcbe48d300",
+          "sft_bd1af79bc5a80f2487bf516c"
+        ]
+      },
+      "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [],
+        "validation_sample_ids": [
+          "sft_1fafc6e6386d0a0c135ed457",
+          "sft_42c071b06a77e9fcda74a45c"
+        ]
+      },
+      "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_24afab2975b79d12b64fd574",
+          "sft_486447aa808f478f72c385bb"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [],
+        "validation_sample_ids": [
+          "sft_142ac0f15a8b7adea43f7df9",
+          "sft_395de1cf1404f03e72769639",
+          "sft_01f00637775cbdbf0a96063d"
+        ]
+      },
+      "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_194af89022850f2d2025041c",
+          "sft_ef152267a7e809b23c1dc828"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_194af89022850f2d2025041c",
+          "sft_ef152267a7e809b23c1dc828"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_b301adeef5578be4be2d3e82"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_ad856ab6369aa31c296ae791"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_1cbd2a77d2d3a1f34bf10275"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_ed1722f14a1af3bb2faae986",
+          "sft_69751e56467a7ba1f2460f7a"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_519bf35338502f9a18fe684f"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [],
+        "validation_sample_ids": []
+      },
+      "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_9232b29c92ee7c1ed36758ae",
+          "sft_e14fab9e9b70be23fc6d9a38",
+          "sft_e929a57f7a9683675b236120",
+          "sft_ae79bfec55cc05a0c3d0a892"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_bbea4d48b6af9b1ff903338b",
+          "sft_8207f5791e3a1b356ea20c13",
+          "sft_8aae09a25dd88cba5f15b005"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_2d0323fa8c5f62ed8bc5e78f"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_ed1722f14a1af3bb2faae986",
+          "sft_69751e56467a7ba1f2460f7a"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_9232b29c92ee7c1ed36758ae",
+          "sft_e14fab9e9b70be23fc6d9a38",
+          "sft_e929a57f7a9683675b236120",
+          "sft_ae79bfec55cc05a0c3d0a892"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_ad856ab6369aa31c296ae791"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_f522d70ee27c4ec2323ed0c5"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_c4cb6d2c8dd317ffc25562c3"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_cb41884e96697d223d17cc7d",
+          "sft_57ec75ec066ba9ba6f1362ce",
+          "sft_be3b5575b9bc13a319b47df2"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_7e9d2632652c4e3d5855ba89"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_24afab2975b79d12b64fd574",
+          "sft_486447aa808f478f72c385bb"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_0cec1304b83cba7a543831df",
+          "sft_1cbfd6c17120cb63e95508c7",
+          "sft_1bd114ac4705c14eb0caa413"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_1cbd2a77d2d3a1f34bf10275"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_f522d70ee27c4ec2323ed0c5"
+        ],
+        "validation_sample_ids": []
+      },
+      "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642": {
+        "base_model_pretraining_exposure": "UNKNOWN",
+        "memorization_proven": false,
+        "semantic_exposure": "UNKNOWN",
+        "train_sample_ids": [
+          "sft_3e306eae7b69fb2c314b79ec"
+        ],
+        "validation_sample_ids": []
+      }
+    },
+    "semantic_and_base_pretraining": "UNKNOWN; not proof of unseen content",
+    "train_exposed_candidates": 34,
+    "validation_exposed_candidates": 6
+  },
+  "new_sources_added": 0,
+  "normalized_full_source_bodies_including_headings": 14,
+  "original_answer_strategy": {
+    "CLARIFICATION": 3,
+    "CONDITIONAL_EXPLANATION": 0,
+    "FAITHFUL_PARAPHRASE": 0,
+    "MULTI_CLAUSE_SYNTHESIS": 0,
+    "STRUCTURED_EXPLANATION": 0,
+    "VERBATIM_EXTRACTIVE": 40
+  },
+  "original_candidates": 43,
+  "original_dedup_recomputed": {
+    "automatic_deletions": 0,
+    "embedding_similarity": "NOT_USED_NO_MODEL_DOWNLOAD",
+    "exact_answer_body_pairs": 0,
+    "exact_answer_pairs": 0,
+    "exact_question_pairs": 0,
+    "history_counts": {
+      "benchmark150": 150,
+      "focused_and_compact_proposals": 2,
+      "gold_or_regression_inventory": 226,
+      "legacy_train": 2158,
+      "legacy_val": 294,
+      "original_pilot_including_excluded": 30,
+      "pilot_revisions_including_excluded": 12,
+      "regression_fixture": 21,
+      "selected_pilot28": 28
+    },
+    "near_question_pairs": 0,
+    "normalization": "NFC casefold whitespace; word3 Unicode tokens; nearJaccard>=.8 or shorter containment>=.9 with>=10shared shingles; all exact comparisons independently checked",
+    "pairs": [],
+    "same_source_different_intent": "RETAIN_WITH_REVIEW; not considered duplicates solely by source",
+    "semantic_similarity": "UNVERIFIED",
+    "within_batch_exact_qa": 0
+  },
+  "practical_application": {
+    "clarification": 3,
+    "count": 0,
+    "coverage": "PARTIAL_INFORMATION_GAPS_ONLY",
+    "defer_when": "Missing date/facts, contested qualification, validity or external dependency needed.",
+    "hypothetical_feasibility": "Conditional single-source scenarios feasible after explicit fact assumptions and scope restriction: LAB26 agreed wage/base; BLDS279 specified goods/quality agreement; LAB155 renewal history. No scenario candidates generated in TaskB; no claim of current-law application."
+  },
+  "question_length": {
+    "character_max": 174,
+    "character_min": 75,
+    "max": 40,
+    "mean": 28.81,
+    "min": 17,
+    "per_candidate": {
+      "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb": {
+        "characters": 105,
+        "words": 25
+      },
+      "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9": {
+        "characters": 127,
+        "words": 28
+      },
+      "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a": {
+        "characters": 126,
+        "words": 29
+      },
+      "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c": {
+        "characters": 148,
+        "words": 33
+      },
+      "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa": {
+        "characters": 111,
+        "words": 26
+      },
+      "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119": {
+        "characters": 174,
+        "words": 39
+      },
+      "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec": {
+        "characters": 133,
+        "words": 30
+      },
+      "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1": {
+        "characters": 113,
+        "words": 26
+      },
+      "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb": {
+        "characters": 146,
+        "words": 34
+      },
+      "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6": {
+        "characters": 125,
+        "words": 28
+      },
+      "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2": {
+        "characters": 145,
+        "words": 34
+      },
+      "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769": {
+        "characters": 118,
+        "words": 28
+      },
+      "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d": {
+        "characters": 113,
+        "words": 25
+      },
+      "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1": {
+        "characters": 168,
+        "words": 38
+      },
+      "SFTV2-7507dd83c30ec1d5000b2dc8227b09f98bd5ff0f7bd6442298ca770dd7ddd3f5": {
+        "characters": 135,
+        "words": 32
+      },
+      "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4": {
+        "characters": 137,
+        "words": 30
+      },
+      "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57": {
+        "characters": 125,
+        "words": 29
+      },
+      "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a": {
+        "characters": 148,
+        "words": 34
+      },
+      "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd": {
+        "characters": 127,
+        "words": 28
+      },
+      "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49": {
+        "characters": 120,
+        "words": 28
+      },
+      "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a": {
+        "characters": 124,
+        "words": 27
+      },
+      "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95": {
+        "characters": 134,
+        "words": 30
+      },
+      "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb": {
+        "characters": 134,
+        "words": 31
+      },
+      "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc": {
+        "characters": 116,
+        "words": 27
+      },
+      "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b": {
+        "characters": 129,
+        "words": 28
+      },
+      "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605": {
+        "characters": 146,
+        "words": 33
+      },
+      "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7": {
+        "characters": 144,
+        "words": 33
+      },
+      "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25": {
+        "characters": 114,
+        "words": 25
+      },
+      "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4": {
+        "characters": 87,
+        "words": 20
+      },
+      "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591": {
+        "characters": 98,
+        "words": 22
+      },
+      "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118": {
+        "characters": 90,
+        "words": 20
+      },
+      "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903": {
+        "characters": 134,
+        "words": 30
+      },
+      "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086": {
+        "characters": 100,
+        "words": 24
+      },
+      "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9": {
+        "characters": 173,
+        "words": 40
+      },
+      "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9": {
+        "characters": 131,
+        "words": 30
+      },
+      "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c": {
+        "characters": 75,
+        "words": 17
+      },
+      "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d": {
+        "characters": 138,
+        "words": 34
+      },
+      "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b": {
+        "characters": 126,
+        "words": 30
+      },
+      "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9": {
+        "characters": 117,
+        "words": 27
+      },
+      "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba": {
+        "characters": 120,
+        "words": 28
+      },
+      "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926": {
+        "characters": 132,
+        "words": 30
+      },
+      "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8": {
+        "characters": 135,
+        "words": 32
+      },
+      "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642": {
+        "characters": 77,
+        "words": 17
+      }
+    },
+    "unit": "Unicode word tokens, not model tokens"
+  },
+  "question_types": {
+    "ARTICLE_FULL": 8,
+    "CLARIFICATION": 3,
+    "CLAUSE_SPECIFIC": 9,
+    "CONDITIONS": 7,
+    "EXCEPTIONS": 3,
+    "MULTI_CLAUSE": 5,
+    "POINT_SPECIFIC": 2,
+    "RIGHTS_AND_OBLIGATIONS": 6
+  },
+  "recommendations": {
+    "KEEP_ORIGINAL": 21,
+    "PROPOSE_REVISION": 22
+  },
+  "revision_dedup_candidates": {
+    "automatic_deletions": 0,
+    "embedding_similarity": "NOT_USED_NO_MODEL_DOWNLOAD",
+    "exact_answer_body_pairs": 0,
+    "exact_answer_pairs": 0,
+    "exact_question_pairs": 0,
+    "history_counts": {
+      "benchmark150": 150,
+      "focused_and_compact_proposals": 2,
+      "frozen_original_batch1": 43,
+      "gold_or_regression_inventory": 226,
+      "legacy_train": 2158,
+      "legacy_val": 294,
+      "original_pilot_including_excluded": 30,
+      "pilot_revisions_including_excluded": 12,
+      "regression_fixture": 21,
+      "selected_pilot28": 28
+    },
+    "near_question_pairs": 0,
+    "normalization": "NFC casefold whitespace; word3 Unicode tokens; nearJaccard>=.8 or shorter containment>=.9 with>=10shared shingles; all exact comparisons independently checked",
+    "pairs": [],
+    "same_source_different_intent": "RETAIN_WITH_REVIEW; not considered duplicates solely by source",
+    "semantic_similarity": "UNVERIFIED",
+    "within_batch_exact_qa": 0
+  },
+  "revision_dedup_interpretation": "Parent/revision lexical matches are expected alternative versions. No deletion or selection. Nonparent matches need content review, not sole similarity evidence.",
+  "risk_level": {
+    "HIGH": 43
+  },
+  "same_source_related_objectives": [
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d",
+      "left_type": "RIGHTS_AND_OBLIGATIONS",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118",
+      "right_type": "CLAUSE_SPECIFIC"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9",
+      "left_type": "CONDITIONS",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd",
+      "right_type": "RIGHTS_AND_OBLIGATIONS"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25",
+      "left_type": "ARTICLE_FULL",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a",
+      "right_type": "CLAUSE_SPECIFIC"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a",
+      "left_type": "CONDITIONS",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec",
+      "right_type": "RIGHTS_AND_OBLIGATIONS"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605",
+      "left_type": "MULTI_CLAUSE",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903",
+      "right_type": "CLAUSE_SPECIFIC"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b",
+      "left_type": "ARTICLE_FULL",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6",
+      "right_type": "CLARIFICATION"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119",
+      "left_type": "MULTI_CLAUSE",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57",
+      "right_type": "CLAUSE_SPECIFIC"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba",
+      "left_type": "CLAUSE_SPECIFIC",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c",
+      "right_type": "MULTI_CLAUSE"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4",
+      "left_type": "ARTICLE_FULL",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086",
+      "right_type": "CLAUSE_SPECIFIC"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4",
+      "left_type": "CLAUSE_SPECIFIC",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb",
+      "right_type": "CLAUSE_SPECIFIC"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926",
+      "left_type": "POINT_SPECIFIC",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b",
+      "right_type": "POINT_SPECIFIC"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1",
+      "left_type": "ARTICLE_FULL",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb",
+      "right_type": "CLARIFICATION"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a",
+      "left_type": "MULTI_CLAUSE",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95",
+      "right_type": "CLAUSE_SPECIFIC"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49",
+      "left_type": "CONDITIONS",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa",
+      "right_type": "EXCEPTIONS"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8",
+      "left_type": "ARTICLE_FULL",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9",
+      "right_type": "EXCEPTIONS"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb",
+      "left_type": "RIGHTS_AND_OBLIGATIONS",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7",
+      "right_type": "EXCEPTIONS"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9",
+      "left_type": "CONDITIONS",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc",
+      "right_type": "CLARIFICATION"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2",
+      "left_type": "MULTI_CLAUSE",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1",
+      "right_type": "CONDITIONS"
+    },
+    {
+      "action": "NO_AUTOMATIC_REMOVAL",
+      "assessment": "AI_RELATED_SCOPE_DISTINCT_OBJECTIVE_KEEP_FOR_REVIEW",
+      "left": "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769",
+      "left_type": "RIGHTS_AND_OBLIGATIONS",
+      "reason": "Compare full/narrow scope or distinct clauses or rule/clarification; see per-item objective assessments.",
+      "right": "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d",
+      "right_type": "CONDITIONS"
+    }
+  ],
+  "scope": "SNAPSHOT_ONLY_CANDIDATE_ONLY_AI_ASSISTED_REVIEW",
+  "source_component_groups": {
+    "SOURCEGROUP-02b5ca5a0c093573453174d08a12b10126e01b291a2f56e7a8da7ef7e82765c7": [
+      "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25",
+      "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a"
+    ],
+    "SOURCEGROUP-0a3b03e3f8afea13e3772e3acb1848090443403e8be29339a0b10defbfbd28d6": [
+      "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8",
+      "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9"
+    ],
+    "SOURCEGROUP-1c1200776ab56c0578723cc21bafa67cc7ac1fc023f6fd014e80b5a089868163": [
+      "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4",
+      "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086"
+    ],
+    "SOURCEGROUP-1e4e32df03d4c8c8015642aaa0a43eaa3daf16d9b30acd32ea3b2b7dc1b8b3e2": [
+      "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2",
+      "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1"
+    ],
+    "SOURCEGROUP-2a9591572fa31f4caab74ae32f945871f6893f1bca2df5e11c94d5d02afb64d2": [
+      "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b",
+      "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6"
+    ],
+    "SOURCEGROUP-2dd5962b6be18219f2217a7d3875276c8dc5509b1484301602fff3bc7f7e58c1": [
+      "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119",
+      "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57"
+    ],
+    "SOURCEGROUP-314bc137abbe913120aa391fab3d18047d34f92dbf269418b1640872ea34084a": [
+      "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642"
+    ],
+    "SOURCEGROUP-40b0b89adccac70693b226730b145dd61135fd40cec663db4b9e2382d5f67b98": [
+      "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605",
+      "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903"
+    ],
+    "SOURCEGROUP-5b18b7db91c37bad916c032138752caf888a97dbe1323e6829c940b9660847a6": [
+      "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9",
+      "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc"
+    ],
+    "SOURCEGROUP-6ae869e460711dedeba999c4bb595126b509c31970379071b956e7d4501cd658": [
+      "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d",
+      "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118"
+    ],
+    "SOURCEGROUP-7249a02b8a04440332935eed2b39c105b0a7ed935b846afd620887d30b7ba098": [
+      "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4",
+      "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb"
+    ],
+    "SOURCEGROUP-727d27d39e0d52d1013ecf10cb91f3dfaa5906110a8ca1de1d343c490629c60c": [
+      "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a",
+      "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec"
+    ],
+    "SOURCEGROUP-72b154800349f0c0e7ea80666cf37681a45d06c3f78bf628f4143ca31fcaaabf": [
+      "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb",
+      "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7"
+    ],
+    "SOURCEGROUP-75cb2c1bc587564791105fa5ac1dd585f3557593c680261db275c9fd551bb705": [
+      "SFTV2-7507dd83c30ec1d5000b2dc8227b09f98bd5ff0f7bd6442298ca770dd7ddd3f5"
+    ],
+    "SOURCEGROUP-75f31c8d2c610e2381b4216bb131640091ce2b3425f23781fa9485844f73e636": [
+      "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1",
+      "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb"
+    ],
+    "SOURCEGROUP-839b88417546c81cf839852ce3b97a37d0551f91fb227fc143a89df8fc46d8b5": [
+      "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591"
+    ],
+    "SOURCEGROUP-9a6a29ec8e81cd6031c7c620b6f6988fd36879484a84092ef944c1f70cf820b4": [
+      "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a",
+      "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95"
+    ],
+    "SOURCEGROUP-a0d19d4238052953cfbc3442fc8179f88f5134dcc2d489790dd53cb9f240338b": [
+      "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926",
+      "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b"
+    ],
+    "SOURCEGROUP-b1de7254b603b6a15fc10c567d9f948844beef62b5b69359537f5c35302ac727": [
+      "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49",
+      "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa"
+    ],
+    "SOURCEGROUP-bcf5d6022d58f07af02a66f4045c976b3cf30647762cc372e23941761cc5b976": [
+      "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769",
+      "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d"
+    ],
+    "SOURCEGROUP-df43641fa211c8def1f1fc622428f4edce7adae1ae69824300268e715723b5cd": [
+      "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba",
+      "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c"
+    ],
+    "SOURCEGROUP-e9ce7e287e3813b2c180af8220c103409c6ee6b8a1d72864919201f448af46ce": [
+      "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9",
+      "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd"
+    ],
+    "SOURCEGROUP-f04727d86f77c37c384013595c1bcff7df259ac8c40d325febeea9b4e1bc9eb4": [
+      "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9"
+    ],
+    "SOURCEGROUP-fa126c812341442e6aa189e99b231d8fd12b48be4ef843c1c4fa368ccd4cd841": [
+      "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c"
+    ]
+  },
+  "source_records": {
+    "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-2::ART-279": [
+      "SFTV2-7fbd7b6b59e8dbec257b61ab8be360075d7babfa24f97b3180a1583bd076ee49",
+      "SFTV2-1f2e71066c9ad287f61886f448c1561144dabda6df62d55eb4023c338ddcacfa"
+    ],
+    "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-2::ART-283": [
+      "SFTV2-7507dd83c30ec1d5000b2dc8227b09f98bd5ff0f7bd6442298ca770dd7ddd3f5"
+    ],
+    "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-1::ART-295": [
+      "SFTV2-f7fcb714c144b542caa464887d3c4e676ffc8b465e0c32b062236ab6246d76f8",
+      "SFTV2-dffcbf4c163c7158bf9c51d1528c1c8093c060d924dc8e916f7a7fe204fdb5f9"
+    ],
+    "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-2::ART-311": [
+      "SFTV2-56835baf68ff22dc180020e5d02958dc72757dda91f8c7cabded18893a575dbb",
+      "SFTV2-b3a4b8913f8d006016130afbec2cf6398fc1731048f78f86632a37f293a371e7"
+    ],
+    "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-4::ART-328": [
+      "SFTV2-d97ac79e0ccf3310724f7c73de5002b7bd19638d07114cbd643957bf89cdbba9",
+      "SFTV2-a73ec428369222efacbda94c4474dcee5a2c7eb81f06a5e5294d668437a3d0dc"
+    ],
+    "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-6::ART-336": [
+      "SFTV2-6ccfeee1be969123f76f8c71ee1be06377e7fd619ec5eb831d66aa9036b2e3a2",
+      "SFTV2-7470c751a11f1206d91af9344661cf79014593ae889a4d70398784b0142625c1"
+    ],
+    "DOC::BLDS_91_2015_QH13::PART-thứ ba::CHAP-XV::SEC-3::SUBSEC-8::ART-348": [
+      "SFTV2-6d4cc6fad3ec2661c728cf7af7eef208470eda827d9fe4547f3ea2ded6cc1769",
+      "SFTV2-ea8f3c2166b01ee18fb1667bbe41ff214ad2d6e608c7cd81da3504d9b2369f4d"
+    ],
+    "DOC::BLLD_45_2019_QH14::CHAP-II::ART-11": [
+      "SFTV2-7034e0ee46371f488b5cf1ffc81753ef7f7eb6beea4c758446375610107fcc2d",
+      "SFTV2-c865d54ce7789be331c201626bdd90daf5847031f7df7d8b62381ab91346f118"
+    ],
+    "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-13": [
+      "SFTV2-ebda87de51423d3f69e71eba194e248b0b6fb02eac66082170921bab03f5f8f9",
+      "SFTV2-7ebc42f7d094303cb095cc01e4a2b9dcb26b28113dba3acf40d2504947813cfd"
+    ],
+    "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-17": [
+      "SFTV2-b5d20bdc7faab5dc4aaca9dc478661c34c6d799dda6830834017414e62b44b25",
+      "SFTV2-18e9a586abf22c7e395c1137f6f98d9f2dcb3460c4162ab4b62a737f2389d81a"
+    ],
+    "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-26": [
+      "SFTV2-0f683ae4b22137cb2032a8a8ec7138d4c472b35f3e925227f33fe44ef14c18a9"
+    ],
+    "DOC::BLLD_45_2019_QH14::CHAP-III::SEC-1::ART-27": [
+      "SFTV2-7eb45b8be171b14a008b23091ff329f1f2224a73ddb1a85be85f6efa905daf6a",
+      "SFTV2-3d3682fae22a5d2666cb3b0e4b1d408241d005ed1af71197a6feac7f4beadaec"
+    ],
+    "DOC::BLLD_45_2019_QH14::CHAP-IV::ART-60": [
+      "SFTV2-ac9ebe692d1d88ea3363789790d5f7cc6e024c926876befa30144030bc402605",
+      "SFTV2-d06000a4579719002b326db50d9537a01ad0b135ee10bb4052c70207eed3b903"
+    ],
+    "DOC::BLLD_45_2019_QH14::CHAP-XI::SEC-3::ART-155": [
+      "SFTV2-eb6b527b7551cf7a685686ae83cb4d3b8a116f16413cb12a53112fed7a97132b",
+      "SFTV2-5c58d2352ead4c2e40b1d3255b2665fbb0552237626ec71e5d7267ce92e18ba6"
+    ],
+    "DOC::BLLD_45_2019_QH14::CHAP-XIV::SEC-3::ART-194": [
+      "SFTV2-2bc4c5e0630819c8ce1b3aabb1521d98765f91bcd05b770d9856f815f6a58119",
+      "SFTV2-7dcaa05cc1927ffefadc7c4828607c2f930620223b3c6c602090baa6af063d57"
+    ],
+    "DOC::LUAT_27_2023_QH15::CHAP-III::SEC-1::ART-23": [
+      "SFTV2-c637ccb84db0d293170e27fabcd565ee567cebfe48557e6e1949d21a5c327591"
+    ],
+    "DOC::LUAT_43_2019_QH14::CHAP-I::ART-14": [
+      "SFTV2-ec582940b6b4177ea2598e6ddfa2e7fd48c5c6183508973a0cd747dbb23e4fba",
+      "SFTV2-1e8975b6e7dab20ec17770c496342fcb4cd9718a543c3d9b77ce1f0d80ed517c"
+    ],
+    "DOC::LUAT_43_2019_QH14::CHAP-I::ART-22": [
+      "SFTV2-bea2c749201b21d33439d30b13478134cc971578beaa607a4d6ba743dcfadcf4",
+      "SFTV2-d84a27909013034f7fae022002c62820f79eab59b4750d3dadae8fcdbca8f086"
+    ],
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-23": [
+      "SFTV2-7bb2f3b3ffb3b965a03c6e6a9a30b76cc9b76d8c6029444ebb6eb0c05c7fb1c4",
+      "SFTV2-05e63388013fadb7737cc31a69c4bc148ef70b3acc549f3f6b0eabf6c57f53eb"
+    ],
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-24": [
+      "SFTV2-f773bad0eb23b4d617ba46c5e538bb74f8da2e625ab8c611013769fd1e0e5926",
+      "SFTV2-a866bfb5d9dd11dda3b6b467a0d6aa2bed4a1fa862c80d4a60d97ee6753ef96b"
+    ],
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-1::ART-26": [
+      "SFTV2-4a05b0066abd88a3d7101a78f329d4f7c279006eebeb292b3e309b5de42265f1",
+      "SFTV2-93608a2813d09e5c061c2e61279c890d3a50ebbad3966ea283639bbf2fbab2bb"
+    ],
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-2::ART-33": [
+      "SFTV2-fde31f2de89d6b487fe20421896b85adf078830a4b896ab0fd1180cbe56b3642"
+    ],
+    "DOC::LUAT_43_2019_QH14::CHAP-II::SEC-1::SUBSEC-4::ART-38": [
+      "SFTV2-e6c52efe3c82bb686e9de3e6a04dddd67fed96700e79a0b0efc7c2db4df9bd0c"
+    ],
+    "DOC::LUAT_43_2019_QH14::CHAP-VI::ART-90": [
+      "SFTV2-8bbc3d774bb4c3a5c0d75c8a39493fbb662ac50d901eaa25372bde41c2fcbc0a",
+      "SFTV2-90ffb3b5d16c5d171bca2098b082f4d8ee2ba35805dccdc6cf31ecc8e17a4b95"
+    ]
+  },
+  "strategy_method": "Primary realization strategy. Concatenating multiple verbatim clauses remains VERBATIM_EXTRACTIVE, not synthesis. Only citation suffix excluded from full-source body comparison; headings included. Strategy labels concern realization of the scoped content, not full-article body equality. All40 substantive answers were individually compared with scoped source units."
+}

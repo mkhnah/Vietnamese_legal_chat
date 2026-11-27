@@ -1,0 +1,367 @@
+{
+  "actual_pairs": 30,
+  "all_unordered_pair_denominator": 435,
+  "automatic_deletions": 0,
+  "categories_by_pair": {
+    "DIFFERENT_INTENT_UNNECESSARILY_IDENTICAL_ANSWER": 2,
+    "GENERIC_CLARIFICATION_DUPLICATION": 3,
+    "LEGITIMATE_DIFFERENT_INTENT": 22,
+    "REQUIRES_RESEARCHER_DECISION": 3,
+    "SAME_INTENT_REWORDING": 1
+  },
+  "distinct_normalized_answer_strings": 19,
+  "distinct_raw_answer_strings": 19,
+  "full_source_answer_count": 20,
+  "full_source_candidate_ids": [
+    "SFTV2-14a01ee70aec7bb97785ec97f49f76c657f57ae9e47027c4640b707412d74550",
+    "SFTV2-289da7695df3c09fb343776b4b894a739fc2779897734144db45bb6e02c66f41",
+    "SFTV2-28bea2d40ec6bc064b7ce5446a505d8989d4192458dc0773f8dc48b398c48c00",
+    "SFTV2-28d7619dc770aab3661f86b418ca472b78c5713244f05bea123d5ad75ef8bf87",
+    "SFTV2-2a2eb654e5385177ef2b610d8edd8ca1514fde42a34b2aada5709ad3be187882",
+    "SFTV2-2e0a5bafd97f7b38d0f6407dd1625e7c48d65d71aaefb0f6aa901d5c95ee6f5f",
+    "SFTV2-42bafb34a5cf778fbf9a4a615a78dfd33b79b6c67f950102ea0bb220508ad57d",
+    "SFTV2-4a3ab842dbfacfb91afe036c6d8fa89df89e1405a01fae24674d80fdd25eaa66",
+    "SFTV2-4d32278b6ea0c041e048be7978ae4d53efc6232ffae58c0d0c153b8ef69945b1",
+    "SFTV2-504ea1568d97c1170796c73d4d8f58749bbc19d7d80fd25c907e55661a4bb21b",
+    "SFTV2-6c4f750d7b60c33a4aa0083322585d7b049cd0062396f5c0b58febeba69a1266",
+    "SFTV2-73e8ce7ab76a3130c0a41cd98da3303ccecab75ebe23b4b30b2435eb77917206",
+    "SFTV2-77bda4d363d1c184e82dbdbf02693b2fe4e2b0d8194dc9aef3d3d1435dedb3d0",
+    "SFTV2-7a86eb8daf827a91fe95aa3b728e5cadebe10e0f4b57fc7876988efd5d724b8d",
+    "SFTV2-b7c0ca3d932df5e2abc488f4e0b558f3c9bbf73cc9942f6a0952753935f3f073",
+    "SFTV2-c4fa74a20487c075f6807e2d1aaefec4e553b292091274ef3574115dc984a02e",
+    "SFTV2-cc7caaaddb3b50e05dd7fe62140a6c5f2f66568a6338e2cdd6de09ec33631131",
+    "SFTV2-f0a100a028e904c550f1856ae15025d144aea30db110d2414af4ede1e7ffa72c",
+    "SFTV2-f9bba0f04f3b2fdda50965d4806905faa8694a8211a757441aed99fc71b7fe13",
+    "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4"
+  ],
+  "full_source_denominator": 30,
+  "issue_pair_definition": "same normalized answer AND category other than LEGITIMATE_DIFFERENT_INTENT; pairs, not candidate count or rejected samples",
+  "normalization": "raw exact Unicode strings separately; normalized=NFC + casefold + collapse whitespace, citation retained; full-source count strips only final snapshot citation, no whitespace normalization",
+  "preliminary_numbers_comparison": {
+    "differences": {},
+    "not_expected_assertions": true,
+    "reference_only": {
+      "actual_pairs": 30,
+      "distinct_raw_answer_strings": 19,
+      "full_source_answer_count": 20,
+      "repeated_raw_occurrences_beyond_first": 11,
+      "shared_normalized_answer_pairs": 13
+    }
+  },
+  "repeated_raw_occurrences_beyond_first": 11,
+  "same_source_or_same_answer_pairs": [
+    {
+      "a": "SFTV2-14a01ee70aec7bb97785ec97f49f76c657f57ae9e47027c4640b707412d74550",
+      "ai_rationale": "Toàn Điều chỉ một câu nghĩa vụ; câu hỏi chuyên biệt hỏi đủ số bản/thời hạn/nơi nhận nên cùng đáp án cần thiết, sửa câu hỏi chứ không diễn giải cho khác chuỗi.",
+      "b": "SFTV2-77bda4d363d1c184e82dbdbf02693b2fe4e2b0d8194dc9aef3d3d1435dedb3d0",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-14a01ee70aec7bb97785ec97f49f76c657f57ae9e47027c4640b707412d74550",
+      "ai_rationale": "Hỏi làm rõ khác mục tiêu tra cứu; không coi same-source là duplicate.",
+      "b": "SFTV2-7b672f12a1a92fbc1691ad0cda07718c017ea07dfe188c248450e4b8c7956265",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-289da7695df3c09fb343776b4b894a739fc2779897734144db45bb6e02c66f41",
+      "ai_rationale": "Mục tiêu specialized chưa rõ hoặc sai type; đề xuất nhắm chủ thể/chức năng/điều kiện thay vì quote toàn Điều mặc định.",
+      "b": "SFTV2-6c4f750d7b60c33a4aa0083322585d7b049cd0062396f5c0b58febeba69a1266",
+      "category": "DIFFERENT_INTENT_UNNECESSARILY_IDENTICAL_ANSWER",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-289da7695df3c09fb343776b4b894a739fc2779897734144db45bb6e02c66f41",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-79fa02434d17c943abde2be239741fdf6eb57d06e9cb1565bf961545510ff643",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-28bea2d40ec6bc064b7ce5446a505d8989d4192458dc0773f8dc48b398c48c00",
+      "ai_rationale": "Mục tiêu specialized chưa rõ hoặc sai type; đề xuất nhắm chủ thể/chức năng/điều kiện thay vì quote toàn Điều mặc định.",
+      "b": "SFTV2-28d7619dc770aab3661f86b418ca472b78c5713244f05bea123d5ad75ef8bf87",
+      "category": "DIFFERENT_INTENT_UNNECESSARILY_IDENTICAL_ANSWER",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-28bea2d40ec6bc064b7ce5446a505d8989d4192458dc0773f8dc48b398c48c00",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-6ac3bd64b61f90ecb7526a44fbf646a03f319e3ad51fe9fd3867f4fc78f518bd",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-28d7619dc770aab3661f86b418ca472b78c5713244f05bea123d5ad75ef8bf87",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-6ac3bd64b61f90ecb7526a44fbf646a03f319e3ad51fe9fd3867f4fc78f518bd",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-2e0a5bafd97f7b38d0f6407dd1625e7c48d65d71aaefb0f6aa901d5c95ee6f5f",
+      "ai_rationale": "Nhãn quyền/nghĩa vụ sai; sau reclassify đều tra cứu định nghĩa, cân nhắc chọn một.",
+      "b": "SFTV2-f9bba0f04f3b2fdda50965d4806905faa8694a8211a757441aed99fc71b7fe13",
+      "category": "SAME_INTENT_REWORDING",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-42bafb34a5cf778fbf9a4a615a78dfd33b79b6c67f950102ea0bb220508ad57d",
+      "ai_rationale": "Định nghĩa rất ngắn, quyền và điều kiện gắn nhau; cùng answer có thể cần thiết, cân nhắc tính đa dạng.",
+      "b": "SFTV2-4d32278b6ea0c041e048be7978ae4d53efc6232ffae58c0d0c153b8ef69945b1",
+      "category": "REQUIRES_RESEARCHER_DECISION",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-42bafb34a5cf778fbf9a4a615a78dfd33b79b6c67f950102ea0bb220508ad57d",
+      "ai_rationale": "Định nghĩa rất ngắn, quyền và điều kiện gắn nhau; cùng answer có thể cần thiết, cân nhắc tính đa dạng.",
+      "b": "SFTV2-73e8ce7ab76a3130c0a41cd98da3303ccecab75ebe23b4b30b2435eb77917206",
+      "category": "REQUIRES_RESEARCHER_DECISION",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-4a3ab842dbfacfb91afe036c6d8fa89df89e1405a01fae24674d80fdd25eaa66",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-88ae2eb848cbe4ea43c859d9e26a0df5f2c69b30d7ffb3fdc295263d401385df",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-4a3ab842dbfacfb91afe036c6d8fa89df89e1405a01fae24674d80fdd25eaa66",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-9d4074b9114037b6b1e52669a5b6e4152e3c9fd3d56a437daaa01c5991e418a5",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-4bbdc8fa21542a40cdd6064d6ea39abb8f500e7e611ee389cee51918b5b747ba",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-f0a100a028e904c550f1856ae15025d144aea30db110d2414af4ede1e7ffa72c",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-4bbdc8fa21542a40cdd6064d6ea39abb8f500e7e611ee389cee51918b5b747ba",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-4d32278b6ea0c041e048be7978ae4d53efc6232ffae58c0d0c153b8ef69945b1",
+      "ai_rationale": "Định nghĩa rất ngắn, quyền và điều kiện gắn nhau; cùng answer có thể cần thiết, cân nhắc tính đa dạng.",
+      "b": "SFTV2-73e8ce7ab76a3130c0a41cd98da3303ccecab75ebe23b4b30b2435eb77917206",
+      "category": "REQUIRES_RESEARCHER_DECISION",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-504ea1568d97c1170796c73d4d8f58749bbc19d7d80fd25c907e55661a4bb21b",
+      "ai_rationale": "Hỏi làm rõ khác mục tiêu tra cứu; không coi same-source là duplicate.",
+      "b": "SFTV2-6716ba61d1bc7af0156743a771050f08dbfa94b48dd57e99ad088770500ee8f1",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-504ea1568d97c1170796c73d4d8f58749bbc19d7d80fd25c907e55661a4bb21b",
+      "ai_rationale": "Câu hỏi specialized cần đủ các trường hợp; toàn nguồn ngắn phù hợp mục tiêu. Không xóa vì cùng answer.",
+      "b": "SFTV2-c4fa74a20487c075f6807e2d1aaefec4e553b292091274ef3574115dc984a02e",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-6716ba61d1bc7af0156743a771050f08dbfa94b48dd57e99ad088770500ee8f1",
+      "ai_rationale": "Cùng chuỗi dù khác nguồn; cần câu làm rõ riêng.",
+      "b": "SFTV2-7b672f12a1a92fbc1691ad0cda07718c017ea07dfe188c248450e4b8c7956265",
+      "category": "GENERIC_CLARIFICATION_DUPLICATION",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": false
+    },
+    {
+      "a": "SFTV2-6716ba61d1bc7af0156743a771050f08dbfa94b48dd57e99ad088770500ee8f1",
+      "ai_rationale": "Cùng chuỗi dù khác nguồn; cần câu làm rõ riêng.",
+      "b": "SFTV2-ac5a7d61e7ef75d508c714f081d7caa8cb6c040d88f25b8b28844d3c3008ad46",
+      "category": "GENERIC_CLARIFICATION_DUPLICATION",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": false
+    },
+    {
+      "a": "SFTV2-6716ba61d1bc7af0156743a771050f08dbfa94b48dd57e99ad088770500ee8f1",
+      "ai_rationale": "Hỏi làm rõ khác mục tiêu tra cứu; không coi same-source là duplicate.",
+      "b": "SFTV2-c4fa74a20487c075f6807e2d1aaefec4e553b292091274ef3574115dc984a02e",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-6c4f750d7b60c33a4aa0083322585d7b049cd0062396f5c0b58febeba69a1266",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-79fa02434d17c943abde2be239741fdf6eb57d06e9cb1565bf961545510ff643",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-77bda4d363d1c184e82dbdbf02693b2fe4e2b0d8194dc9aef3d3d1435dedb3d0",
+      "ai_rationale": "Hỏi làm rõ khác mục tiêu tra cứu; không coi same-source là duplicate.",
+      "b": "SFTV2-7b672f12a1a92fbc1691ad0cda07718c017ea07dfe188c248450e4b8c7956265",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-7a86eb8daf827a91fe95aa3b728e5cadebe10e0f4b57fc7876988efd5d724b8d",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-7c8feb20686128b3a45063e46295f9ff8a0cab163644f1d77fc1ed259e460961",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-7a86eb8daf827a91fe95aa3b728e5cadebe10e0f4b57fc7876988efd5d724b8d",
+      "ai_rationale": "Câu hỏi specialized cần đủ các trường hợp; toàn nguồn ngắn phù hợp mục tiêu. Không xóa vì cùng answer.",
+      "b": "SFTV2-cc7caaaddb3b50e05dd7fe62140a6c5f2f66568a6338e2cdd6de09ec33631131",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-7b672f12a1a92fbc1691ad0cda07718c017ea07dfe188c248450e4b8c7956265",
+      "ai_rationale": "Cùng chuỗi dù khác nguồn; cần câu làm rõ riêng.",
+      "b": "SFTV2-ac5a7d61e7ef75d508c714f081d7caa8cb6c040d88f25b8b28844d3c3008ad46",
+      "category": "GENERIC_CLARIFICATION_DUPLICATION",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": false
+    },
+    {
+      "a": "SFTV2-7c8feb20686128b3a45063e46295f9ff8a0cab163644f1d77fc1ed259e460961",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-cc7caaaddb3b50e05dd7fe62140a6c5f2f66568a6338e2cdd6de09ec33631131",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-88ae2eb848cbe4ea43c859d9e26a0df5f2c69b30d7ffb3fdc295263d401385df",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-9d4074b9114037b6b1e52669a5b6e4152e3c9fd3d56a437daaa01c5991e418a5",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-9d3f6074952cf7a86ab945aa601f2223b58add3e7a0c6b07da47d1a7ed70aaaf",
+      "ai_rationale": "Hỏi làm rõ khác mục tiêu tra cứu; không coi same-source là duplicate.",
+      "b": "SFTV2-ac5a7d61e7ef75d508c714f081d7caa8cb6c040d88f25b8b28844d3c3008ad46",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-9d3f6074952cf7a86ab945aa601f2223b58add3e7a0c6b07da47d1a7ed70aaaf",
+      "ai_rationale": "Phạm vi toàn Điều/khoản/điểm khác nhau, nội dung chọn lọc khác.",
+      "b": "SFTV2-b7c0ca3d932df5e2abc488f4e0b558f3c9bbf73cc9942f6a0952753935f3f073",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-ac5a7d61e7ef75d508c714f081d7caa8cb6c040d88f25b8b28844d3c3008ad46",
+      "ai_rationale": "Hỏi làm rõ khác mục tiêu tra cứu; không coi same-source là duplicate.",
+      "b": "SFTV2-b7c0ca3d932df5e2abc488f4e0b558f3c9bbf73cc9942f6a0952753935f3f073",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": false,
+      "same_raw_answer": false,
+      "same_source": true
+    },
+    {
+      "a": "SFTV2-f0a100a028e904c550f1856ae15025d144aea30db110d2414af4ede1e7ffa72c",
+      "ai_rationale": "Câu hỏi specialized cần đủ các trường hợp; toàn nguồn ngắn phù hợp mục tiêu. Không xóa vì cùng answer.",
+      "b": "SFTV2-fa5efafc9a962c40c114e4860fd156f8dcda0cbcb77892e332de170d0ffdf5f4",
+      "category": "LEGITIMATE_DIFFERENT_INTENT",
+      "human_decision": null,
+      "same_normalized_answer": true,
+      "same_raw_answer": true,
+      "same_source": true
+    }
+  ],
+  "semantic_duplicate_detection": "NOT_VERIFIED",
+  "shared_normalized_answer_pairs": 13,
+  "shared_raw_answer_pairs": 13
+}

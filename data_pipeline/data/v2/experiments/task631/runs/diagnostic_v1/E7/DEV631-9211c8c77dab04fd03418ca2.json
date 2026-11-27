@@ -1,0 +1,1 @@
+{"experiment":"E7","payload_digest":"26b857e0b6e9de14b18b3c3ba7e650ecf0a1640b935efee64bafa2955a08151e","question_id":"DEV631-9211c8c77dab04fd03418ca2","reason":"BM25/PyVi dependencies unavailable; unchanged legacy implementation required","run_identity":"09d68e5740f57b6d920b6895a31b04b2d614680f28cdf0c3735cce703bd41c44","scientific_result":false,"status":"BLOCKED"}
