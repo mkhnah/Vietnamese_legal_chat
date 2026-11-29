@@ -1,0 +1,6 @@
+test_manifest_control_symlink_rejected_before_load (tests.test_task632.ControlPathTests.test_manifest_control_symlink_rejected_before_load) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK

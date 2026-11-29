@@ -1,0 +1,14 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/experimental/task631b/runner.py", line 65, in <module>
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--run-name',default='diagnostic_v1');p.add_argument('--reproduce',action='store_true');p.add_argument('--device',choices=['cpu','mps'],default='cpu');a=p.parse_args();run(a.run_name,a.reproduce,a.device)
+                                                                                                                                                                                                                                          ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/experimental/task631b/runner.py", line 33, in run
+    bm=BM25(cp,m);dense=Dense(cp,m,pool,cache);hy=HybridAdapter(dense,bm,docs,CONFIG['depth']);engines={'bm25':bm,'dense':dense,'hybrid':hy}
+                        ~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/experimental/task631b/retrieval.py", line 98, in __init__
+    if mp.exists() and read(mp)['vector_digest']!=vector_digest:raise ContractError('dense vector integrity mismatch')
+                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+data_pipeline.experimental.task631.core.ContractError: dense vector integrity mismatch

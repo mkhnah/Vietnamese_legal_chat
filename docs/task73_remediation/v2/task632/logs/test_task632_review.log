@@ -1,0 +1,110 @@
+TAP version 13
+# Subtest: five revision payloads and multisource hashes verified
+ok 1 - five revision payloads and multisource hashes verified
+  ---
+  duration_ms: 6.478375
+  ...
+# Subtest: no reviewer identity or prechecked decisions
+ok 2 - no reviewer identity or prechecked decisions
+  ---
+  duration_ms: 0.196
+  ...
+# Subtest: draft roundtrip import/export
+ok 3 - draft roundtrip import/export
+  ---
+  duration_ms: 1.654875
+  ...
+# Subtest: invalid selected payload digest rejected
+ok 4 - invalid selected payload digest rejected
+  ---
+  duration_ms: 0.232292
+  ...
+# Subtest: duplicate question ID rejected
+ok 5 - duplicate question ID rejected
+  ---
+  duration_ms: 0.112208
+  ...
+# Subtest: gold upgrade rejected
+ok 6 - gold upgrade rejected
+  ---
+  duration_ms: 0.068791
+  ...
+# Subtest: fake extra approval field rejected
+ok 7 - fake extra approval field rejected
+  ---
+  duration_ms: 0.115208
+  ...
+# Subtest: saved incomplete provenance rejected
+ok 8 - saved incomplete provenance rejected
+  ---
+  duration_ms: 0.251334
+  ...
+# Subtest: synthetic valid decision remains unauthenticated
+ok 9 - synthetic valid decision remains unauthenticated
+  ---
+  duration_ms: 0.359583
+  ...
+# Subtest: accept with unresolved exception rejected
+ok 10 - accept with unresolved exception rejected
+  ---
+  duration_ms: 0.175125
+  ...
+# Subtest: correction requires correction text
+ok 11 - correction requires correction text
+  ---
+  duration_ms: 0.142292
+  ...
+# Subtest: impossible dates rejected
+ok 12 - impossible dates rejected
+  ---
+  duration_ms: 0.446958
+  ...
+# Subtest: unicode codepoint highlights reconstruct exact source
+ok 13 - unicode codepoint highlights reconstruct exact source
+  ---
+  duration_ms: 0.07225
+  ...
+# Subtest: source/payload tampering detected
+ok 14 - source/payload tampering detected
+  ---
+  duration_ms: 4.079375
+  ...
+# Subtest: progress never counts drafts
+ok 15 - progress never counts drafts
+  ---
+  duration_ms: 0.113833
+  ...
+# Subtest: pending backup missing item rejected
+ok 16 - pending backup missing item rejected
+  ---
+  duration_ms: 0.123959
+  ...
+# Subtest: additional dependency source tampering rejected
+ok 17 - additional dependency source tampering rejected
+  ---
+  duration_ms: 5.953667
+  ...
+# Subtest: old workspace review cannot approve new revisions
+ok 18 - old workspace review cannot approve new revisions
+  ---
+  duration_ms: 0.112792
+  ...
+# Subtest: embedded offline workspace dataset and script match artifacts
+ok 19 - embedded offline workspace dataset and script match artifacts
+  ---
+  duration_ms: 1.266167
+  ...
+# Subtest: offline DOM workflow: five blank records, diff, multisource, save, autosave, navigation, export/import
+ok 20 - offline DOM workflow: five blank records, diff, multisource, save, autosave, navigation, export/import
+  ---
+  duration_ms: 13.948792
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1097.074042

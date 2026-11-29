@@ -1,0 +1,213 @@
+{
+  "hardware": {
+    "chip": "Apple M2",
+    "physical_memory_bytes": 8589934592,
+    "cpu_count": 8
+  },
+  "scope": "15-second snapshots during remainder of MPS index build; not GPU allocation peak",
+  "samples": [
+    {
+      "unix_time": 1795792310.958963,
+      "rss_bytes": 254164992,
+      "cpu_percent": 33.6,
+      "elapsed": "16:23",
+      "system_memory_free_percent": 15
+    },
+    {
+      "unix_time": 1795792325.9887528,
+      "rss_bytes": 671252480,
+      "cpu_percent": 53.5,
+      "elapsed": "16:38",
+      "system_memory_free_percent": 20
+    },
+    {
+      "unix_time": 1795792341.015496,
+      "rss_bytes": 610779136,
+      "cpu_percent": 63.5,
+      "elapsed": "16:54",
+      "system_memory_free_percent": 14
+    },
+    {
+      "unix_time": 1795792356.040491,
+      "rss_bytes": 699547648,
+      "cpu_percent": 18.9,
+      "elapsed": "17:09",
+      "system_memory_free_percent": 17
+    },
+    {
+      "unix_time": 1795792371.066151,
+      "rss_bytes": 655065088,
+      "cpu_percent": 83.9,
+      "elapsed": "17:24",
+      "system_memory_free_percent": 19
+    },
+    {
+      "unix_time": 1795792386.078358,
+      "rss_bytes": 714080256,
+      "cpu_percent": 46.5,
+      "elapsed": "17:39",
+      "system_memory_free_percent": 19
+    },
+    {
+      "unix_time": 1795792401.09554,
+      "rss_bytes": 438075392,
+      "cpu_percent": 40.6,
+      "elapsed": "17:54",
+      "system_memory_free_percent": 15
+    },
+    {
+      "unix_time": 1795792416.123693,
+      "rss_bytes": 366624768,
+      "cpu_percent": 38.2,
+      "elapsed": "18:09",
+      "system_memory_free_percent": 14
+    },
+    {
+      "unix_time": 1795792431.1759849,
+      "rss_bytes": 678887424,
+      "cpu_percent": 70.9,
+      "elapsed": "18:24",
+      "system_memory_free_percent": 24
+    },
+    {
+      "unix_time": 1795792446.25139,
+      "rss_bytes": 66568192,
+      "cpu_percent": 10.4,
+      "elapsed": "18:39",
+      "system_memory_free_percent": 19
+    },
+    {
+      "unix_time": 1795792461.372789,
+      "rss_bytes": 304267264,
+      "cpu_percent": 15.3,
+      "elapsed": "18:54",
+      "system_memory_free_percent": 21
+    },
+    {
+      "unix_time": 1795792476.450828,
+      "rss_bytes": 427360256,
+      "cpu_percent": 23.6,
+      "elapsed": "19:09",
+      "system_memory_free_percent": 19
+    },
+    {
+      "unix_time": 1795792491.490434,
+      "rss_bytes": 154877952,
+      "cpu_percent": 65.7,
+      "elapsed": "19:24",
+      "system_memory_free_percent": 14
+    },
+    {
+      "unix_time": 1795792506.517013,
+      "rss_bytes": 558219264,
+      "cpu_percent": 55.9,
+      "elapsed": "19:39",
+      "system_memory_free_percent": 15
+    },
+    {
+      "unix_time": 1795792521.537652,
+      "rss_bytes": 641875968,
+      "cpu_percent": 49.4,
+      "elapsed": "19:54",
+      "system_memory_free_percent": 17
+    },
+    {
+      "unix_time": 1795792536.570931,
+      "rss_bytes": 677265408,
+      "cpu_percent": 59.1,
+      "elapsed": "20:09",
+      "system_memory_free_percent": 15
+    },
+    {
+      "unix_time": 1795792551.5944781,
+      "rss_bytes": 326156288,
+      "cpu_percent": 37.4,
+      "elapsed": "20:24",
+      "system_memory_free_percent": 18
+    },
+    {
+      "unix_time": 1795792566.609843,
+      "rss_bytes": 654376960,
+      "cpu_percent": 53.5,
+      "elapsed": "20:39",
+      "system_memory_free_percent": 16
+    },
+    {
+      "unix_time": 1795792581.63079,
+      "rss_bytes": 580616192,
+      "cpu_percent": 65.5,
+      "elapsed": "20:54",
+      "system_memory_free_percent": 28
+    },
+    {
+      "unix_time": 1795792596.642134,
+      "rss_bytes": 638992384,
+      "cpu_percent": 71.7,
+      "elapsed": "21:09",
+      "system_memory_free_percent": 15
+    },
+    {
+      "unix_time": 1795792611.6576629,
+      "rss_bytes": 703168512,
+      "cpu_percent": 27.9,
+      "elapsed": "21:24",
+      "system_memory_free_percent": 50
+    },
+    {
+      "unix_time": 1795792626.67444,
+      "rss_bytes": 456261632,
+      "cpu_percent": 59.3,
+      "elapsed": "21:39",
+      "system_memory_free_percent": 20
+    },
+    {
+      "unix_time": 1795792641.697428,
+      "rss_bytes": 645267456,
+      "cpu_percent": 85.6,
+      "elapsed": "21:54",
+      "system_memory_free_percent": 16
+    },
+    {
+      "unix_time": 1795792656.713526,
+      "rss_bytes": 610172928,
+      "cpu_percent": 64.2,
+      "elapsed": "22:09",
+      "system_memory_free_percent": 15
+    },
+    {
+      "unix_time": 1795792671.726638,
+      "rss_bytes": 472989696,
+      "cpu_percent": 36.8,
+      "elapsed": "22:24",
+      "system_memory_free_percent": 14
+    },
+    {
+      "unix_time": 1795792686.743436,
+      "rss_bytes": 797786112,
+      "cpu_percent": 29.7,
+      "elapsed": "22:39",
+      "system_memory_free_percent": 20
+    },
+    {
+      "unix_time": 1795792701.756521,
+      "rss_bytes": 834142208,
+      "cpu_percent": 43.9,
+      "elapsed": "22:54",
+      "system_memory_free_percent": 21
+    },
+    {
+      "unix_time": 1795792716.7721658,
+      "rss_bytes": 384974848,
+      "cpu_percent": 20.1,
+      "elapsed": "23:09",
+      "system_memory_free_percent": 47
+    },
+    {
+      "unix_time": 1795792731.783264,
+      "rss_bytes": 1140948992,
+      "cpu_percent": 16.1,
+      "elapsed": "23:24",
+      "system_memory_free_percent": 32
+    }
+  ]
+}

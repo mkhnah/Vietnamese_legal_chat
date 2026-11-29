@@ -1,0 +1,12 @@
+............./Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/lib/python3.13/site-packages/pydantic/main.py:1156: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x326c05c60>
+  def __setstate__(self, state: dict[Any, Any]) -> None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+`torch_dtype` is deprecated! Use `dtype` instead!
+python(91427) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+................Token indices sequence length is longer than the specified maximum sequence length for this model (20003 > 8192). Running this sequence through the model will result in indexing errors
+.......................................................Duplicate chunk_id in dense: 1; retained first original rank
+...........
+----------------------------------------------------------------------
+Ran 95 tests in 34.511s
+
+OK

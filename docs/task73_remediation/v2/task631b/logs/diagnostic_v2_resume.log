@@ -1,0 +1,100 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+E1 {'OK': 24, 'FAILED': 0, 'RESUMED': 24, 'REPRODUCED': 0}
+E2 {'OK': 24, 'FAILED': 0, 'RESUMED': 24, 'REPRODUCED': 0}
+E3 {'OK': 24, 'FAILED': 0, 'RESUMED': 24, 'REPRODUCED': 0}
+E4 {'OK': 24, 'FAILED': 0, 'RESUMED': 24, 'REPRODUCED': 0}
+E5 {'OK': 24, 'FAILED': 0, 'RESUMED': 24, 'REPRODUCED': 0}
+E6 {'OK': 24, 'FAILED': 0, 'RESUMED': 24, 'REPRODUCED': 0}
+E7 {'OK': 24, 'FAILED': 0, 'RESUMED': 24, 'REPRODUCED': 0}
+E8 {'OK': 24, 'FAILED': 0, 'RESUMED': 24, 'REPRODUCED': 0}
+E9 {'OK': 24, 'FAILED': 0, 'RESUMED': 24, 'REPRODUCED': 0}
+{
+  "summary": {
+    "E1": {
+      "counts": {
+        "OK": 24,
+        "FAILED": 0,
+        "RESUMED": 24,
+        "REPRODUCED": 0
+      },
+      "latency_seconds": []
+    },
+    "E2": {
+      "counts": {
+        "OK": 24,
+        "FAILED": 0,
+        "RESUMED": 24,
+        "REPRODUCED": 0
+      },
+      "latency_seconds": []
+    },
+    "E3": {
+      "counts": {
+        "OK": 24,
+        "FAILED": 0,
+        "RESUMED": 24,
+        "REPRODUCED": 0
+      },
+      "latency_seconds": []
+    },
+    "E4": {
+      "counts": {
+        "OK": 24,
+        "FAILED": 0,
+        "RESUMED": 24,
+        "REPRODUCED": 0
+      },
+      "latency_seconds": []
+    },
+    "E5": {
+      "counts": {
+        "OK": 24,
+        "FAILED": 0,
+        "RESUMED": 24,
+        "REPRODUCED": 0
+      },
+      "latency_seconds": []
+    },
+    "E6": {
+      "counts": {
+        "OK": 24,
+        "FAILED": 0,
+        "RESUMED": 24,
+        "REPRODUCED": 0
+      },
+      "latency_seconds": []
+    },
+    "E7": {
+      "counts": {
+        "OK": 24,
+        "FAILED": 0,
+        "RESUMED": 24,
+        "REPRODUCED": 0
+      },
+      "latency_seconds": []
+    },
+    "E8": {
+      "counts": {
+        "OK": 24,
+        "FAILED": 0,
+        "RESUMED": 24,
+        "REPRODUCED": 0
+      },
+      "latency_seconds": []
+    },
+    "E9": {
+      "counts": {
+        "OK": 24,
+        "FAILED": 0,
+        "RESUMED": 24,
+        "REPRODUCED": 0
+      },
+      "latency_seconds": []
+    }
+  },
+  "elapsed_seconds": 24.57202691701241,
+  "peak_rss_bytes_macos": 1596358656,
+  "live_reproduced": 0,
+  "scientific_results": false,
+  "development_review": "HUMAN_REVIEW_PENDING"
+}

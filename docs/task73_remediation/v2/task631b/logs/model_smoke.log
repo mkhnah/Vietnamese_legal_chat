@@ -1,0 +1,32 @@
+cached_weights_sha256 b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38 bytes 2271145830
+`torch_dtype` is deprecated! Use `dtype` instead!
+{
+  "model": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "weight_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+  "weight_bytes": 2271145830,
+  "cache_only": true,
+  "no_download": true,
+  "device": "cpu",
+  "shape": [
+    1,
+    1024
+  ],
+  "query_vector_sha256": "3732528564d175775eb2113dd0f27ea234a644aa691dee021b031e15b4843bbc",
+  "elapsed_seconds": 11.388220916996943,
+  "peak_rss_bytes_macos": 1539686400,
+  "versions": {
+    "torch": "2.10.0",
+    "transformers": "4.57.3",
+    "sentence-transformers": "5.2.0",
+    "tokenizers": "0.22.2",
+    "qdrant-client": "1.11.3",
+    "rank-bm25": "0.2.2",
+    "pyvi": "0.1.1",
+    "numpy": "2.3.5",
+    "portalocker": "2.10.1",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3",
+    "huggingface-hub": "0.36.0"
+  }
+}

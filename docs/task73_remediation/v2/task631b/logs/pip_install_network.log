@@ -1,0 +1,50 @@
+Collecting qdrant-client==1.11.3
+  Downloading qdrant_client-1.11.3-py3-none-any.whl.metadata (10 kB)
+Collecting rank-bm25==0.2.2
+  Downloading rank_bm25-0.2.2-py3-none-any.whl.metadata (3.2 kB)
+Collecting portalocker==2.10.1
+  Downloading portalocker-2.10.1-py3-none-any.whl.metadata (8.5 kB)
+Requirement already satisfied: grpcio>=1.41.0 in /opt/anaconda3/lib/python3.13/site-packages (from qdrant-client==1.11.3) (1.84.0)
+Collecting grpcio-tools>=1.41.0 (from qdrant-client==1.11.3)
+  Downloading grpcio_tools-1.85.4-cp313-cp313-macosx_11_0_universal2.whl.metadata (5.3 kB)
+Requirement already satisfied: httpx>=0.20.0 in /opt/anaconda3/lib/python3.13/site-packages (from httpx[http2]>=0.20.0->qdrant-client==1.11.3) (0.28.1)
+Requirement already satisfied: numpy>=1.26 in /opt/anaconda3/lib/python3.13/site-packages (from qdrant-client==1.11.3) (2.3.5)
+Requirement already satisfied: pydantic>=1.10.8 in /opt/anaconda3/lib/python3.13/site-packages (from qdrant-client==1.11.3) (2.13.5)
+Requirement already satisfied: urllib3<3,>=1.26.14 in /opt/anaconda3/lib/python3.13/site-packages (from qdrant-client==1.11.3) (2.5.0)
+Requirement already satisfied: typing-extensions~=4.12 in /opt/anaconda3/lib/python3.13/site-packages (from grpcio>=1.41.0->qdrant-client==1.11.3) (4.15.0)
+Requirement already satisfied: protobuf<8.0.0,>=7.35.1 in /opt/anaconda3/lib/python3.13/site-packages (from grpcio-tools>=1.41.0->qdrant-client==1.11.3) (7.36.1)
+Collecting grpcio>=1.41.0 (from qdrant-client==1.11.3)
+  Downloading grpcio-1.85.4-cp313-cp313-macosx_11_0_universal2.whl.metadata (3.8 kB)
+Requirement already satisfied: setuptools>=77.0.1 in /opt/anaconda3/lib/python3.13/site-packages (from grpcio-tools>=1.41.0->qdrant-client==1.11.3) (80.9.0)
+Requirement already satisfied: anyio in /opt/anaconda3/lib/python3.13/site-packages (from httpx>=0.20.0->httpx[http2]>=0.20.0->qdrant-client==1.11.3) (4.10.0)
+Requirement already satisfied: certifi in /opt/anaconda3/lib/python3.13/site-packages (from httpx>=0.20.0->httpx[http2]>=0.20.0->qdrant-client==1.11.3) (2026.4.22)
+Requirement already satisfied: httpcore==1.* in /opt/anaconda3/lib/python3.13/site-packages (from httpx>=0.20.0->httpx[http2]>=0.20.0->qdrant-client==1.11.3) (1.0.9)
+Requirement already satisfied: idna in /opt/anaconda3/lib/python3.13/site-packages (from httpx>=0.20.0->httpx[http2]>=0.20.0->qdrant-client==1.11.3) (3.19)
+Requirement already satisfied: h11>=0.16 in /opt/anaconda3/lib/python3.13/site-packages (from httpcore==1.*->httpx>=0.20.0->httpx[http2]>=0.20.0->qdrant-client==1.11.3) (0.16.0)
+Collecting h2<5,>=3 (from httpx[http2]>=0.20.0->qdrant-client==1.11.3)
+  Downloading h2-4.4.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting hyperframe<7,>=6.1 (from h2<5,>=3->httpx[http2]>=0.20.0->qdrant-client==1.11.3)
+  Downloading hyperframe-6.1.0-py3-none-any.whl.metadata (4.3 kB)
+Collecting hpack<5,>=4.2 (from h2<5,>=3->httpx[http2]>=0.20.0->qdrant-client==1.11.3)
+  Downloading hpack-4.2.0-py3-none-any.whl.metadata (3.3 kB)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/anaconda3/lib/python3.13/site-packages (from pydantic>=1.10.8->qdrant-client==1.11.3) (0.6.0)
+Requirement already satisfied: pydantic-core==2.46.5 in /opt/anaconda3/lib/python3.13/site-packages (from pydantic>=1.10.8->qdrant-client==1.11.3) (2.46.5)
+Requirement already satisfied: typing-inspection>=0.4.2 in /opt/anaconda3/lib/python3.13/site-packages (from pydantic>=1.10.8->qdrant-client==1.11.3) (0.4.2)
+Requirement already satisfied: sniffio>=1.1 in /opt/anaconda3/lib/python3.13/site-packages (from anyio->httpx>=0.20.0->httpx[http2]>=0.20.0->qdrant-client==1.11.3) (1.3.0)
+Downloading qdrant_client-1.11.3-py3-none-any.whl (258 kB)
+Downloading portalocker-2.10.1-py3-none-any.whl (18 kB)
+Downloading rank_bm25-0.2.2-py3-none-any.whl (8.6 kB)
+Downloading grpcio_tools-1.85.4-cp313-cp313-macosx_11_0_universal2.whl (6.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.0/6.0 MB 144.5 kB/s  0:00:34
+Downloading grpcio-1.85.4-cp313-cp313-macosx_11_0_universal2.whl (12.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.6/12.6 MB 77.0 kB/s  0:01:40
+Downloading h2-4.4.1-py3-none-any.whl (62 kB)
+Downloading hpack-4.2.0-py3-none-any.whl (34 kB)
+Downloading hyperframe-6.1.0-py3-none-any.whl (13 kB)
+Installing collected packages: rank-bm25, portalocker, hyperframe, hpack, grpcio, h2, grpcio-tools, qdrant-client
+  Attempting uninstall: grpcio
+    Found existing installation: grpcio 1.84.0
+    Not uninstalling grpcio at /opt/anaconda3/lib/python3.13/site-packages, outside environment /Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b
+    Can't uninstall 'grpcio'. No files were found to uninstall.
+
+Successfully installed grpcio-1.85.4 grpcio-tools-1.85.4 h2-4.4.1 hpack-4.2.0 hyperframe-6.1.0 portalocker-2.10.1 qdrant-client-1.11.3 rank-bm25-0.2.2

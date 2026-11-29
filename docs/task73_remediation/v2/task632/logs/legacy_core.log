@@ -1,0 +1,146 @@
+test_absolute_fresh_v2_output_allowed (tests.test_v1_baseline.BaselineFixtures.test_absolute_fresh_v2_output_allowed) ... ok
+test_checker_does_not_write_or_repair (tests.test_v1_baseline.BaselineFixtures.test_checker_does_not_write_or_repair) ... ok
+test_cli_errors_are_nonzero_without_traceback (tests.test_v1_baseline.BaselineFixtures.test_cli_errors_are_nonzero_without_traceback) ... ok
+test_cli_trusted_manifest_pin (tests.test_v1_baseline.BaselineFixtures.test_cli_trusted_manifest_pin) ... ok
+test_deleted_file_detected (tests.test_v1_baseline.BaselineFixtures.test_deleted_file_detected) ... ok
+test_duplicate_artifact_blocked (tests.test_v1_baseline.BaselineFixtures.test_duplicate_artifact_blocked) ... ok
+test_duplicate_json_keys_and_nan_rejected (tests.test_v1_baseline.BaselineFixtures.test_duplicate_json_keys_and_nan_rejected) ... ok
+test_existing_v2_file_and_directory_blocked (tests.test_v1_baseline.BaselineFixtures.test_existing_v2_file_and_directory_blocked) ... ok
+test_external_directory_symlink_is_not_traversed (tests.test_v1_baseline.BaselineFixtures.test_external_directory_symlink_is_not_traversed) ... ok
+test_external_pending_never_claimed_preserved (tests.test_v1_baseline.BaselineFixtures.test_external_pending_never_claimed_preserved) ... ok
+test_external_verified_claim_without_evidence_rejected (tests.test_v1_baseline.BaselineFixtures.test_external_verified_claim_without_evidence_rejected) ... ok
+test_fresh_v2_output_allowed_without_creation (tests.test_v1_baseline.BaselineFixtures.test_fresh_v2_output_allowed_without_creation) ... ok
+test_invalid_digest_or_size_blocked (tests.test_v1_baseline.BaselineFixtures.test_invalid_digest_or_size_blocked) ... ok
+test_legitimate_v2_files_do_not_redefine_v1 (tests.test_v1_baseline.BaselineFixtures.test_legitimate_v2_files_do_not_redefine_v1) ... ok
+test_manifest_cannot_relax_protection_policy (tests.test_v1_baseline.BaselineFixtures.test_manifest_cannot_relax_protection_policy) ... ok
+test_new_protected_directory_symlink_detected (tests.test_v1_baseline.BaselineFixtures.test_new_protected_directory_symlink_detected) ... ok
+test_new_protected_file_detected (tests.test_v1_baseline.BaselineFixtures.test_new_protected_file_detected) ... ok
+test_non_v2_namespace_blocked (tests.test_v1_baseline.BaselineFixtures.test_non_v2_namespace_blocked) ... ok
+test_out_of_repository_output_blocked (tests.test_v1_baseline.BaselineFixtures.test_out_of_repository_output_blocked) ... ok
+test_out_of_scope_and_unsafe_manifest_paths_blocked (tests.test_v1_baseline.BaselineFixtures.test_out_of_scope_and_unsafe_manifest_paths_blocked) ... ok
+test_output_containing_v1_blocked (tests.test_v1_baseline.BaselineFixtures.test_output_containing_v1_blocked) ... ok
+test_output_equal_to_v1_blocked (tests.test_v1_baseline.BaselineFixtures.test_output_equal_to_v1_blocked) ... ok
+test_output_hardlink_to_v1_blocked (tests.test_v1_baseline.BaselineFixtures.test_output_hardlink_to_v1_blocked) ... ok
+test_output_parent_symlink_blocked_even_for_missing_leaf (tests.test_v1_baseline.BaselineFixtures.test_output_parent_symlink_blocked_even_for_missing_leaf) ... ok
+test_output_symlink_to_protected_file_blocked (tests.test_v1_baseline.BaselineFixtures.test_output_symlink_to_protected_file_blocked) ... ok
+test_parent_directory_symlink_detected (tests.test_v1_baseline.BaselineFixtures.test_parent_directory_symlink_detected) ... ok
+test_protected_file_replaced_by_symlink (tests.test_v1_baseline.BaselineFixtures.test_protected_file_replaced_by_symlink) ... ok
+test_same_length_content_change_detected (tests.test_v1_baseline.BaselineFixtures.test_same_length_content_change_detected) ... ok
+test_size_change_detected (tests.test_v1_baseline.BaselineFixtures.test_size_change_detected) ... ok
+test_traversal_and_lexical_aliases_blocked (tests.test_v1_baseline.BaselineFixtures.test_traversal_and_lexical_aliases_blocked) ... ok
+test_v2_directory_symlink_detected_without_output_argument (tests.test_v1_baseline.BaselineFixtures.test_v2_directory_symlink_detected_without_output_argument) ... ok
+test_v2_hardlink_detected_without_output_argument (tests.test_v1_baseline.BaselineFixtures.test_v2_hardlink_detected_without_output_argument) ... ok
+test_v2_symlink_detected_without_output_argument (tests.test_v1_baseline.BaselineFixtures.test_v2_symlink_detected_without_output_argument) ... ok
+test_valid_manifest_and_intact_file (tests.test_v1_baseline.BaselineFixtures.test_valid_manifest_and_intact_file) ... ok
+test_real_baseline_preserved_and_repeatable (tests.test_v1_baseline.RealBaselineReadOnly.test_real_baseline_preserved_and_repeatable) ... FAIL
+test_blds_scope_measured_from_689_actual_articles (tests.test_legal_metadata_v2.MetadataContract.test_blds_scope_measured_from_689_actual_articles) ... ok
+test_changed_mapping_id_rejected (tests.test_legal_metadata_v2.MetadataContract.test_changed_mapping_id_rejected) ... ok
+test_changing_a_valid_date_still_requires_evidence (tests.test_legal_metadata_v2.MetadataContract.test_changing_a_valid_date_still_requires_evidence) ... ok
+test_collection_domain_is_not_a_legal_topic (tests.test_legal_metadata_v2.MetadataContract.test_collection_domain_is_not_a_legal_topic) ... ok
+test_collection_domain_migration_rejected (tests.test_legal_metadata_v2.MetadataContract.test_collection_domain_migration_rejected) ... ok
+test_corpus_content_fingerprint_change_rejected (tests.test_legal_metadata_v2.MetadataContract.test_corpus_content_fingerprint_change_rejected) ... ok
+test_deterministic_output_for_identical_sources (tests.test_legal_metadata_v2.MetadataContract.test_deterministic_output_for_identical_sources) ... ok
+test_display_title_cannot_reintroduce_project_label (tests.test_legal_metadata_v2.MetadataContract.test_display_title_cannot_reintroduce_project_label) ... ok
+test_duplicate_catalog_id_rejected (tests.test_legal_metadata_v2.MetadataContract.test_duplicate_catalog_id_rejected) ... ok
+test_duplicate_or_malformed_mapping_rejected (tests.test_legal_metadata_v2.MetadataContract.test_duplicate_or_malformed_mapping_rejected) ... ok
+test_every_required_field_is_checked (tests.test_legal_metadata_v2.MetadataContract.test_every_required_field_is_checked) ... ok
+test_fabricated_evidence_hash_rejected (tests.test_legal_metadata_v2.MetadataContract.test_fabricated_evidence_hash_rejected) ... ok
+test_false_approval_of_pending_document_rejected (tests.test_legal_metadata_v2.MetadataContract.test_false_approval_of_pending_document_rejected) ... ok
+test_housing_scope_not_limited_to_contract_chapter (tests.test_legal_metadata_v2.MetadataContract.test_housing_scope_not_limited_to_contract_chapter) ... ok
+test_incomplete_mapping_rejected (tests.test_legal_metadata_v2.MetadataContract.test_incomplete_mapping_rejected) ... ok
+test_invalid_field_types_rejected (tests.test_legal_metadata_v2.MetadataContract.test_invalid_field_types_rejected) ... ok
+test_legacy_view_is_exact_and_does_not_mutate_source (tests.test_legal_metadata_v2.MetadataContract.test_legacy_view_is_exact_and_does_not_mutate_source) ... ok
+test_legal_program_word_is_not_a_project_annotation (tests.test_legal_metadata_v2.MetadataContract.test_legal_program_word_is_not_a_project_annotation) ... ok
+test_mapping_is_complete_and_preserves_identity (tests.test_legal_metadata_v2.MetadataContract.test_mapping_is_complete_and_preserves_identity) ... ok
+test_missing_clause_coverage_cannot_be_hidden_by_same_label (tests.test_legal_metadata_v2.MetadataContract.test_missing_clause_coverage_cannot_be_hidden_by_same_label) ... ok
+test_missing_provenance_rejected (tests.test_legal_metadata_v2.MetadataContract.test_missing_provenance_rejected) ... ok
+test_missing_review_reason_rejected (tests.test_legal_metadata_v2.MetadataContract.test_missing_review_reason_rejected) ... ok
+test_official_title_cannot_include_project_scope (tests.test_legal_metadata_v2.MetadataContract.test_official_title_cannot_include_project_scope) ... ok
+test_provenance_failure_blocks_approval (tests.test_legal_metadata_v2.MetadataContract.test_provenance_failure_blocks_approval) ... ok
+test_queue_cannot_hide_pending_document (tests.test_legal_metadata_v2.MetadataContract.test_queue_cannot_hide_pending_document) ... ok
+test_queue_cannot_promote_pending_document (tests.test_legal_metadata_v2.MetadataContract.test_queue_cannot_promote_pending_document) ... ok
+test_raw_artifact_or_source_url_change_rejected (tests.test_legal_metadata_v2.MetadataContract.test_raw_artifact_or_source_url_change_rejected) ... ok
+test_review_document_is_not_returned_by_approved_consumer (tests.test_legal_metadata_v2.MetadataContract.test_review_document_is_not_returned_by_approved_consumer) ... ok
+test_source_record_identity_change_rejected (tests.test_legal_metadata_v2.MetadataContract.test_source_record_identity_change_rejected) ... ok
+test_temporal_fields_are_copied_without_new_legal_claims (tests.test_legal_metadata_v2.MetadataContract.test_temporal_fields_are_copied_without_new_legal_claims) ... ok
+test_unapproved_additional_legal_claim_field_rejected (tests.test_legal_metadata_v2.MetadataContract.test_unapproved_additional_legal_claim_field_rejected) ... ok
+test_unknown_legacy_fields_cannot_be_lost (tests.test_legal_metadata_v2.MetadataContract.test_unknown_legacy_fields_cannot_be_lost) ... ok
+test_valid_metadata_has_all_15_documents (tests.test_legal_metadata_v2.MetadataContract.test_valid_metadata_has_all_15_documents) ... ok
+test_validator_does_not_call_builder (tests.test_legal_metadata_v2.MetadataContract.test_validator_does_not_call_builder) ... ok
+test_wrong_document_number_rejected (tests.test_legal_metadata_v2.MetadataContract.test_wrong_document_number_rejected) ... ok
+test_existing_source_lineage_and_contiguous_chunks (tests.test_legal_metadata_v2.ReadOnlyV1Regression.test_existing_source_lineage_and_contiguous_chunks) ... ok
+test_frozen_baseline_still_passes (tests.test_legal_metadata_v2.ReadOnlyV1Regression.test_frozen_baseline_still_passes) ... ERROR
+test_v1_consumer_context_header_remains_unchanged (tests.test_legal_metadata_v2.ReadOnlyV1Regression.test_v1_consumer_context_header_remains_unchanged) ... ok
+test_create_only_fresh_v2_artifact (tests.test_legal_metadata_v2.SafePublication.test_create_only_fresh_v2_artifact) ... ok
+test_writer_cannot_write_v1 (tests.test_legal_metadata_v2.SafePublication.test_writer_cannot_write_v1) ... ok
+test_writer_rejects_existing_file (tests.test_legal_metadata_v2.SafePublication.test_writer_rejects_existing_file) ... ok
+test_writer_rejects_existing_hardlink (tests.test_legal_metadata_v2.SafePublication.test_writer_rejects_existing_hardlink) ... ok
+test_writer_rejects_symlink_directory (tests.test_legal_metadata_v2.SafePublication.test_writer_rejects_symlink_directory) ... ok
+test_writer_rejects_traversal (tests.test_legal_metadata_v2.SafePublication.test_writer_rejects_traversal) ... ok
+test_fresh_only_no_overwrite (tests.test_corpus_projection_v2.FreshWriter.test_fresh_only_no_overwrite) ... ok
+test_hardlink_output_forbidden (tests.test_corpus_projection_v2.FreshWriter.test_hardlink_output_forbidden) ... ok
+test_symlink_directory_forbidden (tests.test_corpus_projection_v2.FreshWriter.test_symlink_directory_forbidden) ... ok
+test_traversal_forbidden (tests.test_corpus_projection_v2.FreshWriter.test_traversal_forbidden) ... ok
+test_v1_output_forbidden (tests.test_corpus_projection_v2.FreshWriter.test_v1_output_forbidden) ... ok
+setUpClass (tests.test_corpus_projection_v2.ProjectionFixtures) ... ERROR
+setUpClass (tests.test_legal_evidence_v2.EvidenceTests) ... ERROR
+test_fresh_only_no_overwrite (tests.test_legal_evidence_v2.FreshWriterTests.test_fresh_only_no_overwrite) ... ok
+test_hardlink_to_v1_blocked (tests.test_legal_evidence_v2.FreshWriterTests.test_hardlink_to_v1_blocked) ... ok
+test_parent_symlink_blocked (tests.test_legal_evidence_v2.FreshWriterTests.test_parent_symlink_blocked) ... ok
+test_path_traversal_blocked (tests.test_legal_evidence_v2.FreshWriterTests.test_path_traversal_blocked) ... ok
+test_v1_not_writable (tests.test_legal_evidence_v2.FreshWriterTests.test_v1_not_writable) ... ok
+test_wrong_namespace_blocked (tests.test_legal_evidence_v2.FreshWriterTests.test_wrong_namespace_blocked) ... ok
+
+======================================================================
+ERROR: test_frozen_baseline_still_passes (tests.test_legal_metadata_v2.ReadOnlyV1Regression.test_frozen_baseline_still_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_legal_metadata_v2.py", line 278, in test_frozen_baseline_still_passes
+    _, result = validator.baseline_preflight(ROOT)
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/validate_metadata_v2.py", line 46, in baseline_preflight
+    raise ValueError("baseline_failed:" + json.dumps(result["violations"], ensure_ascii=False))
+ValueError: baseline_failed:[{"path": "docs/research_alignment/BENCHMARK_DESIGN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/CHUNKING_METHOD_COMPARISON.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EVALUATION_METRICS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EXPERIMENTAL_PROTOCOL.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PAPER_OUTLINE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_GAP_MATRIX.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_QUESTIONS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_ROADMAP.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_SCOPE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/START_HERE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/checks.log", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verification.json", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verify_read_only.py", "code": "unmanifested_protected_path"}]
+
+======================================================================
+ERROR: setUpClass (tests.test_corpus_projection_v2.ProjectionFixtures)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_corpus_projection_v2.py", line 21, in setUpClass
+    actual = contract.load_inputs()
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/schemas/corpus_projection_v2.py", line 61, in load_inputs
+    manifest, baseline = baseline_preflight(root)
+                         ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/validate_metadata_v2.py", line 46, in baseline_preflight
+    raise ValueError("baseline_failed:" + json.dumps(result["violations"], ensure_ascii=False))
+ValueError: baseline_failed:[{"path": "docs/research_alignment/BENCHMARK_DESIGN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/CHUNKING_METHOD_COMPARISON.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EVALUATION_METRICS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EXPERIMENTAL_PROTOCOL.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PAPER_OUTLINE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_GAP_MATRIX.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_QUESTIONS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_ROADMAP.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_SCOPE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/START_HERE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/checks.log", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verification.json", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verify_read_only.py", "code": "unmanifested_protected_path"}]
+
+======================================================================
+ERROR: setUpClass (tests.test_legal_evidence_v2.EvidenceTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_legal_evidence_v2.py", line 21, in setUpClass
+    full=contract.load_annotations(contract.load_context())
+                                   ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/schemas/legal_evidence_v2.py", line 59, in load_context
+    context = load_inputs(root)
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/schemas/corpus_projection_v2.py", line 61, in load_inputs
+    manifest, baseline = baseline_preflight(root)
+                         ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/utils/validate_metadata_v2.py", line 46, in baseline_preflight
+    raise ValueError("baseline_failed:" + json.dumps(result["violations"], ensure_ascii=False))
+ValueError: baseline_failed:[{"path": "docs/research_alignment/BENCHMARK_DESIGN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/CHUNKING_METHOD_COMPARISON.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EVALUATION_METRICS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/EXPERIMENTAL_PROTOCOL.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PAPER_OUTLINE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_GAP_MATRIX.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_QUESTIONS.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_ROADMAP.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/RESEARCH_SCOPE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/START_HERE.md", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/checks.log", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verification.json", "code": "unmanifested_protected_path"}, {"path": "docs/research_alignment/verify_read_only.py", "code": "unmanifested_protected_path"}]
+
+======================================================================
+FAIL: test_real_baseline_preserved_and_repeatable (tests.test_v1_baseline.RealBaselineReadOnly.test_real_baseline_preserved_and_repeatable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_v1_baseline.py", line 280, in test_real_baseline_preserved_and_repeatable
+    self.assertTrue(first["local_integrity_verified"], first["violations"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [{'path': 'docs/research_alignment/BENCHMARK_DESIGN.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/CHUNKING_METHOD_COMPARISON.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/EVALUATION_METRICS.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/EXPERIMENTAL_PROTOCOL.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/HYBRID_RETRIEVAL_AUDIT.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/PAPER_OUTLINE.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/PROJECT_IMPLEMENTATION_AUDIT.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RELATED_WORK_SEARCH_PLAN.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RESEARCH_GAP_MATRIX.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RESEARCH_QUESTIONS.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RESEARCH_ROADMAP.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/RESEARCH_SCOPE.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/START_HERE.md', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/checks.log', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/verification.json', 'code': 'unmanifested_protected_path'}, {'path': 'docs/research_alignment/verify_read_only.py', 'code': 'unmanifested_protected_path'}]
+
+----------------------------------------------------------------------
+Ran 90 tests in 4.243s
+
+FAILED (failures=1, errors=3)

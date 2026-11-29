@@ -1,0 +1,13 @@
+# Extended guard compatibility
+
+Task6.31B thêm CLI `data_pipeline.experimental.task631b.guard`; không sửa `verify_v1_baseline.py`, baseline hashes, historical manifests hoặc callers cũ. Preflight harness/importer kiểm mọi file của snapshot trước task và chỉ phân loại16 alignment paths đúng hash là authorized extensions; mọi legacy violation khác vẫn dừng.
+
+Seal cuối `extension_manifest.json` chứa1451 historical paths/hashes, exact new Task6.31B paths/hashes, baseline/guard hashes và16 exact alignment extensions. New registration chỉ được nằm trong code/data/docs Task6.31B và file test Task6.31B cụ thể. Không wildcard allowlist source/artifacts. Runtime directories `.venv`, compiled caches, `.git` và secrets/env không nằm trong artifact seal; môi trường có package lock/manifest riêng. Bất kỳ file mới ngoài inventory được đăng ký, kể cả dưới v2 mà guard legacy miễn, đều bị extended verification phát hiện.
+
+CLI yêu cầu `--expected-sha256` do caller chọn cho canonical manifest; digest đồng vị trí là tiện ích consistency, không phải chữ ký hay authenticated approval. Không chấp nhận manifest bị sửa với expected digest cũ. SHA256 binding yêu cầu trust vào giá trị caller đã pin; task không thay trust policy hoặc giả lập chứng thực. Giữ seal cũ; output mới sau freeze cần extension version mới.
+
+Exact files được kiểm qua đường dẫn relative chuẩn, cấm absolute/traversal/backslash và symlink ở mọi thành phần. Guard gọi nguyên verifier gốc, giữ nguyên strict legacy status/exit, chỉ loại đúng violations `unmanifested_protected_path` của16 alignment paths có hash khớp khi tính extended status. File lịch sử thay đổi, manifest tampering, file mới không phép, registered new artifact bị sửa và symlink escape đều fail closed qua regression tests.
+
+**Strict legacy CLI vẫn exit1/VIOLATIONS.** Các consumer/tests cũ gọi trực tiếp guard đó vẫn chặn namespace alignment; không báo chúng PASS. Extended CLI phục vụ harness version mới, không mở training gate. Training release CLI thực vẫn chặn ở strict baseline preflight, chưa đi đến Gold-readiness check. Accepted SFT và development data vẫn training_export_eligible=false.
+
+Nếu muốn consumer lịch sử tự chấp nhận extension: cần researcher duyệt riêng việc đổi caller sang API verifier mới hoặc thêm callback explicit. Phương án cụ thể là giữ nguyên manifest/v1 verifier, thêm versioned consumer entry point nhận expected extension digest và dùng extended status trước khi chạy logic read-only; tiếp tục giữ mọi semantic Gold/authentication/training checks. Không dùng monkeypatch, không sửa policy lịch sử, không chuyển training gate trong task này. Đây là điểm dừng theo mục5 Task6.31B: “Nếu cần thay đổi protected historical code hoặc trust policy, trình bày phương án và dừng phần đó để xin duyệt.”

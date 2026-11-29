@@ -1,0 +1,86 @@
+Token indices sequence length is longer than the specified maximum sequence length for this model (18682 > 8192). Running this sequence through the model will result in indexing errors
+Token indices sequence length is longer than the specified maximum sequence length for this model (18682 > 8192). Running this sequence through the model will result in indexing errors
+fixed 1840
+recursive 1863
+structure 1867
+{
+  "variants": {
+    "fixed": {
+      "statistics": {
+        "source_count": 1540,
+        "source_coverage": 1.0,
+        "chunks": 1840,
+        "duplicate_or_orphan_ids": 0,
+        "redundancy": 0.042496718749817385,
+        "tokens": {
+          "min": 75,
+          "max": 600,
+          "mean": 306.90434782608696,
+          "median": 247.5,
+          "p95": 600
+        }
+      },
+      "seconds": 8.751875874993857,
+      "bytes": 9671936,
+      "continuations": 268
+    },
+    "recursive": {
+      "statistics": {
+        "source_count": 1540,
+        "source_coverage": 1.0,
+        "chunks": 1863,
+        "duplicate_or_orphan_ids": 0,
+        "redundancy": 0.04545773293954435,
+        "tokens": {
+          "min": 75,
+          "max": 600,
+          "mean": 304.79495437466454,
+          "median": 255,
+          "p95": 589
+        }
+      },
+      "seconds": 10.998332957999082,
+      "bytes": 9782273,
+      "continuations": 219
+    },
+    "structure": {
+      "statistics": {
+        "source_count": 1540,
+        "source_coverage": 1.0,
+        "chunks": 1867,
+        "duplicate_or_orphan_ids": 0,
+        "redundancy": 0.04611398297606762,
+        "tokens": {
+          "min": 75,
+          "max": 600,
+          "mean": 304.4001071237279,
+          "median": 256,
+          "p95": 587
+        }
+      },
+      "seconds": 11.454373417014722,
+      "bytes": 9814991,
+      "continuations": 199
+    }
+  },
+  "tokenizer": {
+    "kind": "bge-m3-cached-fast",
+    "model": "BAAI/bge-m3",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "files": {
+      "config.json": "26159e7ad065073448460117eb24b7a4572f6f4e78eadff65dc0a11c052449fa",
+      "tokenizer.json": "21106b6d7dab2952c1d496fb21d5dc9db75c28ed361a05f5020bbba27810dd08",
+      "tokenizer_config.json": "a62b2b6784f990259fddef5f16388693a8043be4f69179e6a5257eeb3f9abac4",
+      "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+      "sentence_bert_config.json": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1"
+    },
+    "scientific_eligible": true,
+    "add_special_tokens": true
+  },
+  "model_input_limit": 8192,
+  "all_source_token_ids_match_bundled_tokenizer": true,
+  "special_tokens": 2,
+  "elapsed_seconds": 38.290816624998115,
+  "peak_rss_bytes_macos": 1023180800,
+  "no_truncation": true
+}

@@ -1,0 +1,4 @@
+WARNING: The directory '/Users/minhkhanhnguyen/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+roboflow 1.2.16 has requirement idna==3.7, but you have idna 3.19.
+streamlit 1.51.0 has requirement protobuf<7,>=3.20, but you have protobuf 7.36.1.
+selenium 4.43.0 has requirement urllib3[socks]<3.0,>=2.6.3, but you have urllib3 2.5.0.

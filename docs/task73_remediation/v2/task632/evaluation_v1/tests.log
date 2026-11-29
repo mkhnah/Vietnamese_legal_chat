@@ -1,0 +1,11 @@
+test_actual_and_padded_precision_separate (data_pipeline.experimental.task632.evaluation_v1.tests.ScoringTests.test_actual_and_padded_precision_separate) ... ok
+test_facet_requires_full_span (data_pipeline.experimental.task632.evaluation_v1.tests.ScoringTests.test_facet_requires_full_span) ... ok
+test_redundancy_cannot_inflate_union (data_pipeline.experimental.task632.evaluation_v1.tests.ScoringTests.test_redundancy_cannot_inflate_union) ... ok
+test_tampered_reused_trace_rejected (data_pipeline.experimental.task632.evaluation_v1.tests.ScoringTests.test_tampered_reused_trace_rejected) ... ok
+test_union_not_chunk_count_controls_recall (data_pipeline.experimental.task632.evaluation_v1.tests.ScoringTests.test_union_not_chunk_count_controls_recall) ... ok
+test_unknown_denominator_does_not_become_zero (data_pipeline.experimental.task632.evaluation_v1.tests.ScoringTests.test_unknown_denominator_does_not_become_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

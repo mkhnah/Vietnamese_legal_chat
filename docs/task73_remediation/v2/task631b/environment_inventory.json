@@ -1,0 +1,226 @@
+{
+  "inspected_environments": [
+    {
+      "executable": "/opt/homebrew/bin/python3",
+      "exit": 0,
+      "inventory": {
+        "python": "3.14.4 (main, Apr  7 2026, 13:13:20) [Clang 16.0.0 (clang-1600.0.26.6)]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": false,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": false,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/usr/bin/python3",
+      "exit": 0,
+      "inventory": {
+        "python": "3.9.6 (default, May  7 2023, 23:32:44) \n[Clang 14.0.3 (clang-1403.0.22.14.1)]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": true,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": true,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/opt/homebrew/bin/python3.11",
+      "exit": 0,
+      "inventory": {
+        "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 16.0.0 (clang-1600.0.26.6)]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": false,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": false,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/opt/homebrew/bin/python3.12",
+      "exit": 0,
+      "inventory": {
+        "python": "3.12.13 (main, Mar  3 2026, 12:39:30) [Clang 16.0.0 (clang-1600.0.26.6)]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": false,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": false,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/opt/anaconda3/bin/python3",
+      "exit": 0,
+      "inventory": {
+        "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:11:29) [Clang 20.1.8 ]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": true,
+          "transformers": true,
+          "sentence_transformers": true,
+          "qdrant_client": false,
+          "pyvi": true,
+          "rank_bm25": false,
+          "numpy": true,
+          "tokenizers": true
+        }
+      }
+    },
+    {
+      "executable": "/opt/anaconda3/envs/iot_lab/bin/python",
+      "exit": 0,
+      "inventory": {
+        "python": "3.11.16 (main, Aug 27 2026, 14:37:43) [Clang 20.1.8 ]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": false,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": true,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/opt/anaconda3/envs/lab2/bin/python",
+      "exit": 0,
+      "inventory": {
+        "python": "3.12.14 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:38:15) [Clang 20.1.8 ]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": false,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": false,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/opt/anaconda3/envs/project/bin/python",
+      "exit": 0,
+      "inventory": {
+        "python": "3.10.19 (main, Oct 21 2025, 16:37:10) [Clang 20.1.8 ]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": true,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": true,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/opt/anaconda3/envs/Exercise/bin/python",
+      "exit": 0,
+      "inventory": {
+        "python": "3.10.19 (main, Oct 21 2025, 16:37:10) [Clang 20.1.8 ]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": false,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": true,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/Users/minhkhanhnguyen/Downloads/DataScience/venv/bin/python",
+      "exit": 0,
+      "inventory": {
+        "python": "3.14.4 (main, Apr  7 2026, 13:13:20) [Clang 16.0.0 (clang-1600.0.26.6)]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": false,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": false,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/Users/minhkhanhnguyen/Downloads/DataScience/Science/backend/venv/bin/python",
+      "exit": 0,
+      "inventory": {
+        "python": "3.14.4 (main, Apr  7 2026, 13:13:20) [Clang 16.0.0 (clang-1600.0.26.6)]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": false,
+          "transformers": false,
+          "sentence_transformers": false,
+          "qdrant_client": false,
+          "pyvi": false,
+          "rank_bm25": false,
+          "numpy": true,
+          "tokenizers": false
+        }
+      }
+    },
+    {
+      "executable": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/bin/python",
+      "exit": 0,
+      "inventory": {
+        "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:11:29) [Clang 20.1.8 ]",
+        "architecture": "arm64",
+        "modules": {
+          "torch": true,
+          "transformers": true,
+          "sentence_transformers": true,
+          "qdrant_client": true,
+          "pyvi": true,
+          "rank_bm25": true,
+          "numpy": true,
+          "tokenizers": true
+        }
+      }
+    }
+  ],
+  "search_roots": [
+    "/opt/anaconda3",
+    "user .cache/.local/Downloads",
+    "user .conda/.virtualenvs"
+  ],
+  "cache_weight_policy": "only existing BGE-M3 local weights; no weights downloaded"
+}

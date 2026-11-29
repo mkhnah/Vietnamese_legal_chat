@@ -1,0 +1,109 @@
+{
+  "version": "task632-revision-review-1",
+  "dataset_digest": "e843975426c80f3a2ba29dad0d9f2114109a668a51910e3d1d49264cccd6dd97",
+  "authenticated_approval": false,
+  "is_gold": false,
+  "training_export_eligible": false,
+  "records": [
+    {
+      "question_id": "DEV632-REV-d92880ff6abe0dc72e0059fd",
+      "payload_digest": "7a6f24cc2e940018d51846877e1aac6c53e9092634f879f162910aa794bea1bb",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T14:19:44.840Z",
+      "scope": "Phần dẫn nhập khoản 1, điểm a khoản 1 và điểm a khoản 3 Điều 11 Quy chế đào tạo trình độ đại học ban hành kèm theo Thông tư số 08/2021/TT-BGDĐT theo nguồn snapshot. Phạm vi đối chiếu bao gồm thời điểm cảnh báo học tập, ngưỡng tín chỉ nợ đọng, quyền lựa chọn điều kiện cảnh báo của cơ sở đào tạo và giới hạn số lần cảnh báo học tập liên tiếp.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Phiên bản sửa đổi đã khắc phục đầy đủ các vấn đề được ghi nhận trong lần kiểm duyệt trước, bổ sung thời điểm xem xét cảnh báo học tập vào cuối mỗi học kỳ chính và xác định đúng ngưỡng tổng số tín chỉ nợ đọng từ đầu khóa học vượt quá 24. Nội dung bảo toàn quyền lựa chọn điều kiện cảnh báo của cơ sở đào tạo và giới hạn không vượt quá 02 lần cảnh báo liên tiếp. Câu trả lời trực tiếp, đầy đủ, đúng phạm vi nguồn và không suy diễn việc áp dụng đồng nhất tại mọi cơ sở đào tạo.",
+      "correction_proposal": "Không cần chỉnh sửa thêm. Phiên bản hiện tại đã đáp ứng các yêu cầu khắc phục và bảo toàn nội dung pháp lý trong phạm vi nguồn snapshot.",
+      "limitations": "Phạm vi đánh giá giới hạn trong nội dung Điều 11 của nguồn snapshot được cung cấp. Chưa đối chiếu quy chế đào tạo cụ thể của từng cơ sở giáo dục đại học, tình trạng học tập thực tế của sinh viên và các quy định sửa đổi, bổ sung có liên quan. Không sử dụng kết quả này để mặc nhiên xác định tình trạng cảnh báo học tập hoặc buộc thôi học đối với từng trường hợp cụ thể.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV632-REV-afb07fc01d54783b7bf7dc08",
+      "payload_digest": "1c97f3fe5d11754037dcaa0d843da2685ee6444e77f3b9343d993d156d8b5d58",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T14:23:13.994Z",
+      "scope": "Đối chiếu câu hỏi gốc, reference answer đề xuất, diff chỉnh sửa và 3 required facets kèm evidence mapping ([307,424] và [425,661]) với nguồn snapshot Điều 32 Bộ luật Lao động số 45/2019/QH14 (mã DEV632-REV-afb07fc01d54783b7bf7dc08).",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Bản sửa đã bổ sung đầy đủ hai nội dung còn thiếu theo yêu cầu review trước đó: (1) xác định rõ người sử dụng lao động là bên tham gia thỏa thuận làm việc không trọn thời gian theo khoản 2 Điều 32, và (2) nêu rõ người lao động làm việc trọn thời gian là đối tượng so sánh về quyền và nghĩa vụ theo khoản 3 Điều 32. Nội dung câu trả lời, 3 required facets và vị trí trích dẫn evidence ([307,424], [425,661]) đều khớp chính xác tuyệt đối với nguồn snapshot.",
+      "correction_proposal": null,
+      "limitations": "Không có sai sót pháp lý. Lưu ý nhỏ: Điều 32 quy định chung cho người lao động làm việc không trọn thời gian chứ không có quy định riêng biệt cho sinh viên đại học, nhưng phạm vi trả lời đã bám sát đúng yêu cầu hỏi về Điều 32 trong snapshot.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV632-REV-af420090308ce8d88d3d5277",
+      "payload_digest": "e9200484dd82f27a754345eb20817a732199fe49c64d8bb6c5d1463f3f1777e1",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T14:29:38.673Z",
+      "scope": "Đối chiếu câu hỏi gốc, reference answer đề xuất, diff chỉnh sửa và 3 required facets kèm evidence mapping ([310,557]) với nguồn snapshot Khoản 2 Điều 481 Bộ luật Dân sự số 91/2015/QH13 (mã DEV632-REV-af420090308ce8d88d3d5277).\n```",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Bản sửa đã khắc phục đầy đủ các điểm nêu tại comment review trước: (1) mở đầu bằng việc trả lời trực tiếp câu hỏi (\"Không phải trong mọi trường hợp\"), và (2) xác định rõ \"bên thuê\" là chủ thể không thực hiện nghĩa vụ trả tiền trong ba kỳ liên tiếp, tránh nhầm lẫn với bên cho thuê. Nội dung câu trả lời, 3 required facets và vị trí trích dẫn evidence ([310,557]) bảo toàn đầy đủ các ngoại lệ và khớp chính xác với khoản 2 Điều 481 BLDS 2015 trong snapshot.",
+      "correction_proposal": null,
+      "limitations": "Không có sai sót pháp lý. Lưu ý nhỏ: văn bản gốc trong snapshot dùng cụm từ \"trả tiền thuê theo kỳ hạn\" và \"thực hiện hợp đồng\", bản sửa diễn đạt lại thành \"trả tiền thuê theo kỳ\" nhưng vẫn giữ nguyên vẹn bản chất và ngữ nghĩa pháp lý của điều luật.\n```[cite: 6, 7, 8, 9]",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV632-REV-20d2761f1af2982321ae4b6e",
+      "payload_digest": "15881198c3d7e55ecdd95c7d5c689122eec69d7459bd2639a04dff2cd4ab0484",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T14:31:39.174Z",
+      "scope": "Đối chiếu câu hỏi gốc, reference answer đề xuất, diff chỉnh sửa và 3 required facets kèm evidence mapping (ART-25 [0,722] và ART-24 [343,445]) với nguồn snapshot Bộ luật Lao động số 45/2019/QH14 (mã DEV632-REV-20d2761f1af2982321ae4b6e).\n```",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Bản sửa đã loại bỏ hoàn toàn thuật ngữ nội bộ (\"Candidate này...\", \"chọn ngưỡng\") và chuyển đổi cách diễn đạt mô tả quy trình thành các câu hỏi làm rõ tự nhiên, trực tiếp cho người dùng về công việc cụ thể, yêu cầu trình độ/chức danh nghề nghiệp cũng như loại và thời hạn hợp đồng. Câu trả lời giữ đúng nguyên tắc không tự suy diễn thời gian thử việc tối đa khi chưa đủ dữ kiện, đồng thời 3 required facets và evidence mapping (ART-25 [0,722], ART-24 [343,445]) khớp chính xác với nguồn snapshot và nhãn CLARIFICATION.",
+      "correction_proposal": null,
+      "limitations": "Không có sai sót pháp lý. Lưu ý nhỏ: phần lời thoại chỉ nêu tên Điều 25 mà chưa nhắc tên khoản 3 Điều 24 khi hỏi về thời hạn hợp đồng, nhưng điều này hợp lý và tự nhiên cho lượt hỏi làm rõ (CLARIFICATION) trước khi đi sâu vào điều khoản loại trừ.\n```[cite: 10, 11, 12, 13]",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV632-REV-9cf15bffa983b285def53ca2",
+      "payload_digest": "541db294d01ccc5e80728c076c51b8ff28885779f1b738406176d76b881ed088",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T14:40:15.478Z",
+      "scope": "Đối chiếu câu hỏi gốc, reference answer đề xuất, diff chỉnh sửa và các required facets kèm evidence mapping với nguồn snapshot Điều 15 Quy chế đào tạo trình độ đại học (mã DEV632-REV-9cf15bffa983b285def53ca2).\n```",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Bản sửa đã khắc phục trọn vẹn các điểm nêu tại comment review trước: (1) chuyển đổi cách diễn đạt thành các câu hỏi làm rõ trực tiếp, tự nhiên trong hội thoại; (2) phân định chính xác phạm vi áp dụng của từng điều kiện theo khoản 1 Điều 15 trong snapshot, trong đó điều kiện đã học ít nhất một học kỳ và không bị xem xét buộc thôi học hoặc kỷ luật chỉ đặt ra khi nghỉ vì lý do cá nhân khác, còn chứng nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền đặt ra khi nghỉ do ốm, thai sản hoặc tai nạn điều trị dài ngày. Câu trả lời giữ đúng nguyên tắc chưa kết luận khi thiếu dữ kiện và phù hợp với nhãn CLARIFICATION.",
+      "correction_proposal": null,
+      "limitations": "Không có sai sót pháp lý. Lưu ý nhỏ: khoản 1 Điều 15 còn các trường hợp được điều động vào lực lượng vũ trang hoặc đại diện quốc gia tham dự kỳ thi, giải đấu quốc tế, nhưng câu hỏi mở đầu bằng việc hỏi lý do nghỉ học tạm thời nên đã bao quát được hướng làm rõ cho mọi trường hợp.\n```[cite: 14, 15]",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    }
+  ]
+}

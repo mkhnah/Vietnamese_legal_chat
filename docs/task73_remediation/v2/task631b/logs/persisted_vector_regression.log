@@ -1,0 +1,16 @@
+E
+======================================================================
+ERROR: test_actual_qdrant_reopen_exact_cache_and_corruption_detection (tests.test_task631b.PersistedVectorTests.test_actual_qdrant_reopen_exact_cache_and_corruption_detection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/tests/test_task631b.py", line 138, in test_actual_qdrant_reopen_exact_cache_and_corruption_detection
+    cache=EmbeddingCache('cpu');vector=np.zeros(1024,dtype='float32');vector[0]=1
+  File "/Users/minhkhanhnguyen/Downloads/Legal_Chat/data_pipeline/experimental/task631b/retrieval.py", line 51, in __init__
+    if any(p.is_symlink() for p in [path,*path.parents]):raise ContractError('cache symlink')
+                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+data_pipeline.experimental.task631.core.ContractError: cache symlink
+
+----------------------------------------------------------------------
+Ran 1 test in 0.438s
+
+FAILED (errors=1)

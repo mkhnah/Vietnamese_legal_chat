@@ -1,0 +1,349 @@
+{
+  "method": "task-local venv with selective read-only symlinks to cached dependency closure; system-site-packages disabled",
+  "base_python": "/opt/anaconda3/bin/python3",
+  "packages": {
+    "annotated-types": {
+      "version": "0.6.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/annotated_types-0.6.0.dist-info"
+    },
+    "anyio": {
+      "version": "4.10.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/anyio-4.10.0.dist-info"
+    },
+    "certifi": {
+      "version": "2026.4.22",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/certifi-2026.4.22.dist-info"
+    },
+    "charset-normalizer": {
+      "version": "3.4.4",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/charset_normalizer-3.4.4.dist-info"
+    },
+    "filelock": {
+      "version": "3.20.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/filelock-3.20.0.dist-info"
+    },
+    "fsspec": {
+      "version": "2025.10.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/fsspec-2025.10.0.dist-info"
+    },
+    "grpcio": {
+      "version": "1.85.4",
+      "cached_metadata": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/lib/python3.13/site-packages/grpcio-1.85.4.dist-info"
+    },
+    "grpcio-tools": {
+      "version": "1.85.4",
+      "cached_metadata": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/lib/python3.13/site-packages/grpcio_tools-1.85.4.dist-info"
+    },
+    "h11": {
+      "version": "0.16.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/h11-0.16.0.dist-info"
+    },
+    "h2": {
+      "version": "4.4.1",
+      "cached_metadata": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/lib/python3.13/site-packages/h2-4.4.1.dist-info"
+    },
+    "hf-xet": {
+      "version": "1.2.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/hf_xet-1.2.0.dist-info"
+    },
+    "hpack": {
+      "version": "4.2.0",
+      "cached_metadata": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/lib/python3.13/site-packages/hpack-4.2.0.dist-info"
+    },
+    "httpcore": {
+      "version": "1.0.9",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/httpcore-1.0.9.dist-info"
+    },
+    "httpx": {
+      "version": "0.28.1",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/httpx-0.28.1.dist-info"
+    },
+    "huggingface-hub": {
+      "version": "0.36.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/huggingface_hub-0.36.0.dist-info"
+    },
+    "hyperframe": {
+      "version": "6.1.0",
+      "cached_metadata": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/lib/python3.13/site-packages/hyperframe-6.1.0.dist-info"
+    },
+    "idna": {
+      "version": "3.7",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/idna-3.7.dist-info"
+    },
+    "iniconfig": {
+      "version": "2.1.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/iniconfig-2.1.0.dist-info"
+    },
+    "jinja2": {
+      "version": "3.1.6",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/jinja2-3.1.6.dist-info"
+    },
+    "joblib": {
+      "version": "1.5.2",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/joblib-1.5.2.dist-info"
+    },
+    "markupsafe": {
+      "version": "3.0.2",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/MarkupSafe-3.0.2.dist-info"
+    },
+    "mpmath": {
+      "version": "1.3.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/mpmath-1.3.0.dist-info"
+    },
+    "networkx": {
+      "version": "3.5",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/networkx-3.5.dist-info"
+    },
+    "numpy": {
+      "version": "2.3.5",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/numpy-2.3.5.dist-info"
+    },
+    "packaging": {
+      "version": "25.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/packaging-25.0.dist-info"
+    },
+    "pluggy": {
+      "version": "1.5.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/pluggy-1.5.0.dist-info"
+    },
+    "portalocker": {
+      "version": "2.10.1",
+      "cached_metadata": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/lib/python3.13/site-packages/portalocker-2.10.1.dist-info"
+    },
+    "protobuf": {
+      "version": "7.36.1",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/protobuf-7.36.1.dist-info"
+    },
+    "pydantic": {
+      "version": "2.13.5",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/pydantic-2.13.5.dist-info"
+    },
+    "pydantic-core": {
+      "version": "2.46.5",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/pydantic_core-2.46.5.dist-info"
+    },
+    "pydantic-settings": {
+      "version": "2.12.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/pydantic_settings-2.12.0.dist-info"
+    },
+    "pygments": {
+      "version": "2.19.2",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/pygments-2.19.2.dist-info"
+    },
+    "pytest": {
+      "version": "8.4.2",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/pytest-8.4.2.dist-info"
+    },
+    "python-crfsuite": {
+      "version": "0.9.12",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/python_crfsuite-0.9.12.dist-info"
+    },
+    "python-dotenv": {
+      "version": "1.1.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/python_dotenv-1.1.0.dist-info"
+    },
+    "pyvi": {
+      "version": "0.1.1",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/pyvi-0.1.1.dist-info"
+    },
+    "pyyaml": {
+      "version": "6.0.3",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/pyyaml-6.0.3.dist-info"
+    },
+    "qdrant-client": {
+      "version": "1.11.3",
+      "cached_metadata": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/lib/python3.13/site-packages/qdrant_client-1.11.3.dist-info"
+    },
+    "rank-bm25": {
+      "version": "0.2.2",
+      "cached_metadata": "/Users/minhkhanhnguyen/Downloads/Legal_Chat/.venv/task631b/lib/python3.13/site-packages/rank_bm25-0.2.2.dist-info"
+    },
+    "regex": {
+      "version": "2025.9.1",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/regex-2025.9.1.dist-info"
+    },
+    "requests": {
+      "version": "2.34.2",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/requests-2.34.2.dist-info"
+    },
+    "safetensors": {
+      "version": "0.7.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/safetensors-0.7.0.dist-info"
+    },
+    "scikit-learn": {
+      "version": "1.7.2",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/scikit_learn-1.7.2.dist-info"
+    },
+    "scipy": {
+      "version": "1.16.3",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/scipy-1.16.3.dist-info"
+    },
+    "sentence-transformers": {
+      "version": "5.2.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/sentence_transformers-5.2.0.dist-info"
+    },
+    "setuptools": {
+      "version": "80.9.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/setuptools-80.9.0-py3.13.egg-info"
+    },
+    "sklearn-crfsuite": {
+      "version": "0.5.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/sklearn_crfsuite-0.5.0.dist-info"
+    },
+    "sniffio": {
+      "version": "1.3.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/sniffio-1.3.0.dist-info"
+    },
+    "sympy": {
+      "version": "1.14.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/sympy-1.14.0.dist-info"
+    },
+    "tabulate": {
+      "version": "0.9.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/tabulate-0.9.0.dist-info"
+    },
+    "threadpoolctl": {
+      "version": "3.5.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/threadpoolctl-3.5.0.dist-info"
+    },
+    "tokenizers": {
+      "version": "0.22.2",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/tokenizers-0.22.2.dist-info"
+    },
+    "torch": {
+      "version": "2.10.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/torch-2.10.0.dist-info"
+    },
+    "tqdm": {
+      "version": "4.67.1",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/tqdm-4.67.1.dist-info"
+    },
+    "transformers": {
+      "version": "4.57.3",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/transformers-4.57.3.dist-info"
+    },
+    "typing-extensions": {
+      "version": "4.15.0",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/typing_extensions-4.15.0.dist-info"
+    },
+    "typing-inspection": {
+      "version": "0.4.2",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/typing_inspection-0.4.2.dist-info"
+    },
+    "urllib3": {
+      "version": "2.6.3",
+      "cached_metadata": "/opt/anaconda3/lib/python3.13/site-packages/urllib3-2.6.3.dist-info"
+    }
+  },
+  "linked_entries": [
+    "MarkupSafe-3.0.2.dist-info",
+    "_distutils_hack",
+    "_pytest",
+    "_yaml",
+    "annotated_types",
+    "annotated_types-0.6.0.dist-info",
+    "anyio",
+    "anyio-4.10.0.dist-info",
+    "certifi",
+    "certifi-2026.4.22.dist-info",
+    "charset_normalizer",
+    "charset_normalizer-3.4.4.dist-info",
+    "dotenv",
+    "filelock",
+    "filelock-3.20.0.dist-info",
+    "fsspec",
+    "fsspec-2025.10.0.dist-info",
+    "functorch",
+    "google",
+    "h11",
+    "h11-0.16.0.dist-info",
+    "hf_xet",
+    "hf_xet-1.2.0.dist-info",
+    "httpcore",
+    "httpcore-1.0.9.dist-info",
+    "httpx",
+    "httpx-0.28.1.dist-info",
+    "huggingface_hub",
+    "huggingface_hub-0.36.0.dist-info",
+    "idna",
+    "idna-3.7.dist-info",
+    "iniconfig",
+    "iniconfig-2.1.0.dist-info",
+    "isympy.py",
+    "jinja2",
+    "jinja2-3.1.6.dist-info",
+    "joblib",
+    "joblib-1.5.2.dist-info",
+    "markupsafe",
+    "mpmath",
+    "mpmath-1.3.0.dist-info",
+    "networkx",
+    "networkx-3.5.dist-info",
+    "numpy",
+    "numpy-2.3.5.dist-info",
+    "packaging",
+    "packaging-25.0.dist-info",
+    "pkg_resources",
+    "pluggy",
+    "pluggy-1.5.0.dist-info",
+    "protobuf-7.36.1.dist-info",
+    "py.py",
+    "pycrfsuite",
+    "pydantic",
+    "pydantic-2.13.5.dist-info",
+    "pydantic_core",
+    "pydantic_core-2.46.5.dist-info",
+    "pydantic_settings",
+    "pydantic_settings-2.12.0.dist-info",
+    "pygments",
+    "pygments-2.19.2.dist-info",
+    "pytest",
+    "pytest-8.4.2.dist-info",
+    "python_crfsuite-0.9.12.dist-info",
+    "python_dotenv-1.1.0.dist-info",
+    "pyvi",
+    "pyvi-0.1.1.dist-info",
+    "pyyaml-6.0.3.dist-info",
+    "regex",
+    "regex-2025.9.1.dist-info",
+    "requests",
+    "requests-2.34.2.dist-info",
+    "safetensors",
+    "safetensors-0.7.0.dist-info",
+    "scikit_learn-1.7.2.dist-info",
+    "scipy",
+    "scipy-1.16.3.dist-info",
+    "sentence_transformers",
+    "sentence_transformers-5.2.0.dist-info",
+    "setuptools",
+    "setuptools-80.9.0-py3.13.egg-info",
+    "sklearn",
+    "sklearn_crfsuite",
+    "sklearn_crfsuite-0.5.0.dist-info",
+    "sniffio",
+    "sniffio-1.3.0.dist-info",
+    "sympy",
+    "sympy-1.14.0.dist-info",
+    "tabulate",
+    "tabulate-0.9.0.dist-info",
+    "threadpoolctl-3.5.0.dist-info",
+    "threadpoolctl.py",
+    "tokenizers",
+    "tokenizers-0.22.2.dist-info",
+    "torch",
+    "torch-2.10.0.dist-info",
+    "torchgen",
+    "tqdm",
+    "tqdm-4.67.1.dist-info",
+    "transformers",
+    "transformers-4.57.3.dist-info",
+    "typing_extensions-4.15.0.dist-info",
+    "typing_extensions.py",
+    "typing_inspection",
+    "typing_inspection-0.4.2.dist-info",
+    "urllib3",
+    "urllib3-2.6.3.dist-info",
+    "yaml"
+  ],
+  "global_environment_modified": false
+}

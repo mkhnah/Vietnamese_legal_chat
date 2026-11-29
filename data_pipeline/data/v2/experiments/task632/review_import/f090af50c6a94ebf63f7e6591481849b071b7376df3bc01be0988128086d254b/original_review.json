@@ -1,0 +1,489 @@
+{
+  "version": "task631-review-1",
+  "dataset_digest": "2c72b198e7e13d428c3572b7d79c13b4ba74bd679393ef2adef2f6fd8d04df3a",
+  "authenticated_approval": false,
+  "is_gold": false,
+  "training_export_eligible": false,
+  "records": [
+    {
+      "question_id": "DEV631-e4d23da547539b49d2e717bd",
+      "payload_digest": "48b41361369bb233ea6bbc53a7d7fdf7b2b9fb748775f44fe8efe6c295b8300e",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-28T06:43:52.917Z",
+      "scope": "Khoản 2 Điều 7 Quy chế đào tạo trình độ đại học ban hành kèm theo Thông tư số 08/2021/TT-BGDĐT theo nguồn snapshot. Phạm vi đối chiếu bao gồm các nhóm học phần sinh viên học theo tín chỉ đăng ký trong học kỳ, mục đích học lại, cải thiện điểm và điều kiện đăng ký dựa trên danh sách học phần được mở.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời xác định đúng đối tượng là sinh viên học theo tín chỉ và trình bày đầy đủ ba nhóm học phần gồm học phần mới, học phần chưa đạt để học lại và học phần đã đạt để cải thiện điểm nếu có. Nội dung bảo toàn điều kiện về danh sách học phần được mở và điều kiện đăng ký của từng học phần. Bằng chứng trong khoản 2 Điều 7 đủ để trả lời trực tiếp câu hỏi, không phát hiện sai lệch hoặc bổ sung nội dung ngoài snapshot.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 2 Điều 7 theo snapshot gốc. Không mở rộng sang hình thức đào tạo theo niên chế, giới hạn khối lượng học tập, số lượng tín chỉ tối thiểu hoặc tối đa và quy trình đăng ký riêng của từng cơ sở đào tạo. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-73c1ce475dc0b411bdf1692e",
+      "payload_digest": "1bc28503c77c5a100af508d72f0cc1a69d8047a14b06391a57df30c44ae2a1ec",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-28T06:52:15.171Z",
+      "scope": "Khoản 1 và điểm a khoản 3 Điều 11 Quy chế đào tạo trình độ đại học ban hành kèm theo Thông tư số 08/2021/TT-BGDĐT theo nguồn snapshot. Phạm vi đối chiếu bao gồm thời điểm cảnh báo học tập, ngưỡng tín chỉ nợ đọng từ đầu khóa học, quyền lựa chọn điều kiện cảnh báo của cơ sở đào tạo và giới hạn số lần cảnh báo học tập liên tiếp.",
+      "decision": "NEEDS_CORRECTION",
+      "rationale": "Câu trả lời xác định đúng ngưỡng tổng số tín chỉ nợ đọng từ đầu khóa học vượt quá 24 và quyền lựa chọn áp dụng điều kiện cảnh báo học tập của cơ sở đào tạo. Giới hạn không vượt quá hai lần cảnh báo liên tiếp được bảo toàn. Tuy nhiên, câu trả lời chưa giữ thời điểm xem xét cảnh báo là cuối mỗi học kỳ chính theo phần dẫn nhập khoản 1 Điều 11. Cần bổ sung chi tiết này và trả lời trực tiếp rằng điều kiện không mặc nhiên được áp dụng đồng nhất tại mọi cơ sở đào tạo.",
+      "correction_proposal": "Không. Theo điểm a khoản 1 Điều 11 trong snapshot, cuối mỗi học kỳ chính, tổng số tín chỉ nợ đọng từ đầu khóa học vượt quá 24 là một trong các điều kiện cảnh báo học tập đối với sinh viên học theo tín chỉ. Tuy nhiên, theo điểm a khoản 3 Điều 11, quy chế của cơ sở đào tạo quy định cụ thể việc lựa chọn áp dụng một số điều kiện cảnh báo học tập, giới hạn số lần hoặc mức cảnh báo học tập nhưng không vượt quá 02 lần cảnh báo liên tiếp. Vì vậy, cần đối chiếu quy chế đào tạo của từng trường, không mặc nhiên kết luận điều kiện này được áp dụng giống nhau ở mọi trường.\n\nNguồn (snapshot): Thông tư số 08/2021/TT-BGDĐT, Điều 11, điểm a khoản 1 và điểm a khoản 3.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi Điều 11 theo snapshot gốc. Chưa đối chiếu quy chế đào tạo của từng cơ sở giáo dục đại học, kết quả học tập thực tế của sinh viên và các quy định cụ thể về cảnh báo hoặc buộc thôi học. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "ISSUE",
+        "Đúng số liệu/thời hạn": "ISSUE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-7892e0a59e5a6fbfcca59943",
+      "payload_digest": "e6dd10e553fab62b3732eba8343f69e9b281d0d7ecbd36d4e6bcd4541cd29687",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T11:35:44.976Z",
+      "scope": "Điểm d khoản 1 và phần quy định về điều kiện, thẩm quyền, thủ tục tại khoản 4 Điều 15 Quy chế đào tạo trình độ đại học ban hành kèm theo Thông tư số 08/2021/TT-BGDĐT theo nguồn snapshot. Phạm vi đối chiếu bao gồm điều kiện nghỉ học tạm thời và bảo lưu kết quả học tập vì lý do cá nhân, thời gian học tối thiểu, trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật và quy định cụ thể của cơ sở đào tạo.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời xác định chính xác điều kiện đã học tối thiểu 01 học kỳ và không thuộc trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật. Việc áp dụng quy định vào tình huống sinh viên mới học nửa học kỳ đầu là phù hợp, do chưa đáp ứng điều kiện về thời gian học. Câu trả lời bảo toàn phạm vi quy định đối với lý do cá nhân, đồng thời lưu ý thẩm quyền và thủ tục cụ thể do cơ sở đào tạo quy định. Không phát hiện sai lệch nội dung so với phần nguồn snapshot hiển thị.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu chỉ áp dụng đối với trường hợp nghỉ học tạm thời và bảo lưu kết quả học tập vì lý do cá nhân theo điểm d khoản 1 Điều 15. Không mở rộng kết luận sang các trường hợp nghỉ học vì lý do sức khỏe, thai sản, tai nạn hoặc được cơ quan có thẩm quyền điều động. Chưa đối chiếu quy chế riêng của cơ sở đào tạo, hồ sơ thực tế của sinh viên, tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-5dac66cc8afca8da47b9dcb5",
+      "payload_digest": "e6fe0b4edf1752798b603c12fa669baa3ef3af9f16c220f6ea11cfceb4302712",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T11:39:16.179Z",
+      "scope": "Khoản 2 và khoản 3 Điều 18 Quy chế đào tạo trình độ đại học ban hành kèm theo Thông tư số 08/2021/TT-BGDĐT theo nguồn snapshot. Phạm vi đối chiếu bao gồm điều kiện đăng ký học chương trình thứ hai, điều kiện duy trì việc học đồng thời hai chương trình, trường hợp bị cảnh báo kết quả học tập và hệ quả đối với việc tiếp tục học chương trình thứ hai.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phân biệt chính xác điều kiện đăng ký học chương trình thứ hai tại khoản 2 với điều kiện duy trì việc học tại khoản 3 Điều 18. Nội dung bảo toàn quan hệ logic giữa trường hợp điểm trung bình tích lũy của chương trình thứ nhất dưới mức trung bình hoặc thuộc diện cảnh báo kết quả học tập. Hai hệ quả pháp lý gồm dừng học chương trình thứ hai ở học kỳ tiếp theo và bị loại khỏi danh sách đăng ký được trình bày đầy đủ. Bằng chứng trong snapshot đủ để trả lời câu hỏi, không phát hiện sai lệch hoặc nội dung bổ sung ngoài nguồn.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 2 và khoản 3 Điều 18 theo snapshot gốc. Không suy diễn về quyền đăng ký lại chương trình thứ hai sau khi cải thiện kết quả học tập, điều kiện công nhận tốt nghiệp hoặc quy trình xử lý cụ thể của từng cơ sở đào tạo. Chưa đối chiếu quy chế đào tạo riêng của nhà trường, tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-92ef92886e6d4647ce5c3288",
+      "payload_digest": "f544ba2d5b428728a9941f94d57060ff1dafe81f098227017938aed0ea3236b8",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T11:41:30.901Z",
+      "scope": "Khoản 2 Điều 15 Nghị định số 81/2021/NĐ-CP theo nguồn snapshot. Phạm vi đối chiếu bao gồm vị trí điều khoản, nhóm đối tượng được miễn học phí là trẻ em học mẫu giáo và học sinh, sinh viên khuyết tật, đồng thời kiểm tra sự phù hợp giữa câu hỏi và nội dung trả lời.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời xác định chính xác khoản 2 Điều 15 là vị trí quy định có đề cập đến sinh viên khuyết tật trong danh sách đối tượng được miễn học phí. Nội dung bảo toàn đầy đủ nhóm đối tượng được nêu tại khoản này, không nhầm lẫn với các khoản khác và không suy diễn về điều kiện, hồ sơ hoặc thủ tục thực hiện chính sách miễn học phí. Bằng chứng trong snapshot đủ để trả lời trực tiếp câu hỏi.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 2 Điều 15 Nghị định số 81/2021/NĐ-CP theo snapshot gốc. Chưa đối chiếu hồ sơ chứng minh đối tượng, trình tự, thủ tục miễn học phí, cơ chế thực hiện tại cơ sở đào tạo và các quy định liên quan. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành, văn bản sửa đổi, bổ sung hoặc thay thế.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-b91a6dc916fc637865fe109b",
+      "payload_digest": "00c789b513868949c3f0d3691d0bbea2bdf08bc13e45f0f8af9c6f95e833365d",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T11:46:48.679Z",
+      "scope": "Khoản 3 Điều 24 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot. Phạm vi đối chiếu bao gồm đối tượng áp dụng, điều kiện về thời hạn hợp đồng lao động dưới 01 tháng và việc áp dụng quy định không thử việc đối với tình huống hợp đồng lao động có thời hạn 20 ngày.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời xác định đúng chủ thể là người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng và bảo toàn quy định không áp dụng thử việc. Việc xác định hợp đồng lao động có thời hạn 20 ngày thuộc phạm vi điều kiện này là phù hợp với nguồn snapshot. Câu trả lời giữ đúng giới hạn thời gian, không nhầm lẫn giữa thời hạn hợp đồng và thời gian thử việc, đồng thời không bổ sung kết luận pháp lý ngoài phạm vi câu hỏi.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 3 Điều 24 Bộ luật Lao động năm 2019 theo snapshot gốc. Kết luận dựa trên giả định hợp đồng có thời hạn 20 ngày là hợp đồng lao động. Không mở rộng sang hợp đồng có thời hạn từ 01 tháng trở lên, thời gian thử việc tối đa, chế tài xử lý vi phạm hoặc tranh chấp lao động cụ thể. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-0f2cb3978a00d19f7fc1f335",
+      "payload_digest": "45be853b0ed5902e734ba399c3adde0d241d6196c7205fc541066ded643625d0",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T11:56:08.557Z",
+      "scope": "Phần dẫn nhập và khoản 2 Điều 25 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot. Phạm vi đối chiếu bao gồm giới hạn số lần thử việc đối với cùng một công việc, thời gian thử việc tối đa và yêu cầu về trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên của chức danh nghề nghiệp.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời bảo toàn chính xác quy định chỉ được thử việc một lần đối với một công việc và thời gian thử việc không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên. Nội dung phân biệt đúng yêu cầu trình độ của công việc với bằng cấp của người lao động, không biến thời gian tối đa thành thời gian thử việc bắt buộc. Bằng chứng trong snapshot đủ để trả lời câu hỏi và không phát hiện sai lệch pháp lý trong phạm vi đối chiếu.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi phần dẫn nhập và khoản 2 Điều 25 Bộ luật Lao động năm 2019 theo snapshot gốc. Không mở rộng giới hạn 60 ngày sang công việc của người quản lý doanh nghiệp hoặc các nhóm công việc khác. Thời gian thử việc thực tế còn phụ thuộc vào thỏa thuận giữa hai bên, tính chất và mức độ phức tạp của công việc trong giới hạn pháp luật quy định. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-6f6a58f512bc0fb5e80721e9",
+      "payload_digest": "307b83bd0f56afdbddfe765fadfb860774a73722fd2a6adf037c27708a74d085",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:07:38.257Z",
+      "scope": "Khoản 2 và khoản 3 Điều 32 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot. Phạm vi đối chiếu bao gồm chủ thể thỏa thuận làm việc không trọn thời gian, thời điểm giao kết hợp đồng lao động, quyền hưởng lương, quyền bình đẳng, cơ hội làm việc, nguyên tắc không phân biệt đối xử và bảo đảm an toàn, vệ sinh lao động.",
+      "decision": "NEEDS_CORRECTION",
+      "rationale": "Câu trả lời cơ bản phù hợp với nội dung khoản 2 và khoản 3 Điều 32, bảo toàn quyền hưởng lương, bình đẳng về cơ hội, không bị phân biệt đối xử và bảo đảm an toàn, vệ sinh lao động. Tuy nhiên, câu trả lời chưa nêu rõ người sử dụng lao động là bên tham gia thỏa thuận và người lao động làm việc trọn thời gian là đối tượng so sánh trong việc thực hiện quyền và nghĩa vụ. Cần bổ sung hai nội dung này để bảo đảm tính đầy đủ và chính xác của quan hệ pháp lý theo nguồn snapshot.",
+      "correction_proposal": "Theo khoản 2 và khoản 3 Điều 32 Bộ luật Lao động số 45/2019/QH14 trong snapshot, người lao động thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động. Người lao động làm việc không trọn thời gian được hưởng lương; bình đẳng trong thực hiện quyền và nghĩa vụ với người lao động làm việc trọn thời gian; bình đẳng về cơ hội, không bị phân biệt đối xử, được bảo đảm an toàn, vệ sinh lao động.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 2 và khoản 3 Điều 32 Bộ luật Lao động năm 2019 theo snapshot gốc. Không suy diễn quyền bình đẳng thành yêu cầu mức lương tuyệt đối giống nhau giữa người làm việc không trọn thời gian và người làm việc trọn thời gian. Chưa xem xét mức lương cụ thể, chế độ bảo hiểm, nội dung hợp đồng lao động thực tế, tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "ISSUE",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-58aa1413b1ea7ed4f640d4ac",
+      "payload_digest": "438f1a2a6512f3c96fc111a977addaaead00d83dacfddaf7b8dbde353045a4bc",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:08:06.834Z",
+      "scope": "Khoản 1 Điều 94 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot. Phạm vi đối chiếu bao gồm nguyên tắc trả lương trực tiếp, đầy đủ, đúng hạn; điều kiện trả lương thông qua người nhận thay khi người lao động không thể nhận trực tiếp và yêu cầu ủy quyền hợp pháp.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phù hợp với khoản 1 Điều 94, bảo toàn nguyên tắc trả lương trực tiếp, đầy đủ, đúng hạn và xác định chính xác trường hợp ngoại lệ khi người lao động không thể nhận lương trực tiếp. Nội dung nêu rõ người sử dụng lao động có thể trả lương cho người được người lao động ủy quyền hợp pháp, không mở rộng quyền nhận thay cho người không được ủy quyền. Bằng chứng trong snapshot đủ để trả lời câu hỏi và không phát hiện sai lệch nội dung trong phạm vi đối chiếu.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 1 Điều 94 Bộ luật Lao động năm 2019 theo snapshot gốc. Chưa xem xét hình thức, hồ sơ, thủ tục ủy quyền nhận lương hoặc tính hợp pháp của việc ủy quyền trong từng trường hợp cụ thể. Không suy diễn việc người sử dụng lao động được tự ý lựa chọn người nhận lương thay. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-0937cd86a1f71269ae18cd03",
+      "payload_digest": "cde014653ea0572ca3437406e94e8dd82de6d36650841d629d53ba0da6d34201",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:19:33.898Z",
+      "scope": "Khoản 2 Điều 96 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot. Phạm vi đối chiếu bao gồm hình thức trả lương qua tài khoản cá nhân của người lao động mở tại ngân hàng, chủ thể có trách nhiệm thanh toán và các loại phí liên quan đến việc mở tài khoản, chuyển tiền lương.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phù hợp với nội dung khoản 2 Điều 96, xác định chính xác người sử dụng lao động có trách nhiệm thanh toán các loại phí liên quan đến việc mở tài khoản và chuyển tiền lương khi trả lương qua tài khoản cá nhân của người lao động mở tại ngân hàng. Nội dung bảo toàn đầy đủ chủ thể, điều kiện áp dụng và phạm vi nghĩa vụ thanh toán, không bổ sung quy định ngoài nguồn. Bằng chứng trong snapshot đủ để trả lời trực tiếp câu hỏi.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 2 Điều 96 Bộ luật Lao động năm 2019 theo snapshot gốc. Không mở rộng nghĩa vụ của người sử dụng lao động sang mọi khoản phí phát sinh trong quá trình sử dụng tài khoản ngân hàng của người lao động. Chưa xem xét mức phí cụ thể, phương thức thanh toán phí, tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-976d63f6a9eaa3b40c0fda28",
+      "payload_digest": "f8e803400ecd048ea97453c46e47db53da8f89e9743321275a158f96b95c83a4",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:20:13.349Z",
+      "scope": "Khoản 1 Điều 97 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot. Phạm vi đối chiếu bao gồm kỳ hạn trả lương đối với người lao động hưởng lương theo giờ, ngày hoặc tuần; điều kiện thỏa thuận giữa hai bên khi trả gộp và giới hạn thời gian trả gộp không quá 15 ngày một lần.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phù hợp với nội dung khoản 1 Điều 97, xác định đúng đối tượng áp dụng là người lao động hưởng lương theo giờ, ngày hoặc tuần. Nội dung bảo toàn điều kiện trả gộp tiền lương phải do hai bên thỏa thuận và giới hạn không quá 15 ngày phải được trả gộp một lần. Không nhầm lẫn giới hạn tối đa với kỳ hạn trả lương cố định, không bổ sung nội dung ngoài nguồn. Bằng chứng trong snapshot đủ để trả lời trực tiếp câu hỏi.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 1 Điều 97 Bộ luật Lao động năm 2019 theo snapshot gốc. Không áp dụng giới hạn 15 ngày cho mọi hình thức trả lương hoặc suy diễn người sử dụng lao động có quyền đơn phương quyết định việc trả gộp. Chưa xem xét các trường hợp chậm trả lương do lý do bất khả kháng, nghĩa vụ đền bù tại khoản 4 Điều 97, nội dung thỏa thuận lao động thực tế và tình trạng hiệu lực pháp luật hiện hành.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-27ee5e1fb0544e614830f492",
+      "payload_digest": "8a2aac760367eb49744269237bbcbe79d53ece9a64d2417f25c0b155e485e690",
+      "reviewer": "Nguyễn Minh Khánh ",
+      "review_timestamp": "2026-11-29T12:34:04.603Z",
+      "scope": "Điểm b khoản 1 Điều 98 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot, bao gồm phần dẫn nhập của khoản 1. Phạm vi đối chiếu tập trung vào mức tiền lương tối thiểu khi làm thêm giờ vào ngày nghỉ hằng tuần và căn cứ xác định mức tiền lương làm thêm giờ.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phù hợp với điểm b khoản 1 Điều 98, xác định chính xác mức tiền lương làm thêm giờ vào ngày nghỉ hằng tuần ít nhất bằng 200%. Nội dung bảo toàn căn cứ tính theo đơn giá tiền lương hoặc tiền lương thực trả theo công việc đang làm, không nhầm lẫn với mức áp dụng cho ngày thường, ngày nghỉ lễ, tết hoặc các khoản trả thêm khi làm việc vào ban đêm. Bằng chứng trong snapshot đầy đủ để trả lời trực tiếp câu hỏi.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi điểm b khoản 1 Điều 98 Bộ luật Lao động năm 2019 theo snapshot gốc. Mức 200% là mức tối thiểu, không phải mức cố định hoặc tối đa. Chưa xem xét cách tính tiền lương trong trường hợp làm thêm giờ vào ban đêm, ngày nghỉ lễ, tết hoặc các tình huống có nhiều điều kiện áp dụng đồng thời. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản hướng dẫn, sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-8b811cfb485fdb54f4279023",
+      "payload_digest": "6a06fbf28b3ff3ee3ae1a8f93b03bb534c2bb5bd0771160c434774f7dd377e19",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:40:14.040Z",
+      "scope": "Khoản 1 và khoản 2 Điều 99 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot. Phạm vi đối chiếu bao gồm trách nhiệm trả tiền lương khi ngừng việc do lỗi của người sử dụng lao động hoặc người lao động, quyền hưởng lương của những người lao động khác trong cùng đơn vị phải ngừng việc và giới hạn mức lương tối thiểu.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phù hợp với khoản 1 và khoản 2 Điều 99, phân biệt chính xác các chủ thể và trách nhiệm trả lương tương ứng. Trường hợp ngừng việc do lỗi của người sử dụng lao động, người lao động được trả đủ tiền lương theo hợp đồng lao động. Trường hợp do lỗi của người lao động, người có lỗi không được trả lương; những người lao động khác trong cùng đơn vị phải ngừng việc được trả lương theo thỏa thuận nhưng không thấp hơn mức lương tối thiểu. Nội dung bảo toàn đầy đủ điều kiện, không mở rộng sang các nguyên nhân ngừng việc khác. Bằng chứng trong snapshot đủ để trả lời câu hỏi.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 1 và khoản 2 Điều 99 Bộ luật Lao động năm 2019 theo snapshot gốc. Chưa xem xét các trường hợp ngừng việc do nguyên nhân khách quan hoặc lý do kinh tế quy định tại khoản 3 Điều 99. Không xác định trách nhiệm của từng bên trong tranh chấp thực tế, mức lương tối thiểu cụ thể hoặc số tiền lương ngừng việc phải thanh toán. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản hướng dẫn, sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-e59a2f451f6d4f79a3c7dd98",
+      "payload_digest": "f1a058c0eb936fd29bc140fe39ada067274f52ebba98b3d5329394f1afd35ec6",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:41:34.372Z",
+      "scope": "Khoản 2 và khoản 3 Điều 102 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot. Phạm vi đối chiếu bao gồm quyền được biết lý do khấu trừ tiền lương, giới hạn khấu trừ hằng tháng và căn cứ xác định tiền lương sau khi trích nộp các khoản bảo hiểm, thuế thu nhập cá nhân. Khoản 1 được xem xét để giới hạn phạm vi kết luận về tính hợp pháp của việc khấu trừ.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phù hợp với khoản 2 và khoản 3 Điều 102, xác định đúng quyền của người lao động được biết lý do khấu trừ tiền lương và mức khấu trừ hằng tháng không quá 30% tiền lương thực trả sau khi trích nộp bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp và thuế thu nhập cá nhân. Nội dung không nhầm lẫn tiền lương thực trả với tiền lương trước khi trích nộp, không biến mức giới hạn tối đa thành mức khấu trừ cố định và không tự kết luận tính hợp pháp của việc khấu trừ trong trường hợp cụ thể. Bằng chứng trong snapshot đủ để trả lời câu hỏi.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 2 và khoản 3 Điều 102 Bộ luật Lao động năm 2019 theo snapshot gốc. Mức 30% là giới hạn khấu trừ tối đa hằng tháng, không phải mức khấu trừ mặc định. Việc không vượt quá giới hạn này không đồng nghĩa với việc khấu trừ đương nhiên hợp pháp. Chưa đánh giá căn cứ bồi thường thiệt hại theo khoản 1 Điều 102 và Điều 129, số tiền khấu trừ cụ thể hoặc trách nhiệm của các bên trong tình huống thực tế. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản hướng dẫn, sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-d556f36b5435337ef155d9a9",
+      "payload_digest": "2da9846a9040b65c148421f21efa2203b6b99496e4233360aadacd9b47e1d6cf",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:42:50.486Z",
+      "scope": "Khoản 1 và khoản 2 Điều 473 Bộ luật Dân sự số 91/2015/QH13 theo nguồn snapshot. Phạm vi đối chiếu bao gồm nguyên tắc xác định giá thuê tài sản, quyền thỏa thuận của các bên, vai trò của người thứ ba, ngoại lệ khi luật có quy định khác và căn cứ xác định giá thị trường tại địa điểm và thời điểm giao kết hợp đồng thuê.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phản ánh đầy đủ và chính xác nội dung khoản 1 và khoản 2 Điều 473. Nội dung bảo toàn nguyên tắc giá thuê do các bên thỏa thuận hoặc do người thứ ba xác định theo yêu cầu của các bên, đồng thời giữ ngoại lệ khi luật có quy định khác. Trường hợp không có thỏa thuận hoặc thỏa thuận không rõ ràng được xử lý đúng theo giá thị trường tại địa điểm và thời điểm giao kết hợp đồng thuê. Câu trả lời không bổ sung điều kiện ngoài nguồn và có đầy đủ bằng chứng để giải quyết câu hỏi.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot đã đối chiếu.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi Điều 473 Bộ luật Dân sự năm 2015 theo snapshot gốc. Chưa xác định mức giá thuê cụ thể, phương pháp thu thập giá thị trường, giá trị pháp lý của thỏa thuận giữa các bên hoặc quy định chuyên ngành áp dụng đối với từng loại tài sản thuê. Không đồng nhất giá thị trường tại thời điểm giao kết hợp đồng với giá thị trường tại thời điểm phát sinh tranh chấp. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung có liên quan.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-9211c8c77dab04fd03418ca2",
+      "payload_digest": "26b857e0b6e9de14b18b3c3ba7e650ecf0a1640b935efee64bafa2955a08151e",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:46:05.695Z",
+      "scope": "Khoản 1 và khoản 2 Điều 474 Bộ luật Dân sự số 91/2015/QH13 theo nguồn snapshot. Phạm vi đối chiếu bao gồm nguyên tắc xác định thời hạn thuê, căn cứ xác định thời hạn theo mục đích thuê, các điều kiện chấm dứt hợp đồng khi không xác định được thời hạn và nghĩa vụ thông báo trước cho bên còn lại.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phù hợp với nội dung khoản 1 và khoản 2 Điều 474, phân biệt rõ trường hợp không có thỏa thuận về thời hạn thuê với trường hợp không thể xác định thời hạn theo mục đích thuê. Nội dung bảo toàn hai điều kiện phải đồng thời được đáp ứng để mỗi bên có quyền chấm dứt hợp đồng bất cứ lúc nào, đồng thời giữ nghĩa vụ thông báo trước một thời gian hợp lý. Không suy diễn rằng việc hợp đồng không ghi thời hạn đương nhiên cho phép chấm dứt ngay mà không cần thông báo.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi Điều 474 Bộ luật Dân sự năm 2015 theo snapshot gốc. Chưa xác định thời gian thông báo trước cụ thể được xem là hợp lý, mục đích thuê thực tế, nội dung thỏa thuận giữa các bên hoặc hậu quả pháp lý khi vi phạm nghĩa vụ thông báo. Không mở rộng kết luận sang các căn cứ chấm dứt hợp đồng khác hoặc quy định chuyên ngành về thuê nhà ở. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung có liên quan.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-3e17503235a1607740ca92e5",
+      "payload_digest": "6f0a1a88b362115ba99b26eb0c3665ab0f3b3834336bc430376958486bc3d608",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:50:00.116Z",
+      "scope": "Điều 475 Bộ luật Dân sự số 91/2015/QH13 theo nguồn snapshot. Phạm vi đối chiếu bao gồm quyền cho thuê lại tài sản của bên thuê, điều kiện phải được bên cho thuê đồng ý và việc áp dụng quy định đối với tình huống cho thuê lại phương tiện đang thuê.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phản ánh chính xác nội dung Điều 475, xác định đúng chủ thể có quyền cho thuê lại tài sản và điều kiện phải được bên cho thuê đồng ý. Việc áp dụng quy định vào tình huống cho thuê lại xe phù hợp với phạm vi câu hỏi. Nội dung không suy diễn quyền tự ý cho thuê lại, không bổ sung điều kiện ngoài nguồn và có đầy đủ căn cứ để trả lời câu hỏi.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi Điều 475 Bộ luật Dân sự năm 2015 theo snapshot gốc. Chưa xác định hình thức thể hiện sự đồng ý của bên cho thuê, nội dung hợp đồng thuê xe cụ thể, trách nhiệm của các bên hoặc hậu quả pháp lý khi tự ý cho thuê lại tài sản. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung có liên quan.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-07573eb946ee7aaee6693a23",
+      "payload_digest": "8f9d79da0db2099985688d9bc87b55b448bdaf7ae252401f024830fbd182923f",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:52:28.767Z",
+      "scope": "Khoản 1 và khoản 3 Điều 477 Bộ luật Dân sự số 91/2015/QH13 theo nguồn snapshot. Phạm vi đối chiếu bao gồm nghĩa vụ sửa chữa tài sản thuê, ngoại lệ đối với hư hỏng nhỏ theo tập quán, điều kiện để bên thuê tự sửa chữa và quyền yêu cầu thanh toán chi phí sửa chữa.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phù hợp với khoản 1 và khoản 3 Điều 477, phân biệt rõ nghĩa vụ tự sửa chữa hư hỏng nhỏ theo tập quán với quyền tự sửa chữa khi bên cho thuê đã được thông báo nhưng không sửa chữa hoặc sửa chữa không kịp thời. Nội dung bảo toàn điều kiện về chi phí hợp lý, nghĩa vụ thông báo cho bên cho thuê và quyền yêu cầu thanh toán chi phí sửa chữa. Không đánh đồng hai trường hợp hoặc bổ sung nội dung ngoài phạm vi nguồn.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 1 và khoản 3 Điều 477 Bộ luật Dân sự năm 2015 theo snapshot gốc. Chưa xác định tiêu chí phân loại hư hỏng nhỏ theo tập quán, mức chi phí sửa chữa hợp lý, thời gian sửa chữa được xem là kịp thời hoặc trách nhiệm cụ thể của các bên trong từng tranh chấp. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung có liên quan.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-19dd394a99044a1735bc3aeb",
+      "payload_digest": "0b79ba92e6d6eca946d1eb3b2cfaf29025c10ef1f126fb0ca84fd2710d577927",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T12:57:10.856Z",
+      "scope": "Khoản 1 Điều 479 Bộ luật Dân sự số 91/2015/QH13 theo nguồn snapshot. Phạm vi đối chiếu bao gồm nghĩa vụ bảo quản, bảo dưỡng, sửa chữa nhỏ tài sản thuê, trách nhiệm bồi thường khi làm mất hoặc hư hỏng tài sản và ngoại lệ đối với hao mòn tự nhiên do sử dụng tài sản thuê.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phản ánh chính xác nội dung khoản 1 Điều 479, xác định đúng chủ thể chịu trách nhiệm bảo quản, bảo dưỡng và sửa chữa nhỏ tài sản thuê. Nội dung phân biệt rõ trách nhiệm bồi thường khi bên thuê làm mất hoặc hư hỏng tài sản với trường hợp hao mòn tự nhiên do sử dụng tài sản thuê. Câu trả lời bảo toàn đầy đủ ngoại lệ pháp lý, phù hợp với tình huống được hỏi và không bổ sung nội dung ngoài phạm vi nguồn.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung câu trả lời trong phạm vi câu hỏi và nguồn snapshot.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 1 Điều 479 Bộ luật Dân sự năm 2015 theo snapshot gốc. Chưa xác định tiêu chí phân biệt hao mòn tự nhiên với hư hỏng do bên thuê gây ra, mức độ thiệt hại, giá trị bồi thường hoặc trách nhiệm cụ thể của các bên trong từng tranh chấp thực tế. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung có liên quan.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-28baecf6f167172b1d62be5a",
+      "payload_digest": "de4ce877ddc56c433f15ac1976c7bd33a3092e15cf651376cd09af68fff70961",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T13:08:22.710Z",
+      "scope": "Khoản 2 Điều 481 Bộ luật Dân sự số 91/2015/QH13 theo nguồn snapshot. Phạm vi đối chiếu bao gồm điều kiện trả tiền thuê theo kỳ, việc bên thuê không trả tiền trong ba kỳ liên tiếp, quyền đơn phương chấm dứt thực hiện hợp đồng của bên cho thuê và ngoại lệ khi có thỏa thuận khác hoặc pháp luật có quy định khác.",
+      "decision": "NEEDS_CORRECTION",
+      "rationale": "Câu trả lời bảo toàn điều kiện không trả tiền trong ba kỳ liên tiếp và đầy đủ các ngoại lệ theo khoản 2 Điều 481. Tuy nhiên, cách diễn đạt chưa xác định rõ bên thuê là chủ thể không thực hiện nghĩa vụ trả tiền, có khả năng gây nhầm lẫn với bên cho thuê. Cần bổ sung chủ thể và trả lời trực tiếp câu hỏi để bảo đảm tính chính xác, rõ ràng và nhất quán về ngữ nghĩa pháp lý.",
+      "correction_proposal": "Không phải trong mọi trường hợp. Theo khoản 2 Điều 481 Bộ luật Dân sự số 91/2015/QH13 trong snapshot, khi các bên thỏa thuận trả tiền thuê theo kỳ, bên cho thuê có quyền đơn phương chấm dứt thực hiện hợp đồng nếu bên thuê không trả tiền trong ba kỳ liên tiếp, trừ trường hợp có thỏa thuận khác hoặc pháp luật có quy định khác.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 2 Điều 481 Bộ luật Dân sự năm 2015 theo snapshot gốc. Chưa xác định nội dung thỏa thuận thuê tài sản cụ thể, độ dài của từng kỳ thanh toán, thủ tục thông báo chấm dứt hợp đồng hoặc hậu quả pháp lý phát sinh. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các quy định chuyên ngành có liên quan.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "ISSUE",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-5bddadc6e34d39872ac8e583",
+      "payload_digest": "228fa056d52b015557273f2b320534a9fefd5b1acc01d811a4d15637495680b6",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T13:10:14.637Z",
+      "scope": "Khoản 4 và khoản 5 Điều 482 Bộ luật Dân sự số 91/2015/QH13 theo nguồn snapshot. Phạm vi đối chiếu bao gồm nghĩa vụ hoàn trả tài sản thuê, thanh toán tiền thuê trong thời gian chậm trả, bồi thường thiệt hại, điều kiện áp dụng phạt vi phạm và trách nhiệm chịu rủi ro đối với tài sản thuê trong thời gian chậm trả.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phản ánh đầy đủ và chính xác nội dung khoản 4 và khoản 5 Điều 482. Nội dung xác định đúng quyền của bên cho thuê, nghĩa vụ thanh toán tiền thuê và bồi thường thiệt hại của bên thuê, đồng thời bảo toàn điều kiện chỉ áp dụng phạt vi phạm khi có thỏa thuận. Trách nhiệm chịu rủi ro được giới hạn đúng trong thời gian chậm trả tài sản thuê. Không phát hiện sai lệch ngữ nghĩa hoặc nội dung suy diễn ngoài nguồn.",
+      "correction_proposal": "Không cần chỉnh sửa. Câu trả lời đã bảo toàn đầy đủ nội dung pháp lý cần thiết trong phạm vi nguồn snapshot và tình huống được hỏi.",
+      "limitations": "Kết quả đối chiếu giới hạn trong phạm vi khoản 4 và khoản 5 Điều 482 Bộ luật Dân sự năm 2015 theo snapshot gốc. Chưa xác định mức tiền thuê trong thời gian chậm trả, giá trị thiệt hại thực tế, mức phạt vi phạm, nội dung thỏa thuận giữa các bên hoặc trách nhiệm cụ thể đối với từng rủi ro phát sinh. Chưa xác minh tình trạng hiệu lực pháp luật hiện hành và các quy định liên quan.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "OK",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-c0985e2de10ddcfd870f26a3",
+      "payload_digest": "51176f674da601347604c5d9c0f9cd7d269932afceca7cee9f49c9173d36b6a7",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T13:13:22.772Z",
+      "scope": "Điều 25 Bộ luật Lao động số 45/2019/QH14 theo nguồn snapshot. Phạm vi đối chiếu bao gồm các nhóm công việc, yêu cầu trình độ chuyên môn, giới hạn thời gian thử việc và sự cần thiết phải làm rõ đặc điểm công việc trước khi xác định thời gian thử việc tối đa.",
+      "decision": "NEEDS_CORRECTION",
+      "rationale": "Câu trả lời xác định đúng tình trạng thiếu dữ kiện và không tự suy diễn thời gian thử việc tối đa khi chưa biết đặc điểm công việc. Tuy nhiên, cách diễn đạt còn mang tính mô tả quy trình đánh giá thay vì trực tiếp đặt câu hỏi làm rõ cho người dùng. Cần loại bỏ thuật ngữ nội bộ của bộ dữ liệu và chuyển sang cách diễn đạt hội thoại tự nhiên, đồng thời bảo toàn các điều kiện cần thiết để xác định nhóm công việc.",
+      "correction_proposal": "Em có thể cho biết công việc làm thêm của mình là công việc gì, có yêu cầu trình độ chuyên môn hoặc chức danh nghề nghiệp cụ thể không? Ngoài ra, em dự định giao kết loại hợp đồng nào và hợp đồng có thời hạn bao lâu? Theo Điều 25 Bộ luật Lao động năm 2019 trong snapshot, thời gian thử việc tối đa phụ thuộc vào nhóm công việc. Vì chưa đủ thông tin nên chưa thể xác định chính xác thời gian thử việc tối đa trong trường hợp của em.",
+      "limitations": "Chưa xác định được tính chất công việc, chức danh nghề nghiệp, yêu cầu trình độ chuyên môn, loại và thời hạn hợp đồng lao động. Do đó, chưa thể kết luận về khả năng áp dụng thử việc và thời gian thử việc tối đa trong trường hợp cụ thể. Phạm vi đánh giá giới hạn trong nguồn snapshot Điều 25; chưa xác minh hiệu lực pháp luật hiện hành và các quy định liên quan.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-f5169f4bef875bd7aeb4f811",
+      "payload_digest": "64cbcabfa7c8a281f629df679edf91ee206b9ec528e87c6d4a464775e2c0701e",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T13:18:00.733Z",
+      "scope": "Khoản 1 và phần nội dung hiển thị của khoản 4 Điều 15 Quy chế đào tạo trình độ đại học ban hành kèm theo Thông tư số 08/2021/TT-BGDĐT theo nguồn snapshot. Phạm vi đối chiếu bao gồm các trường hợp nghỉ học tạm thời và bảo lưu kết quả học tập, điều kiện tương ứng với từng lý do nghỉ học và thẩm quyền, thủ tục do cơ sở đào tạo quy định.",
+      "decision": "NEEDS_CORRECTION",
+      "rationale": "Câu trả lời xác định đúng tình trạng thiếu dữ kiện và chưa đưa ra kết luận về khả năng bảo lưu kết quả học tập. Tuy nhiên, chưa phân định rõ các điều kiện tương ứng với từng trường hợp nghỉ học, đặc biệt là điều kiện về thời gian đã học và tình trạng xem xét buộc thôi học hoặc kỷ luật chỉ thuộc trường hợp nghỉ vì lý do cá nhân khác tại điểm d khoản 1. Cần điều chỉnh cách diễn đạt thành câu hỏi làm rõ trực tiếp, bảo đảm tính chính xác về phạm vi áp dụng và tính tự nhiên trong hội thoại.",
+      "correction_proposal": "Em có thể cho biết lý do muốn nghỉ học tạm thời là gì không? Nếu nghỉ vì lý do cá nhân khác, em đã học đủ ít nhất một học kỳ tại trường chưa và có đang thuộc trường hợp bị xem xét buộc thôi học hoặc xem xét kỷ luật không? Nếu nghỉ do ốm, thai sản hoặc tai nạn phải điều trị dài ngày, em có chứng nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền không? Theo Điều 15 trong snapshot, điều kiện nghỉ học tạm thời và bảo lưu kết quả học tập phụ thuộc vào từng trường hợp. Cần đối chiếu thêm quy chế của trường về điều kiện, thẩm quyền và thủ tục. Với thông tin hiện tại, chưa thể kết luận em có đủ điều kiện bảo lưu hay không.",
+      "limitations": "Chưa xác định được lý do nghỉ học, thời gian sinh viên đã học, tình trạng học vụ, tình trạng kỷ luật và các giấy tờ chứng minh tương ứng với từng trường hợp. Chưa đối chiếu quy chế đào tạo cụ thể của nhà trường, thời hạn bảo lưu, thủ tục tiếp nhận trở lại học và thẩm quyền giải quyết. Phạm vi đánh giá giới hạn trong nội dung snapshot được cung cấp, chưa xác minh hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "ISSUE",
+        "Giữ ngoại lệ và phần dẫn nhập": "ISSUE",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    },
+    {
+      "question_id": "DEV631-1851f6becf7c3cb2eac35247",
+      "payload_digest": "152ebb8fa14310d314ed9ca3d94e258a78eb866b9feeb334a73a0f3e40bc2aa7",
+      "reviewer": "Nguyễn Minh Khánh",
+      "review_timestamp": "2026-11-29T13:21:08.990Z",
+      "scope": "Khoản 4 Điều 15 Quy chế đào tạo trình độ đại học ban hành kèm theo Thông tư số 08/2021/TT-BGDĐT theo nguồn snapshot. Phạm vi đối chiếu tập trung vào thẩm quyền của cơ sở đào tạo trong việc quy định điều kiện, thủ tục nghỉ học tạm thời và khả năng xác định thời gian giải quyết đơn bảo lưu từ nguồn dữ liệu được cung cấp.",
+      "decision": "ACCEPT_AS_DEVELOPMENT",
+      "rationale": "Câu trả lời phản ánh đúng phạm vi thông tin của nguồn snapshot, xác định được trách nhiệm của cơ sở đào tạo trong việc quy định điều kiện, thẩm quyền và thủ tục giải quyết nghỉ học tạm thời. Nội dung không tự suy diễn thời hạn xử lý đơn bảo lưu khi chưa có quy chế của trường cụ thể, đồng thời xác định đúng nhu cầu bổ sung nguồn thông tin. Nhãn UNANSWERABLE phù hợp với mức độ đầy đủ của bằng chứng được cung cấp.",
+      "correction_proposal": "Không cần chỉnh sửa nội dung pháp lý trong phạm vi đánh giá.",
+      "limitations": "Chưa có thông tin về cơ sở đào tạo cụ thể, quy chế nội bộ, thời hạn tiếp nhận và giải quyết hồ sơ bảo lưu kết quả học tập. Không thể xác định chính xác số ngày xử lý hoặc thời điểm phê duyệt đơn trong từng trường hợp thực tế. Phạm vi đánh giá giới hạn trong nguồn snapshot được cung cấp, chưa xác minh hiệu lực pháp luật hiện hành và các văn bản sửa đổi, bổ sung.",
+      "checks": {
+        "Đúng nguồn và phạm vi snapshot": "OK",
+        "Đúng chủ thể và điều kiện": "OK",
+        "Giữ ngoại lệ và phần dẫn nhập": "OK",
+        "Đúng số liệu/thời hạn": "NOT_APPLICABLE",
+        "Evidence/facets đủ cho câu hỏi": "OK",
+        "Answerability phù hợp": "OK"
+      },
+      "saved": true
+    }
+  ]
+}
