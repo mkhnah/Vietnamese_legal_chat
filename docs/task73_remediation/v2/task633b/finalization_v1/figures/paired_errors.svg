@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="900" height="790" preserveAspectRatio="xMinYMin meet" viewBox="0 0 900 790" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="900" height="790"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-790)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="40" y="760" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1520) scale(1,-1)">Paired technical findings by frozen question</text>
+			<text x="290" y="725" style="font-family: Times-Roman; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1450) scale(1,-1)">G0</text>
+			<text x="370" y="725" style="font-family: Times-Roman; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1450) scale(1,-1)">G1</text>
+			<text x="450" y="725" style="font-family: Times-Roman; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1450) scale(1,-1)">G2</text>
+			<text x="530" y="725" style="font-family: Times-Roman; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1450) scale(1,-1)">G3</text>
+			<text x="610" y="725" style="font-family: Times-Roman; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1450) scale(1,-1)">G4</text>
+			<text x="690" y="725" style="font-family: Times-Roman; font-size: 12px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1450) scale(1,-1)">G5</text>
+			<text x="40" y="700" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1400) scale(1,-1)">Q01  9b49d2e717bd</text>
+			<rect x="275" y="695" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="701" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1402) scale(1,-1)">.</text>
+			<rect x="355" y="695" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="701" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1402) scale(1,-1)">.</text>
+			<rect x="435" y="695" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="701" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1402) scale(1,-1)">.</text>
+			<rect x="515" y="695" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="701" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1402) scale(1,-1)">.</text>
+			<rect x="595" y="695" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="701" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1402) scale(1,-1)">.</text>
+			<rect x="675" y="695" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="701" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1402) scale(1,-1)">.</text>
+			<text x="40" y="676" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1352) scale(1,-1)">Q02  6fbfcca59943</text>
+			<rect x="275" y="671" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="677" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1354) scale(1,-1)">.</text>
+			<rect x="355" y="671" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="677" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1354) scale(1,-1)">.</text>
+			<rect x="435" y="671" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="677" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1354) scale(1,-1)">.</text>
+			<rect x="515" y="671" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="677" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1354) scale(1,-1)">.</text>
+			<rect x="595" y="671" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="677" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1354) scale(1,-1)">.</text>
+			<rect x="675" y="671" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="677" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1354) scale(1,-1)">.</text>
+			<text x="40" y="652" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1304) scale(1,-1)">Q03  a8da47b9dcb5</text>
+			<rect x="275" y="647" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="653" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1306) scale(1,-1)">.</text>
+			<rect x="355" y="647" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="653" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1306) scale(1,-1)">.</text>
+			<rect x="435" y="647" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="653" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1306) scale(1,-1)">.</text>
+			<rect x="515" y="647" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="653" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1306) scale(1,-1)">.</text>
+			<rect x="595" y="647" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="653" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1306) scale(1,-1)">.</text>
+			<rect x="675" y="647" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="653" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1306) scale(1,-1)">.</text>
+			<text x="40" y="628" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1256) scale(1,-1)">Q04  4647ce5c3288</text>
+			<rect x="275" y="623" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="279" y="629" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1258) scale(1,-1)">FENCE</text>
+			<rect x="355" y="623" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="629" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1258) scale(1,-1)">.</text>
+			<rect x="435" y="623" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="629" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1258) scale(1,-1)">.</text>
+			<rect x="515" y="623" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,89%,77%); fill-rule: evenodd;"/>
+			<text x="519" y="629" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1258) scale(1,-1)">CTX</text>
+			<rect x="595" y="623" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,89%,77%); fill-rule: evenodd;"/>
+			<text x="599" y="629" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1258) scale(1,-1)">CTX</text>
+			<rect x="675" y="623" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="629" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1258) scale(1,-1)">.</text>
+			<text x="40" y="604" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1208) scale(1,-1)">Q05  637865fe109b</text>
+			<rect x="275" y="599" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="605" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1210) scale(1,-1)">.</text>
+			<rect x="355" y="599" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="359" y="605" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1210) scale(1,-1)">ENUM</text>
+			<rect x="435" y="599" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="605" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1210) scale(1,-1)">.</text>
+			<rect x="515" y="599" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="605" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1210) scale(1,-1)">.</text>
+			<rect x="595" y="599" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="605" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1210) scale(1,-1)">.</text>
+			<rect x="675" y="599" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="605" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1210) scale(1,-1)">.</text>
+			<text x="40" y="580" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1160) scale(1,-1)">Q06  d19f7fc1f335</text>
+			<rect x="275" y="575" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="581" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1162) scale(1,-1)">.</text>
+			<rect x="355" y="575" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="581" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1162) scale(1,-1)">.</text>
+			<rect x="435" y="575" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="581" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1162) scale(1,-1)">.</text>
+			<rect x="515" y="575" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="581" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1162) scale(1,-1)">.</text>
+			<rect x="595" y="575" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="581" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1162) scale(1,-1)">.</text>
+			<rect x="675" y="575" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="581" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1162) scale(1,-1)">.</text>
+			<text x="40" y="556" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1112) scale(1,-1)">Q07  7ed4f640d4ac</text>
+			<rect x="275" y="551" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="557" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1114) scale(1,-1)">.</text>
+			<rect x="355" y="551" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="557" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1114) scale(1,-1)">.</text>
+			<rect x="435" y="551" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="557" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1114) scale(1,-1)">.</text>
+			<rect x="515" y="551" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="557" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1114) scale(1,-1)">.</text>
+			<rect x="595" y="551" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="557" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1114) scale(1,-1)">.</text>
+			<rect x="675" y="551" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="557" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1114) scale(1,-1)">.</text>
+			<text x="40" y="532" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1064) scale(1,-1)">Q08  1269ae18cd03</text>
+			<rect x="275" y="527" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="533" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1066) scale(1,-1)">.</text>
+			<rect x="355" y="527" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,89%,77%); fill-rule: evenodd;"/>
+			<text x="359" y="533" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1066) scale(1,-1)">CITE</text>
+			<rect x="435" y="527" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="533" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1066) scale(1,-1)">.</text>
+			<rect x="515" y="527" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,89%,77%); fill-rule: evenodd;"/>
+			<text x="519" y="533" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1066) scale(1,-1)">CITE</text>
+			<rect x="595" y="527" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="533" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1066) scale(1,-1)">.</text>
+			<rect x="675" y="527" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="533" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1066) scale(1,-1)">.</text>
+			<text x="40" y="508" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1016) scale(1,-1)">Q09  a3b40c0fda28</text>
+			<rect x="275" y="503" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="509" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1018) scale(1,-1)">.</text>
+			<rect x="355" y="503" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="509" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1018) scale(1,-1)">.</text>
+			<rect x="435" y="503" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="509" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1018) scale(1,-1)">.</text>
+			<rect x="515" y="503" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="509" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1018) scale(1,-1)">.</text>
+			<rect x="595" y="503" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="509" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1018) scale(1,-1)">.</text>
+			<rect x="675" y="503" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="509" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,1018) scale(1,-1)">.</text>
+			<text x="40" y="484" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,968) scale(1,-1)">Q10  4e614830f492</text>
+			<rect x="275" y="479" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="485" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,970) scale(1,-1)">.</text>
+			<rect x="355" y="479" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="485" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,970) scale(1,-1)">.</text>
+			<rect x="435" y="479" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="485" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,970) scale(1,-1)">.</text>
+			<rect x="515" y="479" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="485" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,970) scale(1,-1)">.</text>
+			<rect x="595" y="479" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="485" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,970) scale(1,-1)">.</text>
+			<rect x="675" y="479" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="485" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,970) scale(1,-1)">.</text>
+			<text x="40" y="460" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,920) scale(1,-1)">Q11  db54f4279023</text>
+			<rect x="275" y="455" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="461" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,922) scale(1,-1)">.</text>
+			<rect x="355" y="455" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="461" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,922) scale(1,-1)">.</text>
+			<rect x="435" y="455" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="461" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,922) scale(1,-1)">.</text>
+			<rect x="515" y="455" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="461" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,922) scale(1,-1)">.</text>
+			<rect x="595" y="455" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="461" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,922) scale(1,-1)">.</text>
+			<rect x="675" y="455" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="461" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,922) scale(1,-1)">.</text>
+			<text x="40" y="436" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,872) scale(1,-1)">Q12  4f79a3c7dd98</text>
+			<rect x="275" y="431" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="437" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,874) scale(1,-1)">.</text>
+			<rect x="355" y="431" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="437" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,874) scale(1,-1)">.</text>
+			<rect x="435" y="431" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="439" y="437" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,874) scale(1,-1)">ENUM</text>
+			<rect x="515" y="431" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="519" y="437" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,874) scale(1,-1)">ENUM</text>
+			<rect x="595" y="431" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="599" y="437" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,874) scale(1,-1)">ENUM</text>
+			<rect x="675" y="431" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="437" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,874) scale(1,-1)">.</text>
+			<text x="40" y="412" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,824) scale(1,-1)">Q13  337ef155d9a9</text>
+			<rect x="275" y="407" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="413" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,826) scale(1,-1)">.</text>
+			<rect x="355" y="407" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="413" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,826) scale(1,-1)">.</text>
+			<rect x="435" y="407" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="413" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,826) scale(1,-1)">.</text>
+			<rect x="515" y="407" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="413" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,826) scale(1,-1)">.</text>
+			<rect x="595" y="407" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="413" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,826) scale(1,-1)">.</text>
+			<rect x="675" y="407" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="413" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,826) scale(1,-1)">.</text>
+			<text x="40" y="388" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,776) scale(1,-1)">Q14  04fd03418ca2</text>
+			<rect x="275" y="383" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="389" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,778) scale(1,-1)">.</text>
+			<rect x="355" y="383" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="389" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,778) scale(1,-1)">.</text>
+			<rect x="435" y="383" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="389" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,778) scale(1,-1)">.</text>
+			<rect x="515" y="383" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="389" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,778) scale(1,-1)">.</text>
+			<rect x="595" y="383" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="389" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,778) scale(1,-1)">.</text>
+			<rect x="675" y="383" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="389" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,778) scale(1,-1)">.</text>
+			<text x="40" y="364" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,728) scale(1,-1)">Q15  607740ca92e5</text>
+			<rect x="275" y="359" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="365" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,730) scale(1,-1)">.</text>
+			<rect x="355" y="359" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="365" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,730) scale(1,-1)">.</text>
+			<rect x="435" y="359" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="365" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,730) scale(1,-1)">.</text>
+			<rect x="515" y="359" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="365" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,730) scale(1,-1)">.</text>
+			<rect x="595" y="359" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="365" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,730) scale(1,-1)">.</text>
+			<rect x="675" y="359" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="365" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,730) scale(1,-1)">.</text>
+			<text x="40" y="340" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,680) scale(1,-1)">Q16  7aaee6693a23</text>
+			<rect x="275" y="335" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="341" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,682) scale(1,-1)">.</text>
+			<rect x="355" y="335" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="341" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,682) scale(1,-1)">.</text>
+			<rect x="435" y="335" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="341" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,682) scale(1,-1)">.</text>
+			<rect x="515" y="335" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="341" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,682) scale(1,-1)">.</text>
+			<rect x="595" y="335" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="341" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,682) scale(1,-1)">.</text>
+			<rect x="675" y="335" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="341" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,682) scale(1,-1)">.</text>
+			<text x="40" y="316" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,632) scale(1,-1)">Q17  4a1735bc3aeb</text>
+			<rect x="275" y="311" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="317" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,634) scale(1,-1)">.</text>
+			<rect x="355" y="311" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="317" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,634) scale(1,-1)">.</text>
+			<rect x="435" y="311" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="317" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,634) scale(1,-1)">.</text>
+			<rect x="515" y="311" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="317" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,634) scale(1,-1)">.</text>
+			<rect x="595" y="311" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="317" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,634) scale(1,-1)">.</text>
+			<rect x="675" y="311" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="317" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,634) scale(1,-1)">.</text>
+			<text x="40" y="292" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,584) scale(1,-1)">Q18  39872ac8e583</text>
+			<rect x="275" y="287" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="293" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,586) scale(1,-1)">.</text>
+			<rect x="355" y="287" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="359" y="293" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,586) scale(1,-1)">JSON+T</text>
+			<rect x="435" y="287" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="439" y="293" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,586) scale(1,-1)">JSON+T</text>
+			<rect x="515" y="287" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="519" y="293" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,586) scale(1,-1)">JSON+T</text>
+			<rect x="595" y="287" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="599" y="293" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,586) scale(1,-1)">JSON+T</text>
+			<rect x="675" y="287" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="293" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,586) scale(1,-1)">.</text>
+			<text x="40" y="268" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,536) scale(1,-1)">Q19  3cb2eac35247</text>
+			<rect x="275" y="263" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="269" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,538) scale(1,-1)">.</text>
+			<rect x="355" y="263" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="269" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,538) scale(1,-1)">.</text>
+			<rect x="435" y="263" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="269" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,538) scale(1,-1)">.</text>
+			<rect x="515" y="263" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="269" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,538) scale(1,-1)">.</text>
+			<rect x="595" y="263" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="269" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,538) scale(1,-1)">.</text>
+			<rect x="675" y="263" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="269" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,538) scale(1,-1)">.</text>
+			<text x="40" y="244" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,488) scale(1,-1)">Q20  0dc72e0059fd</text>
+			<rect x="275" y="239" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="245" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,490) scale(1,-1)">.</text>
+			<rect x="355" y="239" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="245" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,490) scale(1,-1)">.</text>
+			<rect x="435" y="239" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="439" y="245" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,490) scale(1,-1)">ENUM</text>
+			<rect x="515" y="239" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="245" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,490) scale(1,-1)">.</text>
+			<rect x="595" y="239" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="599" y="245" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,490) scale(1,-1)">ENUM</text>
+			<rect x="675" y="239" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="245" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,490) scale(1,-1)">.</text>
+			<text x="40" y="220" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,440) scale(1,-1)">Q21  783b7bf7dc08</text>
+			<rect x="275" y="215" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="221" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,442) scale(1,-1)">.</text>
+			<rect x="355" y="215" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="221" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,442) scale(1,-1)">.</text>
+			<rect x="435" y="215" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="221" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,442) scale(1,-1)">.</text>
+			<rect x="515" y="215" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="221" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,442) scale(1,-1)">.</text>
+			<rect x="595" y="215" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="599" y="221" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,442) scale(1,-1)">.</text>
+			<rect x="675" y="215" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="221" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,442) scale(1,-1)">.</text>
+			<text x="40" y="196" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,392) scale(1,-1)">Q22  e8d88d3d5277</text>
+			<rect x="275" y="191" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="197" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,394) scale(1,-1)">.</text>
+			<rect x="355" y="191" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="197" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,394) scale(1,-1)">.</text>
+			<rect x="435" y="191" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="439" y="197" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,394) scale(1,-1)">ENUM</text>
+			<rect x="515" y="191" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="197" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,394) scale(1,-1)">.</text>
+			<rect x="595" y="191" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="599" y="197" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,394) scale(1,-1)">ENUM</text>
+			<rect x="675" y="191" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="197" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,394) scale(1,-1)">.</text>
+			<text x="40" y="172" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,344) scale(1,-1)">Q23  982321ae4b6e</text>
+			<rect x="275" y="167" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="173" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,346) scale(1,-1)">.</text>
+			<rect x="355" y="167" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,89%,77%); fill-rule: evenodd;"/>
+			<text x="359" y="173" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,346) scale(1,-1)">CITE</text>
+			<rect x="435" y="167" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="439" y="173" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,346) scale(1,-1)">ENUM</text>
+			<rect x="515" y="167" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,89%,77%); fill-rule: evenodd;"/>
+			<text x="519" y="173" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,346) scale(1,-1)">CITE</text>
+			<rect x="595" y="167" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="599" y="173" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,346) scale(1,-1)">ENUM</text>
+			<rect x="675" y="167" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="679" y="173" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,346) scale(1,-1)">.</text>
+			<text x="40" y="148" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,296) scale(1,-1)">Q24  b285def53ca2</text>
+			<rect x="275" y="143" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="279" y="149" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,298) scale(1,-1)">.</text>
+			<rect x="355" y="143" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="359" y="149" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,298) scale(1,-1)">.</text>
+			<rect x="435" y="143" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="439" y="149" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,298) scale(1,-1)">.</text>
+			<rect x="515" y="143" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,92%,90%); fill-rule: evenodd;"/>
+			<text x="519" y="149" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,298) scale(1,-1)">.</text>
+			<rect x="595" y="143" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,89%,77%); fill-rule: evenodd;"/>
+			<text x="599" y="149" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,298) scale(1,-1)">CITE</text>
+			<rect x="675" y="143" width="66" height="21" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,83%,81%); fill-rule: evenodd;"/>
+			<text x="679" y="149" style="font-family: Times-Roman; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,298) scale(1,-1)">ENUM</text>
+			<text x="40" y="70" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,140) scale(1,-1)">ENUM: schema enum; FENCE: Markdown; JSON+T: malformed JSON and truncated; CITE: unknown label;</text>
+			<text x="40" y="52" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,104) scale(1,-1)">CTX: annotated evidence missing; .: none of these technical flags, not semantic correctness.</text>
+			<text x="40" y="30" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,60) scale(1,-1)">Rows are24 paired questions, not144 independent samples. Q01-Q24 mapping in ERROR_ANALYSIS.md.</text>
+		</g>
+	</g>
+</svg>

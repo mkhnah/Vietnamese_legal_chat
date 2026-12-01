@@ -1,0 +1,37 @@
+test_actual_qwen_token_budgets_unchanged (data_pipeline.experimental.task633b.tests.PortableContracts.test_actual_qwen_token_budgets_unchanged) ... ok
+test_archive_checksum_rejected (data_pipeline.experimental.task633b.tests.PortableContracts.test_archive_checksum_rejected) ... ok
+test_archive_size_bound (data_pipeline.experimental.task633b.tests.PortableContracts.test_archive_size_bound) ... ok
+test_archive_traversal_duplicate_and_symlink_rejected (data_pipeline.experimental.task633b.tests.PortableContracts.test_archive_traversal_duplicate_and_symlink_rejected) ... ok
+test_checkpoint_tampering_rejected (data_pipeline.experimental.task633b.tests.PortableContracts.test_checkpoint_tampering_rejected) ... ok
+test_context_manifest_matches144 (data_pipeline.experimental.task633b.tests.PortableContracts.test_context_manifest_matches144) ... ok
+test_decoding_drift_rejected_even_if_rechecksummed (data_pipeline.experimental.task633b.tests.PortableContracts.test_decoding_drift_rejected_even_if_rechecksummed) ... ok
+test_duplicate_results_rejected_even_if_rechecksummed (data_pipeline.experimental.task633b.tests.PortableContracts.test_duplicate_results_rejected_even_if_rechecksummed) ... ok
+test_explicit_failed_retry_retains_old_attempt (data_pipeline.experimental.task633b.tests.PortableContracts.test_explicit_failed_retry_retains_old_attempt) ... ok
+test_export_validator_roundtrip_contracts_not_gpu_test (data_pipeline.experimental.task633b.tests.PortableContracts.test_export_validator_roundtrip_contracts_not_gpu_test) ... ok
+test_failed_requests_remain_in144_denominator (data_pipeline.experimental.task633b.tests.PortableContracts.test_failed_requests_remain_in144_denominator) ... ok
+test_frozen144_package_and_literal_anchor (data_pipeline.experimental.task633b.tests.PortableContracts.test_frozen144_package_and_literal_anchor) ... ok
+test_full_resume_does_not_regenerate_success (data_pipeline.experimental.task633b.tests.PortableContracts.test_full_resume_does_not_regenerate_success) ... ok
+test_gpu_runtime_claim_missing_rejected (data_pipeline.experimental.task633b.tests.PortableContracts.test_gpu_runtime_claim_missing_rejected) ... ok
+test_incomplete_primary_import_rejected (data_pipeline.experimental.task633b.tests.PortableContracts.test_incomplete_primary_import_rejected) ... ok
+test_interrupted_pointer_requires_explicit_recovery (data_pipeline.experimental.task633b.tests.PortableContracts.test_interrupted_pointer_requires_explicit_recovery) ... ok
+test_model_extra_adapter_or_weight_tamper_rejected (data_pipeline.experimental.task633b.tests.PortableContracts.test_model_extra_adapter_or_weight_tamper_rejected) ... ok
+test_model_load_timing_not_part_of_resume_contract (data_pipeline.experimental.task633b.tests.PortableContracts.test_model_load_timing_not_part_of_resume_contract) ... ok
+test_new_notebook9cells_compile_unexecuted (data_pipeline.experimental.task633b.tests.PortableContracts.test_new_notebook9cells_compile_unexecuted) ... ok
+test_no_rag_citation_and_strict_json_preserved (data_pipeline.experimental.task633b.tests.PortableContracts.test_no_rag_citation_and_strict_json_preserved) ... ok
+test_no_reference_fields_in_input (data_pipeline.experimental.task633b.tests.PortableContracts.test_no_reference_fields_in_input) ... ok
+test_oom_stops_and_cannot_silently_resume (data_pipeline.experimental.task633b.tests.PortableContracts.test_oom_stops_and_cannot_silently_resume) ... ok
+test_parse_failure_keeps_exact_raw_and_is_not_retried (data_pipeline.experimental.task633b.tests.PortableContracts.test_parse_failure_keeps_exact_raw_and_is_not_retried) ... ok
+test_partial_write_never_promoted (data_pipeline.experimental.task633b.tests.PortableContracts.test_partial_write_never_promoted) ... ok
+test_pilot_missing_raw_output_does_not_create_review_data (data_pipeline.experimental.task633b.tests.PortableContracts.test_pilot_missing_raw_output_does_not_create_review_data) ... ok
+test_pilot_parse_failure_workspace_data_stays_blank (data_pipeline.experimental.task633b.tests.PortableContracts.test_pilot_parse_failure_workspace_data_stays_blank) ... ok
+test_pilot_strata_are2answerable1clarification1unanswerable (data_pipeline.experimental.task633b.tests.PortableContracts.test_pilot_strata_are2answerable1clarification1unanswerable) ... ok
+test_resource_totals_tampering_rejected_even_rechecksummed (data_pipeline.experimental.task633b.tests.PortableContracts.test_resource_totals_tampering_rejected_even_rechecksummed) ... ok
+test_result_checksum_tampering_rejected (data_pipeline.experimental.task633b.tests.PortableContracts.test_result_checksum_tampering_rejected) ... ok
+test_smoke_then_full_uses144_unique_calls (data_pipeline.experimental.task633b.tests.PortableContracts.test_smoke_then_full_uses144_unique_calls) ... ok
+test_source_parser_parity_and_unknown_citation (data_pipeline.experimental.task633b.tests.PortableContracts.test_source_parser_parity_and_unknown_citation) ... ok
+test_wrong_package_pin_rejected (data_pipeline.experimental.task633b.tests.PortableContracts.test_wrong_package_pin_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 8.580s
+
+OK

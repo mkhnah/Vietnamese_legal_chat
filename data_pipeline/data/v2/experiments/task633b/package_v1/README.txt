@@ -1,0 +1,1 @@
+Task633B portable generation only. Open generation_T4.ipynb; copy archive/package pins from Mac START_HERE. No reference answers, BGE/indexes, weights, secrets, adapters or training. Keep raw outputs and144 denominator. Save checkpoints manually on disconnect; no Drive mount. Resume must use exact same package/env/model/decoding.

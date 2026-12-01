@@ -1,0 +1,50 @@
+TAP version 13
+# Subtest: digest checked before interactive review
+ok 1 - digest checked before interactive review
+  ---
+  duration_ms: 9.7055
+  ...
+# Subtest: starts blank; context decisions independent
+ok 2 - starts blank; context decisions independent
+  ---
+  duration_ms: 6.74975
+  ...
+# Subtest: autosave edit removes saved state
+ok 3 - autosave edit removes saved state
+  ---
+  duration_ms: 5.9835
+  ...
+# Subtest: invalid calendar timestamp rejected
+ok 4 - invalid calendar timestamp rejected
+  ---
+  duration_ms: 5.907708
+  ...
+# Subtest: accept cannot retain zero rubric
+ok 5 - accept cannot retain zero rubric
+  ---
+  duration_ms: 5.830958
+  ...
+# Subtest: import rejects approval upgrade
+ok 6 - import rejects approval upgrade
+  ---
+  duration_ms: 5.906292
+  ...
+# Subtest: import rejects missing context record
+ok 7 - import rejects missing context record
+  ---
+  duration_ms: 7.014417
+  ...
+# Subtest: export and backup roundtrip retain self-declared scope
+ok 8 - export and backup roundtrip retain self-declared scope
+  ---
+  duration_ms: 7.661875
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1097.694792

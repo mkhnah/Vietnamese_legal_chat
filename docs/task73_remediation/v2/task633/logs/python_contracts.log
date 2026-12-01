@@ -1,0 +1,32 @@
+test_actual_response_mask_and_eos (data_pipeline.experimental.task633.tests.GenerationContracts.test_actual_response_mask_and_eos) ... ok
+test_actual_tokenizer_origin (data_pipeline.experimental.task633.tests.GenerationContracts.test_actual_tokenizer_origin) ... ok
+test_blind_dedup_retains_context_mapping (data_pipeline.experimental.task633.tests.GenerationContracts.test_blind_dedup_retains_context_mapping) ... ok
+test_blind_review_rejects_wrong_question_binding (data_pipeline.experimental.task633.tests.GenerationContracts.test_blind_review_rejects_wrong_question_binding) ... ok
+test_empty_review_prohibited (data_pipeline.experimental.task633.tests.GenerationContracts.test_empty_review_prohibited) ... ok
+test_historical_guard_rejects_wrong_trust_root (data_pipeline.experimental.task633.tests.GenerationContracts.test_historical_guard_rejects_wrong_trust_root) ... ok
+test_json_parser_semantics_unknown (data_pipeline.experimental.task633.tests.GenerationContracts.test_json_parser_semantics_unknown) ... ok
+test_live_orchestration_stops_before_retrieval (data_pipeline.experimental.task633.tests.GenerationContracts.test_live_orchestration_stops_before_retrieval) ... ok
+test_matrix_exact (data_pipeline.experimental.task633.tests.GenerationContracts.test_matrix_exact) ... ok
+test_model_probe_blocker_no_fallback (data_pipeline.experimental.task633.tests.GenerationContracts.test_model_probe_blocker_no_fallback) ... ok
+test_no_rag_has_no_references (data_pipeline.experimental.task633.tests.GenerationContracts.test_no_rag_has_no_references) ... ok
+test_no_reference_or_facet_input (data_pipeline.experimental.task633.tests.GenerationContracts.test_no_reference_or_facet_input) ... ok
+test_notebooks_compile_but_have_never_executed (data_pipeline.experimental.task633.tests.GenerationContracts.test_notebooks_compile_but_have_never_executed) ... ok
+test_oracle_role_not_implemented_retrieval (data_pipeline.experimental.task633.tests.GenerationContracts.test_oracle_role_not_implemented_retrieval) ... ok
+test_outside_publication_denied (data_pipeline.experimental.task633.tests.GenerationContracts.test_outside_publication_denied) ... ok
+test_padding_keeps_eos_and_masks_only_padding (data_pipeline.experimental.task633.tests.GenerationContracts.test_padding_keeps_eos_and_masks_only_padding) ... ok
+test_parser_rejects_bad_schema (data_pipeline.experimental.task633.tests.GenerationContracts.test_parser_rejects_bad_schema) ... ok
+test_parser_rejects_duplicate_keys (data_pipeline.experimental.task633.tests.GenerationContracts.test_parser_rejects_duplicate_keys) ... ok
+test_real_prompt_counts (data_pipeline.experimental.task633.tests.GenerationContracts.test_real_prompt_counts) ... ok
+test_reference_spans_and_labels (data_pipeline.experimental.task633.tests.GenerationContracts.test_reference_spans_and_labels) ... ok
+test_request_binding (data_pipeline.experimental.task633.tests.GenerationContracts.test_request_binding) ... ok
+test_review_rejects_fake_inference_marker (data_pipeline.experimental.task633.tests.GenerationContracts.test_review_rejects_fake_inference_marker) ... ok
+test_review_rejects_trace_tampering (data_pipeline.experimental.task633.tests.GenerationContracts.test_review_rejects_trace_tampering) ... ok
+test_sft_overlength_fails_without_truncation (data_pipeline.experimental.task633.tests.GenerationContracts.test_sft_overlength_fails_without_truncation) ... ok
+test_unknown_citation_not_approved (data_pipeline.experimental.task633.tests.GenerationContracts.test_unknown_citation_not_approved) ... ok
+test_untrusted_model_manifest_rejected_before_load (data_pipeline.experimental.task633.tests.GenerationContracts.test_untrusted_model_manifest_rejected_before_load) ... ok
+test_whole_oracle_bundle_overflow_fails (data_pipeline.experimental.task633.tests.GenerationContracts.test_whole_oracle_bundle_overflow_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 5.755s
+
+OK

@@ -1,0 +1,65 @@
+TAP version 13
+# Subtest: digest checked before interactive review
+ok 1 - digest checked before interactive review
+  ---
+  duration_ms: 12.019167
+  ...
+# Subtest: starts blank; context decisions independent
+ok 2 - starts blank; context decisions independent
+  ---
+  duration_ms: 6.019959
+  ...
+# Subtest: autosave edit removes saved state
+ok 3 - autosave edit removes saved state
+  ---
+  duration_ms: 5.68475
+  ...
+# Subtest: invalid calendar timestamp rejected
+ok 4 - invalid calendar timestamp rejected
+  ---
+  duration_ms: 6.496542
+  ...
+# Subtest: accept cannot retain zero rubric
+ok 5 - accept cannot retain zero rubric
+  ---
+  duration_ms: 6.761666
+  ...
+# Subtest: import rejects approval upgrade
+ok 6 - import rejects approval upgrade
+  ---
+  duration_ms: 6.598125
+  ...
+# Subtest: import rejects missing context record
+ok 7 - import rejects missing context record
+  ---
+  duration_ms: 6.414417
+  ...
+# Subtest: export and backup roundtrip retain self-declared scope
+ok 8 - export and backup roundtrip retain self-declared scope
+  ---
+  duration_ms: 6.480791
+  ...
+# Subtest: raw citations and context mapping displayed without arm identity
+ok 9 - raw citations and context mapping displayed without arm identity
+  ---
+  duration_ms: 5.730291
+  ...
+# Subtest: next navigation keeps each context independent
+ok 10 - next navigation keeps each context independent
+  ---
+  duration_ms: 6.790292
+  ...
+# Subtest: actual24-output pilot starts blank and hides arm labels
+ok 11 - actual24-output pilot starts blank and hides arm labels
+  ---
+  duration_ms: 36.97025
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1108.392458

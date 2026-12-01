@@ -1,0 +1,13 @@
+test_actual_distribution_not_original_or_hypothetical (test_finalization.FinalizationTests.test_actual_distribution_not_original_or_hypothetical) ... ok
+test_exact_correction_completion_uses_existing_contract (test_finalization.FinalizationTests.test_exact_correction_completion_uses_existing_contract) ... ok
+test_frozen_inventory_has_one_payload_per_root_and_real_digests (test_finalization.FinalizationTests.test_frozen_inventory_has_one_payload_per_root_and_real_digests) ... ok
+test_holdout_group_and_baseline_preexisting_files_unchanged (test_finalization.FinalizationTests.test_holdout_group_and_baseline_preexisting_files_unchanged) ... ok
+test_missing_new_identity_timestamp_or_checklist_cannot_close (test_finalization.FinalizationTests.test_missing_new_identity_timestamp_or_checklist_cannot_close) ... ok
+test_no_authentication_gold_or_release_synthesized (test_finalization.FinalizationTests.test_no_authentication_gold_or_release_synthesized) ... ok
+test_old_history_and_other_42_records_unchanged (test_finalization.FinalizationTests.test_old_history_and_other_42_records_unchanged) ... ok
+test_stale_digest_and_unresolved_issue_cannot_close (test_finalization.FinalizationTests.test_stale_digest_and_unresolved_issue_cannot_close) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.941s
+
+OK

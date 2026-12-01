@@ -1,0 +1,27 @@
+test_actual144_outputs_unique24_questions_six_arms (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_actual144_outputs_unique24_questions_six_arms) ... ok
+test_all144_runtime_pre_post_activation_verified (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_all144_runtime_pre_post_activation_verified) ... ok
+test_all4_truncations_are512_no_eos_same_question (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_all4_truncations_are512_no_eos_same_question) ... ok
+test_annotation_gap_has_real_alternative_support_not_hallucination_verdict (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_annotation_gap_has_real_alternative_support_not_hallucination_verdict) ... ok
+test_blind_dataset_no_arm_config_request_identity (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_blind_dataset_no_arm_config_request_identity) ... ok
+test_csv_has6_arms_and_all_correct_denominators (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_csv_has6_arms_and_all_correct_denominators) ... ok
+test_diagnostic_fence_rescue_never_promotes_primary (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_diagnostic_fence_rescue_never_promotes_primary) ... ok
+test_each_request_preserves_unknown_semantics_and_binding (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_each_request_preserves_unknown_semantics_and_binding) ... ok
+test_only_one_actual_review_workspace (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_only_one_actual_review_workspace) ... ok
+test_paired_hybrid_five_failures_exact_messages_and_tokens (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_paired_hybrid_five_failures_exact_messages_and_tokens) ... ok
+test_parse_causes_and_enum_distribution_recomputed (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_parse_causes_and_enum_distribution_recomputed) ... ok
+test_pilot_prespecified24_and_blank_context_reviews (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_pilot_prespecified24_and_blank_context_reviews) ... ok
+test_preserved_startup_two_failures_no_fake_generation (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_preserved_startup_two_failures_no_fake_generation) ... ok
+test_primary16_unchanged_and_technical_citations_not_imputed (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_primary16_unchanged_and_technical_citations_not_imputed) ... ok
+test_primary_reports_have_no_fabricated_semantic_accuracy (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_primary_reports_have_no_fabricated_semantic_accuracy) ... ok
+test_quantile_type7_not_nearest_rank (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_quantile_type7_not_nearest_rank) ... ok
+test_researcher_archive_pins_match_preserved_bytes (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_researcher_archive_pins_match_preserved_bytes) ... ok
+test_resource_total_and_tokens_recompute_sorted_order (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_resource_total_and_tokens_recompute_sorted_order) ... ok
+test_sft70_hashes_and_exposure_not_training_release (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_sft70_hashes_and_exposure_not_training_release) ... ok
+test_small_negative_schema_fixture_not_primary_normalization (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_small_negative_schema_fixture_not_primary_normalization) ... ok
+test_startup_checksum_mutation_rejected (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_startup_checksum_mutation_rejected) ... ok
+test_version_taken_from_manifest_not_v1_filename (data_pipeline.experimental.task633b.finalization_v1.tests.ActualFinalization.test_version_taken_from_manifest_not_v1_filename) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.029s
+
+OK
