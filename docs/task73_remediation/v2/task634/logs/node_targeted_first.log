@@ -1,0 +1,75 @@
+TAP version 13
+# Subtest: actual dataset digest and pair bindings verify
+ok 1 - actual dataset digest and pair bindings verify
+  ---
+  duration_ms: 8.3705
+  ...
+# Subtest: tampered answer stops before controls
+ok 2 - tampered answer stops before controls
+  ---
+  duration_ms: 8.758458
+  ...
+# Subtest: actual8 cells blank initially with no preferred arm
+ok 3 - actual8 cells blank initially with no preferred arm
+  ---
+  duration_ms: 7.748083
+  ...
+# Subtest: explicit keep copies original scores; save requires per-cell rationale
+ok 4 - explicit keep copies original scores; save requires per-cell rationale
+  ---
+  duration_ms: 8.868667
+  ...
+# Subtest: navigation preserves group decisions without transferring reviewer
+ok 5 - navigation preserves group decisions without transferring reviewer
+  ---
+  duration_ms: 8.534083
+  ...
+# Subtest: editing invalidates saved draft
+ok 6 - editing invalidates saved draft
+  ---
+  duration_ms: 7.801667
+  ...
+# Subtest: invalid calendar and absent timezone rejected
+ok 7 - invalid calendar and absent timezone rejected
+  ---
+  duration_ms: 7.53675
+  ...
+# Subtest: keep action cannot revise original score
+ok 8 - keep action cannot revise original score
+  ---
+  duration_ms: 7.595792
+  ...
+# Subtest: revise can explicitly adjust both scores
+ok 9 - revise can explicitly adjust both scores
+  ---
+  duration_ms: 6.225708
+  ...
+# Subtest: import refuses authority upgrade and parent tamper
+ok 10 - import refuses authority upgrade and parent tamper
+  ---
+  duration_ms: 7.618875
+  ...
+# Subtest: extra rubric and boolean ordinal rejected
+ok 11 - extra rubric and boolean ordinal rejected
+  ---
+  duration_ms: 0.627416
+  ...
+# Subtest: autosaved backup export/import retains exact parent, bindings and false approval
+ok 12 - autosaved backup export/import retains exact parent, bindings and false approval
+  ---
+  duration_ms: 9.143625
+  ...
+# Subtest: HTML embeds exact script/dataset and safe text-only rendering
+ok 13 - HTML embeds exact script/dataset and safe text-only rendering
+  ---
+  duration_ms: 1.685709
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1140.7365

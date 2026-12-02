@@ -1,0 +1,16 @@
+{"applied":true,"changed":true,"context_id":"C-7361afdbfbcd5cfdd615","group_id":"ADJ634-1","original_score":1,"rubric":"contradictions","submitted_score":2}
+{"applied":true,"changed":false,"context_id":"C-343d8c3e2a1e2a73c155","group_id":"ADJ634-1","original_score":2,"rubric":"contradictions","submitted_score":2}
+{"applied":true,"changed":false,"context_id":"C-7361afdbfbcd5cfdd615","group_id":"ADJ634-1","original_score":"NA","rubric":"numerical_accuracy","submitted_score":"NA"}
+{"applied":true,"changed":true,"context_id":"C-343d8c3e2a1e2a73c155","group_id":"ADJ634-1","original_score":2,"rubric":"numerical_accuracy","submitted_score":"NA"}
+{"applied":true,"changed":true,"context_id":"C-9b57b66976f94d2ce86f","group_id":"ADJ634-2","original_score":0,"rubric":"contradictions","submitted_score":1}
+{"applied":true,"changed":false,"context_id":"C-d30311ca69cf4554130b","group_id":"ADJ634-2","original_score":1,"rubric":"contradictions","submitted_score":1}
+{"applied":true,"changed":true,"context_id":"C-9b57b66976f94d2ce86f","group_id":"ADJ634-2","original_score":0,"rubric":"evidence_faithfulness","submitted_score":1}
+{"applied":true,"changed":false,"context_id":"C-d30311ca69cf4554130b","group_id":"ADJ634-2","original_score":1,"rubric":"evidence_faithfulness","submitted_score":1}
+{"applied":true,"changed":true,"context_id":"C-9b57b66976f94d2ce86f","group_id":"ADJ634-2","original_score":0,"rubric":"legal_correctness","submitted_score":1}
+{"applied":true,"changed":false,"context_id":"C-d30311ca69cf4554130b","group_id":"ADJ634-2","original_score":1,"rubric":"legal_correctness","submitted_score":1}
+{"applied":true,"changed":true,"context_id":"C-9b57b66976f94d2ce86f","group_id":"ADJ634-2","original_score":0,"rubric":"overall_quality","submitted_score":1}
+{"applied":true,"changed":false,"context_id":"C-d30311ca69cf4554130b","group_id":"ADJ634-2","original_score":1,"rubric":"overall_quality","submitted_score":1}
+{"applied":false,"changed":false,"context_id":"C-9b57b66976f94d2ce86f","group_id":"ADJ634-2","original_score":"NA","rubric":"temporal_accuracy","submitted_score":1}
+{"applied":false,"changed":false,"context_id":"C-d30311ca69cf4554130b","group_id":"ADJ634-2","original_score":2,"rubric":"temporal_accuracy","submitted_score":1}
+{"applied":true,"changed":true,"context_id":"C-9b57b66976f94d2ce86f","group_id":"ADJ634-2","original_score":0,"rubric":"unsupported_claims","submitted_score":1}
+{"applied":true,"changed":false,"context_id":"C-d30311ca69cf4554130b","group_id":"ADJ634-2","original_score":1,"rubric":"unsupported_claims","submitted_score":1}

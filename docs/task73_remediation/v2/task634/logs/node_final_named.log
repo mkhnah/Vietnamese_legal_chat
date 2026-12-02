@@ -1,0 +1,170 @@
+TAP version 13
+# Subtest: digest checked before interactive review
+ok 1 - digest checked before interactive review
+  ---
+  duration_ms: 8.55175
+  ...
+# Subtest: starts blank; context decisions independent
+ok 2 - starts blank; context decisions independent
+  ---
+  duration_ms: 6.611625
+  ...
+# Subtest: autosave edit removes saved state
+ok 3 - autosave edit removes saved state
+  ---
+  duration_ms: 6.676542
+  ...
+# Subtest: invalid calendar timestamp rejected
+ok 4 - invalid calendar timestamp rejected
+  ---
+  duration_ms: 5.429875
+  ...
+# Subtest: accept cannot retain zero rubric
+ok 5 - accept cannot retain zero rubric
+  ---
+  duration_ms: 6.256875
+  ...
+# Subtest: import rejects approval upgrade
+ok 6 - import rejects approval upgrade
+  ---
+  duration_ms: 5.819625
+  ...
+# Subtest: import rejects missing context record
+ok 7 - import rejects missing context record
+  ---
+  duration_ms: 6.431791
+  ...
+# Subtest: export and backup roundtrip retain self-declared scope
+ok 8 - export and backup roundtrip retain self-declared scope
+  ---
+  duration_ms: 5.823333
+  ...
+# Subtest: digest checked before interactive review
+ok 9 - digest checked before interactive review
+  ---
+  duration_ms: 8.896333
+  ...
+# Subtest: starts blank; context decisions independent
+ok 10 - starts blank; context decisions independent
+  ---
+  duration_ms: 6.130084
+  ...
+# Subtest: autosave edit removes saved state
+ok 11 - autosave edit removes saved state
+  ---
+  duration_ms: 6.682334
+  ...
+# Subtest: invalid calendar timestamp rejected
+ok 12 - invalid calendar timestamp rejected
+  ---
+  duration_ms: 5.330958
+  ...
+# Subtest: accept cannot retain zero rubric
+ok 13 - accept cannot retain zero rubric
+  ---
+  duration_ms: 6.694125
+  ...
+# Subtest: import rejects approval upgrade
+ok 14 - import rejects approval upgrade
+  ---
+  duration_ms: 6.597125
+  ...
+# Subtest: import rejects missing context record
+ok 15 - import rejects missing context record
+  ---
+  duration_ms: 6.351042
+  ...
+# Subtest: export and backup roundtrip retain self-declared scope
+ok 16 - export and backup roundtrip retain self-declared scope
+  ---
+  duration_ms: 6.892083
+  ...
+# Subtest: raw citations and context mapping displayed without arm identity
+ok 17 - raw citations and context mapping displayed without arm identity
+  ---
+  duration_ms: 6.71925
+  ...
+# Subtest: next navigation keeps each context independent
+ok 18 - next navigation keeps each context independent
+  ---
+  duration_ms: 5.524709
+  ...
+# Subtest: actual24-output pilot starts blank and hides arm labels
+ok 19 - actual24-output pilot starts blank and hides arm labels
+  ---
+  duration_ms: 25.980625
+  ...
+# Subtest: actual dataset digest and pair bindings verify
+ok 20 - actual dataset digest and pair bindings verify
+  ---
+  duration_ms: 6.492417
+  ...
+# Subtest: tampered answer stops before controls
+ok 21 - tampered answer stops before controls
+  ---
+  duration_ms: 8.224875
+  ...
+# Subtest: actual8 cells blank initially with no preferred arm
+ok 22 - actual8 cells blank initially with no preferred arm
+  ---
+  duration_ms: 6.727167
+  ...
+# Subtest: explicit keep copies original scores; save requires per-cell rationale
+ok 23 - explicit keep copies original scores; save requires per-cell rationale
+  ---
+  duration_ms: 8.151541
+  ...
+# Subtest: navigation preserves group decisions without transferring reviewer
+ok 24 - navigation preserves group decisions without transferring reviewer
+  ---
+  duration_ms: 6.895291
+  ...
+# Subtest: editing invalidates saved draft
+ok 25 - editing invalidates saved draft
+  ---
+  duration_ms: 7.675542
+  ...
+# Subtest: invalid calendar and absent timezone rejected
+ok 26 - invalid calendar and absent timezone rejected
+  ---
+  duration_ms: 7.666584
+  ...
+# Subtest: keep action cannot revise original score
+ok 27 - keep action cannot revise original score
+  ---
+  duration_ms: 7.6065
+  ...
+# Subtest: revise can explicitly adjust both scores
+ok 28 - revise can explicitly adjust both scores
+  ---
+  duration_ms: 7.101458
+  ...
+# Subtest: import refuses authority upgrade and parent tamper
+ok 29 - import refuses authority upgrade and parent tamper
+  ---
+  duration_ms: 6.256125
+  ...
+# Subtest: extra rubric and boolean ordinal rejected
+ok 30 - extra rubric and boolean ordinal rejected
+  ---
+  duration_ms: 0.534375
+  ...
+# Subtest: autosaved backup export/import retains exact parent, bindings and false approval
+ok 31 - autosaved backup export/import retains exact parent, bindings and false approval
+  ---
+  duration_ms: 8.287583
+  ...
+# Subtest: HTML embeds exact script/dataset and safe text-only rendering
+ok 32 - HTML embeds exact script/dataset and safe text-only rendering
+  ---
+  duration_ms: 1.685166
+  ...
+1..32
+# tests 32
+# suites 0
+# pass 32
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1126.139916

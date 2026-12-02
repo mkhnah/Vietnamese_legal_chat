@@ -1,0 +1,49 @@
+test_approval_upgrade (data_pipeline.experimental.task634.tests.Adjudication.test_approval_upgrade) ... ok
+test_bool_not_ordinal (data_pipeline.experimental.task634.tests.Adjudication.test_bool_not_ordinal) ... ok
+test_context_pair_exact_content (data_pipeline.experimental.task634.tests.Adjudication.test_context_pair_exact_content) ... ok
+test_dataset_and_context_digest (data_pipeline.experimental.task634.tests.Adjudication.test_dataset_and_context_digest) ... ok
+test_exact_two_groups_eight_cells (data_pipeline.experimental.task634.tests.Adjudication.test_exact_two_groups_eight_cells) ... ok
+test_initial_scores_actions_blank (data_pipeline.experimental.task634.tests.Adjudication.test_initial_scores_actions_blank) ... ok
+test_invalid_calendar (data_pipeline.experimental.task634.tests.Adjudication.test_invalid_calendar) ... ok
+test_keep_cannot_change_score (data_pipeline.experimental.task634.tests.Adjudication.test_keep_cannot_change_score) ... ok
+test_keep_distinct_supported_without_averaging (data_pipeline.experimental.task634.tests.Adjudication.test_keep_distinct_supported_without_averaging) ... ok
+test_missing_cell (data_pipeline.experimental.task634.tests.Adjudication.test_missing_cell) ... ok
+test_other_context_id (data_pipeline.experimental.task634.tests.Adjudication.test_other_context_id) ... ok
+test_parent_digest_tamper (data_pipeline.experimental.task634.tests.Adjudication.test_parent_digest_tamper) ... ok
+test_rationale_required_per_cell (data_pipeline.experimental.task634.tests.Adjudication.test_rationale_required_per_cell) ... ok
+test_raw_review_preserved (data_pipeline.experimental.task634.tests.Adjudication.test_raw_review_preserved) ... ok
+test_revise_can_retain_or_change_as_human_decides (data_pipeline.experimental.task634.tests.Adjudication.test_revise_can_retain_or_change_as_human_decides) ... ok
+test_180_slots_not_fake_questions (data_pipeline.experimental.task634.tests.DataContracts.test_180_slots_not_fake_questions) ... ok
+test_actual_history_inventories (data_pipeline.experimental.task634.tests.DataContracts.test_actual_history_inventories) ... ok
+test_all70_nonvacuous_units_and_quotes (data_pipeline.experimental.task634.tests.DataContracts.test_all70_nonvacuous_units_and_quotes) ... ok
+test_current_protection_prevents_expansion (data_pipeline.experimental.task634.tests.DataContracts.test_current_protection_prevents_expansion) ... ok
+test_draft_gold_upgrade_fail (data_pipeline.experimental.task634.tests.DataContracts.test_draft_gold_upgrade_fail) ... ok
+test_family_alias_reconciliation (data_pipeline.experimental.task634.tests.DataContracts.test_family_alias_reconciliation) ... ok
+test_multisource_needs_two_actual_sources (data_pipeline.experimental.task634.tests.DataContracts.test_multisource_needs_two_actual_sources) ... ok
+test_seven_exposure_not_question_leakage (data_pipeline.experimental.task634.tests.DataContracts.test_seven_exposure_not_question_leakage) ... ok
+test_source_bound_draft_contract (data_pipeline.experimental.task634.tests.DataContracts.test_source_bound_draft_contract) ... ok
+test_unknown_closure_prevents_expansion (data_pipeline.experimental.task634.tests.DataContracts.test_unknown_closure_prevents_expansion) ... ok
+test_wrong_evidence_fail (data_pipeline.experimental.task634.tests.DataContracts.test_wrong_evidence_fail) ... ok
+test_exact_extension (data_pipeline.experimental.task634.tests.Registration.test_exact_extension) ... ok
+test_historical_drift_fail (data_pipeline.experimental.task634.tests.Registration.test_historical_drift_fail) ... ok
+test_missing_path_fail (data_pipeline.experimental.task634.tests.Registration.test_missing_path_fail) ... ok
+test_overlap_fail (data_pipeline.experimental.task634.tests.Registration.test_overlap_fail) ... ok
+test_scope_fail_even_recomputed_digest (data_pipeline.experimental.task634.tests.Registration.test_scope_fail_even_recomputed_digest) ... ok
+test_symlink_fail (data_pipeline.experimental.task634.tests.Registration.test_symlink_fail) ... ok
+test_unknown_path_fail (data_pipeline.experimental.task634.tests.Registration.test_unknown_path_fail) ... ok
+test_wrong_manifest_pin_fail (data_pipeline.experimental.task634.tests.Registration.test_wrong_manifest_pin_fail) ... ok
+test_13_unexecuted_notebook_cells_compile (data_pipeline.experimental.task634.tests.TrainingContracts.test_13_unexecuted_notebook_cells_compile) ... ok
+test_actual_prequantized_memory_config_only_dtype (data_pipeline.experimental.task634.tests.TrainingContracts.test_actual_prequantized_memory_config_only_dtype) ... ok
+test_actual_token_meter_not_maxlength_product (data_pipeline.experimental.task634.tests.TrainingContracts.test_actual_token_meter_not_maxlength_product) ... ok
+test_adapter_prompt_confound_rejected (data_pipeline.experimental.task634.tests.TrainingContracts.test_adapter_prompt_confound_rejected) ... ok
+test_eight_arm_paired_plan (data_pipeline.experimental.task634.tests.TrainingContracts.test_eight_arm_paired_plan) ... ok
+test_old_gold_gate_not_bypassed (data_pipeline.experimental.task634.tests.TrainingContracts.test_old_gold_gate_not_bypassed) ... ok
+test_positive_budget_required (data_pipeline.experimental.task634.tests.TrainingContracts.test_positive_budget_required) ... ok
+test_real_qwen_token_mask_eos_padding (data_pipeline.experimental.task634.tests.TrainingContracts.test_real_qwen_token_mask_eos_padding) ... ok
+test_resume_incomplete_rejected (data_pipeline.experimental.task634.tests.TrainingContracts.test_resume_incomplete_rejected) ... ok
+test_unfrozen_benchmark_rejected (data_pipeline.experimental.task634.tests.TrainingContracts.test_unfrozen_benchmark_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 5.231s
+
+OK

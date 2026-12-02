@@ -1,0 +1,350 @@
+TAP version 13
+# Subtest: digest checked before interactive review
+ok 1 - digest checked before interactive review
+  ---
+  duration_ms: 14.636375
+  ...
+# Subtest: starts blank; context decisions independent
+ok 2 - starts blank; context decisions independent
+  ---
+  duration_ms: 7.344
+  ...
+# Subtest: autosave edit removes saved state
+ok 3 - autosave edit removes saved state
+  ---
+  duration_ms: 5.69825
+  ...
+# Subtest: invalid calendar timestamp rejected
+ok 4 - invalid calendar timestamp rejected
+  ---
+  duration_ms: 7.020792
+  ...
+# Subtest: accept cannot retain zero rubric
+ok 5 - accept cannot retain zero rubric
+  ---
+  duration_ms: 6.450292
+  ...
+# Subtest: import rejects approval upgrade
+ok 6 - import rejects approval upgrade
+  ---
+  duration_ms: 8.07025
+  ...
+# Subtest: import rejects missing context record
+ok 7 - import rejects missing context record
+  ---
+  duration_ms: 8.091708
+  ...
+# Subtest: export and backup roundtrip retain self-declared scope
+ok 8 - export and backup roundtrip retain self-declared scope
+  ---
+  duration_ms: 9.092042
+  ...
+# Subtest: raw citations and context mapping displayed without arm identity
+ok 9 - raw citations and context mapping displayed without arm identity
+  ---
+  duration_ms: 6.94
+  ...
+# Subtest: next navigation keeps each context independent
+ok 10 - next navigation keeps each context independent
+  ---
+  duration_ms: 7.956791
+  ...
+# Subtest: actual24-output pilot starts blank and hides arm labels
+ok 11 - actual24-output pilot starts blank and hides arm labels
+  ---
+  duration_ms: 40.75275
+  ...
+# Subtest: actual dataset digest and pair bindings verify
+ok 12 - actual dataset digest and pair bindings verify
+  ---
+  duration_ms: 10.708167
+  ...
+# Subtest: tampered answer stops before controls
+ok 13 - tampered answer stops before controls
+  ---
+  duration_ms: 13.336958
+  ...
+# Subtest: actual8 cells blank initially with no preferred arm
+ok 14 - actual8 cells blank initially with no preferred arm
+  ---
+  duration_ms: 9.446833
+  ...
+# Subtest: explicit keep copies original scores; save requires per-cell rationale
+ok 15 - explicit keep copies original scores; save requires per-cell rationale
+  ---
+  duration_ms: 10.341208
+  ...
+# Subtest: navigation preserves group decisions without transferring reviewer
+ok 16 - navigation preserves group decisions without transferring reviewer
+  ---
+  duration_ms: 10.767167
+  ...
+# Subtest: editing invalidates saved draft
+ok 17 - editing invalidates saved draft
+  ---
+  duration_ms: 9.205583
+  ...
+# Subtest: invalid calendar and absent timezone rejected
+ok 18 - invalid calendar and absent timezone rejected
+  ---
+  duration_ms: 8.68225
+  ...
+# Subtest: keep action cannot revise original score
+ok 19 - keep action cannot revise original score
+  ---
+  duration_ms: 7.81975
+  ...
+# Subtest: revise can explicitly adjust both scores
+ok 20 - revise can explicitly adjust both scores
+  ---
+  duration_ms: 9.045375
+  ...
+# Subtest: import refuses authority upgrade and parent tamper
+ok 21 - import refuses authority upgrade and parent tamper
+  ---
+  duration_ms: 8.483542
+  ...
+# Subtest: extra rubric and boolean ordinal rejected
+ok 22 - extra rubric and boolean ordinal rejected
+  ---
+  duration_ms: 1.0575
+  ...
+# Subtest: autosaved backup export/import retains exact parent, bindings and false approval
+ok 23 - autosaved backup export/import retains exact parent, bindings and false approval
+  ---
+  duration_ms: 14.72
+  ...
+# Subtest: HTML embeds exact script/dataset and safe text-only rendering
+ok 24 - HTML embeds exact script/dataset and safe text-only rendering
+  ---
+  duration_ms: 2.532584
+  ...
+# Subtest: all180 active payloads and exact Unicode evidence hashes verify
+ok 25 - all180 active payloads and exact Unicode evidence hashes verify
+  ---
+  duration_ms: 120.326625
+  ...
+# Subtest: quarantined near-development questions absent from active workspace
+ok 26 - quarantined near-development questions absent from active workspace
+  ---
+  duration_ms: 12.365291
+  ...
+# Subtest: all review fields initially blank
+ok 27 - all review fields initially blank
+  ---
+  duration_ms: 12.654292
+  ...
+# Subtest: save requires actual identity, timestamp, scope and checklist
+ok 28 - save requires actual identity, timestamp, scope and checklist
+  ---
+  duration_ms: 13.608208
+  ...
+# Subtest: ACCEPT cannot carry issue or unknown closure
+ok 29 - ACCEPT cannot carry issue or unknown closure
+  ---
+  duration_ms: 11.216375
+  ...
+# Subtest: numeric and exception NA allowed with full core checks
+ok 30 - numeric and exception NA allowed with full core checks
+  ---
+  duration_ms: 11.59875
+  ...
+# Subtest: correction and rejection remain decisions without Gold upgrade
+ok 31 - correction and rejection remain decisions without Gold upgrade
+  ---
+  duration_ms: 11.901917
+  ...
+# Subtest: changed candidate creates new digest and does not inherit ACCEPT
+ok 32 - changed candidate creates new digest and does not inherit ACCEPT
+  ---
+  duration_ms: 13.597334
+  ...
+# Subtest: revision rejects removed facets and extra authority fields
+ok 33 - revision rejects removed facets and extra authority fields
+  ---
+  duration_ms: 12.386542
+  ...
+# Subtest: backup refuses approval upgrade, duplicate and missing IDs
+ok 34 - backup refuses approval upgrade, duplicate and missing IDs
+  ---
+  duration_ms: 12.197292
+  ...
+# Subtest: backup validates revision chain and immutable sources
+ok 35 - backup validates revision chain and immutable sources
+  ---
+  duration_ms: 16.64
+  ...
+# Subtest: backup refuses invented saved review on another payload
+ok 36 - backup refuses invented saved review on another payload
+  ---
+  duration_ms: 13.230125
+  ...
+# Subtest: DOM boot, save, autosave, navigation and resume
+ok 37 - DOM boot, save, autosave, navigation and resume
+  ---
+  duration_ms: 159.9245
+  ...
+# Subtest: DOM filters domain, type, risk and pending
+ok 38 - DOM filters domain, type, risk and pending
+  ---
+  duration_ms: 80.5525
+  ...
+# Subtest: DOM export and import use exact false-authority envelope
+ok 39 - DOM export and import use exact false-authority envelope
+  ---
+  duration_ms: 72.552875
+  ...
+# Subtest: DOM edits create version history and new pending payload
+ok 40 - DOM edits create version history and new pending payload
+  ---
+  duration_ms: 81.676709
+  ...
+# Subtest: tampered embedded candidate stops before review controls
+ok 41 - tampered embedded candidate stops before review controls
+  ---
+  duration_ms: 26.866666
+  ...
+# Subtest: HTML embeds exact active dataset and text-only renderer
+ok 42 - HTML embeds exact active dataset and text-only renderer
+  ---
+  duration_ms: 27.070125
+  ...
+# Subtest: all180 active payloads and exact Unicode evidence hashes verify
+ok 43 - all180 active payloads and exact Unicode evidence hashes verify
+  ---
+  duration_ms: 122.310208
+  ...
+# Subtest: quarantined near-development questions absent from active workspace
+ok 44 - quarantined near-development questions absent from active workspace
+  ---
+  duration_ms: 22.084042
+  ...
+# Subtest: all review fields initially blank
+ok 45 - all review fields initially blank
+  ---
+  duration_ms: 26.171625
+  ...
+# Subtest: save requires actual identity, timestamp, scope and checklist
+ok 46 - save requires actual identity, timestamp, scope and checklist
+  ---
+  duration_ms: 25.265542
+  ...
+# Subtest: ACCEPT cannot carry issue or unknown closure
+ok 47 - ACCEPT cannot carry issue or unknown closure
+  ---
+  duration_ms: 20.508958
+  ...
+# Subtest: numeric and exception NA allowed with full core checks
+ok 48 - numeric and exception NA allowed with full core checks
+  ---
+  duration_ms: 19.957958
+  ...
+# Subtest: correction and rejection remain decisions without Gold upgrade
+ok 49 - correction and rejection remain decisions without Gold upgrade
+  ---
+  duration_ms: 19.879042
+  ...
+# Subtest: changed candidate creates new digest and does not inherit ACCEPT
+ok 50 - changed candidate creates new digest and does not inherit ACCEPT
+  ---
+  duration_ms: 22.451125
+  ...
+# Subtest: revision rejects removed facets and extra authority fields
+ok 51 - revision rejects removed facets and extra authority fields
+  ---
+  duration_ms: 25.910208
+  ...
+# Subtest: backup refuses approval upgrade, duplicate and missing IDs
+ok 52 - backup refuses approval upgrade, duplicate and missing IDs
+  ---
+  duration_ms: 23.213584
+  ...
+# Subtest: backup validates revision chain and immutable sources
+ok 53 - backup validates revision chain and immutable sources
+  ---
+  duration_ms: 25.765
+  ...
+# Subtest: backup refuses invented saved review on another payload
+ok 54 - backup refuses invented saved review on another payload
+  ---
+  duration_ms: 22.044042
+  ...
+# Subtest: DOM boot, save, autosave, navigation and resume
+ok 55 - DOM boot, save, autosave, navigation and resume
+  ---
+  duration_ms: 300.305583
+  ...
+# Subtest: DOM filters domain, type, risk and pending
+ok 56 - DOM filters domain, type, risk and pending
+  ---
+  duration_ms: 136.214167
+  ...
+# Subtest: DOM export and import use exact false-authority envelope
+ok 57 - DOM export and import use exact false-authority envelope
+  ---
+  duration_ms: 139.204875
+  ...
+# Subtest: DOM edits create version history and new pending payload
+ok 58 - DOM edits create version history and new pending payload
+  ---
+  duration_ms: 134.007917
+  ...
+# Subtest: tampered embedded candidate stops before review controls
+ok 59 - tampered embedded candidate stops before review controls
+  ---
+  duration_ms: 42.328541
+  ...
+# Subtest: HTML embeds exact active dataset and text-only renderer
+ok 60 - HTML embeds exact active dataset and text-only renderer
+  ---
+  duration_ms: 41.073084
+  ...
+# Subtest: full audit registry verifies all180 parents and66 proposals
+ok 61 - full audit registry verifies all180 parents and66 proposals
+  ---
+  duration_ms: 80.364334
+  ...
+# Subtest: registered evidence repair selected explicitly without carrying review
+ok 62 - registered evidence repair selected explicitly without carrying review
+  ---
+  duration_ms: 180.501458
+  ...
+# Subtest: tampered registered repair cannot be rehashed to bypass immutable binding
+ok 63 - tampered registered repair cannot be rehashed to bypass immutable binding
+  ---
+  duration_ms: 127.012625
+  ...
+# Subtest: manual edits after registered repair preserve canonical evidence and reimport
+ok 64 - manual edits after registered repair preserve canonical evidence and reimport
+  ---
+  duration_ms: 79.37675
+  ...
+# Subtest: legacy v3 backup compatible, incompatible dataset or audit rejected
+ok 65 - legacy v3 backup compatible, incompatible dataset or audit rejected
+  ---
+  duration_ms: 22.168333
+  ...
+# Subtest: risk filters cover allfour classes and search is accent-insensitive
+ok 66 - risk filters cover allfour classes and search is accent-insensitive
+  ---
+  duration_ms: 144.912291
+  ...
+# Subtest: DOM proposal reveals old and new, updates evidence and remains pending
+ok 67 - DOM proposal reveals old and new, updates evidence and remains pending
+  ---
+  duration_ms: 123.933167
+  ...
+# Subtest: tampering audit or proposal blocks boot before save
+ok 68 - tampering audit or proposal blocks boot before save
+  ---
+  duration_ms: 229.005208
+  ...
+1..68
+# tests 68
+# suites 0
+# pass 68
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2287.316083

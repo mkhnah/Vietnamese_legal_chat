@@ -1,0 +1,7 @@
+objective,observed_error,desired_behavior,alternative_intervention,evidence_limit
+STRUCTURED_OUTPUT,11 wrong enums;1 fence;4 malformed/truncated,valid concise JSON; correct enum; escaped content,prompt/decoder/parser separate,Task633B technical144; human pilot not needed for syntax
+GROUNDING,NĐ81 fact-correct but faith/citation0 in G3/G4,actors; AND/OR; scope; alternate evidence,annotation/context before SFT,canonical omission alone not hallucination
+CITATION_SELECTION,5 technical invalid citations; human citation0:11/24,exact relevant S-label; claim-source link,constraint/prompt and SFT separately,NA4;20 applicable; disputed groups pending
+CLARIFICATION,6/6 pilot clarification NEEDS_CORRECTION,ask missing job/contract facts; no assumed60days,prompt and SFT separately,one purposively selected question
+ABSTENTION,6/6 study-leave deadline NEEDS_CORRECTION,do not invent school-specific time,corpus scope/prompt and SFT separately,oracle also fails; one question
+PRACTICAL_REASONING,rental return only oracle ACCEPT,concise obligations; penalty conditional; risk scope,retrieval/assembly vs generator controls,two exact-content rating groups pending
